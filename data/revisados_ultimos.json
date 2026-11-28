@@ -2,40 +2,6 @@
  {
   "fecha": "2026-11-25T18:30:15.467813+00:00",
   "marca": "Rolex",
-  "titulo": "Original Rolex 2130 / 2135 432 BALANCE COMPLETE Swiss Made",
-  "total": 399.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880152542484",
-  "item_id": "v1|880152542484|0",
-  "triage": {
-   "modelo": "Volante (balance complete) de movimiento Rolex 2130/2135, pieza suelta",
-   "referencia": "null",
-   "precio_justo_usd": 220,
-   "interesante": false,
-   "nota": "Es solo un volante de recambio, no un reloj completo. Su precio justo de reventa es bajo y el listado de $399 queda por encima; además, la autenticidad no se puede verificar solo con la foto."
-  },
-  "motivo": "triage: Es solo un volante de recambio, no un reloj completo. Su precio justo de reventa es bajo y el listado de $399 queda por encima; además, la autenticidad no se puede verificar solo con la foto. (justo 220)"
- },
- {
-  "fecha": "2026-11-25T18:30:15.467813+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Watch Co Unicorn Mens Wristwatch 10 Jewel Vintage Watch Refinished Face",
-  "total": 2999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820397724481",
-  "item_id": "v1|820397724481|0",
-  "triage": {
-   "modelo": "Rolex vintage de caja tonneau (estilo Art Deco), esfera plateada refinada con numerales arábigos y subesfera a las 6, correa de cuero negra; posible pieza de los años 20-30 con movimiento de 10 rubíes",
-   "referencia": null,
-   "precio_justo_usd": 1000,
-   "interesante": false,
-   "nota": "El título 'Unicorn' no corresponde a una referencia reconocida y la esfera refinada reduce mucho el valor; US$2,999 está muy por encima de lo que se vende en realidad."
-  },
-  "motivo": "triage: El título 'Unicorn' no corresponde a una referencia reconocida y la esfera refinada reduce mucho el valor; US$2,999 está muy por encima de lo que se vende en realidad. (justo 1000)"
- },
- {
-  "fecha": "2026-11-25T18:30:15.467813+00:00",
-  "marca": "Rolex",
   "titulo": "Vintage Rolex Tudor Oyster Centregraph 978 17 Jewel Men's Watch 1940's",
   "total": 785.0,
   "condicion": "Pre-owned - Excellent",
@@ -11021,5 +10987,39 @@
    "nota": "Modelo vintage de los años 70-80 con precio razonable, pero el listado (US$1385) está por encima de lo que se vende realmente, sobre todo en estado Good. La foto sugiere un tono dorado en bisel y dial, así que conviene verificar material y autenticidad."
   },
   "motivo": "triage: Modelo vintage de los años 70-80 con precio razonable, pero el listado (US$1385) está por encima de lo que se vende realmente, sobre todo en estado Good. La foto sugiere un tono dorado en bisel y dial, así que conviene verificar material y autenticidad. (justo 1000)"
+ },
+ {
+  "fecha": "2026-11-28T21:17:26.260888+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Gent's Wristwatch 16013 18K STEEL & GOLD OYSTER PERPETUAL DATE (AM1048546)",
+  "total": 7599.99,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/920192281014",
+  "item_id": "v1|920192281014|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 22,
+   "p25": 1815,
+   "mediana": 4369
+  },
+  "ratio_mercado": 4.187,
+  "motivo": "precio normal (419 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-11-28T21:17:26.260888+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79830RB",
+  "total": 3509.39,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128222471647",
+  "item_id": "v1|128222471647|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 55,
+   "p25": 3800,
+   "mediana": 4000
+  },
+  "ratio_mercado": 0.924,
+  "motivo": "precio normal (92 % del cuartil bajo de 79830RB)"
  }
 ]
