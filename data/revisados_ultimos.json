@@ -2,29 +2,6 @@
  {
   "fecha": "2026-11-25T18:45:15.346849+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Pepsi 16710T 40mm 2004 Stainless Steel Watch Box Papers",
-  "total": 14999.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257871964674",
-  "item_id": "v1|257871964674|0",
-  "referencia": "16710T",
-  "mercado": {
-   "n": 4,
-   "p25": 14750,
-   "mediana": 14822
-  },
-  "triage": {
-   "modelo": "Rolex GMT-Master II 'Pepsi' (bisel rojo/azul, acero, Oyster)",
-   "referencia": "16710T",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Ref. 16710T de 2004 con caja y papeles, bisel Pepsi de aluminio; se vende a unos 11.500-13.000 USD. El precio pedido de 15.000 USD está muy por encima del mercado."
-  },
-  "motivo": "triage: Ref. 16710T de 2004 con caja y papeles, bisel Pepsi de aluminio; se vende a unos 11.500-13.000 USD. El precio pedido de 15.000 USD está muy por encima del mercado. (justo 12000)"
- },
- {
-  "fecha": "2026-11-25T18:45:15.346849+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Coke 16710T 40mm Stainless Steel Watch Box Papers",
   "total": 14999.99,
   "condicion": "Pre-owned - Excellent",
@@ -11045,5 +11022,28 @@
   },
   "ratio_mercado": 1.096,
   "motivo": "precio normal (110 % del cuartil bajo de W5200027)"
+ },
+ {
+  "fecha": "2026-11-28T23:17:25.790923+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo 3600 W6701007 18K Rose Gold Steel 29.5mm Ladies Watch",
+  "total": 4235.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128222595536",
+  "item_id": "v1|128222595536|0",
+  "referencia": "3600",
+  "mercado": {
+   "n": 2,
+   "p25": 4120,
+   "mediana": 4216
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Solo (cuarzo, caja de oro rosa 18K, esfera plateada, numeros romanos, correa de cuero negro)",
+   "referencia": "W6701007",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso."
+  },
+  "motivo": "triage: El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso. (justo 3400)"
  }
 ]
