@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-25T18:30:15.467813+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 39mm 79030N On steel Bracelet 2022",
-  "total": 3749.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147697749985",
-  "item_id": "v1|147697749985|0",
-  "referencia": "79030N",
-  "mercado": {
-   "n": 11,
-   "p25": 3899,
-   "mediana": 4000
-  },
-  "ratio_mercado": 0.962,
-  "motivo": "precio normal (96 % del cuartil bajo de 79030N)"
- },
- {
-  "fecha": "2026-11-25T18:45:15.346849+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX -  GMT MASTER II BAT MAN REF 116710BLNR",
-  "total": 15698.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407388700158",
-  "item_id": "v1|407388700158|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 44,
-   "p25": 15998,
-   "mediana": 16850
-  },
-  "ratio_mercado": 0.981,
-  "motivo": "precio normal (98 % del cuartil bajo de 116710BLNR)"
- },
- {
-  "fecha": "2026-11-25T18:45:15.346849+00:00",
-  "marca": "Rolex",
-  "titulo": "Original Rolex 1530 / 1570 8106 BALANCE COMPLETE with Hairspring Swiss Made",
-  "total": 419.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840165543408",
-  "item_id": "v1|840165543408|0",
-  "triage": {
-   "modelo": "Balancín completo (balance complete con espiral) para calibre Rolex 1530/1570; pieza de repuesto, no reloj completo",
-   "referencia": null,
-   "precio_justo_usd": 100,
-   "interesante": false,
-   "nota": "La foto muestra solo un balancín suelto, no un reloj; el precio de US$420 es alto para una pieza de repuesto usada, y la referencia 8106 no es verificable en la imagen."
-  },
-  "motivo": "triage: La foto muestra solo un balancín suelto, no un reloj; el precio de US$420 es alto para una pieza de repuesto usada, y la referencia 8106 no es verificable en la imagen. (justo 100)"
- },
- {
   "fecha": "2026-11-25T18:45:15.346849+00:00",
   "marca": "Rolex",
   "titulo": "Original Rolex 2130 / 2135 432 BALANCE COMPLETE Swiss Made",
@@ -11033,5 +10982,68 @@
    "nota": "Precio pedido de US$9.950 es más alto que el valor de mercado secundario estimado; el título menciona 'November 2026', fecha que debe verificarse en el listado."
   },
   "motivo": "triage: Precio pedido de US$9.950 es más alto que el valor de mercado secundario estimado; el título menciona 'November 2026', fecha que debe verificarse en el listado. (justo 8500)"
+ },
+ {
+  "fecha": "2026-11-28T22:32:26.142789+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Steel Rose Gold Mother of Pearl Diamond Ladies Watch 179171",
+  "total": 13690.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940130086436",
+  "item_id": "v1|940130086436|0",
+  "referencia": "179171",
+  "mercado": {
+   "n": 20,
+   "p25": 10649,
+   "mediana": 11438
+  },
+  "ratio_mercado": 1.286,
+  "motivo": "precio normal (129 % del cuartil bajo de 179171)"
+ },
+ {
+  "fecha": "2026-11-28T22:32:26.142789+00:00",
+  "marca": "Rolex",
+  "titulo": "1987 Rolex 67198 Solid 18KYG 25mm Jubilee Oyster Wristwatch (AM1098526)",
+  "total": 4999.99,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/267857469112",
+  "item_id": "v1|267857469112|0",
+  "referencia": "67198",
+  "mercado": {
+   "n": 2,
+   "p25": 9999,
+   "mediana": 11213
+  },
+  "triage": {
+   "modelo": "Rolex Lady-Datejust, oro amarillo 18k, esfera negra, bisel acanalado, brazalete Jubilee",
+   "referencia": "67198",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido US$5000 supera el valor estimado para estado Fair. El listado dice 25 mm; conviene verificar el diámetro real y la autenticidad."
+  },
+  "motivo": "triage: Precio pedido US$5000 supera el valor estimado para estado Fair. El listado dice 25 mm; conviene verificar el diámetro real y la autenticidad. (justo 3800)"
+ },
+ {
+  "fecha": "2026-11-28T22:32:26.142789+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Classic 41mm Stainless Steel 23010 B&P",
+  "total": 2380.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257876843895",
+  "item_id": "v1|257876843895|0",
+  "referencia": "23010",
+  "mercado": {
+   "n": 1,
+   "p25": 2200,
+   "mediana": 2200
+  },
+  "triage": {
+   "modelo": "Tudor Classic 41 mm acero con brazalete (con caja y papeles)",
+   "referencia": "23010",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$2,380 está solo ~8% por debajo de un valor estimado conservador; no alcanza el umbral del 15%. La foto confirma caja y papeles Tudor, pero no se distingue bien la esfera; verificar la referencia y el año antes de comprar."
+  },
+  "motivo": "triage: Precio pedido de US$2,380 está solo ~8% por debajo de un valor estimado conservador; no alcanza el umbral del 15%. La foto confirma caja y papeles Tudor, pero no se distingue bien la esfera; verificar la referencia y el año antes de comprar. (justo 2600)"
  }
 ]
