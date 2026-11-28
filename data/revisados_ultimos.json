@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-11-25T18:45:15.346849+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Coke 16710T 40mm Stainless Steel Watch Box Papers",
-  "total": 14999.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257871964675",
-  "item_id": "v1|257871964675|0",
-  "referencia": "16710T",
-  "mercado": {
-   "n": 4,
-   "p25": 14750,
-   "mediana": 14822
-  },
-  "triage": {
-   "modelo": "Rolex GMT-Master II 'Coke' (bisel rojo/negro), acero, 40 mm",
-   "referencia": "16710T",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "Precio pedido de US$15.000 está muy por encima del rango de venta cerrada (~US$9.000-12.000) para la 16710 Coke en acero con caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$15.000 está muy por encima del rango de venta cerrada (~US$9.000-12.000) para la 16710 Coke en acero con caja y papeles. (justo 11000)"
- },
- {
-  "fecha": "2026-11-25T18:45:15.346849+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph \"Panda\" 41mm Steel Mens Watch | 79360N | Full Set",
   "total": 4370.0,
@@ -11045,5 +11022,22 @@
    "nota": "El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso."
   },
   "motivo": "triage: El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso. (justo 3400)"
+ },
+ {
+  "fecha": "2026-11-28T23:47:26.759193+00:00",
+  "marca": "Rolex",
+  "titulo": "Authentic 14k Yellow Gold Vintage Rolex Watch",
+  "total": 7900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880160556434",
+  "item_id": "v1|880160556434|0",
+  "triage": {
+   "modelo": "Rolex Datejust de oro amarillo (bisel acanalado, esfera negra con índices de barra, ventana de fecha a las 3, correa de cocodrilo negra)",
+   "referencia": "1601 o 1603 (probable, sin confirmar desde la foto)",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Con el precio pedido de US$7,900 está muy por encima de lo que se vende este modelo vintage en oro amarillo; la referencia exacta, el año y el estado no se pueden verificar desde la foto."
+  },
+  "motivo": "triage: Con el precio pedido de US$7,900 está muy por encima de lo que se vende este modelo vintage en oro amarillo; la referencia exacta, el año y el estado no se pueden verificar desde la foto. (justo 4500)"
  }
 ]
