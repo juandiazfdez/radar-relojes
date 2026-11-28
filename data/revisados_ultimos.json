@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-25T18:30:15.467813+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex vintage oyster chronometre steel and pink gold signed Dobble Nairobi 1930s",
-  "total": 12500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227632091175",
-  "item_id": "v1|227632091175|0",
-  "triage": {
-   "modelo": "Rolex Oyster Chronometer vintage (años 1930), acero con bisel bicolor oro rosa, esfera con subsegundos",
-   "referencia": null,
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "La foto no permite leer el dial ni la caja; la firma del detallista y la autenticidad deben verificarse. Con precio pedido de 12 500 USD, está por encima del valor de venta estimado."
-  },
-  "motivo": "triage: La foto no permite leer el dial ni la caja; la firma del detallista y la autenticidad deben verificarse. Con precio pedido de 12 500 USD, está por encima del valor de venta estimado. (justo 7500)"
- },
- {
-  "fecha": "2026-11-25T18:30:15.467813+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black bay GMT M79830RB-0001",
   "total": 3899.0,
@@ -11021,5 +11004,28 @@
   },
   "ratio_mercado": 1.09,
   "motivo": "precio normal (109 % del cuartil bajo de 18239)"
+ },
+ {
+  "fecha": "2026-11-28T21:47:26.695242+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 14233 Oyster Perpetual No Date 2000 Steel &18k Gold Papers",
+  "total": 4999.99,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/860185643576",
+  "item_id": "v1|860185643576|0",
+  "referencia": "14233",
+  "mercado": {
+   "n": 2,
+   "p25": 5495,
+   "mediana": 6010
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual No Date 34 mm, acero y oro amarillo de 18k (bicolor), con caja y papeles",
+   "referencia": "14233",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Bicolor de principios de los 2000 en estado Fair; el precio pedido de US$5000 supera claramente lo que se vende este modelo, incluso con caja y papeles."
+  },
+  "motivo": "triage: Bicolor de principios de los 2000 en estado Fair; el precio pedido de US$5000 supera claramente lo que se vende este modelo, incluso con caja y papeles. (justo 3000)"
  }
 ]
