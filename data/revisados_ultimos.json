@@ -2,30 +2,6 @@
  {
   "fecha": "2026-11-25T22:00:15.194026+00:00",
   "marca": "Rolex",
-  "titulo": "2022 Rolex Yacht-Master 42 126655 RHODIUM! FULL SET! MINT! WHITE TAG!",
-  "total": 14900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327476989276",
-  "item_id": "v1|327476989276|0",
-  "referencia": "126655",
-  "mercado": {
-   "n": 23,
-   "p25": 32950,
-   "mediana": 34186
-  },
-  "ratio_mercado": 0.452,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 13300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto muy bueno o casi nuevo en fotos, sin caja exterior y sin fotos del fondo ni del movimiento"
-  },
-  "ratio_justo": 1.12,
-  "motivo": "precio normal segun revision (112 % del justo 13300)"
- },
- {
-  "fecha": "2026-11-25T22:00:15.194026+00:00",
-  "marca": "Rolex",
   "titulo": "2020 Rolex GMT-Master II Rootbeer 126715CHNR Everose Gold Oyster 40mm Box/Papers",
   "total": 42230.0,
   "condicion": "Pre-owned - Excellent",
@@ -10987,5 +10963,29 @@
    "nota": "Precio pedido por encima del estimado conservador de venta cerrada. La referencia y el tamaño (38 mm según título) deben verificarse con caja, papeles y número de serie."
   },
   "motivo": "triage: Precio pedido por encima del estimado conservador de venta cerrada. La referencia y el tamaño (38 mm según título) deben verificarse con caja, papeles y número de serie. (justo 13500)"
+ },
+ {
+  "fecha": "2026-11-29T21:48:02.424169+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 126303-0015 Pre-owned Box & Papers 2018",
+  "total": 11270.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137973933060",
+  "item_id": "v1|137973933060|0",
+  "referencia": "126303-0015",
+  "mercado": {
+   "n": 17,
+   "p25": 14400,
+   "mediana": 15009
+  },
+  "ratio_mercado": 0.783,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 11800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado aparente, bisel y brazalete con pulido y desgaste leve; set completo, pero faltan fotos clave"
+  },
+  "ratio_justo": 0.955,
+  "motivo": "precio normal segun revision (96 % del justo 11800)"
  }
 ]
