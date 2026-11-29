@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-11-25T19:30:14.791872+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Calibre Chronograph Steel Rose Gold Mens Watch W7100043 Box Papers",
-  "total": 8340.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336916625994",
-  "item_id": "v1|336916625994|0",
-  "referencia": "W7100043",
-  "mercado": {
-   "n": 4,
-   "p25": 7500,
-   "mediana": 8075
-  },
-  "triage": {
-   "modelo": "Cartier Calibre de Cartier Chronograph, acero y oro rosa, esfera plateada, automático",
-   "referencia": "W7100043",
-   "precio_justo_usd": 6300,
-   "interesante": false,
-   "nota": "Precio pedido de US$8,340 supera el valor de venta cerrada estimado para esta referencia con caja y papeles, aunque el estado sea bueno."
-  },
-  "motivo": "triage: Precio pedido de US$8,340 supera el valor de venta cerrada estimado para esta referencia con caja y papeles, aunque el estado sea bueno. (justo 6300)"
- },
- {
-  "fecha": "2026-11-25T19:30:14.791872+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono 39mm Stainless Steel M79310N-0001",
-  "total": 8495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880152651993",
-  "item_id": "v1|880152651993|0",
-  "referencia": "M79310N-0001",
-  "mercado": {
-   "n": 5,
-   "p25": 8997,
-   "mediana": 9485
-  },
-  "ratio_mercado": 0.944,
-  "motivo": "precio normal (94 % del cuartil bajo de M79310N-0001)"
- },
- {
-  "fecha": "2026-11-25T19:45:15.669238+00:00",
-  "marca": "Rolex",
-  "titulo": "2008 Rolex Sea-Dweller 4000 Oyster Steel 40mm Watch 16600 Box/Papers",
-  "total": 10820.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257872060825",
-  "item_id": "v1|257872060825|0",
-  "referencia": "16600",
-  "mercado": {
-   "n": 54,
-   "p25": 9845,
-   "mediana": 10232
-  },
-  "ratio_mercado": 1.099,
-  "motivo": "precio normal (110 % del cuartil bajo de 16600)"
- },
- {
   "fecha": "2026-11-25T19:45:15.669238+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Air-King 40mm Oyster Bracelet 126900 B&P 2022",
@@ -11045,5 +10988,62 @@
   },
   "ratio_mercado": 1.226,
   "motivo": "precio normal (123 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-11-29T02:32:34.785753+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 W20106X8 Ref 2878 Medium Watch Only",
+  "total": 4250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820411513650",
+  "item_id": "v1|820411513650|0",
+  "referencia": "2878",
+  "mercado": {
+   "n": 19,
+   "p25": 4975,
+   "mediana": 5500
+  },
+  "ratio_mercado": 0.854,
+  "motivo": "precio normal (85 % del cuartil bajo de 2878)"
+ },
+ {
+  "fecha": "2026-11-29T02:32:34.785753+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère de Cartier WSPN0007 Medium 27mm Steel",
+  "total": 4655.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820411508493",
+  "item_id": "v1|820411508493|0",
+  "referencia": "WSPN0007",
+  "mercado": {
+   "n": 9,
+   "p25": 5000,
+   "mediana": 5822
+  },
+  "ratio_mercado": 0.931,
+  "motivo": "precio normal (93 % del cuartil bajo de WSPN0007)"
+ },
+ {
+  "fecha": "2026-11-29T02:32:34.785753+00:00",
+  "marca": "Cartier",
+  "titulo": "Panthere de Cartier Watch 27mm 18K White Gold 1650 Size: 7",
+  "total": 13200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307307755127",
+  "item_id": "v1|307307755127|0",
+  "referencia": "1650",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier (cuarzo, 27 mm)",
+   "referencia": "1650 (según el título, no verificable en la foto)",
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "La foto muestra brazalete y caja de aspecto acero, no oro blanco 18K como indica el título; verificar material antes de comprar. Aun en oro blanco, el precio pedido está por encima del valor de venta estimado."
+  },
+  "motivo": "triage: La foto muestra brazalete y caja de aspecto acero, no oro blanco 18K como indica el título; verificar material antes de comprar. Aun en oro blanco, el precio pedido está por encima del valor de venta estimado. (justo 10000)"
  }
 ]
