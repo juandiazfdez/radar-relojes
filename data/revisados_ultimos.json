@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-25T19:45:15.669238+00:00",
   "marca": "Rolex",
-  "titulo": "PAPERS Ladies Rolex 68273 Two Tone 18k Yellow Gold Fluted 31mm Pearl Diamond",
-  "total": 10092.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307301616943",
-  "item_id": "v1|307301616943|0",
-  "referencia": "68273",
-  "mercado": {
-   "n": 45,
-   "p25": 8395,
-   "mediana": 8995
-  },
-  "ratio_mercado": 1.202,
-  "motivo": "precio normal (120 % del cuartil bajo de 68273)"
- },
- {
-  "fecha": "2026-11-25T19:45:15.669238+00:00",
-  "marca": "Rolex",
   "titulo": "MINT 2005 Rolex Daytona White Gold 116519 Meteorite Roman Leather Watch Box",
   "total": 39382.05,
   "condicion": "Pre-owned - Excellent",
@@ -11058,5 +11041,28 @@
   },
   "ratio_mercado": 1.012,
   "motivo": "precio normal (101 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-11-29T05:02:35.302559+00:00",
+  "marca": "Cartier",
+  "titulo": "2000s Cartier Trinity 2444 Diamond 18k White Gold Quartz",
+  "total": 8940.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137972103213",
+  "item_id": "v1|137972103213|0",
+  "referencia": "2444",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Trinity (bisel de diamantes, cuarzo, oro blanco 18k según título)",
+   "referencia": "2444",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "El precio pedido de US$8940 está bastante por encima del valor de venta cerrada estimado; además, la foto muestra un reloj con aspecto de acero y correa azul, así que conviene verificar que coincida con el listado."
+  },
+  "motivo": "triage: El precio pedido de US$8940 está bastante por encima del valor de venta cerrada estimado; además, la foto muestra un reloj con aspecto de acero y correa azul, así que conviene verificar que coincida con el listado. (justo 6000)"
  }
 ]
