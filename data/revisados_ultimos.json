@@ -2,30 +2,6 @@
  {
   "fecha": "2026-11-25T22:15:15.183235+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Air King 5500 Vintage  With Original  Rivet Bracelet",
-  "total": 3205.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307301794961",
-  "item_id": "v1|307301794961|0",
-  "referencia": "5500",
-  "mercado": {
-   "n": 21,
-   "p25": 4050,
-   "mediana": 4400
-  },
-  "ratio_mercado": 0.791,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Vintage con desgaste visible: bisel y caja rayados, brazalete probablemente estirado, sin caja ni papeles"
-  },
-  "ratio_justo": 1.068,
-  "motivo": "precio normal segun revision (107 % del justo 3000)"
- },
- {
-  "fecha": "2026-11-25T22:15:15.183235+00:00",
-  "marca": "Rolex",
   "titulo": "2024 Rolex Datejust 41 Green JUBILEE! FULL SET!",
   "total": 17300.0,
   "condicion": "Pre-owned - Good",
@@ -10987,5 +10963,22 @@
    "nota": "Monarch bicolor de oro y acero, estado 'Good' según el listado; precio pedido de 1890 no está al menos 15 % por debajo del valor de venta cerrada estimado. Verificar autenticidad, esfera y estado de la caja y el movimiento."
   },
   "motivo": "triage: Monarch bicolor de oro y acero, estado 'Good' según el listado; precio pedido de 1890 no está al menos 15 % por debajo del valor de venta cerrada estimado. Verificar autenticidad, esfera y estado de la caja y el movimiento. (justo 1700)"
+ },
+ {
+  "fecha": "2026-11-29T22:48:01.620978+00:00",
+  "marca": "Rolex",
+  "titulo": " Rolex Explorer II 16570 “Polar” P Serial 2000-2001 w/SEL",
+  "total": 8550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137974034808",
+  "item_id": "v1|137974034808|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 39,
+   "p25": 8500,
+   "mediana": 9000
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 16570)"
  }
 ]
