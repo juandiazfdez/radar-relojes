@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-11-25T21:45:15.165167+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX SUBMARINER DATE 116613LN MAN'S WATCH",
-  "total": 12395.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128216792490",
-  "item_id": "v1|128216792490|0",
-  "referencia": "116613LN",
-  "mercado": {
-   "n": 30,
-   "p25": 14990,
-   "mediana": 15352
-  },
-  "ratio_mercado": 0.827,
-  "motivo": "descripcion: as is"
- },
- {
-  "fecha": "2026-11-25T21:45:15.165167+00:00",
-  "marca": "Rolex",
-  "titulo": "~Ladies FAUX ROLEX Wrist Watch Size Small~Needs A Battery~",
-  "total": 150.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257870395866",
-  "item_id": "v1|257870395866|0",
-  "triage": {
-   "modelo": "Réplica tipo Rolex Datejust bicolor (no genuina)",
-   "referencia": null,
-   "precio_justo_usd": 25,
-   "interesante": false,
-   "nota": "El título dice 'FAUX ROLEX' y necesita batería, así que es una réplica de cuarzo sin valor como Rolex; el precio de US$150 está muy por encima de su valor real."
-  },
-  "motivo": "triage: El título dice 'FAUX ROLEX' y necesita batería, así que es una réplica de cuarzo sin valor como Rolex; el precio de US$150 está muy por encima de su valor real. (justo 25)"
- },
- {
-  "fecha": "2026-11-25T21:45:15.165167+00:00",
   "marca": "Cartier",
   "titulo": "$30k Cartier Tank Francaise 18k White Gold 28 x 36mm Factory Diamond Watch 2367",
   "total": 14995.0,
@@ -10986,5 +10952,39 @@
    "nota": "Precio pedido de US$2700 está por encima del valor de venta cerrada estimado (~US$2200) para esta referencia usada con caja y papeles; la foto muestra un reloj que podría ser una Tank Française, así que conviene verificar la referencia."
   },
   "motivo": "triage: Precio pedido de US$2700 está por encima del valor de venta cerrada estimado (~US$2200) para esta referencia usada con caja y papeles; la foto muestra un reloj que podría ser una Tank Française, así que conviene verificar la referencia. (justo 2200)"
+ },
+ {
+  "fecha": "2026-11-29T20:33:02.395626+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 WITH PAPERS Rolex Air-King 126900 Green Arabic 40mm Steel Oyster Watch Box",
+  "total": 8950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237216078914",
+  "item_id": "v1|237216078914|0",
+  "referencia": "126900",
+  "mercado": {
+   "n": 27,
+   "p25": 9500,
+   "mediana": 10120
+  },
+  "ratio_mercado": 0.942,
+  "motivo": "precio normal (94 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-11-29T20:33:02.395626+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Datejust 41 126333 Fluted 18k Gold Jubilee Black Diamond FULLSET MINT",
+  "total": 19888.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920198960676",
+  "item_id": "v1|920198960676|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 34,
+   "p25": 14468,
+   "mediana": 14964
+  },
+  "ratio_mercado": 1.375,
+  "motivo": "precio normal (137 % del cuartil bajo de 126333)"
  }
 ]
