@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-25T22:00:15.194026+00:00",
-  "marca": "Rolex",
-  "titulo": "2020 Rolex GMT-Master II Rootbeer 126715CHNR Everose Gold Oyster 40mm Box/Papers",
-  "total": 42230.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237207338564",
-  "item_id": "v1|237207338564|0",
-  "referencia": "126715CHNR",
-  "mercado": {
-   "n": 32,
-   "p25": 44900,
-   "mediana": 45950
-  },
-  "ratio_mercado": 0.941,
-  "motivo": "precio normal (94 % del cuartil bajo de 126715CHNR)"
- },
- {
-  "fecha": "2026-11-25T22:00:15.194026+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Pro GMT Steel Mens Watch 79470 Box Card",
   "total": 5080.0,
@@ -10987,5 +10970,22 @@
   },
   "ratio_justo": 0.955,
   "motivo": "precio normal segun revision (96 % del justo 11800)"
+ },
+ {
+  "fecha": "2026-11-29T22:03:02.303600+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 100% Factory Grey lady's size diamond dial,in Beautiful condition,see pics",
+  "total": 1315.75,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940130067908",
+  "item_id": "v1|940130067908|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust, esfera gris con marcadores de diamante (solo esfera, sin caja ni movimiento)",
+   "referencia": null,
+   "precio_justo_usd": 800,
+   "interesante": false,
+   "nota": "El listado es solo una esfera suelta, no un reloj completo; el precio pedido supera el valor estimado de una pieza de repuesto así, y 'Factory' no se puede verificar en la foto."
+  },
+  "motivo": "triage: El listado es solo una esfera suelta, no un reloj completo; el precio pedido supera el valor estimado de una pieza de repuesto así, y 'Factory' no se puede verificar en la foto. (justo 800)"
  }
 ]
