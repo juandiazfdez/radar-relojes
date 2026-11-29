@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-25T19:45:15.669238+00:00",
   "marca": "Rolex",
-  "titulo": "MINT Rolex Yacht-Master 268621 Two Tone Rose Gold Chocolate 37mm Watch Box",
-  "total": 14132.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287758628556",
-  "item_id": "v1|287758628556|0",
-  "referencia": "268621",
-  "mercado": {
-   "n": 10,
-   "p25": 14978,
-   "mediana": 15648
-  },
-  "ratio_mercado": 0.944,
-  "motivo": "precio normal (94 % del cuartil bajo de 268621)"
- },
- {
-  "fecha": "2026-11-25T19:45:15.669238+00:00",
-  "marca": "Rolex",
   "titulo": "J42249: Rolex Datejust 36, Ref. 126233, 2026 Full Set",
   "total": 20000.0,
   "condicion": "Pre-owned - Excellent",
@@ -11064,5 +11047,22 @@
   },
   "ratio_mercado": 1.08,
   "motivo": "precio normal (108 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-11-29T12:47:43.811445+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Must de Tank Gold Vermeil Ladies Watch Original Box & Papers ",
+  "total": 3850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237215360938",
+  "item_id": "v1|237215360938|0",
+  "triage": {
+   "modelo": "Cartier Must de Cartier Tank (vermeil, chapado en oro, cuarzo, talla pequeña)",
+   "referencia": null,
+   "precio_justo_usd": 1100,
+   "interesante": false,
+   "nota": "Must de Cartier en vermeil de cuarzo, caja y papeles; el precio pedido de US$3850 está muy por encima de su valor de reventa."
+  },
+  "motivo": "triage: Must de Cartier en vermeil de cuarzo, caja y papeles; el precio pedido de US$3850 está muy por encima de su valor de reventa. (justo 1100)"
  }
 ]
