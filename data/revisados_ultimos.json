@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-25T19:45:15.669238+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Day-Date Diamond Accent 18k Yellow Gold Men's Wristwatch",
-  "total": 23099.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900121639286",
-  "item_id": "v1|900121639286|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 36 de oro amarillo 18k con bisel acanalado, brazalete President y esfera negra con marcadores de diamante",
-   "referencia": "18238 (probable, requiere verificar número de serie y variante de esfera)",
-   "precio_justo_usd": 24000,
-   "interesante": false,
-   "nota": "Precio pedido de US$23.100 queda solo unos 4 % por debajo de la estimación; no cumple el umbral del 15 %. Verificar autenticidad y variante de esfera antes de comprar."
-  },
-  "motivo": "triage: Precio pedido de US$23.100 queda solo unos 4 % por debajo de la estimación; no cumple el umbral del 15 %. Verificar autenticidad y variante de esfera antes de comprar. (justo 24000)"
- },
- {
-  "fecha": "2026-11-25T19:45:15.669238+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor 1926 41mm Stainless Steel M91650-0001",
   "total": 1995.0,
@@ -11064,5 +11047,22 @@
    "nota": "El precio pedido de US$23.795 está muy por encima del valor de venta real de esta referencia en acero con Jubilee, aunque caja y papeles lo mantienen como pieza auténtica."
   },
   "motivo": "triage: El precio pedido de US$23.795 está muy por encima del valor de venta real de esta referencia en acero con Jubilee, aunque caja y papeles lo mantienen como pieza auténtica. (justo 18500)"
+ },
+ {
+  "fecha": "2026-11-29T14:02:51.251181+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster 2675 Stainless Steel Quartz Date Watch with Cartier Box",
+  "total": 3352.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307308537632",
+  "item_id": "v1|307308537632|0",
+  "referencia": "2675",
+  "mercado": {
+   "n": 10,
+   "p25": 3758,
+   "mediana": 4260
+  },
+  "ratio_mercado": 0.892,
+  "motivo": "precio normal (89 % del cuartil bajo de 2675)"
  }
 ]
