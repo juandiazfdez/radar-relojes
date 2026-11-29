@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-25T19:15:14.927009+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Pro Automatic on bracelet",
-  "total": 3100.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227632138559",
-  "item_id": "v1|227632138559|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Pro (caja de acero, brazalete, con caja original)",
-   "referencia": "79470 (aprox.; no confirmable con certeza en la foto)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$3100 queda solo ~9% por debajo de un valor estimado conservador; no alcanza el umbral del 15 % y la referencia exacta no se distingue en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$3100 queda solo ~9% por debajo de un valor estimado conservador; no alcanza el umbral del 15 % y la referencia exacta no se distingue en la foto. (justo 3400)"
- },
- {
-  "fecha": "2026-11-25T19:30:14.791872+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Starbucks 126610LV 41mm Green Ceramic Stainless Steel Papers",
-  "total": 18000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327476762787",
-  "item_id": "v1|327476762787|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 79,
-   "p25": 15495,
-   "mediana": 15999
-  },
-  "ratio_mercado": 1.162,
-  "motivo": "precio normal (116 % del cuartil bajo de 126610LV)"
- },
- {
   "fecha": "2026-11-25T19:30:14.791872+00:00",
   "marca": "Rolex",
   "titulo": "J42250: Rolex Datejust 36, Ref. 126200, Full Set 2026",
@@ -11045,5 +11011,39 @@
    "nota": "Precio pedido de US$3600 muy por encima del valor de venta real de un Must de Tank vermeil de cuarzo; no parece pieza ni replica, pero el precio no es competitivo."
   },
   "motivo": "triage: Precio pedido de US$3600 muy por encima del valor de venta real de un Must de Tank vermeil de cuarzo; no parece pieza ni replica, pero el precio no es competitivo. (justo 1150)"
+ },
+ {
+  "fecha": "2026-11-29T00:47:26.304340+00:00",
+  "marca": "Cartier",
+  "titulo": "1970's Vintage Vermeil Cartier Must de Tank Small Model Watch - Serviced",
+  "total": 3100.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407396300433",
+  "item_id": "v1|407396300433|0",
+  "triage": {
+   "modelo": "Cartier Must de Tank Small (vermeil, esfera burdeos, correa de piel), años 70",
+   "referencia": null,
+   "precio_justo_usd": 1800,
+   "interesante": false,
+   "nota": "Precio pedido de US$3100 muy por encima del valor de mercado para un Must de Tank vermeil pequeño de esa época, aunque esté revisado; la referencia exacta no es legible en la foto."
+  },
+  "motivo": "triage: Precio pedido de US$3100 muy por encima del valor de mercado para un Must de Tank vermeil pequeño de esa época, aunque esté revisado; la referencia exacta no es legible en la foto. (justo 1800)"
+ },
+ {
+  "fecha": "2026-11-29T00:47:26.304340+00:00",
+  "marca": "Cartier",
+  "titulo": "1980's Vintage Vermeil Cartier Must de Tank Quartz Large Model Watch Ref. 6 8100",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407396295076",
+  "item_id": "v1|407396295076|0",
+  "triage": {
+   "modelo": "Cartier Must de Tank Quartz (vermeil), modelo grande, años 80",
+   "referencia": "78100 (el listado indica \"6 8100\", probablemente error tipográfico; verificar en el caso)",
+   "precio_justo_usd": 850,
+   "interesante": false,
+   "nota": "Vermeil chapado en oro, cuarzo y sin caja ni papeles confirmados; se vende típicamente entre US$600 y 1,000. El precio pedido de US$3,200 está muy por encima del mercado."
+  },
+  "motivo": "triage: Vermeil chapado en oro, cuarzo y sin caja ni papeles confirmados; se vende típicamente entre US$600 y 1,000. El precio pedido de US$3,200 está muy por encima del mercado. (justo 850)"
  }
 ]
