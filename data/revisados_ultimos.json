@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-25T22:15:15.183235+00:00",
   "marca": "Rolex",
-  "titulo": "2024 Rolex Datejust 41 Green JUBILEE! FULL SET!",
-  "total": 17300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327477018032",
-  "item_id": "v1|327477018032|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 acero y oro blanco, esfera verde, brazalete Jubilee",
-   "referencia": "126334",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Bisel acanalado y esfera verde indican 126334 de 2024 con caja y papeles. Precio pedido de 17.300 USD está por encima del rango de venta cerrada, así que no es oportunidad."
-  },
-  "motivo": "triage: Bisel acanalado y esfera verde indican 126334 de 2024 con caja y papeles. Precio pedido de 17.300 USD está por encima del rango de venta cerrada, así que no es oportunidad. (justo 16000)"
- },
- {
-  "fecha": "2026-11-25T22:15:15.183235+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner Date 126610LN 41mm Automatic Wristwatch - Box & Papers",
   "total": 14599.0,
   "condicion": "Pre-owned - Excellent",
@@ -10980,5 +10963,28 @@
   },
   "ratio_mercado": 1.006,
   "motivo": "precio normal (101 % del cuartil bajo de 16570)"
+ },
+ {
+  "fecha": "2026-11-29T23:03:02.123237+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo XL 3800 W5200028 Date Stainless Steel 31MM Men's Automatic",
+  "total": 3835.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128224234226",
+  "item_id": "v1|128224234226|0",
+  "referencia": "3800",
+  "mercado": {
+   "n": 1,
+   "p25": 4150,
+   "mediana": 4150
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo XL (esfera plateada, numerales romanos, ventana de fecha a las 3, acero)",
+   "referencia": "W5200028",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "El título dice automático, pero la W5200028 es de cuarzo. Con caja y papeles se vende por debajo de US$3,000 y el precio pedido con envío supera ese rango."
+  },
+  "motivo": "triage: El título dice automático, pero la W5200028 es de cuarzo. Con caja y papeles se vende por debajo de US$3,000 y el precio pedido con envío supera ese rango. (justo 2600)"
  }
 ]
