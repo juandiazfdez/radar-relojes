@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-11-25T20:30:15.050957+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 126334 Watch and Paper",
-  "total": 16600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206727317799",
-  "item_id": "v1|206727317799|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (esfera Wimbledon, bisel acanalado en oro blanco, brazalete Jubilee de acero)",
-   "referencia": "126334",
-   "precio_justo_usd": 15500,
-   "interesante": false,
-   "nota": "Wimbledon 126334 de producción reciente; el precio pedido está en torno al valor de mercado secundario, sin descuento de al menos 15 %. El listado indica solo reloj y papeles, sin caja."
-  },
-  "motivo": "triage: Wimbledon 126334 de producción reciente; el precio pedido está en torno al valor de mercado secundario, sin descuento de al menos 15 %. El listado indica solo reloj y papeles, sin caja. (justo 15500)"
- },
- {
-  "fecha": "2026-11-25T20:30:15.050957+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Pro Automatic on bracelet",
-  "total": 3204.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227632223479",
-  "item_id": "v1|227632223479|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Pro (acero, esfera negra, pulsera de acero)",
-   "referencia": "M79470 (aprox., no confirmable solo con la foto)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido algo por debajo del valor estimado, pero no alcanza el 15 % de descuento; la referencia exacta y el año no se distinguen en la foto."
-  },
-  "motivo": "triage: Precio pedido algo por debajo del valor estimado, pero no alcanza el 15 % de descuento; la referencia exacta y el año no se distinguen en la foto. (justo 3400)"
- },
- {
-  "fecha": "2026-11-25T20:45:15.394220+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 126000 36mm Turquoise 12/23 Warranty",
-  "total": 16000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227632237606",
-  "item_id": "v1|227632237606|0",
-  "referencia": "126000",
-  "mercado": {
-   "n": 39,
-   "p25": 11812,
-   "mediana": 12500
-  },
-  "ratio_mercado": 1.355,
-  "motivo": "precio normal (135 % del cuartil bajo de 126000)"
- },
- {
-  "fecha": "2026-11-25T20:45:15.394220+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II \"Bruce Wayne\" 40mm 126710GRNR Jubilee (NEW CARD)",
-  "total": 24250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147697900650",
-  "item_id": "v1|147697900650|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 66,
-   "p25": 21410,
-   "mediana": 22635
-  },
-  "ratio_mercado": 1.133,
-  "motivo": "precio normal (113 % del cuartil bajo de 126710GRNR)"
- },
- {
   "fecha": "2026-11-25T20:45:15.394220+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Glamour Day-Date Ref M56000 - Silver Diamond Dial, 39mm, Bracelet",
@@ -11022,5 +10948,73 @@
   },
   "ratio_mercado": 1.098,
   "motivo": "precio normal (110 % del cuartil bajo de 74000)"
+ },
+ {
+  "fecha": "2026-11-29T18:02:51.315474+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 116900 Green Black Stainless Steel Automatic Oyster 40mm Watch",
+  "total": 8500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287767827791",
+  "item_id": "v1|287767827791|0",
+  "referencia": "116900",
+  "mercado": {
+   "n": 26,
+   "p25": 8145,
+   "mediana": 8566
+  },
+  "ratio_mercado": 1.044,
+  "motivo": "precio normal (104 % del cuartil bajo de 116900)"
+ },
+ {
+  "fecha": "2026-11-29T18:02:51.315474+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust President Gold 79178 Mother of Pearl Diamond - Pre-owned",
+  "total": 18562.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/800981760505",
+  "item_id": "v1|800981760505|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust President oro amarillo 26 mm, esfera de nácar con diamantes",
+   "referencia": "79178",
+   "precio_justo_usd": 12500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado para esta referencia en oro amarillo, y 'refurbished' suele reducir el valor frente a una pieza original."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado para esta referencia en oro amarillo, y 'refurbished' suele reducir el valor frente a una pieza original. (justo 12500)"
+ },
+ {
+  "fecha": "2026-11-29T18:02:51.315474+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26 79178, Yellow Gold, Silver Diamond Dial, Presi...",
+  "total": 15712.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/800981751791",
+  "item_id": "v1|800981751791|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 (oro amarillo, bisel acanalado, esfera blanca con diamantes, brazalete President)",
+   "referencia": "79178",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$15.712 supera claramente el mercado de venta cerrada para esta referencia; el listado 'Renewed/refurbished' tampoco justifica una prima."
+  },
+  "motivo": "triage: Precio pedido de US$15.712 supera claramente el mercado de venta cerrada para esta referencia; el listado 'Renewed/refurbished' tampoco justifica una prima. (justo 11000)"
+ },
+ {
+  "fecha": "2026-11-29T18:02:51.315474+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha 18k Yellow Gold Watch 35mm",
+  "total": 13995.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/227638402138",
+  "item_id": "v1|227638402138|0",
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier 35 mm automático, oro amarillo 18k con brazalete integrado",
+   "referencia": null,
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Esfera blanca con números arábigos y corona cabujón; referencia exacta no verificable en la foto. Precio cercano al mercado, sin descuento de 15 %. Condición 'refurbished' de vendedor: revisar autenticidad y estado."
+  },
+  "motivo": "triage: Esfera blanca con números arábigos y corona cabujón; referencia exacta no verificable en la foto. Precio cercano al mercado, sin descuento de 15 %. Condición 'refurbished' de vendedor: revisar autenticidad y estado. (justo 13000)"
  }
 ]
