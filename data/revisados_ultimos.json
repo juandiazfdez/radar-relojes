@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T09:15:34.618299+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Stainless Steel Black Bay 58 GMT Coke M7939G1A0NRU Box & Papers 2024",
-  "total": 4180.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327478070709",
-  "item_id": "v1|327478070709|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT \"Coke\" (acero, bisel bicolor negro/rojo, esfera negra)",
-   "referencia": "M7939G1A0NRU",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido de US$4180 está cerca del retail y unos 10 % por encima de un estimado conservador de venta cerrada para un 2024 con caja y papeles; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de US$4180 está cerca del retail y unos 10 % por encima de un estimado conservador de venta cerrada para un 2024 con caja y papeles; no cumple el umbral del 15 %. (justo 3800)"
- },
- {
-  "fecha": "2026-11-26T09:45:34.818571+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41mm 126613lb Bluesy 2021",
-  "total": 18199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147698713901",
-  "item_id": "v1|147698713901|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date oro amarillo y acero, bisel azul cerámica, esfera azul",
-   "referencia": "126613LB",
-   "precio_justo_usd": 19500,
-   "interesante": false,
-   "nota": "Referencia 126613LB (bicolor, esfera y bisel azules). El precio pedido está solo ~7 % por debajo de la estimación de venta real; no alcanza el umbral del 15 %. Verificar originalidad y estado antes de comprar."
-  },
-  "motivo": "triage: Referencia 126613LB (bicolor, esfera y bisel azules). El precio pedido está solo ~7 % por debajo de la estimación de venta real; no alcanza el umbral del 15 %. Verificar originalidad y estado antes de comprar. (justo 19500)"
- },
- {
   "fecha": "2026-11-26T10:00:35.407275+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date Steel Watch 116610LN",
@@ -10970,5 +10930,39 @@
   },
   "ratio_mercado": 1.253,
   "motivo": "precio normal (125 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-11-30T19:18:40.061602+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex Explorer I 124270 Box & Papers Men's 36mm Wristwatch",
+  "total": 8150.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940134823056",
+  "item_id": "v1|940134823056|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 26,
+   "p25": 8999,
+   "mediana": 9439
+  },
+  "ratio_mercado": 0.906,
+  "motivo": "precio normal (91 % del cuartil bajo de 124270)"
+ },
+ {
+  "fecha": "2026-11-30T19:18:40.061602+00:00",
+  "marca": "Rolex",
+  "titulo": "W/Service Papers Rolex Oyster Perpetual Ladies 26 mm Steel Black Watch 6618 1969",
+  "total": 3690.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/800986229860",
+  "item_id": "v1|800986229860|0",
+  "referencia": "6618",
+  "mercado": {
+   "n": 14,
+   "p25": 2619,
+   "mediana": 2737
+  },
+  "ratio_mercado": 1.409,
+  "motivo": "precio normal (141 % del cuartil bajo de 6618)"
  }
 ]
