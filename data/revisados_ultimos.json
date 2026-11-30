@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T15:00:44.764839+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono Men's Automatic 41mm Watch",
-  "total": 8197.18,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940124652935",
-  "item_id": "v1|940124652935|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono 41mm (esfera negra con subesferas plateadas, bisel negro, brazalete de acero)",
-   "referencia": "M79360N-0001 (probable, sin confirmar desde la imagen)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles se mueve en torno a US$3.800-4.300 en mercado gris; el listado de US$8.197 está muy por encima de cualquier precio real."
-  },
-  "motivo": "triage: Nuevo con caja y papeles se mueve en torno a US$3.800-4.300 en mercado gris; el listado de US$8.197 está muy por encima de cualquier precio real. (justo 4000)"
- },
- {
-  "fecha": "2026-11-26T15:00:44.764839+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 Men's Automatic 39mm Watch",
-  "total": 6594.52,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940124652949",
-  "item_id": "v1|940124652949|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (39 mm, bisel negro, bracelete de acero)",
-   "referencia": "M79030N-0001",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$6595 muy por encima del mercado secundario para un BB58 nuevo con caja y papeles (aprox. US$3000-3400); no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$6595 muy por encima del mercado secundario para un BB58 nuevo con caja y papeles (aprox. US$3000-3400); no es una oportunidad. (justo 3300)"
- },
- {
-  "fecha": "2026-11-26T15:00:44.764839+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 68 Men's Automatic 43mm Watch",
-  "total": 6515.2,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940124652876",
-  "item_id": "v1|940124652876|0",
-  "triage": {
-   "modelo": "Tudor Black Bay (esfera azul, bisel negro, brazalete de acero); el título dice 'Black Bay 68 43mm', pero el tamaño y la línea no coinciden con esa descripción",
-   "referencia": null,
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles, el mercado gris suele estar cerca de 3.300-3.900 USD; el precio pedido de 6.515 USD está muy por encima."
-  },
-  "motivo": "triage: Nuevo con caja y papeles, el mercado gris suele estar cerca de 3.300-3.900 USD; el precio pedido de 6.515 USD está muy por encima. (justo 3800)"
- },
- {
   "fecha": "2026-11-26T15:15:45.122437+00:00",
   "marca": "Rolex",
   "titulo": "NEW  Rolex Explorer II Polar 42mm, White Dial, Stainless Steel Ref. 226570",
@@ -10978,5 +10927,56 @@
   },
   "ratio_justo": 0.858,
   "motivo": "precio normal segun revision (86 % del justo 5000)"
+ },
+ {
+  "fecha": "2026-11-30T20:33:40.840281+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona 126519LN Ghost 2026 NOVEMBER UNWORN FULL STICKERS White Gold",
+  "total": 60750.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840179858798",
+  "item_id": "v1|840179858798|0",
+  "referencia": "126519LN",
+  "mercado": {
+   "n": 7,
+   "p25": 56275,
+   "mediana": 59695
+  },
+  "ratio_mercado": 1.08,
+  "motivo": "precio normal (108 % del cuartil bajo de 126519LN)"
+ },
+ {
+  "fecha": "2026-11-30T20:33:40.840281+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Land-Dweller 36mm 127234 2026 NOVEMBER UNWORN FULL STICKERS White Steel",
+  "total": 19850.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840179858799",
+  "item_id": "v1|840179858799|0",
+  "referencia": "127234",
+  "mercado": {
+   "n": 8,
+   "p25": 19495,
+   "mediana": 19980
+  },
+  "ratio_mercado": 1.018,
+  "motivo": "precio normal (102 % del cuartil bajo de 127234)"
+ },
+ {
+  "fecha": "2026-11-30T20:33:40.840281+00:00",
+  "marca": "Rolex",
+  "titulo": "Complete Set Pepsi on Jubilee Bracelet Rolex GMT-Master II 126710BLRO",
+  "total": 24500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960258406278",
+  "item_id": "v1|960258406278|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 15,
+   "p25": 23655,
+   "mediana": 24449
+  },
+  "ratio_mercado": 1.036,
+  "motivo": "precio normal (104 % del cuartil bajo de 126710BLRO)"
  }
 ]
