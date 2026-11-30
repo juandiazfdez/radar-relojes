@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T19:00:54.511652+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26 69178, Yellow Gold, Black Diamond Dial, Presid...",
-  "total": 15068.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/366840593874",
-  "item_id": "v1|366840593874|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 5950
-  },
-  "ratio_mercado": 2.765,
-  "motivo": "precio normal (276 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-11-26T19:00:54.511652+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Day Date 36MM 18038 President 18K Yellow Gold Automatic Watch",
-  "total": 19300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900124158172",
-  "item_id": "v1|900124158172|0",
-  "referencia": "18038",
-  "mercado": {
-   "n": 19,
-   "p25": 9165,
-   "mediana": 10459
-  },
-  "ratio_mercado": 2.106,
-  "motivo": "precio normal (211 % del cuartil bajo de 18038)"
- },
- {
-  "fecha": "2026-11-26T19:00:54.511652+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date President 36 mm 18K Yellow Gold Spanish Day Watch 1803 Circa 1971",
-  "total": 18450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800970336205",
-  "item_id": "v1|800970336205|0",
-  "triage": {
-   "modelo": "Rolex Day-Date President 36 mm, oro amarillo 18K, esfera champán con día en español",
-   "referencia": "1803",
-   "precio_justo_usd": 21000,
-   "interesante": false,
-   "nota": "Ref. 1803 (circa 1971) en oro amarillo, precio ~12% bajo mi estimación conservadora; sin caja ni papeles visibles, y sin ver el estado real del movimiento y la esfera no justifica el umbral del 15%."
-  },
-  "motivo": "triage: Ref. 1803 (circa 1971) en oro amarillo, precio ~12% bajo mi estimación conservadora; sin caja ni papeles visibles, y sin ver el estado real del movimiento y la esfera no justifica el umbral del 15%. (justo 21000)"
- },
- {
   "fecha": "2026-11-26T19:15:54.038478+00:00",
   "marca": "Rolex",
   "titulo": "Vintage Rolex Gmt-Mster 40MM 1675 Root Beer Concorde Jubilee 18K Gold Watch",
@@ -10961,5 +10910,62 @@
    "nota": "Precio pedido de US$4099 está muy por encima del valor de reventa de este modelo; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$4099 está muy por encima del valor de reventa de este modelo; no es una oportunidad. (justo 2100)"
+ },
+ {
+  "fecha": "2026-11-30T22:03:40.052378+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust, Rosé Index, Rose Gold, 279175",
+  "total": 45816.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206737776553",
+  "item_id": "v1|206737776553|0",
+  "referencia": "279175",
+  "mercado": {
+   "n": 2,
+   "p25": 40425,
+   "mediana": 43712
+  },
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 mm, Everose (oro Everose), bisel acanalado, esfera rosa con índices de barra, brazalete President",
+   "referencia": "279175",
+   "precio_justo_usd": 35000,
+   "interesante": false,
+   "nota": "Precio pedido de US$45.816 con envío está muy por encima de lo que se vende esta referencia nueva con caja y papeles (aprox. US$33.000-37.000). No es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$45.816 con envío está muy por encima de lo que se vende esta referencia nueva con caja y papeles (aprox. US$33.000-37.000). No es una oportunidad. (justo 35000)"
+ },
+ {
+  "fecha": "2026-11-30T22:03:40.052378+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Midsize 31 Steel Yellow Gold Diamond Ladies Watch 178343",
+  "total": 16740.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940135102634",
+  "item_id": "v1|940135102634|0",
+  "referencia": "178343",
+  "mercado": {
+   "n": 6,
+   "p25": 16645,
+   "mediana": 18100
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 178343)"
+ },
+ {
+  "fecha": "2026-11-30T22:03:40.052378+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Heritage Black Bay 79230N Automatic Men's Watch 41MM With Box & Papers",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307311049219",
+  "item_id": "v1|307311049219|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 18,
+   "p25": 3375,
+   "mediana": 3499
+  },
+  "ratio_mercado": 0.948,
+  "motivo": "precio normal (95 % del cuartil bajo de 79230N)"
  }
 ]
