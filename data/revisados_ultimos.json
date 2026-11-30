@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-26T01:00:25.314726+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1603 Full Set Great Condition",
-  "total": 6049.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860177729159",
-  "item_id": "v1|860177729159|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 de acero (vintage), con caja y papeles",
-   "referencia": "1603",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado para un 1603 completo en buen estado; no hay descuento de al menos 15%. La foto no permite confirmar el estado de la esfera ni el año exacto."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado para un 1603 completo en buen estado; no hay descuento de al menos 15%. La foto no permite confirmar el estado de la esfera ni el año exacto. (justo 5800)"
- },
- {
-  "fecha": "2026-11-26T01:00:25.314726+00:00",
   "marca": "Tudor",
   "titulo": "Complete Set BB 58 Tudor Black Bay Fifty-Eight 79030N",
   "total": 3850.0,
@@ -10993,5 +10976,28 @@
    "nota": "Precio pedido cercano al retail; en mercado gris nuevo con caja y papeles suele estar algo por debajo. No hay descuento de al menos 15 % y la referencia exacta no se confirma en la imagen."
   },
   "motivo": "triage: Precio pedido cercano al retail; en mercado gris nuevo con caja y papeles suele estar algo por debajo. No hay descuento de al menos 15 % y la referencia exacta no se confirma en la imagen. (justo 3400)"
+ },
+ {
+  "fecha": "2026-11-30T09:33:20.370392+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Large — Ref. WGSA0011",
+  "total": 17585.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860189735657",
+  "item_id": "v1|860189735657|0",
+  "referencia": "WGSA0011",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (LM) en oro rosa, automático, esfera plateada con numerales romanos y correa de cocodrilo negra",
+   "referencia": "WGSA0011 (según el título; la foto muestra caja de oro rosa, así que conviene verificar la referencia)",
+   "precio_justo_usd": 15500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta real estimado para una Large de oro en estado excelente; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta real estimado para una Large de oro en estado excelente; no hay descuento suficiente. (justo 15500)"
  }
 ]
