@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T02:30:25.532836+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos  Automatic Two-Tone  Gold tone Steel Watch Date",
-  "total": 1507.03,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267853933753",
-  "item_id": "v1|267853933753|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier (talla grande, automático, dos tonos acero y oro amarillo, esfera blanca)",
-   "referencia": "W2SA0009 (probable)",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio de US$1.507 muy por debajo del mercado para un modelo nuevo con caja y papeles; probable réplica o listado engañoso. Verificar antes de cualquier compra."
-  },
-  "motivo": "triage: Precio de US$1.507 muy por debajo del mercado para un modelo nuevo con caja y papeles; probable réplica o listado engañoso. Verificar antes de cualquier compra. (justo 6800)"
- },
- {
-  "fecha": "2026-11-26T02:45:25.636843+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, Black Mother of Pearl Diamond, Steel & Yellow Gold, 278273",
-  "total": 24452.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800967517675",
-  "item_id": "v1|800967517675|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 38,
-   "p25": 20499,
-   "mediana": 21519
-  },
-  "ratio_mercado": 1.193,
-  "motivo": "precio normal (119 % del cuartil bajo de 278273)"
- },
- {
-  "fecha": "2026-11-26T02:45:25.636843+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, 278273, Dark Grey Roman VI Diamond Dial, Steel & Yellow Gold",
-  "total": 21557.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206727821646",
-  "item_id": "v1|206727821646|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 38,
-   "p25": 20499,
-   "mediana": 21519
-  },
-  "ratio_mercado": 1.052,
-  "motivo": "precio normal (105 % del cuartil bajo de 278273)"
- },
- {
   "fecha": "2026-11-26T02:45:25.636843+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 15210 A serial",
@@ -10981,5 +10930,62 @@
    "nota": "Precio unos 35 % por debajo del mercado para este modelo; con una sola foto y un precio tan bajo hay riesgo de replica o pieza, así que no se considera oportunidad sin verificarlo."
   },
   "motivo": "triage: Precio unos 35 % por debajo del mercado para este modelo; con una sola foto y un precio tan bajo hay riesgo de replica o pieza, así que no se considera oportunidad sin verificarlo. (justo 2000)"
+ },
+ {
+  "fecha": "2026-11-30T16:03:29.994290+00:00",
+  "marca": "Rolex",
+  "titulo": "Pre-Owned Rolex 69174 Datejust 26mm Stainless Steel Watch",
+  "total": 6995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327485206238",
+  "item_id": "v1|327485206238|0",
+  "referencia": "69174",
+  "mercado": {
+   "n": 40,
+   "p25": 5280,
+   "mediana": 5494
+  },
+  "ratio_mercado": 1.325,
+  "motivo": "precio normal (132 % del cuartil bajo de 69174)"
+ },
+ {
+  "fecha": "2026-11-30T16:03:29.994290+00:00",
+  "marca": "Rolex",
+  "titulo": "2007 Rolex DateJust President 179138 White Diamond 26mm 18K Gold Box Papers",
+  "total": 23648.08,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940134409394",
+  "item_id": "v1|940134409394|0",
+  "referencia": "179138",
+  "mercado": {
+   "n": 8,
+   "p25": 20990,
+   "mediana": 23145
+  },
+  "ratio_mercado": 1.127,
+  "motivo": "precio normal (113 % del cuartil bajo de 179138)"
+ },
+ {
+  "fecha": "2026-11-30T16:03:29.994290+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 Steel White Gold Diamond Ladies Watch 178344 Box Card",
+  "total": 9910.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940134406777",
+  "item_id": "v1|940134406777|0",
+  "referencia": "178344",
+  "mercado": {
+   "n": 6,
+   "p25": 12200,
+   "mediana": 14152
+  },
+  "ratio_mercado": 0.812,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 6600,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Usado, condición 'Good' sin detalle; fotos de catálogo de dealer que no muestran desgaste real"
+  },
+  "motivo": "Claude descarto: El precio de US$9,910 es demasiado alto. Los comparables de US$12k-14k son precios pedidos e inflados, y no sirven de referencia. Las ventas cerradas de esta referencia (DJ31 con bisel de diamantes y esfera Jubilee de diamantes) suelen estar en US$6,000-7,500.; No deja margen de reventa. Pagar cerca de US$10k obligaría a revender por encima del precio real de mercado, y el reloj es de nicho (señora, 31 mm, diamantes)."
  }
 ]
