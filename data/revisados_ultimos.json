@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-26T00:30:25.133720+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master 116710LN-0001 Pre-owned Watch Only",
-  "total": 12110.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137963199884",
-  "item_id": "v1|137963199884|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 44,
-   "p25": 13599,
-   "mediana": 14249
-  },
-  "ratio_mercado": 0.891,
-  "motivo": "precio normal (89 % del cuartil bajo de 116710LN)"
- },
- {
-  "fecha": "2026-11-26T00:30:25.133720+00:00",
-  "marca": "Rolex",
   "titulo": "2026 New Rolex Submariner Date MK2 Ceramic Green Starbucks 41MM Watch 126610LV",
   "total": 15690.0,
   "condicion": "New with box and papers",
@@ -10980,5 +10963,28 @@
    "nota": "El precio pedido (US$3,083) está muy por encima del valor de mercado de una 7002 en gold-filled. El título dice 'Automatic', pero el cal. 1520 es de cuerda manual, y 'Works' sugiere que el estado de funcionamiento no está confirmado."
   },
   "motivo": "triage: El precio pedido (US$3,083) está muy por encima del valor de mercado de una 7002 en gold-filled. El título dice 'Automatic', pero el cal. 1520 es de cuerda manual, y 'Works' sugiere que el estado de funcionamiento no está confirmado. (justo 1100)"
+ },
+ {
+  "fecha": "2026-11-30T02:48:11.375876+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Deepsea 44mm, Black Dial, 126660  NEW 2021  Box & Papers",
+  "total": 11544.95,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/336922696422",
+  "item_id": "v1|336922696422|0",
+  "referencia": "126660",
+  "mercado": {
+   "n": 4,
+   "p25": 17359,
+   "mediana": 17429
+  },
+  "triage": {
+   "modelo": "Rolex Sea-Dweller Deepsea 44 mm, esfera negra, bisel cerámico",
+   "referencia": "126660",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "Precio pedido unos 23% bajo el valor estimado de mercado para 126660 con caja y papeles. Descuento tan grande en un Deepsea y la imagen con texto 'ORIGINAL' sobre el bisel sugieren riesgo de falsificación o listado engañoso; requiere autenticación profesional antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 23% bajo el valor estimado de mercado para 126660 con caja y papeles. Descuento tan grande en un Deepsea y la imagen con texto 'ORIGINAL' sobre el bisel sugieren riesgo de falsificación o listado engañoso; requiere autenticación profesional antes de comprar. (justo 15000)"
  }
 ]
