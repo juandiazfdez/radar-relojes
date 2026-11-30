@@ -2,40 +2,6 @@
  {
   "fecha": "2026-11-26T19:15:54.038478+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage Rolex Gmt-Mster 40MM 1675 Root Beer Concorde Jubilee 18K Gold Watch",
-  "total": 26800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940125165597",
-  "item_id": "v1|940125165597|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master 1675/8 en oro amarillo de 18K, esfera marrón tipo 'root beer' (probable)",
-   "referencia": "1675/8",
-   "precio_justo_usd": 45000,
-   "interesante": false,
-   "nota": "Precio unos 40 % bajo el valor estimado, pero el título es confuso ('Concorde', 'Gmt-Mster') y la mezcla de correa y brazalete, junto con la esfera root beer, exige verificar autenticidad, esfera original y oro antes de comprar."
-  },
-  "motivo": "triage: Precio unos 40 % bajo el valor estimado, pero el título es confuso ('Concorde', 'Gmt-Mster') y la mezcla de correa y brazalete, junto con la esfera root beer, exige verificar autenticidad, esfera original y oro antes de comprar. (justo 45000)"
- },
- {
-  "fecha": "2026-11-26T19:15:54.038478+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Land-Dweller 40",
-  "total": 23750.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/820402414130",
-  "item_id": "v1|820402414130|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 (acero y oro amarillo, bisel acanalado, brazalete Jubilee, esfera blanca)",
-   "referencia": "126233 (probable)",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "El título dice Land-Dweller 40, pero la foto muestra un Datejust 36 bicolor, que no coincide. Aun nuevo con caja y papeles, el precio pedido de US$23.750 está muy por encima de su valor de mercado."
-  },
-  "motivo": "triage: El título dice Land-Dweller 40, pero la foto muestra un Datejust 36 bicolor, que no coincide. Aun nuevo con caja y papeles, el precio pedido de US$23.750 está muy por encima de su valor de mercado. (justo 11000)"
- },
- {
-  "fecha": "2026-11-26T19:15:54.038478+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Ladies Date 26mm Two Tone Oyster Champagne Automatic Watch 6916 Circa 1979",
   "total": 3750.0,
   "condicion": "Pre-owned - Excellent",
@@ -10967,5 +10933,51 @@
   },
   "ratio_mercado": 0.948,
   "motivo": "precio normal (95 % del cuartil bajo de 79230N)"
+ },
+ {
+  "fecha": "2026-11-30T22:18:40.166013+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex Sky-Dweller Complete Set",
+  "total": 18750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840180079517",
+  "item_id": "v1|840180079517|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller (acero Oystersteel con bisel acanalado, esfera blanca)",
+   "referencia": "326934 (probable; confirmar en el reverso de la caja o el interior de la correa)",
+   "precio_justo_usd": 23000,
+   "interesante": true,
+   "nota": "Precio ~18 % bajo un valor de venta cerrada estimado de ~US$23k para acero/oro blanco 2023 con set completo; verificar fotos propias, autenticidad y que la foto no sea de stock."
+  },
+  "referencia": "326934",
+  "mercado": {
+   "n": 32,
+   "p25": 19100,
+   "mediana": 20236
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 18000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado, desgaste leve visible en caja y brazalete; set completo"
+  },
+  "motivo": "el mercado de su referencia no lo confirma (98 % del cuartil bajo)"
+ },
+ {
+  "fecha": "2026-11-30T22:18:40.166013+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust 68274 Silver Tapestry Midsize 18K Steel Jubilee 31mm Watch Box",
+  "total": 7124.64,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267859257895",
+  "item_id": "v1|267859257895|0",
+  "referencia": "68274",
+  "mercado": {
+   "n": 33,
+   "p25": 8000,
+   "mediana": 9378
+  },
+  "ratio_mercado": 0.891,
+  "motivo": "precio normal (89 % del cuartil bajo de 68274)"
  }
 ]
