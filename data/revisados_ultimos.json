@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-26T00:30:25.133720+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage 1945 Stainless 30mm ROLEX SPEEDKING 17j #6420 Mechanical Wind Up Watch",
-  "total": 2600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168887176196",
-  "item_id": "v1|168887176196|0",
-  "referencia": "6420",
-  "mercado": {
-   "n": 6,
-   "p25": 2935,
-   "mediana": 3000
-  },
-  "ratio_mercado": 0.886,
-  "motivo": "precio normal (89 % del cuartil bajo de 6420)"
- },
- {
-  "fecha": "2026-11-26T00:30:25.133720+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master 116710LN-0001 Pre-owned Watch Only",
   "total": 12110.0,
   "condicion": "Pre-owned - Good",
@@ -10980,5 +10963,22 @@
    "nota": "Precio 30-35% por debajo del mercado gris para un modelo nuevo con caja y papeles; demasiado barato, puede ser replica o listado enganoso. Verificar autenticidad antes de cualquier compra."
   },
   "motivo": "triage: Precio 30-35% por debajo del mercado gris para un modelo nuevo con caja y papeles; demasiado barato, puede ser replica o listado enganoso. Verificar autenticidad antes de cualquier compra. (justo 3400)"
+ },
+ {
+  "fecha": "2026-11-30T02:33:10.974707+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 60’s Rolex Ref 7002 Cal 1520 Automatic 14kt GF Men’s Watch Works",
+  "total": 3083.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137974443399",
+  "item_id": "v1|137974443399|0",
+  "triage": {
+   "modelo": "Rolex Precision/Oyster de carrera vintage, caja de oro laminado (14kt GF), años 60",
+   "referencia": "7002 (según el título, no verificable en la imagen)",
+   "precio_justo_usd": 1100,
+   "interesante": false,
+   "nota": "El precio pedido (US$3,083) está muy por encima del valor de mercado de una 7002 en gold-filled. El título dice 'Automatic', pero el cal. 1520 es de cuerda manual, y 'Works' sugiere que el estado de funcionamiento no está confirmado."
+  },
+  "motivo": "triage: El precio pedido (US$3,083) está muy por encima del valor de mercado de una 7002 en gold-filled. El título dice 'Automatic', pero el cal. 1520 es de cuerda manual, y 'Works' sugiere que el estado de funcionamiento no está confirmado. (justo 1100)"
  }
 ]
