@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T00:15:25.603863+00:00",
-  "marca": "Rolex",
-  "titulo": "$10,000 Rolex Oyster Perpetual PINK MOP Diamond 14k Yellow Gold SS Ladies Watch",
-  "total": 2859.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407389161689",
-  "item_id": "v1|407389161689|0",
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual 26 mm bicolor (acero y oro amarillo) con esfera de madreperla rosa y marcadores de diamante, probable",
-   "referencia": null,
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "El precio es bajo para un Rolex bicolor con diamantes, pero el titular infla el valor a $10,000 y la foto no permite verificar autenticidad, referencia ni estado de la esfera. Pedir fotos del caso, número de serie, reverso y del movimiento antes de considerarlo."
-  },
-  "motivo": "triage: El precio es bajo para un Rolex bicolor con diamantes, pero el titular infla el valor a $10,000 y la foto no permite verificar autenticidad, referencia ni estado de la esfera. Pedir fotos del caso, número de serie, reverso y del movimiento antes de considerarlo. (justo 4000)"
- },
- {
-  "fecha": "2026-11-26T00:15:25.603863+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $10,000 ROLEX DATEJUST PINK MOP Diamond 14k Yellow Gold SS Ladies Watch",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307301949945",
-  "item_id": "v1|307301949945|0",
-  "triage": {
-   "modelo": "Rolex Lady Datejust 26 mm, acero y oro amarillo de 14k, esfera rosa de nácar con marcadores de diamante",
-   "referencia": "69173 o 79173 (probable; no se distingue con certeza en la foto)",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido de US$3659 queda solo ~4% bajo una estimación conservadora; sin caja ni papeles y estado 'Good', no alcanza el umbral del 15%. El título de '$10,000' es un precio de referencia, no de venta."
-  },
-  "motivo": "triage: Precio pedido de US$3659 queda solo ~4% bajo una estimación conservadora; sin caja ni papeles y estado 'Good', no alcanza el umbral del 15%. El título de '$10,000' es un precio de referencia, no de venta. (justo 3800)"
- },
- {
-  "fecha": "2026-11-26T00:15:25.603863+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $12,000 ROLEX DATEJUST 14k Yellow Gold SS Tiffany & Co Ladies Watch WTY",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407389151652",
-  "item_id": "v1|407389151652|0",
-  "triage": {
-   "modelo": "Rolex Datejust Lady 26 mm, acero y oro amarillo 14k, esfera turquesa estilo Tiffany & Co.",
-   "referencia": "69173/79173 (probable, sin confirmar en la imagen)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado; la esfera Tiffany tiene prima, pero el estado y la autenticidad no se pueden verificar con la foto. El título con 'Estate $12,000' es un precio de referencia, no de mercado."
-  },
-  "motivo": "triage: Precio cercano al mercado; la esfera Tiffany tiene prima, pero el estado y la autenticidad no se pueden verificar con la foto. El título con 'Estate $12,000' es un precio de referencia, no de mercado. (justo 4000)"
- },
- {
-  "fecha": "2026-11-26T00:15:25.603863+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono Reverse Panda 41mm M79360N-0001",
-  "total": 4397.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336917008583",
-  "item_id": "v1|336917008583|0",
-  "referencia": "M79360N-0001",
-  "mercado": {
-   "n": 29,
-   "p25": 4650,
-   "mediana": 5750
-  },
-  "ratio_mercado": 0.946,
-  "motivo": "precio normal (95 % del cuartil bajo de M79360N-0001)"
- },
- {
   "fecha": "2026-11-26T00:30:25.133720+00:00",
   "marca": "Rolex",
   "titulo": "Vintage 1945 Stainless 30mm ROLEX SPEEDKING 17j #6420 Mechanical Wind Up Watch",
@@ -10974,5 +10906,79 @@
    "nota": "Precio pedido por encima del valor de venta cerrada estimado para este Divan 2602 de oro 18k en estado Good, aun con caja y papeles; la referencia exacta y el calibre deben verificarse."
   },
   "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este Divan 2602 de oro 18k en estado Good, aun con caja y papeles; la referencia exacta y el calibre deben verificarse. (justo 6500)"
+ },
+ {
+  "fecha": "2026-11-30T02:18:10.687047+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 2021 Submariner Date 41mm Stainless Steel Watch 126610LN",
+  "total": 14190.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257878393215",
+  "item_id": "v1|257878393215|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 82,
+   "p25": 14468,
+   "mediana": 14992
+  },
+  "ratio_mercado": 0.981,
+  "motivo": "precio normal (98 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-11-30T02:18:10.687047+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 2020 Submariner Date 41mm Stainless Steel Watch 126610LN",
+  "total": 14180.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257878391076",
+  "item_id": "v1|257878391076|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 82,
+   "p25": 14468,
+   "mediana": 14992
+  },
+  "ratio_mercado": 0.98,
+  "motivo": "precio normal (98 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-11-30T02:18:10.687047+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 2020 Submariner Date 41mm Stainless Steel Watch 126610LN",
+  "total": 14050.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257878387852",
+  "item_id": "v1|257878387852|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 82,
+   "p25": 14468,
+   "mediana": 14992
+  },
+  "ratio_mercado": 0.971,
+  "motivo": "precio normal (97 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-11-30T02:18:10.687047+00:00",
+  "marca": "Tudor",
+  "titulo": "NEW Tudor 1926 Luna Blue Moon Phase 39mm Watch M91560-0002 bracelet FULL AD set",
+  "total": 2289.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198834166929",
+  "item_id": "v1|198834166929|0",
+  "referencia": "M91560-0002",
+  "mercado": {
+   "n": 4,
+   "p25": 2560,
+   "mediana": 2578
+  },
+  "triage": {
+   "modelo": "Tudor 1926 Luna Blue Moon Phase 39mm, acero, esfera azul con fase lunar y fecha, brazalete de acero",
+   "referencia": "M91560-0002",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio 30-35% por debajo del mercado gris para un modelo nuevo con caja y papeles; demasiado barato, puede ser replica o listado enganoso. Verificar autenticidad antes de cualquier compra."
+  },
+  "motivo": "triage: Precio 30-35% por debajo del mercado gris para un modelo nuevo con caja y papeles; demasiado barato, puede ser replica o listado enganoso. Verificar autenticidad antes de cualquier compra. (justo 3400)"
  }
 ]
