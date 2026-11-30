@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T13:30:45.043303+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Quartz 2001 Serviced 2022 Complete Collector Level Set",
-  "total": 3947.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147699042019",
-  "item_id": "v1|147699042019|0",
-  "triage": {
-   "modelo": "Cartier Tank Française Chronograph (acero, cuarzo, esfera plateada)",
-   "referencia": "W51001Q3 (probable)",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Cuarzo de acero con cronógrafo; con caja, papeles y servicio 2022 se vende en torno a US$2.800-3.200, y el precio pedido de US$3.947 está por encima de ese rango."
-  },
-  "motivo": "triage: Cuarzo de acero con cronógrafo; con caja, papeles y servicio 2022 se vende en torno a US$2.800-3.200, y el precio pedido de US$3.947 está por encima de ese rango. (justo 3000)"
- },
- {
-  "fecha": "2026-11-26T14:30:45.266430+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Oyster Perpetual 100 Year Anniversary 134303 - NEW",
-  "total": 15500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860179385100",
-  "item_id": "v1|860179385100|0",
-  "referencia": "134303",
-  "mercado": {
-   "n": 7,
-   "p25": 14250,
-   "mediana": 14850
-  },
-  "ratio_mercado": 1.088,
-  "motivo": "precio normal (109 % del cuartil bajo de 134303)"
- },
- {
-  "fecha": "2026-11-26T14:30:45.266430+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 34",
-  "total": 7435.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128218270988",
-  "item_id": "v1|128218270988|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 (esfera azul, índices arábigos, bisel liso)",
-   "referencia": "114200 (probable; podría ser 124200 según año)",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio pedido de US$7,435 supera la estimación de venta real para este modelo de acero usado, así que no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$7,435 supera la estimación de venta real para este modelo de acero usado, así que no hay descuento claro. (justo 6800)"
- },
- {
-  "fecha": "2026-11-26T14:45:44.786911+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Classic Men's Automatic 36mm Watch",
-  "total": 3111.19,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940124647942",
-  "item_id": "v1|940124647942|0",
-  "triage": {
-   "modelo": "Tudor 1926 (acero, esfera plateada guilloché, índices aplicados con acentos dorados rosados, fecha a las 3)",
-   "referencia": "Probablemente M91650-0001 (36 mm); verificar en caja o papeles",
-   "precio_justo_usd": 2750,
-   "interesante": false,
-   "nota": "El precio pedido de US$3.111 con envío está por encima del precio de mercado gris para un Tudor 1926 de 36 mm nuevo con caja y papeles, así que no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: El precio pedido de US$3.111 con envío está por encima del precio de mercado gris para un Tudor 1926 de 36 mm nuevo con caja y papeles, así que no cumple el umbral del 15 %. (justo 2750)"
- },
- {
   "fecha": "2026-11-26T14:45:44.786911+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Royal Men's Automatic 40mm Watch",
@@ -10958,5 +10890,73 @@
    "nota": "El vermeil de cuarzo tiene un mercado de unos US$400-700 en estado bueno; el precio pedido de US$2000 está muy por encima y el listado no justifica esa cifra."
   },
   "motivo": "triage: El vermeil de cuarzo tiene un mercado de unos US$400-700 en estado bueno; el precio pedido de US$2000 está muy por encima y el listado no justifica esa cifra. (justo 550)"
+ },
+ {
+  "fecha": "2026-11-30T20:03:39.914398+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Date 26 mm Steel Oyster Automatic Watch 6916 Circa 1977",
+  "total": 3490.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407400276575",
+  "item_id": "v1|407400276575|0",
+  "referencia": "6916",
+  "mercado": {
+   "n": 31,
+   "p25": 3550,
+   "mediana": 3859
+  },
+  "ratio_mercado": 0.983,
+  "motivo": "precio normal (98 % del cuartil bajo de 6916)"
+ },
+ {
+  "fecha": "2026-11-30T20:03:39.914398+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 16570 “Polar” P Serial 2001 w/SEL",
+  "total": 8065.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820418471848",
+  "item_id": "v1|820418471848|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 39,
+   "p25": 8500,
+   "mediana": 9000
+  },
+  "ratio_mercado": 0.949,
+  "motivo": "precio normal (95 % del cuartil bajo de 16570)"
+ },
+ {
+  "fecha": "2026-11-30T20:03:39.914398+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Datejust Bluestick Jubilee 126300 41mm Full Set",
+  "total": 11500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880166145260",
+  "item_id": "v1|880166145260|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 17,
+   "p25": 10092,
+   "mediana": 10499
+  },
+  "ratio_mercado": 1.14,
+  "motivo": "precio normal (114 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-11-30T20:03:39.914398+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Ellipse 18k Solid Gold 26MM Ladies Quartz Watch Serviced ",
+  "total": 11999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920202564925",
+  "item_id": "v1|920202564925|0",
+  "triage": {
+   "modelo": "Cartier Ellipse (vintage, oro 18k, esfera blanca con números romanos y brazalete de eslabones de oro)",
+   "referencia": null,
+   "precio_justo_usd": 7500,
+   "interesante": false,
+   "nota": "Precio pedido US$11,999 por encima del valor estimado; la referencia exacta no es visible y el peso del oro y el estado influyen mucho."
+  },
+  "motivo": "triage: Precio pedido US$11,999 por encima del valor estimado; la referencia exacta no es visible y el peso del oro y el estado influyen mucho. (justo 7500)"
  }
 ]
