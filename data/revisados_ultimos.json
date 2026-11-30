@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T00:30:25.133720+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Oyster Cosmograph Daytona 6265 Watch",
-  "total": 109011.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117542488155",
-  "item_id": "v1|117542488155|0",
-  "referencia": "6265",
-  "mercado": {
-   "n": 4,
-   "p25": 76688,
-   "mediana": 88339
-  },
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona (esfera plateada con subesferas negras, bisel tahymetro de acero, brazalete Oyster)",
-   "referencia": "6265",
-   "precio_justo_usd": 45000,
-   "interesante": false,
-   "nota": "Precio pedido de US$109.012 muy por encima del valor de venta real de un 6265 en buen estado, incluso con esfera plateada; estimación conservadora, verificar autenticidad y estado de la esfera."
-  },
-  "motivo": "triage: Precio pedido de US$109.012 muy por encima del valor de venta real de un 6265 en buen estado, incluso con esfera plateada; estimación conservadora, verificar autenticidad y estado de la esfera. (justo 45000)"
- },
- {
-  "fecha": "2026-11-26T00:30:25.133720+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex 14k Yellow Gold Women’s Watch",
-  "total": 5006.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117542488156",
-  "item_id": "v1|117542488156|0",
-  "triage": {
-   "modelo": "Rolex vintage de dama en oro amarillo 14k, caja redonda pequeña y brazalete de malla (probablemente cuerda manual, años 60-70)",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio pedido US$5007 muy por encima de lo que se vende este modelo; la referencia exacta no se lee en la foto y el valor depende sobre todo del peso del oro del brazalete."
-  },
-  "motivo": "triage: Precio pedido US$5007 muy por encima de lo que se vende este modelo; la referencia exacta no se lee en la foto y el valor depende sobre todo del peso del oro del brazalete. (justo 2800)"
- },
- {
-  "fecha": "2026-11-26T00:30:25.133720+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Gold-Capped Oyster Perpetual Date 34mm Automatic Watch",
-  "total": 7506.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117542488157",
-  "item_id": "v1|117542488157|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date, caja chapada en oro (gold-capped), probable generación de los años 70",
-   "referencia": "1500 (probable, no verificable en la foto)",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "El precio pedido de US$7507 está muy por encima del valor de mercado de un Date chapado en oro en estado Good; el valor real está en el rango de US$1,800-2,500."
-  },
-  "motivo": "triage: El precio pedido de US$7507 está muy por encima del valor de mercado de un Date chapado en oro en estado Good; el valor real está en el rango de US$1,800-2,500. (justo 2200)"
- },
- {
   "fecha": "2026-11-26T00:45:25.309240+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Sea-Dweller 126600-0001 Pre-owned Box & Papers 2020",
@@ -10986,5 +10929,63 @@
   },
   "ratio_mercado": 0.871,
   "motivo": "precio normal (87 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-11-30T03:18:10.991283+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Men's Watch - 16800 Patina Circa 1983 Stainless Beauty",
+  "total": 9405.02,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840177536441",
+  "item_id": "v1|840177536441|0",
+  "referencia": "16800",
+  "mercado": {
+   "n": 13,
+   "p25": 11770,
+   "mediana": 12900
+  },
+  "ratio_mercado": 0.799,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 9000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: bisel desvaído y con marcas, caja con posible pulido, brazalete estirado, sin caja ni papeles"
+  },
+  "ratio_justo": 1.045,
+  "motivo": "precio normal segun revision (104 % del justo 9000)"
+ },
+ {
+  "fecha": "2026-11-30T03:18:10.991283+00:00",
+  "marca": "Rolex",
+  "titulo": "$14,000 ROLEX DATEJUST Tiffany & Co Blue Diamond Ladies 69173 Watch SERVICED",
+  "total": 4759.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407398461038",
+  "item_id": "v1|407398461038|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 19,
+   "p25": 4159,
+   "mediana": 4407
+  },
+  "ratio_mercado": 1.144,
+  "motivo": "precio normal (114 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-11-30T03:18:10.991283+00:00",
+  "marca": "Cartier",
+  "titulo": "Mint Cartier Pasha W31039M7 ebay authenticated No Box or Papers",
+  "total": 3506.03,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307309210560",
+  "item_id": "v1|307309210560|0",
+  "triage": {
+   "modelo": "Cartier Pasha C Chronograph 35 mm, acero, esfera blanca",
+   "referencia": "W31039M7",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Cronógrafo de cuarzo de acero sin caja ni papeles; el precio pedido de US$3506 está muy por encima del valor de venta real de esta referencia."
+  },
+  "motivo": "triage: Cronógrafo de cuarzo de acero sin caja ni papeles; el precio pedido de US$3506 está muy por encima del valor de venta real de esta referencia. (justo 2300)"
  }
 ]
