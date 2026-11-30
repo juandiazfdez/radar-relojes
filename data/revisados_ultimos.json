@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-11-25T22:45:15.628341+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Day-Date 36, 18388, Yellow Gold, Ivory Pinball Diamond Dial, Di...",
-  "total": 30043.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/800966793090",
-  "item_id": "v1|800966793090|0",
-  "referencia": "18388",
-  "mercado": {
-   "n": 3,
-   "p25": 29045,
-   "mediana": 33936
-  },
-  "triage": {
-   "modelo": "Rolex Day-Date 36 oro amarillo con bisel y marcadores de diamantes, brazalete President",
-   "referencia": "18388",
-   "precio_justo_usd": 32000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para esta versión, pero el listado es de pieza 'renewed' (refabricada), lo que reduce su valor frente a una pieza original certificada."
-  },
-  "motivo": "triage: Precio cercano al mercado para esta versión, pero el listado es de pieza 'renewed' (refabricada), lo que reduce su valor frente a una pieza original certificada. (justo 32000)"
- },
- {
   "fecha": "2026-11-25T23:00:15.605877+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX GOLD 15 Ruby  Woman’s watch 1930’s",
@@ -10992,5 +10969,22 @@
    "nota": "Precio pedido por encima del valor de mercado estimado para este tipo de reloj vintage; la caja de la foto parece posterior a los años 30, así que conviene verificar que el reloj y la pulsera sean originales."
   },
   "motivo": "triage: Precio pedido por encima del valor de mercado estimado para este tipo de reloj vintage; la caja de la foto parece posterior a los años 30, así que conviene verificar que el reloj y la pulsera sean originales. (justo 2300)"
+ },
+ {
+  "fecha": "2026-11-30T01:18:11.522969+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR 1926 M91650-0005",
+  "total": 1850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840177267738",
+  "item_id": "v1|840177267738|0",
+  "referencia": "M91650-0005",
+  "mercado": {
+   "n": 7,
+   "p25": 1550,
+   "mediana": 2160
+  },
+  "ratio_mercado": 1.194,
+  "motivo": "precio normal (119 % del cuartil bajo de M91650-0005)"
  }
 ]
