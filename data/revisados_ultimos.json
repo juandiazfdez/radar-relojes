@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T16:45:54.129551+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79220N Smiley",
-  "total": 3858.64,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940124906326",
-  "item_id": "v1|940124906326|0",
-  "referencia": "79220N",
-  "mercado": {
-   "n": 1,
-   "p25": 4750,
-   "mediana": 4750
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (bisel negro, esfera negra, brazalete de acero)",
-   "referencia": "79220N (según título; la imagen no permite confirmarla)",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de reventa usado en buen estado; el modelo se vende normalmente por debajo de retail, no con prima."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de reventa usado en buen estado; el modelo se vende normalmente por debajo de retail, no con prima. (justo 3000)"
- },
- {
-  "fecha": "2026-11-26T17:00:54.295533+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 New Rolex Oyster Perpetual 28mm - Turquoise/Tiffany - Gold - 276248RBR",
-  "total": 49999.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/227633680671",
-  "item_id": "v1|227633680671|0",
-  "referencia": "276248RBR",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 28 mm en oro amarillo con bisel de diamantes y esfera turquesa (Tiffany)",
-   "referencia": null,
-   "precio_justo_usd": 35000,
-   "interesante": false,
-   "nota": "El precio pedido supera con creces el valor estimado de un modelo nuevo en oro. La referencia 276248RBR no es verificable, y «2026» no es un año de modelo válido en Rolex. La imagen parece una foto oficial de catálogo, así que conviene verificar el listado antes de cualquier compra."
-  },
-  "motivo": "triage: El precio pedido supera con creces el valor estimado de un modelo nuevo en oro. La referencia 276248RBR no es verificable, y «2026» no es un año de modelo válido en Rolex. La imagen parece una foto oficial de catálogo, así que conviene verificar el listado antes de cualquier compra. (justo 35000)"
- },
- {
   "fecha": "2026-11-26T17:00:54.295533+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Air King 40mm Oyster Perpetual Stainless Steel Automatic Watch 116900",
@@ -10985,5 +10939,39 @@
    "nota": "Precio pedido de US$22,025 está muy por encima del valor de venta real de esta referencia en oro amarillo con diamantes, incluso con caja. No es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$22,025 está muy por encima del valor de venta real de esta referencia en oro amarillo con diamantes, incluso con caja. No es una oportunidad. (justo 13000)"
+ },
+ {
+  "fecha": "2026-11-30T21:03:40.584608+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust 28, 279174, Steel & White Gold, White Roman, Oyster Bracelet",
+  "total": 14369.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/800986499315",
+  "item_id": "v1|800986499315|0",
+  "referencia": "279174",
+  "mercado": {
+   "n": 14,
+   "p25": 13999,
+   "mediana": 15148
+  },
+  "ratio_mercado": 1.026,
+  "motivo": "precio normal (103 % del cuartil bajo de 279174)"
+ },
+ {
+  "fecha": "2026-11-30T21:03:40.584608+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Steel Yellow Gold Anniversary MOP Diamond Ladies Watch 179173",
+  "total": 11380.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257879509797",
+  "item_id": "v1|257879509797|0",
+  "referencia": "179173",
+  "mercado": {
+   "n": 84,
+   "p25": 9877,
+   "mediana": 10276
+  },
+  "ratio_mercado": 1.152,
+  "motivo": "precio normal (115 % del cuartil bajo de 179173)"
  }
 ]
