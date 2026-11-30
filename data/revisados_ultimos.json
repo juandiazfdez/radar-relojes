@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T03:30:24.715591+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 TUDOR Black Bay 58 Burgundy on Jubilee Full Set Box and Papers",
-  "total": 3828.99,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/920185662268",
-  "item_id": "v1|920185662268|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Burgundy (bisel y esfera burdeos, brazalete Jubilee)",
-   "referencia": null,
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido cercano al retail; con caja y papeles, la reventa normal está algo por debajo. La referencia exacta no es visible en la foto y el estado 'Fair' pesa a la baja."
-  },
-  "motivo": "triage: Precio pedido cercano al retail; con caja y papeles, la reventa normal está algo por debajo. La referencia exacta no es visible en la foto y el estado 'Fair' pesa a la baja. (justo 3500)"
- },
- {
-  "fecha": "2026-11-26T03:45:25.265188+00:00",
-  "marca": "Rolex",
-  "titulo": "2018 Full Set Rolex Datejust Gray Floral Motif Steel Oyster 31mm Watch 178240",
-  "total": 8049.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128217240273",
-  "item_id": "v1|128217240273|0",
-  "referencia": "178240",
-  "mercado": {
-   "n": 25,
-   "p25": 8145,
-   "mediana": 8680
-  },
-  "ratio_mercado": 0.988,
-  "motivo": "precio normal (99 % del cuartil bajo de 178240)"
- },
- {
-  "fecha": "2026-11-26T03:45:25.265188+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126711CHNR Two-Tone RootBeer Watch Box Papers ",
-  "total": 18980.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940123548198",
-  "item_id": "v1|940123548198|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 98,
-   "p25": 20499,
-   "mediana": 21589
-  },
-  "ratio_mercado": 0.926,
-  "motivo": "precio normal (93 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-11-26T03:45:25.265188+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 Blue M79030B-0001 39mm Full Set 2025 Box Papers 2 Bracelets",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237208002968",
-  "item_id": "v1|237208002968|0",
-  "referencia": "M79030B-0001",
-  "mercado": {
-   "n": 4,
-   "p25": 3368,
-   "mediana": 3440
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Blue (esfera azul, caja de acero 39 mm, con caja y papeles)",
-   "referencia": "M79030B-0001",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "El precio pedido de US$3750 queda por encima de lo que se vende este modelo de segunda mano en buen estado con caja y papeles; no hay descuento suficiente."
-  },
-  "motivo": "triage: El precio pedido de US$3750 queda por encima de lo que se vende este modelo de segunda mano en buen estado con caja y papeles; no hay descuento suficiente. (justo 3400)"
- },
- {
   "fecha": "2026-11-26T04:30:25.359151+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner No Date 41 \"2023\" 124060LN",
@@ -10987,5 +10913,79 @@
    "nota": "El título dice tricolor Trinity, pero la foto muestra oro amarillo liso; el precio pedido de US$11,999 supera con creces el valor de mercado del oro y del modelo."
   },
   "motivo": "triage: El título dice tricolor Trinity, pero la foto muestra oro amarillo liso; el precio pedido de US$11,999 supera con creces el valor de mercado del oro y del modelo. (justo 7000)"
+ },
+ {
+  "fecha": "2026-11-30T17:18:30.019587+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex GMT-Master II Batgirl",
+  "total": 19008.84,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920202144830",
+  "item_id": "v1|920202144830|0",
+  "triage": {
+   "modelo": "Rolex GMT-Master II 'Batman' (bisel cerámica azul/negra, listado como 'Batgirl')",
+   "referencia": "126710BLNR",
+   "precio_justo_usd": 17000,
+   "interesante": false,
+   "nota": "El bisel es azul/negro (Batman, 126710BLNR), no morado/negro (Batgirl, 126710BLRO), así que el título no coincide con la foto. El precio pedido supera el valor de venta estimado para este reloj con caja y papeles."
+  },
+  "motivo": "triage: El bisel es azul/negro (Batman, 126710BLNR), no morado/negro (Batgirl, 126710BLRO), así que el título no coincide con la foto. El precio pedido supera el valor de venta estimado para este reloj con caja y papeles. (justo 17000)"
+ },
+ {
+  "fecha": "2026-11-30T17:18:30.019587+00:00",
+  "marca": "Cartier",
+  "titulo": "1970's Vintage Vermeil Cartier Must de Tank burgundy watch ",
+  "total": 2800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377689848897",
+  "item_id": "v1|377689848897|0",
+  "triage": {
+   "modelo": "Cartier Must de Tank (vermeil, años 70), solo se ve la correa",
+   "referencia": null,
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "La foto solo muestra una correa de piel burdeos con hebilla dorada, no el reloj; el precio pedido de US$2800 está muy por encima del valor de mercado de un Must de Tank vermeil de los 70 y el listado no permite verificar la pieza."
+  },
+  "motivo": "triage: La foto solo muestra una correa de piel burdeos con hebilla dorada, no el reloj; el precio pedido de US$2800 está muy por encima del valor de mercado de un Must de Tank vermeil de los 70 y el listado no permite verificar la pieza. (justo 900)"
+ },
+ {
+  "fecha": "2026-11-30T17:18:30.019587+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Watch Ballon Bleu 36mm W6920046 - Inventory 9492 Stainless Steel",
+  "total": 3799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287769942494",
+  "item_id": "v1|287769942494|0",
+  "referencia": "W6920046",
+  "mercado": {
+   "n": 22,
+   "p25": 4495,
+   "mediana": 4909
+  },
+  "ratio_mercado": 0.845,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 3100,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, bueno: marcas de uso y rayones finos en caja y brazalete; solo caja, sin papeles"
+  },
+  "motivo": "Claude descarto: A US$3,799 el precio está por encima de lo que se cierra hoy. Un W6920046 usado, sin papeles y con solo la caja, suele venderse entre US$2,900 y 3,400, y uno nuevo en mercado gris ronda US$3,800-4,300. Aquí no hay margen.; Las medianas de comparables (4,495 y 4,909) son precios pedidos e inflados, así que no justifican el precio. Sin papeles ni año, el precio debería estar claramente por debajo del de un reloj completo."
+ },
+ {
+  "fecha": "2026-11-30T17:18:30.019587+00:00",
+  "marca": "Tudor",
+  "titulo": "2021 Tudor Black Bay Chronograph Heritage Panda / Bracelet M79360N-0012",
+  "total": 4570.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880165766925",
+  "item_id": "v1|880165766925|0",
+  "referencia": "M79360N-0012",
+  "mercado": {
+   "n": 31,
+   "p25": 4600,
+   "mediana": 5500
+  },
+  "ratio_mercado": 0.993,
+  "motivo": "precio normal (99 % del cuartil bajo de M79360N-0012)"
  }
 ]
