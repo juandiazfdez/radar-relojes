@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T00:45:25.309240+00:00",
-  "marca": "Tudor",
-  "titulo": "2024 Tudor Black Bay Chrono Blue Boutique 41mm M79360B-0002 - Full Set",
-  "total": 5197.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336917049596",
-  "item_id": "v1|336917049596|0",
-  "referencia": "M79360B-0002",
-  "mercado": {
-   "n": 6,
-   "p25": 5249,
-   "mediana": 5377
-  },
-  "ratio_mercado": 0.99,
-  "motivo": "precio normal (99 % del cuartil bajo de M79360B-0002)"
- },
- {
   "fecha": "2026-11-26T01:00:25.314726+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Ladies Datejust 26 mm Two Tone Blue Turquoise Oyster Watch 6517 Circa 1964",
@@ -10987,5 +10970,22 @@
   },
   "ratio_mercado": 0.965,
   "motivo": "precio normal (97 % del cuartil bajo de 126718)"
+ },
+ {
+  "fecha": "2026-11-30T05:33:11.299459+00:00",
+  "marca": "Rolex",
+  "titulo": "GENUINE ROLEX CALIBER 2130 PART #2130-225 SET LEVER",
+  "total": 40.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840177805555",
+  "item_id": "v1|840177805555|0",
+  "triage": {
+   "modelo": "Pieza de recambio Rolex (calibre 2130, palanca de embrague/set lever)",
+   "referencia": "2130-225",
+   "precio_justo_usd": 35,
+   "interesante": false,
+   "nota": "Es un recambio original de Rolex en su blister, no un reloj. US$40 con envío está en línea con el mercado de piezas, sin descuento claro."
+  },
+  "motivo": "triage: Es un recambio original de Rolex en su blister, no un reloj. US$40 con envío está en línea con el mercado de piezas, sin descuento claro. (justo 35)"
  }
 ]
