@@ -1,102 +1,5 @@
 [
  {
-  "fecha": "2026-11-26T17:00:54.295533+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Air King 40mm Oyster Perpetual Stainless Steel Automatic Watch 116900",
-  "total": 7499.99,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/267855371049",
-  "item_id": "v1|267855371049|0",
-  "referencia": "116900",
-  "mercado": {
-   "n": 3,
-   "p25": 9445,
-   "mediana": 9795
-  },
-  "triage": {
-   "modelo": "Rolex Air-King 40mm Oyster Perpetual, acero, esfera negra con texto verde",
-   "referencia": "116900",
-   "precio_justo_usd": 7300,
-   "interesante": false,
-   "nota": "Air-King 116900 de acero, sin señales de replica en la imagen. Precio pedido cercano al mercado secundario; la condición 'New with imperfections' y la falta de confirmación de caja y papeles no justifican un descuento de 15 %."
-  },
-  "motivo": "triage: Air-King 116900 de acero, sin señales de replica en la imagen. Precio pedido cercano al mercado secundario; la condición 'New with imperfections' y la falta de confirmación de caja y papeles no justifican un descuento de 15 %. (justo 7300)"
- },
- {
-  "fecha": "2026-11-26T17:00:54.295533+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Large. Ref WSSA0018",
-  "total": 6550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307301432302",
-  "item_id": "v1|307301432302|0",
-  "referencia": "WSSA0018",
-  "mercado": {
-   "n": 30,
-   "p25": 8225,
-   "mediana": 10000
-  },
-  "ratio_mercado": 0.796,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 5800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado aparente, poco uso; sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: El precio de US$6,550 no deja margen. Un Santos Large WSSA0018 de acero, sin caja ni papeles, se cierra hoy en EE. UU. en torno a US$5,600-6,200. Los US$8,225-10,000 de los comparables son precios pedidos inflados y no sirven de referencia.; Faltan caja y papeles y no hay garantía de autenticidad ni devoluciones. El vendedor tiene solo 2 valoraciones y el nombre 'dialsupply' sugiere un negocio de piezas, no un dealer de relojes. Es mucho riesgo para un reloj de este valor sin respaldo."
- },
- {
-  "fecha": "2026-11-26T17:15:54.726028+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 58 GMT Coke 39mm Jubilee M7939G1A0NRU-0003 Warranty",
-  "total": 5395.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366840430190",
-  "item_id": "v1|366840430190|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT \"Coke\" 39 mm, brazalete Jubilee",
-   "referencia": "M7939G1A0NRU-0003",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "El precio pedido (US$5,395) supera el valor de mercado de este modelo usado, que ronda los US$3,800-4,400 según estado, caja y papeles. No hay descuento."
-  },
-  "motivo": "triage: El precio pedido (US$5,395) supera el valor de mercado de este modelo usado, que ronda los US$3,800-4,400 según estado, caja y papeles. No hay descuento. (justo 4000)"
- },
- {
-  "fecha": "2026-11-26T17:30:54.506234+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date 1803 18K Yellow Gold Big Logo Jubilee 1969 Original Box",
-  "total": 16900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128218602750",
-  "item_id": "v1|128218602750|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 36 mm oro amarillo 18K, esfera champán con indicadores de barra y ventana de día",
-   "referencia": "1803",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "El título dice brazalete Jubilee, pero la foto muestra un President; el listado es inconsistente y el precio está muy por debajo del mercado, lo que exige verificar autenticidad y pieza antes de comprar."
-  },
-  "motivo": "triage: El título dice brazalete Jubilee, pero la foto muestra un President; el listado es inconsistente y el precio está muy por debajo del mercado, lo que exige verificar autenticidad y pieza antes de comprar. (justo 26000)"
- },
- {
-  "fecha": "2026-11-26T17:30:54.506234+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master 16750 R-Series 1988 Quickset Steel Oyster Box & Papers",
-  "total": 16900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128218602328",
-  "item_id": "v1|128218602328|0",
-  "referencia": "16750",
-  "mercado": {
-   "n": 14,
-   "p25": 12920,
-   "mediana": 14676
-  },
-  "ratio_mercado": 1.308,
-  "motivo": "precio normal (131 % del cuartil bajo de 16750)"
- },
- {
   "fecha": "2026-11-26T17:30:54.506234+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Gondole Vertical 9705 Oversize 18K Yellow Gold 34 x 39mm",
@@ -10973,5 +10876,96 @@
   },
   "ratio_mercado": 1.152,
   "motivo": "precio normal (115 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-11-30T21:18:39.844364+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust, Dark Grey Index, Steel & White Gold, 279174",
+  "total": 13970.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/800986571148",
+  "item_id": "v1|800986571148|0",
+  "referencia": "279174",
+  "mercado": {
+   "n": 14,
+   "p25": 13999,
+   "mediana": 15148
+  },
+  "ratio_mercado": 0.998,
+  "motivo": "precio normal (100 % del cuartil bajo de 279174)"
+ },
+ {
+  "fecha": "2026-11-30T21:18:39.844364+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Perpetual Ref #6582 Zephyr - Free Shipping USA",
+  "total": 4299.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880166308039",
+  "item_id": "v1|880166308039|0",
+  "referencia": "6582",
+  "mercado": {
+   "n": 2,
+   "p25": 4959,
+   "mediana": 5424
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (caja en oro amarillo, esfera plateada con texto 'Officially Certified Chronometer')",
+   "referencia": "6582",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Si es 14k macizo y en buen estado, ronda US$3.500-4.000; si es chapado u oro laminado, vale mucho menos. El precio pedido no está claramente por debajo del mercado."
+  },
+  "motivo": "triage: Si es 14k macizo y en buen estado, ronda US$3.500-4.000; si es chapado u oro laminado, vale mucho menos. El precio pedido no está claramente por debajo del mercado. (justo 3800)"
+ },
+ {
+  "fecha": "2026-11-30T21:18:39.844364+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Automatic Diamond Men's Steel and 18ct Everose Gold Jubilee Watch",
+  "total": 21525.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840179958166",
+  "item_id": "v1|840179958166|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 acero y Everose con bisel acanalado, esfera nácar con diamantes y brazalete Jubilee",
+   "referencia": "126331",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario para un 126331 nuevo con caja y papeles; no hay descuento de al menos 15%."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario para un 126331 nuevo con caja y papeles; no hay descuento de al menos 15%. (justo 22000)"
+ },
+ {
+  "fecha": "2026-11-30T21:18:39.844364+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 NEW 2024 Champagne Index Two Tone Yellow Gold Fluted Jubilee",
+  "total": 17098.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960258543815",
+  "item_id": "v1|960258543815|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 bicolor acero y oro amarillo, esfera champán, bisel acanalado y brazalete Jubilee",
+   "referencia": "278273 o 178273 (verificar con el número de serie y la tarjeta)",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido US$17.098 bastante por encima del valor de mercado de un Datejust 31 bicolor nuevo con caja y papeles (aprox. US$12.500-13.500). No cumple el umbral de compra."
+  },
+  "motivo": "triage: Precio pedido US$17.098 bastante por encima del valor de mercado de un Datejust 31 bicolor nuevo con caja y papeles (aprox. US$12.500-13.500). No cumple el umbral de compra. (justo 13000)"
+ },
+ {
+  "fecha": "2026-11-30T21:18:39.844364+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo Watch Women",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336923724687",
+  "item_id": "v1|336923724687|0",
+  "triage": {
+   "modelo": "Cartier Tank Solo (acero, cuarzo, esfera blanca con números romanos, correa de piel negra)",
+   "referencia": "W5200003 (probable, no confirmable en la imagen)",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Precio pedido de US$3200 con envío, muy por encima del valor de venta cerrada de un Tank Solo de acero usado en buen estado; la foto no permite confirmar referencia ni documentación."
+  },
+  "motivo": "triage: Precio pedido de US$3200 con envío, muy por encima del valor de venta cerrada de un Tank Solo de acero usado en buen estado; la foto no permite confirmar referencia ni documentación. (justo 2000)"
  }
 ]
