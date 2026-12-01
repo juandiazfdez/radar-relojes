@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T14:16:23.440774+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono 39mm Bumblebee M79310N-0001 New Unworn Box & Papers",
-  "total": 9991.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860182319771",
-  "item_id": "v1|860182319771|0",
-  "referencia": "M79310N-0001",
-  "mercado": {
-   "n": 6,
-   "p25": 8995,
-   "mediana": 9241
-  },
-  "ratio_mercado": 1.111,
-  "motivo": "precio normal (111 % del cuartil bajo de M79310N-0001)"
- },
- {
-  "fecha": "2026-11-27T14:31:22.853492+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yachtmaster 40 Steel Rose Gold Mens Watch 126621 Box Card",
-  "total": 16840.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940127045641",
-  "item_id": "v1|940127045641|0",
-  "referencia": "126621",
-  "mercado": {
-   "n": 22,
-   "p25": 17370,
-   "mediana": 18434
-  },
-  "ratio_mercado": 0.969,
-  "motivo": "precio normal (97 % del cuartil bajo de 126621)"
- },
- {
-  "fecha": "2026-11-27T14:31:22.853492+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date Steel Ceramic Mens 40mm Watch B/P 2020 116610",
-  "total": 17700.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/147700814591",
-  "item_id": "v1|147700814591|0",
-  "referencia": "116610",
-  "mercado": {
-   "n": 9,
-   "p25": 14895,
-   "mediana": 16745
-  },
-  "ratio_mercado": 1.188,
-  "motivo": "precio normal (119 % del cuartil bajo de 116610)"
- },
- {
   "fecha": "2026-11-27T14:31:22.853492+00:00",
   "marca": "Rolex",
   "titulo": "VINTAGE 1965' ROLEX OYSTER PERPETUAL AIR-KING 5500 1002 AUTOMATIC BRACELET 34MM",
@@ -11006,5 +10955,56 @@
    "nota": "Modelo nuevo de producción actual; con descuento de mercado gris de 15-35 % sobre retail, un precio cercano a 20.000 USD es razonable. El pedido de 27.580 USD está por encima de ese rango, así que no es una oportunidad."
   },
   "motivo": "triage: Modelo nuevo de producción actual; con descuento de mercado gris de 15-35 % sobre retail, un precio cercano a 20.000 USD es razonable. El pedido de 27.580 USD está por encima de ese rango, así que no es una oportunidad. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-01T14:34:16.800642+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 18k Yellow Gold/Steel Champagne Jubilee Diamond 31mm Watch 178273",
+  "total": 15250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147707107466",
+  "item_id": "v1|147707107466|0",
+  "referencia": "178273",
+  "mercado": {
+   "n": 50,
+   "p25": 13990,
+   "mediana": 15518
+  },
+  "ratio_mercado": 1.09,
+  "motivo": "precio normal (109 % del cuartil bajo de 178273)"
+ },
+ {
+  "fecha": "2026-12-01T14:34:16.800642+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner No Date Steel Black Ceramic Mens 41mm Watch +Card '25 124060",
+  "total": 15950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366851950566",
+  "item_id": "v1|366851950566|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 52,
+   "p25": 13590,
+   "mediana": 14095
+  },
+  "ratio_mercado": 1.174,
+  "motivo": "precio normal (117 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-01T14:34:16.800642+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Navy Blue 39mm COSC Automatic – Genuine Tudor 5-Link Jubilee",
+  "total": 4300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307312299666",
+  "item_id": "v1|307312299666|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Navy Blue 39mm (esfera y bisel azul marino, brazalete de eslabones tipo Jubilee)",
+   "referencia": "M79030B (probable, según el anuncio; no verificable en la imagen)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Pieza de producción actual con precio pedido de US$4,300, por encima del rango de venta secundaria de unos US$3,300-3,700 para este modelo usado en buen estado con caja y papeles."
+  },
+  "motivo": "triage: Pieza de producción actual con precio pedido de US$4,300, por encima del rango de venta secundaria de unos US$3,300-3,700 para este modelo usado en buen estado con caja y papeles. (justo 3500)"
  }
 ]
