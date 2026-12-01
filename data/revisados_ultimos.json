@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T01:31:03.350414+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 116189 18K White Gold Datejust 36mm Watch Factory Box And Papers",
-  "total": 26500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960244845367",
-  "item_id": "v1|960244845367|0",
-  "referencia": "116189",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm en oro blanco 18K, bisel de diamantes, esfera chocolate, con caja y papeles",
-   "referencia": "116189",
-   "precio_justo_usd": 19000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26,500 supera en más de 30 % el valor de venta cerrada estimado para este estado y configuración."
-  },
-  "motivo": "triage: Precio pedido de US$26,500 supera en más de 30 % el valor de venta cerrada estimado para este estado y configuración. (justo 19000)"
- },
- {
-  "fecha": "2026-11-27T02:01:03.043755+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must Vendome Sterling Vermeil, 59003 Quartz, Black Dial, Woman's Watch",
-  "total": 899.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198824193936",
-  "item_id": "v1|198824193936|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier Vendome Vermeil (cuarzo, esfera negra)",
-   "referencia": "590003 (según título; verificar, podría ser 590002)",
-   "precio_justo_usd": 500,
-   "interesante": false,
-   "nota": "Vermeil de cuarzo con esfera negra que suele venderse cerca de US$400-600 según estado; US$899 está muy por encima del mercado."
-  },
-  "motivo": "triage: Vermeil de cuarzo con esfera negra que suele venderse cerca de US$400-600 según estado; US$899 está muy por encima del mercado. (justo 500)"
- },
- {
   "fecha": "2026-11-27T02:31:03.275892+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16610 40mm Stainless Steel 2007 Rolex CPO Full Set",
@@ -11045,5 +11005,45 @@
    "nota": "Foto solo de la cabeza, sin brazalete ni caja ni papeles; falta verificar referencia, número de serie y estado de esfera y bisel. Precio pedido cerca del valor de mercado, no 15 % por debajo."
   },
   "motivo": "triage: Foto solo de la cabeza, sin brazalete ni caja ni papeles; falta verificar referencia, número de serie y estado de esfera y bisel. Precio pedido cerca del valor de mercado, no 15 % por debajo. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-01T00:33:52.637029+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Chronograph 42mm Auto Steel Bracelet Watch W7100045",
+  "total": 6950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287770592401",
+  "item_id": "v1|287770592401|0",
+  "referencia": "W7100045",
+  "mercado": {
+   "n": 3,
+   "p25": 4430,
+   "mediana": 4449
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Chronograph 42 mm, acero, esfera plateada, automático",
+   "referencia": "W7100045",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido de US$6950 con envío por encima del valor de venta cerrada de un usado en condición excelente; sin caja ni papeles visibles, el precio justo está cerca de US$5000."
+  },
+  "motivo": "triage: Precio pedido de US$6950 con envío por encima del valor de venta cerrada de un usado en condición excelente; sin caja ni papeles visibles, el precio justo está cerca de US$5000. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-01T00:33:52.637029+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Heritage Black Bay Black SS Auto Diver Watch 79230N w/ B&P",
+  "total": 3265.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880166715101",
+  "item_id": "v1|880166715101|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 19,
+   "p25": 3355,
+   "mediana": 3499
+  },
+  "ratio_mercado": 0.973,
+  "motivo": "precio normal (97 % del cuartil bajo de 79230N)"
  }
 ]
