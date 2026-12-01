@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-27T11:46:21.936202+00:00",
   "marca": "Cartier",
-  "titulo": "Mens Cartier Santos Octagon Spider Web Watch",
-  "total": 6999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198828595818",
-  "item_id": "v1|198828595818|0",
-  "triage": {
-   "modelo": "Cartier Santos Octagon (acero, cuarzo, esfera blanca con numerales romanos)",
-   "referencia": null,
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "La foto muestra una esfera blanca lisa, no spider web como dice el título; el precio pedido de US$6,999 está muy por encima del valor de mercado de este modelo."
-  },
-  "motivo": "triage: La foto muestra una esfera blanca lisa, no spider web como dice el título; el precio pedido de US$6,999 está muy por encima del valor de mercado de este modelo. (justo 2500)"
- },
- {
-  "fecha": "2026-11-27T11:46:21.936202+00:00",
-  "marca": "Cartier",
   "titulo": "Mens Cartier Roadster Las Vegas Watch",
   "total": 3499.0,
   "condicion": "Pre-owned - Excellent",
@@ -11012,5 +10995,22 @@
   },
   "ratio_mercado": 0.857,
   "motivo": "precio normal (86 % del cuartil bajo de M79360N-0005)"
+ },
+ {
+  "fecha": "2026-12-01T11:04:04.413092+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Chrono 41mm Chronograph Date Steel Bracelet Box Papers",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237219423085",
+  "item_id": "v1|237219423085|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41mm (esfera negra, brazalete de acero, fecha)",
+   "referencia": "M79360N-0001 (probable, según el título; no se puede confirmar en la imagen)",
+   "precio_justo_usd": 4100,
+   "interesante": false,
+   "nota": "Precio de US$4,000 con caja y papeles está en línea con el mercado de segunda mano; no cumple el umbral de 15% por debajo."
+  },
+  "motivo": "triage: Precio de US$4,000 con caja y papeles está en línea con el mercado de segunda mano; no cumple el umbral de 15% por debajo. (justo 4100)"
  }
 ]
