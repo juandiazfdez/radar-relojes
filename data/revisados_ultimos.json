@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T08:01:12.218028+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW JUL 2026 B&P ROLEX GMT MASTER II 126710GRNR BRUCE WAYNE 40MM JUBILEE WATCH",
-  "total": 22690.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840169531222",
-  "item_id": "v1|840169531222|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 68,
-   "p25": 21120,
-   "mediana": 22446
-  },
-  "ratio_mercado": 1.074,
-  "motivo": "precio normal (107 % del cuartil bajo de 126710GRNR)"
- },
- {
   "fecha": "2026-11-27T08:46:11.776667+00:00",
   "marca": "Rolex",
   "titulo": "2026 Nov Unworn Rolex Submariner 41mm No-Date Ceramic Black Steel 124060Complete",
@@ -11011,5 +10994,29 @@
   },
   "ratio_mercado": 0.0,
   "motivo": "demasiado barato (0 % del cuartil bajo): sospechoso"
+ },
+ {
+  "fecha": "2026-12-01T07:49:04.404329+00:00",
+  "marca": "Rolex",
+  "titulo": "1978 Vintage Rolex Submariner 5513 No Date ",
+  "total": 9749.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840181423880",
+  "item_id": "v1|840181423880|0",
+  "referencia": "5513",
+  "mercado": {
+   "n": 36,
+   "p25": 11750,
+   "mediana": 13599
+  },
+  "ratio_mercado": 0.83,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 8800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: bisel desteñido y rayado, cristal acrílico con marcas, brazalete estirado, sin caja ni papeles"
+  },
+  "ratio_justo": 1.108,
+  "motivo": "precio normal segun revision (111 % del justo 8800)"
  }
 ]
