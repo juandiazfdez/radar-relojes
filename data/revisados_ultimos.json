@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T06:16:11.681348+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 126610LN Full Set",
-  "total": 14000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227634460943",
-  "item_id": "v1|227634460943|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 84,
-   "p25": 14527,
-   "mediana": 14992
-  },
-  "ratio_mercado": 0.964,
-  "motivo": "precio normal (96 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-11-27T06:31:11.648203+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 33mm Automatic Steel/Rose Gold Diamond Markers Papers",
@@ -11004,5 +10987,22 @@
    "nota": "Precio pedido cerca del valor de mercado para este modelo en estado excelente con caja; no hay descuento de al menos 15 %. Confirmar referencia y autenticidad con fotos del movimiento y los números de serie."
   },
   "motivo": "triage: Precio pedido cerca del valor de mercado para este modelo en estado excelente con caja; no hay descuento de al menos 15 %. Confirmar referencia y autenticidad con fotos del movimiento y los números de serie. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-01T06:04:03.683953+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Watch 36mm Oystersteel Datejust",
+  "total": 13000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/307311514806",
+  "item_id": "v1|307311514806|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 (acero Oystersteel, esfera clara)",
+   "referencia": "126200 (probable, no verificable en la foto)",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse."
+  },
+  "motivo": "triage: Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse. (justo 9500)"
  }
 ]
