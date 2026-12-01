@@ -1,68 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T22:31:45.227351+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Solid Gold Ladies Yachtmaster Watch model 69628",
-  "total": 10500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407393957509",
-  "item_id": "v1|407393957509|0",
-  "referencia": "69628",
-  "mercado": {
-   "n": 2,
-   "p25": 3660,
-   "mediana": 11080
-  },
-  "triage": {
-   "modelo": "Rolex Yacht-Master ladies, oro amarillo 18k, esfera blanca con fecha",
-   "referencia": "69628",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido de US$10.500 supera en más de 25 % el valor de venta cerrada estimado; foto de baja resolución, no se pueden verificar bien los detalles."
-  },
-  "motivo": "triage: Precio pedido de US$10.500 supera en más de 25 % el valor de venta cerrada estimado; foto de baja resolución, no se pueden verificar bien los detalles. (justo 8000)"
- },
- {
-  "fecha": "2026-11-27T22:31:45.227351+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo Stainless Steel Watch W6700155",
-  "total": 2500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407393943973",
-  "item_id": "v1|407393943973|0",
-  "referencia": "W6700155",
-  "mercado": {
-   "n": 4,
-   "p25": 2389,
-   "mediana": 2444
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier (acero, cuarzo, esfera blanca con numerales romanos, correa de cuero negro)",
-   "referencia": "W6700155",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$2500 queda unos 9 % por encima de la estimación de venta real para este modelo usado, sin confirmar caja ni papeles; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de US$2500 queda unos 9 % por encima de la estimación de venta real para este modelo usado, sin confirmar caja ni papeles; no cumple el umbral del 15 %. (justo 2300)"
- },
- {
-  "fecha": "2026-11-27T22:31:45.227351+00:00",
-  "marca": "Cartier",
-  "titulo": "Panthere de Cartier Watch One-Row Yellow Gold & Steel - New Battery",
-  "total": 3995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267856584308",
-  "item_id": "v1|267856584308|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier (bicolor acero y oro amarillo, cuarzo, esfera blanca con números romanos)",
-   "referencia": "1057930 (probable, tamaño mediano; no verificable en la foto)",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3995 está por encima de lo que se vende este modelo bicolor de cuarzo en estado bueno; sin caja ni papeles visibles y con batería nueva, no hay margen de compra."
-  },
-  "motivo": "triage: Precio pedido de US$3995 está por encima de lo que se vende este modelo bicolor de cuarzo en estado bueno; sin caja ni papeles visibles y con batería nueva, no hay margen de compra. (justo 3000)"
- },
- {
   "fecha": "2026-11-27T22:46:44.746765+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Stainless Steel Watch 16610",
@@ -10968,5 +10905,62 @@
    "nota": "Precio pedido muy por encima del mercado de segunda mano; la foto parece bicolor y el título dice oro macizo, así que hay que verificar el material y la referencia exacta."
   },
   "motivo": "triage: Precio pedido muy por encima del mercado de segunda mano; la foto parece bicolor y el título dice oro macizo, así que hay que verificar el material y la referencia exacta. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-01T20:49:28.306981+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Vintage Tray Watch Presentation",
+  "total": 1100.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/267860226935",
+  "item_id": "v1|267860226935|0",
+  "triage": {
+   "modelo": "Bandeja de presentación Rolex vintage (no es un reloj)",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "La imagen muestra una bandeja de fieltro azul con el logo de Rolex, no un reloj; el precio de US$1100 está muy por encima de lo que vale una bandeja así."
+  },
+  "motivo": "triage: La imagen muestra una bandeja de fieltro azul con el logo de Rolex, no un reloj; el precio de US$1100 está muy por encima de lo que vale una bandeja así. (justo 150)"
+ },
+ {
+  "fecha": "2026-12-01T20:49:28.306981+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 16610 SuperLuminova Pre-owned Watch Only",
+  "total": 8975.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137979353039",
+  "item_id": "v1|137979353039|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 80,
+   "p25": 9900,
+   "mediana": 10370
+  },
+  "ratio_mercado": 0.907,
+  "motivo": "precio normal (91 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-01T20:49:28.306981+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis Ref. WGTA0343 18K Solid Gold Medium - Pristine Box Papers",
+  "total": 12900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137979366189",
+  "item_id": "v1|137979366189|0",
+  "referencia": "WGTA0343",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tank Louis (oro amarillo 18K, esfera crema, numerales romanos, correa de cocodrilo negra)",
+   "referencia": "WGTA0343 (según título; no verificable en la imagen)",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido de US$12,900 está por encima del rango de venta cerrada para esta Tank Louis medium en oro 18K de segunda mano, incluso con caja y papeles. No hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$12,900 está por encima del rango de venta cerrada para esta Tank Louis medium en oro 18K de segunda mano, incluso con caja y papeles. No hay descuento claro. (justo 9500)"
  }
 ]
