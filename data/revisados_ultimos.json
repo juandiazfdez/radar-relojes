@@ -1,96 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T10:17:07.296925+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise W50003N2 Midsize Ladies Watch Box Papers",
-  "total": 23699.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237213244101",
-  "item_id": "v1|237213244101|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (mediana, oro amarillo 18k, brazalete integrado, cuarzo)",
-   "referencia": "W50003N2",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "El precio pedido de US$23,699 supera claramente el valor de mercado de esta referencia en oro amarillo con caja y papeles, aunque el listado no especifica el material en el título."
-  },
-  "motivo": "triage: El precio pedido de US$23,699 supera claramente el valor de mercado de esta referencia en oro amarillo con caja y papeles, aunque el listado no especifica el material en el título. (justo 14000)"
- },
- {
-  "fecha": "2026-11-28T10:17:07.296925+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo XL W5200026 18K Rose Gold Mens Watch Box Papers",
-  "total": 8699.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227636437986",
-  "item_id": "v1|227636437986|0",
-  "referencia": "W5200026",
-  "mercado": {
-   "n": 8,
-   "p25": 7905,
-   "mediana": 8174
-  },
-  "ratio_mercado": 1.1,
-  "motivo": "precio normal (110 % del cuartil bajo de W5200026)"
- },
- {
-  "fecha": "2026-11-28T13:32:06.517583+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Boutique Blue  Chronograph M79360B-0002 - Full Box Set",
-  "total": 5300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940129214605",
-  "item_id": "v1|940129214605|0",
-  "referencia": "M79360B-0002",
-  "mercado": {
-   "n": 7,
-   "p25": 5197,
-   "mediana": 5299
-  },
-  "ratio_mercado": 1.02,
-  "motivo": "precio normal (102 % del cuartil bajo de M79360B-0002)"
- },
- {
-  "fecha": "2026-11-28T13:47:06.965959+00:00",
-  "marca": "Rolex",
-  "titulo": "42205: Rolex Datejust 36, Ref. 116234, Box and Card 2016",
-  "total": 10200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900129294324",
-  "item_id": "v1|900129294324|0",
-  "referencia": "116234",
-  "mercado": {
-   "n": 54,
-   "p25": 9000,
-   "mediana": 9696
-  },
-  "ratio_mercado": 1.133,
-  "motivo": "precio normal (113 % del cuartil bajo de 116234)"
- },
- {
-  "fecha": "2026-11-28T14:32:07.159065+00:00",
-  "marca": "Rolex",
-  "titulo": "1970's ROLEX Oyster Perpetual 6618 Stainless Steel Automatic Ladies Watch",
-  "total": 2199.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206730595897",
-  "item_id": "v1|206730595897|0",
-  "referencia": "6618",
-  "mercado": {
-   "n": 13,
-   "p25": 2619,
-   "mediana": 2825
-  },
-  "ratio_mercado": 0.84,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 1250,
-   "riesgo_autenticidad": "medio",
-   "estado": "Caja pulida, esfera repintada, sin caja ni papeles; funcionando según el vendedor"
-  },
-  "motivo": "Claude descarto: La descripción confirma que la esfera crosshair negra está 'profesionalmente repintada'. Una esfera repintada o refinished reduce mucho el valor de un Rolex vintage, y los coleccionistas la penalizan entre 40 y 60 % frente a una original.; La caja está 'polished' (pulida). Los lados de las asas y el bisel liso se ven suavizados, con pérdida de aristas. Esto reduce más el valor de colección."
- },
- {
   "fecha": "2026-11-28T15:17:15.967832+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX OYSTER PERPETUAL DAY-DATE PRESIDENT 228349RBR DIAMONDS",
@@ -10962,5 +10871,97 @@
   },
   "ratio_mercado": 0.999,
   "motivo": "precio normal (100 % del cuartil bajo de 79830RB-0001)"
+ },
+ {
+  "fecha": "2026-12-01T22:49:28.271325+00:00",
+  "marca": "Rolex",
+  "titulo": "2018 PAPERS Rolex Sea-Dweller Black Red Letters Stainless Steel 43mm 126600 BOX",
+  "total": 11690.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168898931971",
+  "item_id": "v1|168898931971|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 53,
+   "p25": 12550,
+   "mediana": 13995
+  },
+  "ratio_mercado": 0.931,
+  "motivo": "precio normal (93 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-01T22:49:28.271325+00:00",
+  "marca": "Rolex",
+  "titulo": "2016 PAPERS Rolex Explorer I Black Stainless Steel 39mm Watch 214270 BOX",
+  "total": 8299.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168898928660",
+  "item_id": "v1|168898928660|0",
+  "referencia": "214270",
+  "mercado": {
+   "n": 22,
+   "p25": 8300,
+   "mediana": 9374
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 214270)"
+ },
+ {
+  "fecha": "2026-12-01T22:49:28.271325+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 2025 Sea-Dweller Deepsea Cameron 44 With Box Papers & Tags Ref. 136660",
+  "total": 13995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287772780692",
+  "item_id": "v1|287772780692|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 55,
+   "p25": 15000,
+   "mediana": 15999
+  },
+  "ratio_mercado": 0.933,
+  "motivo": "precio normal (93 % del cuartil bajo de 136660)"
+ },
+ {
+  "fecha": "2026-12-01T22:49:28.271325+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 16233 Vintage Steel Yellow Gold Automatic Mens Watch",
+  "total": 8025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257881106710",
+  "item_id": "v1|257881106710|0",
+  "referencia": "16233",
+  "mercado": {
+   "n": 25,
+   "p25": 5899,
+   "mediana": 6245
+  },
+  "ratio_mercado": 1.36,
+  "motivo": "precio normal (136 % del cuartil bajo de 16233)"
+ },
+ {
+  "fecha": "2026-12-01T22:49:28.271325+00:00",
+  "marca": "Cartier",
+  "titulo": "18k White Gold Small 19mm x 35mm Cartier Tank Américaine Americaine 1713",
+  "total": 5350.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960258754769",
+  "item_id": "v1|960258754769|0",
+  "referencia": "1713",
+  "mercado": {
+   "n": 7,
+   "p25": 6305,
+   "mediana": 9900
+  },
+  "ratio_mercado": 0.849,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5500,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Excelente según el vendedor; en las fotos la caja y la correa se ven limpias, con pulido suave y sin golpes evidentes"
+  },
+  "ratio_justo": 0.973,
+  "motivo": "precio normal segun revision (97 % del justo 5500)"
  }
 ]
