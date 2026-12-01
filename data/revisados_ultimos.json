@@ -1,137 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T16:31:34.535115+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79030N Mint Condition, Stainless Bracelet, Complete",
-  "total": 3250.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800974117860",
-  "item_id": "v1|800974117860|0",
-  "referencia": "79030N",
-  "mercado": {
-   "n": 11,
-   "p25": 3875,
-   "mediana": 3995
-  },
-  "ratio_mercado": 0.839,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3250,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Muy bueno a excelente según las fotos, con caja interior y exterior, manual y certificado. No es 'mint' garantizado."
-  },
-  "ratio_justo": 1.0,
-  "motivo": "precio normal segun revision (100 % del justo 3250)"
- },
- {
-  "fecha": "2026-11-27T16:46:35.257116+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II Bruce Wayne 40mm 126710GRNR Jubilee (STICKERED)",
-  "total": 25030.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800974159208",
-  "item_id": "v1|800974159208|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 68,
-   "p25": 21120,
-   "mediana": 22446
-  },
-  "ratio_mercado": 1.185,
-  "motivo": "precio normal (119 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-11-27T16:46:35.257116+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Caran d'Ache GMT MASTER II colored metal pen set.",
-  "total": 750.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860179712274",
-  "item_id": "v1|860179712274|0",
-  "triage": {
-   "modelo": "Set de bolígrafos Rolex x Caran d'Ache (5 bolígrafos en caja, no es reloj)",
-   "referencia": null,
-   "precio_justo_usd": 300,
-   "interesante": false,
-   "nota": "No es un reloj: el título menciona GMT-Master II, pero la imagen muestra un set de bolígrafos promocionales con logo Rolex. Fuera del alcance de compra y el título puede ser engañoso."
-  },
-  "motivo": "triage: No es un reloj: el título menciona GMT-Master II, pero la imagen muestra un set de bolígrafos promocionales con logo Rolex. Fuera del alcance de compra y el título puede ser engañoso. (justo 300)"
- },
- {
-  "fecha": "2026-11-27T16:46:35.257116+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere Large Model Stainless Steel Watch 2026 WSPN0016 Complete Set",
-  "total": 6515.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168890505441",
-  "item_id": "v1|168890505441|0",
-  "referencia": "WSPN0016",
-  "mercado": {
-   "n": 2,
-   "p25": 6050,
-   "mediana": 6594
-  },
-  "triage": {
-   "modelo": "Cartier Panthère Large (acero, cuarzo), según el título",
-   "referencia": "WSPN0016",
-   "precio_justo_usd": 6200,
-   "interesante": false,
-   "nota": "Precio de mercado secundario estimado para un modelo actual con caja y papeles; el pedido de US$6,515 con envío queda por encima, no por debajo, de ese valor. La referencia no se distingue en la foto."
-  },
-  "motivo": "triage: Precio de mercado secundario estimado para un modelo actual con caja y papeles; el pedido de US$6,515 con envío queda por encima, no por debajo, de ese valor. La referencia no se distingue en la foto. (justo 6200)"
- },
- {
-  "fecha": "2026-11-27T17:01:33.867184+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 18k Gold Rolex Diamond Watch Natural Diamonds F-VS1     28.0 Grams 6.25\"",
-  "total": 4900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168890512843",
-  "item_id": "v1|168890512843|0",
-  "triage": {
-   "modelo": "Rolex vintage de dama en oro de 18k con diamantes (estilo cóctel, mecánico de cuerda manual, años 50-60)",
-   "referencia": null,
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "La referencia no es identificable en la foto. El precio pedido supera la estimación por el oro (~28 g de 18k) y los diamantes, con una prima por la marca que varía según la referencia y el estado."
-  },
-  "motivo": "triage: La referencia no es identificable en la foto. El precio pedido supera la estimación por el oro (~28 g de 18k) y los diamantes, con una prima por la marca que varía según la referencia y el estado. (justo 3800)"
- },
- {
-  "fecha": "2026-11-27T17:16:34.283126+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 40mm 116515LN Rose Gold On Oyster Flex 2019",
-  "total": 40999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147701016272",
-  "item_id": "v1|147701016272|0",
-  "referencia": "116515LN",
-  "mercado": {
-   "n": 14,
-   "p25": 41600,
-   "mediana": 44804
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 116515LN)"
- },
- {
-  "fecha": "2026-11-27T17:16:34.283126+00:00",
-  "marca": "Rolex",
-  "titulo": "New Rolex Datejust 31, Champagne Index, Steel & Yellow Gold, 278383RBR",
-  "total": 28845.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206730820399",
-  "item_id": "v1|206730820399|0",
-  "referencia": "278383RBR",
-  "mercado": {
-   "n": 10,
-   "p25": 29700,
-   "mediana": 29992
-  },
-  "ratio_mercado": 0.971,
-  "motivo": "precio normal (97 % del cuartil bajo de 278383RBR)"
- },
- {
   "fecha": "2026-11-27T17:16:34.283126+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31, 278383RBR, Steel & Gold, Silver Diamond, Jubilee Bracelet",
@@ -10994,5 +10862,130 @@
   },
   "ratio_mercado": 1.011,
   "motivo": "precio normal (101 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 116610 LV Hulk Green 40mm Ceramic Stainless Steel Watch",
+  "total": 18038.58,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940137161818",
+  "item_id": "v1|940137161818|0",
+  "referencia": "116610",
+  "mercado": {
+   "n": 41,
+   "p25": 12300,
+   "mediana": 12632
+  },
+  "ratio_mercado": 1.467,
+  "motivo": "precio normal (147 % del cuartil bajo de 116610)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Rolex",
+  "titulo": "1985 Rolex Day-Date President 18038 Champagne Fluted 18K Yellow Gold 36mm Watch",
+  "total": 15998.38,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940137153046",
+  "item_id": "v1|940137153046|0",
+  "referencia": "18038",
+  "mercado": {
+   "n": 19,
+   "p25": 9165,
+   "mediana": 10459
+  },
+  "ratio_mercado": 1.746,
+  "motivo": "precio normal (175 % del cuartil bajo de 18038)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex King Midas Cellini 18K yellow Gold 4342",
+  "total": 48000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940137148892",
+  "item_id": "v1|940137148892|0",
+  "triage": {
+   "modelo": "Rolex Cellini King Midas (oro amarillo 18K, brazalete integrado)",
+   "referencia": "4342",
+   "precio_justo_usd": 24000,
+   "interesante": false,
+   "nota": "Precio pedido de US$48.000 muy por encima del valor de venta cerrada estimado (~US$24.000) para esta referencia en oro 18K; la foto es pequeña y no permite verificar marcas, corona ni autenticidad."
+  },
+  "motivo": "triage: Precio pedido de US$48.000 muy por encima del valor de venta cerrada estimado (~US$24.000) para esta referencia en oro 18K; la foto es pequeña y no permite verificar marcas, corona ni autenticidad. (justo 24000)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 PAPERS Rolex Yacht-Master PAVE DIAMOND 18K Gold Oysterflex 37mm 268655 BOX",
+  "total": 21607.88,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960261691315",
+  "item_id": "v1|960261691315|0",
+  "referencia": "268655",
+  "mercado": {
+   "n": 13,
+   "p25": 23222,
+   "mediana": 25770
+  },
+  "ratio_mercado": 0.93,
+  "motivo": "precio normal (93 % del cuartil bajo de 268655)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20X26mm W51008Q3 Stainless Steel Women's Watch",
+  "total": 4341.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840182690649",
+  "item_id": "v1|840182690649|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (mediana, 20x26 mm, acero, cuarzo, esfera plateada con números romanos)",
+   "referencia": "W51008Q3",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,341 con envío, muy por encima del valor de reventa usado en EE. UU. para esta referencia (aprox. US$2,900-3,400 en condición Good)."
+  },
+  "motivo": "triage: Precio pedido de US$4,341 con envío, muy por encima del valor de reventa usado en EE. UU. para esta referencia (aprox. US$2,900-3,400 en condición Good). (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Louis 36mm W6800251 18K Rose Gold Unisex Watch",
+  "total": 7323.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168898403980",
+  "item_id": "v1|168898403980|0",
+  "referencia": "W6800251",
+  "mercado": {
+   "n": 3,
+   "p25": 6790,
+   "mediana": 7199
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Louis 36 mm, oro rosa 18K, esfera plateada con numeración romana",
+   "referencia": "W6800251",
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "Precio pedido US$7.323 con envío, unos 8-9 % bajo un valor estimado de US$8.000 para oro rosa 18K de cuarzo en estado Good; el descuento no alcanza el 15 % exigido."
+  },
+  "motivo": "triage: Precio pedido US$7.323 con envío, unos 8-9 % bajo un valor estimado de US$8.000 para oro rosa 18K de cuarzo en estado Good; el descuento no alcanza el 15 % exigido. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-01T16:34:16.956773+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis 25x33mm W1529756 18K Yellow Gold Unisex Watch",
+  "total": 11115.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960261703869",
+  "item_id": "v1|960261703869|0",
+  "referencia": "W1529756",
+  "mercado": {
+   "n": 7,
+   "p25": 9828,
+   "mediana": 10291
+  },
+  "ratio_mercado": 1.131,
+  "motivo": "precio normal (113 % del cuartil bajo de W1529756)"
  }
 ]
