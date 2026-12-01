@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T11:31:22.177301+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Carrée 2960 18K Yellow Gold Watch SERVICED in 2025 Men's Watch",
-  "total": 23660.45,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366842177088",
-  "item_id": "v1|366842177088|0",
-  "referencia": "2960",
-  "mercado": {
-   "n": 2,
-   "p25": 4699,
-   "mediana": 10847
-  },
-  "triage": {
-   "modelo": "Cartier Santos Carrée (oro amarillo 18K)",
-   "referencia": "2960",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado de esta referencia de oro 18K, aunque el servicio de 2025 suma algo de valor."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado de esta referencia de oro 18K, aunque el servicio de 2025 suma algo de valor. (justo 15000)"
- },
- {
   "fecha": "2026-11-27T11:46:21.936202+00:00",
   "marca": "Cartier",
   "titulo": "Mens Cartier Santos Octagon Spider Web Watch",
@@ -11018,5 +10995,22 @@
    "nota": "Precio pedido muy por encima del retail (aprox. US$8.000-9.000) y del mercado gris para un modelo nuevo de acero; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido muy por encima del retail (aprox. US$8.000-9.000) y del mercado gris para un modelo nuevo de acero; no es una oportunidad. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-01T09:49:04.222055+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono Reverse Panda 41mm M79360N-0005 2021 Full Set",
+  "total": 4195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206738810173",
+  "item_id": "v1|206738810173|0",
+  "referencia": "M79360N-0005",
+  "mercado": {
+   "n": 30,
+   "p25": 4894,
+   "mediana": 5500
+  },
+  "ratio_mercado": 0.857,
+  "motivo": "precio normal (86 % del cuartil bajo de M79360N-0005)"
  }
 ]
