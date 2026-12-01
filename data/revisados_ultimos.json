@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T03:01:03.105334+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, 278273, Steel & Gold, Silver Roman VI Diamond, Oyster Brac...",
-  "total": 21957.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366841310763",
-  "item_id": "v1|366841310763|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 44,
-   "p25": 20659,
-   "mediana": 21519
-  },
-  "ratio_mercado": 1.063,
-  "motivo": "precio normal (106 % del cuartil bajo de 278273)"
- },
- {
   "fecha": "2026-11-27T03:16:02.887570+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31, Rose Gold, Chocolate Diamond Dial, 278275",
@@ -11059,5 +11042,22 @@
   },
   "ratio_mercado": 1.154,
   "motivo": "precio normal (115 % del cuartil bajo de 116400GV)"
+ },
+ {
+  "fecha": "2026-12-01T01:18:53.199487+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm Discontinued Azzurro Full Set Box, Card & Hangtags",
+  "total": 12060.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128226224999",
+  "item_id": "v1|128226224999|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 bicolor (acero y oro amarillo) con esfera azzurro, con caja, documentos y hangtags",
+   "referencia": "126333 (probable, no confirmada en la foto)",
+   "precio_justo_usd": 12800,
+   "interesante": false,
+   "nota": "Precio pedido de US$12,060 está cerca del valor de mercado para set completo; no hay descuento de al menos 15%."
+  },
+  "motivo": "triage: Precio pedido de US$12,060 está cerca del valor de mercado para set completo; no hay descuento de al menos 15%. (justo 12800)"
  }
 ]
