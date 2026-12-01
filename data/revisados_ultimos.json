@@ -2,29 +2,6 @@
  {
   "fecha": "2026-11-27T03:46:03.043830+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, Mother of Pearl Diamond, Steel & Rose Gold, 278381RBR",
-  "total": 30842.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800971798015",
-  "item_id": "v1|800971798015|0",
-  "referencia": "278381RBR",
-  "mercado": {
-   "n": 1,
-   "p25": 34980,
-   "mediana": 34980
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y Everose, bisel de diamantes, esfera de madreperla con diamantes",
-   "referencia": "278381RBR",
-   "precio_justo_usd": 17500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para esta referencia nueva con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para esta referencia nueva con caja y papeles; no es una oportunidad. (justo 17500)"
- },
- {
-  "fecha": "2026-11-27T03:46:03.043830+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31, Pink Diamond, Steel & White Gold, 278344RBR",
   "total": 22356.0,
   "condicion": "New with box and papers",
@@ -11059,5 +11036,22 @@
    "nota": "Precio cercano al mercado de usado en EE. UU.; no cumple el umbral de 15% por debajo y la foto es de baja resolución para verificar autenticidad."
   },
   "motivo": "triage: Precio cercano al mercado de usado en EE. UU.; no cumple el umbral de 15% por debajo y la foto es de baja resolución para verificar autenticidad. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-01T03:18:53.266182+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master II 44 Stainless Steel 126680 100% Complete 2026 Release",
+  "total": 30795.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840180746334",
+  "item_id": "v1|840180746334|0",
+  "referencia": "126680",
+  "mercado": {
+   "n": 5,
+   "p25": 25220,
+   "mediana": 28350
+  },
+  "ratio_mercado": 1.221,
+  "motivo": "precio normal (122 % del cuartil bajo de 126680)"
  }
 ]
