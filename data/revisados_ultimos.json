@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T17:02:16.093820+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex mens watch presidental day date",
-  "total": 14500.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/198831481477",
-  "item_id": "v1|198831481477|0",
-  "triage": {
-   "modelo": "Rolex Day-Date (President) en oro amarillo, esfera champán, brazalete President",
-   "referencia": "18038 o 18238 (probable, no confirmable en la foto)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Sin funcionar y para piezas, su valor baja mucho frente a un Day-Date funcional (aprox. US$16.000-22.000); el precio pedido no queda claramente por debajo de lo que vale en esa condición."
-  },
-  "motivo": "triage: Sin funcionar y para piezas, su valor baja mucho frente a un Day-Date funcional (aprox. US$16.000-22.000); el precio pedido no queda claramente por debajo de lo que vale en esa condición. (justo 12000)"
- },
- {
-  "fecha": "2026-11-28T17:17:16.203130+00:00",
-  "marca": "Rolex",
-  "titulo": "$11,000 ROLEX DATEJUST Champagne 18k Yellow Gold SS Ladies Watch SERVICED 69173",
-  "total": 4759.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307307183650",
-  "item_id": "v1|307307183650|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 17,
-   "p25": 3868,
-   "mediana": 4359
-  },
-  "ratio_mercado": 1.23,
-  "motivo": "precio normal (123 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-11-28T17:17:16.203130+00:00",
-  "marca": "Rolex",
-  "titulo": "2008 Rolex Submariner 16610 Black 40mm Rehaut Stainless Steel Box Paper",
-  "total": 11695.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880157915373",
-  "item_id": "v1|880157915373|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 81,
-   "p25": 9878,
-   "mediana": 10395
-  },
-  "ratio_mercado": 1.184,
-  "motivo": "precio normal (118 % del cuartil bajo de 16610)"
- },
- {
   "fecha": "2026-11-28T17:32:16.621800+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Must 21  Chronoscaph 38MM  Chronograph SS & Rubber Bracelet",
@@ -10951,5 +10900,56 @@
    "nota": "Precio cercano al mercado gris para este modelo nuevo sin caja ni papeles; la oferta de 2.400 USD no supera el umbral del 15 % de descuento."
   },
   "motivo": "triage: Precio cercano al mercado gris para este modelo nuevo sin caja ni papeles; la oferta de 2.400 USD no supera el umbral del 15 % de descuento. (justo 2700)"
+ },
+ {
+  "fecha": "2026-12-01T23:19:38.752073+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 34 124200 Steel Oyster Automatic Ladies Watch Box Card",
+  "total": 9025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267860372075",
+  "item_id": "v1|267860372075|0",
+  "referencia": "124200",
+  "mercado": {
+   "n": 9,
+   "p25": 7299,
+   "mediana": 7500
+  },
+  "ratio_mercado": 1.236,
+  "motivo": "precio normal (124 % del cuartil bajo de 124200)"
+ },
+ {
+  "fecha": "2026-12-01T23:19:38.752073+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier - Tank Solo XL - W5200027 - Automatic - Mens Watch w/ Box ~#0526",
+  "total": 3224.98,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860195076991",
+  "item_id": "v1|860195076991|0",
+  "referencia": "W5200027",
+  "mercado": {
+   "n": 8,
+   "p25": 3650,
+   "mediana": 3819
+  },
+  "ratio_mercado": 0.884,
+  "motivo": "precio normal (88 % del cuartil bajo de W5200027)"
+ },
+ {
+  "fecha": "2026-12-01T23:19:38.752073+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must Small Quartz Unisex Watch Stainless Steel Case",
+  "total": 3999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168898961313",
+  "item_id": "v1|168898961313|0",
+  "triage": {
+   "modelo": "Cartier Tank Must (talla pequeña, cuarzo, acero)",
+   "referencia": null,
+   "precio_justo_usd": 2100,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta usado en EE. UU. para este modelo; no parece una oportunidad."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta usado en EE. UU. para este modelo; no parece una oportunidad. (justo 2100)"
  }
 ]
