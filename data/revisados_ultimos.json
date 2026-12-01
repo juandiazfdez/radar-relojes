@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T05:46:12.094830+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Cle de Cartier Date WSCL0017 Silver",
-  "total": 3515.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860181172903",
-  "item_id": "v1|860181172903|0",
-  "referencia": "WSCL0017",
-  "mercado": {
-   "n": 1,
-   "p25": 2935,
-   "mediana": 2935
-  },
-  "triage": {
-   "modelo": "Cartier Clé de Cartier Date (acero, esfera plateada, correa de piel roja)",
-   "referencia": "WSCL0017",
-   "precio_justo_usd": 2900,
-   "interesante": false,
-   "nota": "Precio pedido de US$3515 con envío está por encima del rango de venta real para este modelo de acero en estado excelente; la correa roja no suma valor y no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido de US$3515 con envío está por encima del rango de venta real para este modelo de acero en estado excelente; la correa roja no suma valor y no hay descuento suficiente. (justo 2900)"
- },
- {
   "fecha": "2026-11-27T06:16:11.681348+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Woman's Gold and SS  Date Just Original Box & All Papers Ser# X230523",
@@ -11010,5 +10987,22 @@
    "nota": "Referencia de producción reciente y muy demandada; el precio pedido queda por encima de la venta cerrada típica, sin margen de compra."
   },
   "motivo": "triage: Referencia de producción reciente y muy demandada; el precio pedido queda por encima de la venta cerrada típica, sin margen de compra. (justo 340000)"
+ },
+ {
+  "fecha": "2026-12-01T05:03:52.834543+00:00",
+  "marca": "Rolex",
+  "titulo": "*Excellent* Rolex Explorer 40mm Watch Oystersteel 224270 ",
+  "total": 8495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840180984012",
+  "item_id": "v1|840180984012|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 15,
+   "p25": 9674,
+   "mediana": 9930
+  },
+  "ratio_mercado": 0.878,
+  "motivo": "precio normal (88 % del cuartil bajo de 224270)"
  }
 ]
