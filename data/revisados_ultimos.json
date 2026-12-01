@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T06:31:11.648203+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm Automatic Steel/Rose Gold Diamond Markers Papers",
-  "total": 9999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206729918943",
-  "item_id": "v1|206729918943|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33 mm acero/oro rosa con marcadores de diamante (automático)",
-   "referencia": null,
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "La referencia no es legible en la foto; el precio pedido de US$10,000 supera con creces el valor de venta real de esta variante de dos tonos de 33 mm."
-  },
-  "motivo": "triage: La referencia no es legible en la foto; el precio pedido de US$10,000 supera con creces el valor de venta real de esta variante de dos tonos de 33 mm. (justo 5500)"
- },
- {
   "fecha": "2026-11-27T06:46:11.953474+00:00",
   "marca": "Tudor",
   "titulo": "Antique Jewelry and Trinkets H Clifford Smith Burgess Tudor Hardcover Book",
@@ -11004,5 +10987,22 @@
    "nota": "Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse."
   },
   "motivo": "triage: Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-01T06:34:04.455957+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31mm Blue Dial, Fluted Jubilee, Stainless Steel (68274)",
+  "total": 7307.29,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860189305211",
+  "item_id": "v1|860189305211|0",
+  "referencia": "68274",
+  "mercado": {
+   "n": 34,
+   "p25": 8000,
+   "mediana": 9378
+  },
+  "ratio_mercado": 0.913,
+  "motivo": "precio normal (91 % del cuartil bajo de 68274)"
  }
 ]
