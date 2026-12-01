@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T02:31:03.275892+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16610 40mm Stainless Steel 2007 Rolex CPO Full Set",
-  "total": 10199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198827190700",
-  "item_id": "v1|198827190700|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 79,
-   "p25": 9878,
-   "mediana": 10395
-  },
-  "ratio_mercado": 1.032,
-  "motivo": "precio normal (103 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-11-27T03:01:03.105334+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, 278273, Steel & Gold, Silver Diamond Dial, Jubilee Bracelet",
-  "total": 23155.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800971653134",
-  "item_id": "v1|800971653134|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 44,
-   "p25": 20659,
-   "mediana": 21519
-  },
-  "ratio_mercado": 1.121,
-  "motivo": "precio normal (112 % del cuartil bajo de 278273)"
- },
- {
-  "fecha": "2026-11-27T03:01:03.105334+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, 278273, Steel & Gold, Silver Diamond Dial, Oyster Bracelet",
-  "total": 21358.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206729669290",
-  "item_id": "v1|206729669290|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 44,
-   "p25": 20659,
-   "mediana": 21519
-  },
-  "ratio_mercado": 1.034,
-  "motivo": "precio normal (103 % del cuartil bajo de 278273)"
- },
- {
   "fecha": "2026-11-27T03:01:03.105334+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31, White Roman Dial, Steel & Yellow Gold, 278273",
@@ -11045,5 +10994,70 @@
   },
   "ratio_mercado": 0.973,
   "motivo": "precio normal (97 % del cuartil bajo de 79230N)"
+ },
+ {
+  "fecha": "2026-12-01T00:48:53.479908+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Milgauss 116400GV-0001 Pre-owned Box & Papers 2023",
+  "total": 13030.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137977014644",
+  "item_id": "v1|137977014644|0",
+  "referencia": "116400GV",
+  "mercado": {
+   "n": 20,
+   "p25": 11918,
+   "mediana": 12434
+  },
+  "ratio_mercado": 1.093,
+  "motivo": "precio normal (109 % del cuartil bajo de 116400GV)"
+ },
+ {
+  "fecha": "2026-12-01T00:48:53.479908+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 116660-0001 Pre-owned Watch Only",
+  "total": 8430.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137977007968",
+  "item_id": "v1|137977007968|0",
+  "referencia": "116660-0001",
+  "mercado": {
+   "n": 45,
+   "p25": 10185,
+   "mediana": 12428
+  },
+  "ratio_mercado": 0.828,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 10000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado en buen estado, con desgaste leve en caja y brazalete; solo el reloj"
+  },
+  "ratio_justo": 0.843,
+  "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-01T00:48:53.479908+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER 2961 Santos Galbee 18K Y/Gold & S/Steel 29mm Midsize Automatic Very Nice",
+  "total": 4895.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198836375116",
+  "item_id": "v1|198836375116|0",
+  "referencia": "2961, 1172961",
+  "mercado": {
+   "n": 15,
+   "p25": 5780,
+   "mediana": 6003
+  },
+  "ratio_mercado": 0.847,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 4100,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado visual, caja satinada con desgaste leve, pero con manecillas y corona cambiadas, sin caja ni papeles"
+  },
+  "ratio_justo": 1.194,
+  "motivo": "precio normal segun revision (119 % del justo 4100)"
  }
 ]
