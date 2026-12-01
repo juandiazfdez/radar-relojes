@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T06:46:11.953474+00:00",
-  "marca": "Tudor",
-  "titulo": "Antique Jewelry and Trinkets H Clifford Smith Burgess Tudor Hardcover Book",
-  "total": 37.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/377680530189",
-  "item_id": "v1|377680530189|0",
-  "triage": {
-   "modelo": "Ninguno: la imagen muestra un libro, no un reloj (Antique Jewelry and Trinkets, de H. Clifford Smith)",
-   "referencia": null,
-   "precio_justo_usd": 10,
-   "interesante": false,
-   "nota": "Listado engañoso: el título usa 'Tudor' como palabra clave, pero es un libro de joyería antigua, no un reloj ni una pieza de la marca."
-  },
-  "motivo": "triage: Listado engañoso: el título usa 'Tudor' como palabra clave, pero es un libro de joyería antigua, no un reloj ni una pieza de la marca. (justo 10)"
- },
- {
-  "fecha": "2026-11-27T07:46:12.117276+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 36mm 1601 Datejust Japan RARE No Lume SWISS Pie Pan & Alpha 1962/63 6251H",
-  "total": 4725.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960245446691",
-  "item_id": "v1|960245446691|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm acero con brazalete Jubilee, vintage (pie pan, alfa)",
-   "referencia": "1601 (el título menciona también 6251H, que no coincide)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un 1601 pie pan vintage; el título mezcla referencias y hay que verificar esfera, año y autenticidad antes de comprar."
-  },
-  "motivo": "triage: Precio cercano al mercado para un 1601 pie pan vintage; el título mezcla referencias y hay que verificar esfera, año y autenticidad antes de comprar. (justo 4500)"
- },
- {
-  "fecha": "2026-11-27T08:01:12.218028+00:00",
-  "marca": "Rolex",
-  "titulo": "STICKERED Rolex Submariner No-Date 40mm 114060 2017",
-  "total": 13499.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147700314837",
-  "item_id": "v1|147700314837|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 3,
-   "p25": 14468,
-   "mediana": 14745
-  },
-  "triage": {
-   "modelo": "Rolex Submariner No-Date (acero, bisel cerámico negro, esfera negra)",
-   "referencia": "114060",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado secundario estimado para la 114060 con caja y papeles; el acero de Rolex suele venderse sobre retail."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado secundario estimado para la 114060 con caja y papeles; el acero de Rolex suele venderse sobre retail. (justo 12000)"
- },
- {
   "fecha": "2026-11-27T08:01:12.218028+00:00",
   "marca": "Rolex",
   "titulo": "NEW JUL 2026 B&P ROLEX GMT MASTER II 126710GRNR BRUCE WAYNE 40MM JUBILEE WATCH",
@@ -11004,5 +10947,69 @@
   },
   "ratio_mercado": 0.913,
   "motivo": "precio normal (91 % del cuartil bajo de 68274)"
+ },
+ {
+  "fecha": "2026-12-01T07:04:03.712385+00:00",
+  "marca": "Rolex",
+  "titulo": "2006 PAPER ROLEX EXPLORER I 114270 36MM STEEL OYSTER BLACK 3-6-9 $1 NR 12/4",
+  "total": 1.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/800988104397",
+  "item_id": "v1|800988104397|0",
+  "referencia": "114270",
+  "mercado": {
+   "n": 10,
+   "p25": 7125,
+   "mediana": 7654
+  },
+  "ratio_mercado": 0.0,
+  "motivo": "demasiado barato (0 % del cuartil bajo): sospechoso"
+ },
+ {
+  "fecha": "2026-12-01T07:04:03.712385+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX MENS DATEJUST 1603 STAINLESS STEEL SILVER 36MM JUBILEE $1 NR 12/4",
+  "total": 1.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880167551700",
+  "item_id": "v1|880167551700|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Datejust (acero, bisel acanalado, esfera plateada con marcadores de barra, brazalete Jubilee)",
+   "referencia": "1603",
+   "precio_justo_usd": 3500,
+   "interesante": true,
+   "nota": "Ref. 1603 de los años 70 en buen estado, valor de mercado aprox. US$3,000-4,500; el $1 es subasta sin reserva, así que el precio final dependerá de las pujas y conviene verificar autenticidad y estado real antes de pujar."
+  },
+  "referencia": "1603",
+  "mercado": {
+   "n": 20,
+   "p25": 388,
+   "mediana": 408
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Reloj vintage con desgaste y pátina visibles: esfera con manchas y decoloración en el riel exterior, lúmen envejecido, caja y brazalete con cepillado aceptable"
+  },
+  "ratio_justo": 0.0,
+  "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-01T07:04:03.712385+00:00",
+  "marca": "Tudor",
+  "titulo": "2023 CARD TUDOR BLACK BAY GMT 79830RB BLACK 41MM STEEL $1 NR 12/4",
+  "total": 1.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/840181338186",
+  "item_id": "v1|840181338186|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 54,
+   "p25": 3780,
+   "mediana": 3999
+  },
+  "ratio_mercado": 0.0,
+  "motivo": "demasiado barato (0 % del cuartil bajo): sospechoso"
  }
 ]
