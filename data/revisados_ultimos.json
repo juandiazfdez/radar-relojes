@@ -1,172 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T03:46:03.043830+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 278288RBR, President Bracelet, Mother of Pearl Diamond Dial...",
-  "total": 67080.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800971751335",
-  "item_id": "v1|800971751335|0",
-  "referencia": "278288RBR",
-  "mercado": {
-   "n": 1,
-   "p25": 63995,
-   "mediana": 63995
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31, oro amarillo de 18 k con bisel de diamantes, esfera de nácar con marcadores de diamante, brazalete President",
-   "referencia": "278288RBR",
-   "precio_justo_usd": 30000,
-   "interesante": false,
-   "nota": "Precio pedido de US$67,080, más del doble del valor de mercado de esta referencia nueva con caja y papeles, por lo que no representa una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$67,080, más del doble del valor de mercado de esta referencia nueva con caja y papeles, por lo que no representa una oportunidad. (justo 30000)"
- },
- {
-  "fecha": "2026-11-27T03:46:03.043830+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Franchise W51002Q3 2302 Large Automatic Luxury Watch",
-  "total": 3239.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880155868466",
-  "item_id": "v1|880155868466|0",
-  "referencia": "w51002Q3  2302",
-  "mercado": {
-   "n": 38,
-   "p25": 3859,
-   "mediana": 4525
-  },
-  "ratio_mercado": 0.84,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado cosmético con rayones leves en caja y fondo; sin caja ni papeles"
-  },
-  "ratio_justo": 1.08,
-  "motivo": "precio normal segun revision (108 % del justo 3000)"
- },
- {
-  "fecha": "2026-11-27T04:01:03.067488+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 16610 Black 40mm Stainless Steel",
-  "total": 9295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206727511377",
-  "item_id": "v1|206727511377|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 79,
-   "p25": 9878,
-   "mediana": 10395
-  },
-  "ratio_mercado": 0.941,
-  "motivo": "precio normal (94 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-11-27T04:01:03.067488+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, Aubergine Roman VI Diamond, Steel & Rose Gold, 278381RBR",
-  "total": 29644.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206729759365",
-  "item_id": "v1|206729759365|0",
-  "referencia": "278381RBR",
-  "mercado": {
-   "n": 1,
-   "p25": 34980,
-   "mediana": 34980
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y Everose con bisel de diamantes, esfera aubergine con números romanos",
-   "referencia": "278381RBR",
-   "precio_justo_usd": 17500,
-   "interesante": false,
-   "nota": "Referencia correcta, pero el precio pedido (US$29.644) está muy por encima del valor de mercado de un 278381RBR nuevo con caja y papeles."
-  },
-  "motivo": "triage: Referencia correcta, pero el precio pedido (US$29.644) está muy por encima del valor de mercado de un 278381RBR nuevo con caja y papeles. (justo 17500)"
- },
- {
-  "fecha": "2026-11-27T04:01:03.067488+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos WSSA0009",
-  "total": 410.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407392041303",
-  "item_id": "v1|407392041303|0",
-  "referencia": "WSSA0009",
-  "mercado": {
-   "n": 2,
-   "p25": 6240,
-   "mediana": 6850
-  },
-  "triage": {
-   "modelo": "Cartier Santos (caja cuadrada de acero, esfera blanca con números romanos)",
-   "referencia": "WSSA0009",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio de US$410 muy por debajo del mercado para un Santos de acero auténtico; sospechar de replica o pieza incompleta, verificar antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio de US$410 muy por debajo del mercado para un Santos de acero auténtico; sospechar de replica o pieza incompleta, verificar antes de cualquier oferta. (justo 4000)"
- },
- {
-  "fecha": "2026-11-27T04:31:12.239569+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer I \"2026 CPO\" 114270",
-  "total": 8633.44,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237210678183",
-  "item_id": "v1|237210678183|0",
-  "referencia": "114270",
-  "mercado": {
-   "n": 10,
-   "p25": 7000,
-   "mediana": 7294
-  },
-  "ratio_mercado": 1.233,
-  "motivo": "precio normal (123 % del cuartil bajo de 114270)"
- },
- {
-  "fecha": "2026-11-27T04:46:12.228360+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Dumont Limited 300 China Edition Watch W2SA0027",
-  "total": 16585.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860181050453",
-  "item_id": "v1|860181050453|0",
-  "referencia": "W2SA0027",
-  "mercado": {
-   "n": 1,
-   "p25": 18000,
-   "mediana": 18000
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont (tamaño grande, acero, esfera salmón, correa de piel de cocodrilo gris)",
-   "referencia": "W2SA0027 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado de un Santos-Dumont de acero usado; la edición 'China Limited 300' no se puede confirmar en la foto y no justifica el sobreprecio."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado de un Santos-Dumont de acero usado; la edición 'China Limited 300' no se puede confirmar en la foto y no justifica el sobreprecio. (justo 6000)"
- },
- {
-  "fecha": "2026-11-27T04:46:12.228360+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono 41mm Reverse Panda M79360N-0001 Full Set",
-  "total": 5000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267855843635",
-  "item_id": "v1|267855843635|0",
-  "referencia": "M79360N-0001",
-  "mercado": {
-   "n": 30,
-   "p25": 4600,
-   "mediana": 5500
-  },
-  "ratio_mercado": 1.087,
-  "motivo": "precio normal (109 % del cuartil bajo de M79360N-0001)"
- },
- {
   "fecha": "2026-11-27T05:16:12.231824+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Watch Medium 35mm 18k Gold Steel 4075 W1450",
@@ -11029,5 +10862,153 @@
    "nota": "Esfera de la era Big Rose; la referencia no es legible en la foto. Precio justo estimado a la baja por estado 'Good' y posible servicio o piezas no originales. Con 1450 USD el margen no alcanza el 15 %."
   },
   "motivo": "triage: Esfera de la era Big Rose; la referencia no es legible en la foto. Precio justo estimado a la baja por estado 'Good' y posible servicio o piezas no originales. Con 1450 USD el margen no alcanza el 15 %. (justo 1600)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Submariner Date 126610LN 41mm Black Ceramic Stainless Steel Box Paper",
+  "total": 14795.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206708569331",
+  "item_id": "v1|206708569331|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 86,
+   "p25": 14264,
+   "mediana": 14952
+  },
+  "ratio_mercado": 1.037,
+  "motivo": "precio normal (104 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust 179173 26mm 2009 Fullset 18k Gold & Steel Watch",
+  "total": 10800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257879929784",
+  "item_id": "v1|257879929784|0",
+  "referencia": "179173",
+  "mercado": {
+   "n": 86,
+   "p25": 9877,
+   "mediana": 10276
+  },
+  "ratio_mercado": 1.093,
+  "motivo": "precio normal (109 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 228239 18k White Gold 40mm Diamond Watch",
+  "total": 70000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257879929785",
+  "item_id": "v1|257879929785|0",
+  "referencia": "228239",
+  "mercado": {
+   "n": 18,
+   "p25": 46000,
+   "mediana": 48250
+  },
+  "ratio_mercado": 1.522,
+  "motivo": "precio normal (152 % del cuartil bajo de 228239)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 134300 Stainless Steel 41mm Watch",
+  "total": 11000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257879929788",
+  "item_id": "v1|257879929788|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 43,
+   "p25": 11299,
+   "mediana": 12098
+  },
+  "ratio_mercado": 0.974,
+  "motivo": "precio normal (97 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day Date 36 118238 President Champagne Roman",
+  "total": 26000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257879929725",
+  "item_id": "v1|257879929725|0",
+  "referencia": "118238",
+  "mercado": {
+   "n": 59,
+   "p25": 28190,
+   "mediana": 28990
+  },
+  "ratio_mercado": 0.922,
+  "motivo": "precio normal (92 % del cuartil bajo de 118238)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex NEW Submariner 126610 LN 2021 Box Papers   Never Worn",
+  "total": 13099.9,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336924153094",
+  "item_id": "v1|336924153094|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 67,
+   "p25": 16000,
+   "mediana": 16395
+  },
+  "ratio_mercado": 0.819,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 12500,
+   "riesgo_autenticidad": "alto",
+   "estado": "Presentado como nuevo sin uso, pero las fotos muestran señales de réplica y suciedad inconsistentes con un reloj nuevo"
+  },
+  "motivo": "Claude descarto: La fecha muestra un '1' como una barra recta sin la forma de la tipografía Rolex, y la ventana parece sin la lupa Cyclops de 2.5x. En un 126610LN auténtico el número se ve muy ampliado y llena la ventana, así que esto es una señal fuerte de réplica.; Parte del texto de la esfera se ve mal en la foto 2: 'SUPERLATIVE' y 'OFFICIALLY' aparecen con letras faltantes o deformes. Puede ser reflejo, pero en conjunto aumenta la duda. La foto 4 está procesada en blanco y negro con alto contraste, lo que oculta detalles."
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Rolex",
+  "titulo": "New Rolex Submariner 116610LN 40mm Steel Ceramic  Complete Set  Stickers 2015",
+  "total": 12999.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336924153891",
+  "item_id": "v1|336924153891|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 6,
+   "p25": 15006,
+   "mediana": 17261
+  },
+  "ratio_mercado": 0.866,
+  "motivo": "precio normal (87 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-01T04:33:53.049089+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Baignoire Mini Size 16 WGBA0078 18k Yellow Gold 2026 Fullset",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257879929729",
+  "item_id": "v1|257879929729|0",
+  "referencia": "WGBA0078",
+  "mercado": {
+   "n": 1,
+   "p25": 16450,
+   "mediana": 16450
+  },
+  "triage": {
+   "modelo": "Cartier Baignoire Mini (caja ovalada, oro amarillo 18k, brazalete rígido)",
+   "referencia": "WGBA0078 (según título, no verificable en la foto)",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$16,000 está muy por encima del mercado para una Baignoire mini en oro amarillo; el título menciona 2026, dato a verificar."
+  },
+  "motivo": "triage: Precio pedido de US$16,000 está muy por encima del mercado para una Baignoire mini en oro amarillo; el título menciona 2026, dato a verificar. (justo 11000)"
  }
 ]
