@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T22:16:45.340778+00:00",
-  "marca": "Rolex",
-  "titulo": "Ladies Rolex DateJust 26mm PAVE DIAMOND 18K Gold Steel JUBILEE Watch",
-  "total": 5798.32,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940127871213",
-  "item_id": "v1|940127871213|0",
-  "triage": {
-   "modelo": "Rolex Lady Datejust 26 mm dos tonos (acero y oro amarillo de 18 k) con personalización de diamantes (esfera pavé, bisel y brazalete)",
-   "referencia": "69173 (base probable; verificar con el número de serie y el grabado en la caja)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Base 69173 con esfera árabe original, pero la personalización con diamantes es de mercado de nicho y suele venderse con descuento sobre el valor de la base. Precio pedido por encima del estimado y hay que verificar autenticidad y diamantes."
-  },
-  "motivo": "triage: Base 69173 con esfera árabe original, pero la personalización con diamantes es de mercado de nicho y suele venderse con descuento sobre el valor de la base. Precio pedido por encima del estimado y hay que verificar autenticidad y diamantes. (justo 5000)"
- },
- {
-  "fecha": "2026-11-27T22:16:45.340778+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Stainless Steel Watch 25 x 20mm Reference 2384/W51008Q3",
-  "total": 2500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960247332715",
-  "item_id": "v1|960247332715|0",
-  "referencia": "W51008Q3, 2384",
-  "mercado": {
-   "n": 35,
-   "p25": 3700,
-   "mediana": 4095
-  },
-  "ratio_mercado": 0.676,
-  "motivo": "descripcion: as is"
- },
- {
-  "fecha": "2026-11-27T22:31:45.227351+00:00",
-  "marca": "Rolex",
-  "titulo": "1987 Rolex Datejust Champagne Index Yellow Gold/Steel Jubilee 26mm 69173 Papers",
-  "total": 5770.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336920164240",
-  "item_id": "v1|336920164240|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 17,
-   "p25": 3868,
-   "mediana": 4359
-  },
-  "ratio_mercado": 1.492,
-  "motivo": "precio normal (149 % del cuartil bajo de 69173)"
- },
- {
   "fecha": "2026-11-27T22:31:45.227351+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX Solid Gold Ladies Yachtmaster Watch model 69628",
@@ -10968,5 +10917,56 @@
    "nota": "Precio pedido de US$5470 con envío, por encima de lo que suele cerrar este modelo usado en EE. UU. (aprox. 3800-4600) y en estado Good."
   },
   "motivo": "triage: Precio pedido de US$5470 con envío, por encima de lo que suele cerrar este modelo usado en EE. UU. (aprox. 3800-4600) y en estado Good. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-01T20:34:28.142915+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex GMT-Master II Zombie 126713GRNR 40MM Black Jubilee Two-Tone Yg B/p",
+  "total": 21750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117552763490",
+  "item_id": "v1|117552763490|0",
+  "referencia": "126713GRNR",
+  "mercado": {
+   "n": 35,
+   "p25": 22950,
+   "mediana": 23600
+  },
+  "ratio_mercado": 0.948,
+  "motivo": "precio normal (95 % del cuartil bajo de 126713GRNR)"
+ },
+ {
+  "fecha": "2026-12-01T20:34:28.142915+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Datejust 126300 41MM Grey Wimbledon Smooth Oyster Steel B/p",
+  "total": 11250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137979297207",
+  "item_id": "v1|137979297207|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 16,
+   "p25": 10092,
+   "mediana": 10499
+  },
+  "ratio_mercado": 1.115,
+  "motivo": "precio normal (111 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-01T20:34:28.142915+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere De Cartier 18K Yellow Gold Ladies Watch Small Quartz #28340",
+  "total": 19500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287772580006",
+  "item_id": "v1|287772580006|0",
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, versión pequeña de cuarzo, oro amarillo 18K (la foto parece bicolor, oro y acero)",
+   "referencia": null,
+   "precio_justo_usd": 9000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado de segunda mano; la foto parece bicolor y el título dice oro macizo, así que hay que verificar el material y la referencia exacta."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado de segunda mano; la foto parece bicolor y el título dice oro macizo, así que hay que verificar el material y la referencia exacta. (justo 9000)"
  }
 ]
