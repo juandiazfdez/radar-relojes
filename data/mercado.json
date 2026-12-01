@@ -3605,13 +3605,13 @@
   "max": 11950
  },
  "Tudor 25707B|usado": {
-  "fecha": "2026-11-25",
+  "fecha": "2026-12-01",
   "consulta": "Tudor 25707B",
-  "n": 10,
-  "mediana": 4307,
-  "p25": 4269,
+  "n": 8,
+  "mediana": 4284,
+  "p25": 4060,
   "p75": 4425,
-  "min": 3500,
+  "min": 3995,
   "max": 5190
  },
  "Omega 326.30.40.50.01.002|usado": {
@@ -23743,5 +23743,20 @@
   "p75": 3300,
   "min": 3000,
   "max": 3300
+ },
+ "Cartier WSPA0018|usado": {
+  "fecha": "2026-12-01",
+  "consulta": "Cartier WSPA0018",
+  "n": 1,
+  "mediana": 6895,
+  "p25": 6895,
+  "p75": 6895,
+  "min": 6895,
+  "max": 6895
+ },
+ "Cartier CRWGBA0081|nuevo": {
+  "fecha": "2026-12-01",
+  "consulta": "Cartier CRWGBA0081",
+  "n": 0
  }
 }
