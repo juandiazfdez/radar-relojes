@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-27T03:16:02.887570+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 278274, Mother of Pearl Diamond, Steel & White Gold",
-  "total": 19561.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366841348174",
-  "item_id": "v1|366841348174|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 44,
-   "p25": 14515,
-   "mediana": 15360
-  },
-  "ratio_mercado": 1.348,
-  "motivo": "precio normal (135 % del cuartil bajo de 278274)"
- },
- {
-  "fecha": "2026-11-27T03:16:02.887570+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31, Aubergine Roman VI Diamond, Steel & White Gold, 278274",
   "total": 16466.0,
   "condicion": "New with box and papers",
@@ -11065,5 +11048,28 @@
    "nota": "Referencia actual en acero con juego completo; el precio pedido de US$3.512 con envío está por encima de lo que se vende hoy en el mercado de usados."
   },
   "motivo": "triage: Referencia actual en acero con juego completo; el precio pedido de US$3.512 con envío está por encima de lo que se vende hoy en el mercado de usados. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-01T02:03:53.005263+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Americaine 2482 18K Yellow Gold Factory Diamond Quartz Full Set",
+  "total": 26495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117551428393",
+  "item_id": "v1|117551428393|0",
+  "referencia": "2482",
+  "mercado": {
+   "n": 3,
+   "p25": 10925,
+   "mediana": 13495
+  },
+  "triage": {
+   "modelo": "Cartier Tank Américaine (versión pequeña, oro amarillo 18K con bisel de diamantes y brazalete integrado)",
+   "referencia": "2482",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "El precio pedido de US$26,495 supera con mucho el valor de venta cerrada de un Tank Américaine 2482 de oro amarillo con diamantes, aunque esté completo y en buen estado. Aun con caja y papeles, no hay margen de compra."
+  },
+  "motivo": "triage: El precio pedido de US$26,495 supera con mucho el valor de venta cerrada de un Tank Américaine 2482 de oro amarillo con diamantes, aunque esté completo y en buen estado. Aun con caja y papeles, no hay margen de compra. (justo 12000)"
  }
 ]
