@@ -2,52 +2,6 @@
  {
   "fecha": "2026-11-27T03:46:03.043830+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, Pink Diamond, Steel & White Gold, 278344RBR",
-  "total": 22356.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206729753487",
-  "item_id": "v1|206729753487|0",
-  "referencia": "278344RBR",
-  "mercado": {
-   "n": 2,
-   "p25": 20759,
-   "mediana": 21308
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 (acero y oro blanco, bisel con diamantes, esfera rosa con índices de diamantes, brazalete Jubilee)",
-   "referencia": "278344RBR",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "Precio pedido de US$22,356 muy por encima del mercado secundario para esta referencia nueva con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$22,356 muy por encima del mercado secundario para esta referencia nueva con caja y papeles; no es una oportunidad. (justo 14000)"
- },
- {
-  "fecha": "2026-11-27T03:46:03.043830+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31, Pink Diamond, Steel & White Gold, 278344RBR",
-  "total": 21857.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366841389069",
-  "item_id": "v1|366841389069|0",
-  "referencia": "278344RBR",
-  "mercado": {
-   "n": 2,
-   "p25": 20759,
-   "mediana": 21308
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro blanco, bisel con diamantes, esfera rosa con diamantes, brazalete Oyster",
-   "referencia": "278344RBR",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para un modelo nuevo con caja y papeles, incluso con prima secundaria de Rolex en acero."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un modelo nuevo con caja y papeles, incluso con prima secundaria de Rolex en acero. (justo 13000)"
- },
- {
-  "fecha": "2026-11-27T03:46:03.043830+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31, Aubergine Roman VI Diamond, Steel & White Gold, 278344RBR",
   "total": 20759.0,
   "condicion": "New with box and papers",
@@ -11053,5 +11007,39 @@
   },
   "ratio_mercado": 1.221,
   "motivo": "precio normal (122 % del cuartil bajo de 126680)"
+ },
+ {
+  "fecha": "2026-12-01T03:48:52.875150+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm jubilee two tone",
+  "total": 19000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327486154397",
+  "item_id": "v1|327486154397|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 bicolor (Oystersteel y oro amarillo 18k) con brazalete Jubilee, esfera plateada y bisel liso",
+   "referencia": "126303",
+   "precio_justo_usd": 14500,
+   "interesante": false,
+   "nota": "El precio pedido supera en unos 30 % el valor de venta cerrada estimado para esta referencia en estado bueno; no es una oportunidad."
+  },
+  "motivo": "triage: El precio pedido supera en unos 30 % el valor de venta cerrada estimado para esta referencia en estado bueno; no es una oportunidad. (justo 14500)"
+ },
+ {
+  "fecha": "2026-12-01T03:48:52.875150+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Men's Auto SS Bracelet Chrono XL w/ Box",
+  "total": 4650.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206738280988",
+  "item_id": "v1|206738280988|0",
+  "triage": {
+   "modelo": "Cartier Roadster Chronograph XL, acero, pulsera, automático (caja con texto 'Automatic, Stainless Steel, Chronograph, Swiss Made')",
+   "referencia": "2618 o W62020X6 (probable, no confirmada en la imagen)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido un ~7% por debajo de la estimación conservadora de venta cerrada con caja; no alcanza el umbral del 15%. Verificar referencia, papeles y estado real."
+  },
+  "motivo": "triage: Precio pedido un ~7% por debajo de la estimación conservadora de venta cerrada con caja; no alcanza el umbral del 15%. Verificar referencia, papeles y estado real. (justo 5000)"
  }
 ]
