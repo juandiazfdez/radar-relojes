@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T13:16:23.341936+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere de Cartier Quartz Watch Stainless Steel 19",
-  "total": 5310.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117545309196",
-  "item_id": "v1|117545309196|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, cuarzo, acero, tamaño pequeño, esfera blanca con números romanos",
-   "referencia": "Probablemente 1320 o W25033P5; no verificable solo con la foto",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio pedido de US$5.310 muy por encima del valor de reventa de un Panthère pequeño de cuarzo en acero, que ronda US$2.000-2.800 según año y estado."
-  },
-  "motivo": "triage: Precio pedido de US$5.310 muy por encima del valor de reventa de un Panthère pequeño de cuarzo en acero, que ronda US$2.000-2.800 según año y estado. (justo 2400)"
- },
- {
   "fecha": "2026-11-27T14:16:23.440774+00:00",
   "marca": "Rolex",
   "titulo": "FINE ROLEX OYSTER AIR KING PRECISION 1002 5500 AUTOMATIC SERVICED STEEL BRACELET",
@@ -11000,5 +10983,22 @@
   },
   "ratio_mercado": 1.059,
   "motivo": "precio normal (106 % del cuartil bajo de 25600TN)"
+ },
+ {
+  "fecha": "2026-12-01T12:49:16.762282+00:00",
+  "marca": "Cartier",
+  "titulo": "Mens Cartier Roadster Las Vegas Watch",
+  "total": 3499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198837576508",
+  "item_id": "v1|198837576508|0",
+  "triage": {
+   "modelo": "Cartier Roadster (edición Las Vegas, acero, tonneau, automático)",
+   "referencia": null,
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Roadster de acero de gran formato, pero la referencia exacta y el año no son verificables en la foto. El precio pedido de US$3499 no está al menos 15 % por debajo del valor de venta real estimado."
+  },
+  "motivo": "triage: Roadster de acero de gran formato, pero la referencia exacta y el año no son verificables en la foto. El precio pedido de US$3499 no está al menos 15 % por debajo del valor de venta real estimado. (justo 3200)"
  }
 ]
