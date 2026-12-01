@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-11-27T03:16:02.887570+00:00",
-  "marca": "Cartier",
-  "titulo": "NEW!Cartier Clé de Cartier 3856 / W2CL0003 Silver Two-Tone Rose Gold 35mm Watch",
-  "total": 4985.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860180885384",
-  "item_id": "v1|860180885384|0",
-  "referencia": "3856",
-  "mercado": {
-   "n": 1,
-   "p25": 7045,
-   "mediana": 7045
-  },
-  "triage": {
-   "modelo": "Cartier Clé de Cartier 35 mm acero y oro rosa (cuarzo)",
-   "referencia": "W2CL0003",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4985 con envío, por encima del valor de mercado secundario para este modelo nuevo con caja y papeles; no hay descuento significativo."
-  },
-  "motivo": "triage: Precio pedido de US$4985 con envío, por encima del valor de mercado secundario para este modelo nuevo con caja y papeles; no hay descuento significativo. (justo 4000)"
- },
- {
   "fecha": "2026-11-27T03:31:03.460178+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 278278, Yellow Gold, Olive Green Diamond Dial, President",
@@ -11071,5 +11048,22 @@
    "nota": "No se puede confirmar la referencia ni el material desde la foto; el título mal escrito y la caja bicolor requieren verificación de autenticidad antes de comprar."
   },
   "motivo": "triage: No se puede confirmar la referencia ni el material desde la foto; el título mal escrito y la caja bicolor requieren verificación de autenticidad antes de comprar. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-01T02:33:52.828077+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex DateJust 116263 Turn-O-Graph 36mm Slate 18K Jubilee B&P No Reserve!",
+  "total": 12459.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960259290509",
+  "item_id": "v1|960259290509|0",
+  "referencia": "116263",
+  "mercado": {
+   "n": 10,
+   "p25": 10977,
+   "mediana": 10990
+  },
+  "ratio_mercado": 1.135,
+  "motivo": "precio normal (114 % del cuartil bajo de 116263)"
  }
 ]
