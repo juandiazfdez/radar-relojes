@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-28T20:02:16.445101+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Watch Women's 18k Gold Steel Two Tone Automatic",
-  "total": 4169.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147702813996",
-  "item_id": "v1|147702813996|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Octagon, mujer, acero y oro 18k bicolor",
-   "referencia": "null",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "El título dice automático, pero la foto no permite confirmar el calibre ni la referencia exacta. El precio pedido de US$4170 está por encima del rango de venta cerrada para esta versión en estado Good."
-  },
-  "motivo": "triage: El título dice automático, pero la foto no permite confirmar el calibre ni la referencia exacta. El precio pedido de US$4170 está por encima del rango de venta cerrada para esta versión en estado Good. (justo 3300)"
- },
- {
-  "fecha": "2026-11-28T20:02:16.445101+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 Burgundy 39mm M7939A1A0RU Jubilee METAS Mint Full Set",
   "total": 4550.0,
@@ -10932,5 +10915,28 @@
    "nota": "Esfera negra con números arábigos y manecillas luminosas, consistente con el Ranger. Con caja y papeles nuevos, el precio de mercado gris ronda los US$3.000-3.200, así que US$3.395 está por encima, no por debajo."
   },
   "motivo": "triage: Esfera negra con números arábigos y manecillas luminosas, consistente con el Ranger. Con caja y papeles nuevos, el precio de mercado gris ronda los US$3.000-3.200, así que US$3.395 está por encima, no por debajo. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-02T01:04:39.197277+00:00",
+  "marca": "Rolex",
+  "titulo": "1995 Rolex Datejust 31mm Platinum 68266",
+  "total": 49995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880169835843",
+  "item_id": "v1|880169835843|0",
+  "referencia": "68266",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 en platino, bisel de diamantes, esfera pavé/pirámide con números romanos azules, brazalete President",
+   "referencia": "68266 (según título, no verificable en la foto)",
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta cerrada estimado para platino con diamantes; verificar referencia, autenticidad y papeles."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta cerrada estimado para platino con diamantes; verificar referencia, autenticidad y papeles. (justo 20000)"
  }
 ]
