@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T23:17:25.790923+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo 3600 W6701007 18K Rose Gold Steel 29.5mm Ladies Watch",
-  "total": 4235.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128222595536",
-  "item_id": "v1|128222595536|0",
-  "referencia": "3600",
-  "mercado": {
-   "n": 2,
-   "p25": 4120,
-   "mediana": 4216
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo (cuarzo, caja de oro rosa 18K, esfera plateada, numeros romanos, correa de cuero negro)",
-   "referencia": "W6701007",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso."
-  },
-  "motivo": "triage: El precio pedido supera la estimacion; el titulo menciona 'Steel' pese a ser oro rosa 18K, lo que sugiere un listado impreciso. (justo 3400)"
- },
- {
   "fecha": "2026-11-28T23:47:26.759193+00:00",
   "marca": "Rolex",
   "titulo": "Authentic 14k Yellow Gold Vintage Rolex Watch",
@@ -10951,5 +10928,22 @@
   },
   "ratio_mercado": 1.196,
   "motivo": "precio normal (120 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-02T03:04:38.698051+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26 179383, Steel & Yellow Gold, Mother of Pearl E...",
+  "total": 20809.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/800991601207",
+  "item_id": "v1|800991601207|0",
+  "referencia": "179383",
+  "mercado": {
+   "n": 21,
+   "p25": 13970,
+   "mediana": 14569
+  },
+  "ratio_mercado": 1.49,
+  "motivo": "precio normal (149 % del cuartil bajo de 179383)"
  }
 ]
