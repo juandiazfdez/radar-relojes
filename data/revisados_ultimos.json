@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-29T18:02:51.315474+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust President Gold 79178 Mother of Pearl Diamond - Pre-owned",
-  "total": 18562.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/800981760505",
-  "item_id": "v1|800981760505|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust President oro amarillo 26 mm, esfera de nácar con diamantes",
-   "referencia": "79178",
-   "precio_justo_usd": 12500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado para esta referencia en oro amarillo, y 'refurbished' suele reducir el valor frente a una pieza original."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado para esta referencia en oro amarillo, y 'refurbished' suele reducir el valor frente a una pieza original. (justo 12500)"
- },
- {
-  "fecha": "2026-11-29T18:02:51.315474+00:00",
-  "marca": "Rolex",
   "titulo": "Renewed Rolex Lady-Datejust 26 79178, Yellow Gold, Silver Diamond Dial, Presi...",
   "total": 15712.0,
   "condicion": "Seller refurbished",
@@ -10920,5 +10903,22 @@
    "nota": "Pedido de US$3899 por encima del rango de venta usado (aprox. US$3300-3600) para estado Good con caja y manual, sin papeles mencionados; no es una oportunidad."
   },
   "motivo": "triage: Pedido de US$3899 por encima del rango de venta usado (aprox. US$3300-3600) para estado Good con caja y manual, sin papeles mencionados; no es una oportunidad. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-02T14:35:14.217603+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 126600 “Red”",
+  "total": 14500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/137981396187",
+  "item_id": "v1|137981396187|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 12,
+   "p25": 16495,
+   "mediana": 17450
+  },
+  "ratio_mercado": 0.879,
+  "motivo": "precio normal (88 % del cuartil bajo de 126600)"
  }
 ]
