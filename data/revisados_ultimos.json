@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T01:48:10.822784+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Pro 79470 Box + Papers",
-  "total": 3900.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/137974346884",
-  "item_id": "v1|137974346884|0",
-  "referencia": "79470",
-  "mercado": {
-   "n": 23,
-   "p25": 3500,
-   "mediana": 3665
-  },
-  "ratio_mercado": 1.114,
-  "motivo": "precio normal (111 % del cuartil bajo de 79470)"
- },
- {
-  "fecha": "2026-11-30T02:03:10.720007+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 2021 Submariner Date 41mm Stainless Steel Watch 126610LN",
-  "total": 14200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257878379582",
-  "item_id": "v1|257878379582|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 82,
-   "p25": 14468,
-   "mediana": 14992
-  },
-  "ratio_mercado": 0.981,
-  "motivo": "precio normal (98 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-11-30T02:03:10.720007+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 2020 Sea-Dweller 43mm Red 50th Anniversary Stainless Steel Watch 126600",
-  "total": 12800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257878375335",
-  "item_id": "v1|257878375335|0",
-  "referencia": "126600",
-  "mercado": {
-   "n": 53,
-   "p25": 12775,
-   "mediana": 13999
-  },
-  "ratio_mercado": 1.002,
-  "motivo": "precio normal (100 % del cuartil bajo de 126600)"
- },
- {
-  "fecha": "2026-11-30T02:03:10.720007+00:00",
-  "marca": "Cartier",
-  "titulo": "30mm x 38mm Cartier 18k Yellow Gold Divan Rectangle 2602 Watch w/ Box & Papers",
-  "total": 9999.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257878374607",
-  "item_id": "v1|257878374607|0",
-  "referencia": "2602",
-  "mercado": {
-   "n": 2,
-   "p25": 8897,
-   "mediana": 10924
-  },
-  "triage": {
-   "modelo": "Cartier Divan Rectangle (Tank Divan), oro amarillo 18k, caja rectangular con esfera plateada y numeración romana",
-   "referencia": "2602",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para este Divan 2602 de oro 18k en estado Good, aun con caja y papeles; la referencia exacta y el calibre deben verificarse."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este Divan 2602 de oro 18k en estado Good, aun con caja y papeles; la referencia exacta y el calibre deben verificarse. (justo 6500)"
- },
- {
   "fecha": "2026-11-30T02:18:10.687047+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 2021 Submariner Date 41mm Stainless Steel Watch 126610LN",
@@ -10895,5 +10821,73 @@
    "nota": "Precio pedido de US$5569 muy por encima del valor de venta real de esta referencia en estado Good; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$5569 muy por encima del valor de venta real de esta referencia en estado Good; no es una oportunidad. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-02T18:35:25.770878+00:00",
+  "marca": "Rolex",
+  "titulo": "CPO 2026 Rolex Submariner Date 40mm 116610LN Black Ceramic",
+  "total": 12999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147710223584",
+  "item_id": "v1|147710223584|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 59,
+   "p25": 12790,
+   "mediana": 13500
+  },
+  "ratio_mercado": 1.016,
+  "motivo": "precio normal (102 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-02T18:35:25.770878+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 126610LN-0001 Pre-owned Box & Papers 2021",
+  "total": 15270.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137981932390",
+  "item_id": "v1|137981932390|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 87,
+   "p25": 14264,
+   "mediana": 14950
+  },
+  "ratio_mercado": 1.071,
+  "motivo": "precio normal (107 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-02T18:35:25.770878+00:00",
+  "marca": "Rolex",
+  "titulo": "PAPERS Rolex Sky-Dweller BLACK 42mm 18K Gold Stainless Steel 326934 OYSTER BOX",
+  "total": 16313.38,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940140105811",
+  "item_id": "v1|940140105811|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, acero y oro blanco, esfera negra, 42 mm, brazalete Oyster",
+   "referencia": "326934",
+   "precio_justo_usd": 20500,
+   "interesante": false,
+   "nota": "Precio unos 20% bajo el mercado para esta referencia; podría ser una buena oportunidad, pero a ese descuento conviene verificar autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio unos 20% bajo el mercado para esta referencia; podría ser una buena oportunidad, pero a ese descuento conviene verificar autenticidad antes de comprar. (justo 20500)"
+ },
+ {
+  "fecha": "2026-12-02T18:35:25.770878+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Small 1120 Two Tone 18k Yellow Gold Steel 2-Row Ladies Watch",
+  "total": 5950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366854855736",
+  "item_id": "v1|366854855736|0",
+  "referencia": "1120",
+  "mercado": {
+   "n": 6,
+   "p25": 5798,
+   "mediana": 6875
+  },
+  "ratio_mercado": 1.026,
+  "motivo": "precio normal (103 % del cuartil bajo de 1120)"
  }
 ]
