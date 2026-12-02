@@ -1,124 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T14:03:30.300146+00:00",
-  "marca": "Rolex",
-  "titulo": "Mens Rolex Datejust 36mm ss and 18kt gold",
-  "total": 8000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920201605476",
-  "item_id": "v1|920201605476|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 bicolor acero y oro amarillo con brazalete Jubilee",
-   "referencia": "16233 (probable; no verificable en la foto, podría ser 126233)",
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "El título no da referencia ni año y el estado es 'Good'. Si fuera 126233 el precio sería más bajo que el mercado, pero con la información disponible no hay descuento claro de 15 % o más."
-  },
-  "motivo": "triage: El título no da referencia ni año y el estado es 'Good'. Si fuera 126233 el precio sería más bajo que el mercado, pero con la información disponible no hay descuento claro de 15 % o más. (justo 7500)"
- },
- {
-  "fecha": "2026-11-30T14:03:30.300146+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex 14k Yellow Gold Women’s Watch",
-  "total": 5006.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117550598617",
-  "item_id": "v1|117550598617|0",
-  "triage": {
-   "modelo": "Rolex vintage de dama en oro amarillo 14k con pulsera de malla (modelo exacto no identificable en la foto)",
-   "referencia": null,
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Pieza de dama de oro 14k con malla; el precio pedido de US$5.007 está muy por encima del valor de venta cerrada estimado. Sin ver la referencia y el movimiento no se puede afinar más."
-  },
-  "motivo": "triage: Pieza de dama de oro 14k con malla; el precio pedido de US$5.007 está muy por encima del valor de venta cerrada estimado. Sin ver la referencia y el movimiento no se puede afinar más. (justo 2200)"
- },
- {
-  "fecha": "2026-11-30T14:48:30.291345+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master II 116681 44mm Steel Rose Gold Automatic Mens Watch Card",
-  "total": 21025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257879105230",
-  "item_id": "v1|257879105230|0",
-  "referencia": "116681",
-  "mercado": {
-   "n": 29,
-   "p25": 21388,
-   "mediana": 23254
-  },
-  "ratio_mercado": 0.983,
-  "motivo": "precio normal (98 % del cuartil bajo de 116681)"
- },
- {
-  "fecha": "2026-11-30T15:03:29.723629+00:00",
-  "marca": "Cartier",
-  "titulo": "Ladies Cartier Panthere W25029B5 1120 Roman 18K Gold Steel 22mm Quartz Watch",
-  "total": 5798.41,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960257504782",
-  "item_id": "v1|960257504782|0",
-  "referencia": "1120",
-  "mercado": {
-   "n": 5,
-   "p25": 6800,
-   "mediana": 6950
-  },
-  "ratio_mercado": 0.853,
-  "motivo": "precio normal (85 % del cuartil bajo de 1120)"
- },
- {
-  "fecha": "2026-11-30T15:18:30.288857+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 116333 Datejust Wimbledon SS/18K Men's Wristwatch (C31027331)",
-  "total": 13500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/307310421566",
-  "item_id": "v1|307310421566|0",
-  "referencia": "116333",
-  "mercado": {
-   "n": 59,
-   "p25": 13495,
-   "mediana": 14740
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116333)"
- },
- {
-  "fecha": "2026-11-30T15:18:30.288857+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master 16622 Platinum Stainless Steel Rehaut 40mm Watch Box Papers",
-  "total": 10388.87,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940134319333",
-  "item_id": "v1|940134319333|0",
-  "referencia": "16622",
-  "mercado": {
-   "n": 27,
-   "p25": 9990,
-   "mediana": 11405
-  },
-  "ratio_mercado": 1.04,
-  "motivo": "precio normal (104 % del cuartil bajo de 16622)"
- },
- {
-  "fecha": "2026-11-30T15:18:30.288857+00:00",
-  "marca": "Rolex",
-  "titulo": "UP FOR SALE IS A ROLEX LADYS 14K GOLD AND STEEL WATCH CASE",
-  "total": 850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307308621472",
-  "item_id": "v1|307308621472|0",
-  "triage": {
-   "modelo": "Caja suelta bicolor acero y oro 14k, de dama (posiblemente Rolex Lady Datejust u Oyster, sin movimiento ni esfera visibles)",
-   "referencia": null,
-   "precio_justo_usd": 200,
-   "interesante": false,
-   "nota": "El listado es solo una caja sin movimiento, esfera ni manecillas, y el precio de US$850 está muy por encima del valor de una pieza suelta."
-  },
-  "motivo": "triage: El listado es solo una caja sin movimiento, esfera ni manecillas, y el precio de US$850 está muy por encima del valor de una pieza suelta. (justo 200)"
- },
- {
   "fecha": "2026-11-30T15:18:30.288857+00:00",
   "marca": "Rolex",
   "titulo": "UP FOR SALE IS A ROLEX WRIST WATCH CASE REF 16200",
@@ -10888,5 +10769,137 @@
   },
   "ratio_mercado": 0.991,
   "motivo": "precio normal (99 % del cuartil bajo de 116334)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date President 36 Rose Gold 128235 Blue Green Baguette",
+  "total": 53925.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940140289943",
+  "item_id": "v1|940140289943|0",
+  "referencia": "128235",
+  "mercado": {
+   "n": 4,
+   "p25": 47845,
+   "mediana": 47898
+  },
+  "triage": {
+   "modelo": "Rolex Day-Date 36 Everose President (oro Everose, esfera azul, bisel acanalado)",
+   "referencia": "128235",
+   "precio_justo_usd": 48000,
+   "interesante": false,
+   "nota": "El precio pedido está cerca del mercado, no 15% por debajo. La foto muestra índices de barra, no baguette como indica el título; conviene verificar el dial."
+  },
+  "motivo": "triage: El precio pedido está cerca del mercado, no 15% por debajo. La foto muestra índices de barra, no baguette como indica el título; conviene verificar el dial. (justo 48000)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Ref. 116710LN",
+  "total": 12800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900140658726",
+  "item_id": "v1|900140658726|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 44,
+   "p25": 13599,
+   "mediana": 14619
+  },
+  "ratio_mercado": 0.941,
+  "motivo": "precio normal (94 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Rose Gold & SS Datejust 31 Chocolate Roman Pave 6 - CARD 278271 SANT BLANC",
+  "total": 19950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336926549485",
+  "item_id": "v1|336926549485|0",
+  "referencia": "278271",
+  "mercado": {
+   "n": 16,
+   "p25": 18596,
+   "mediana": 19249
+  },
+  "ratio_mercado": 1.073,
+  "motivo": "precio normal (107 % del cuartil bajo de 278271)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona With Box and Paper. Sold As Is",
+  "total": 37050.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/168901027835",
+  "item_id": "v1|168901027835|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona de acero, esfera blanca (posiblemente era Zenith)",
+   "referencia": "16520 (probable, no verificable en la foto)",
+   "precio_justo_usd": 32000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado para estado Fair, vendido as is; la referencia no es verificable en la foto."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado para estado Fair, vendido as is; la referencia no es verificable en la foto. (justo 32000)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex GMT-Master II \"Pepsi\" 40mm 126710BLRO Oyster",
+  "total": 24915.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/800994618888",
+  "item_id": "v1|800994618888|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 12,
+   "p25": 23525,
+   "mediana": 23997
+  },
+  "ratio_mercado": 1.059,
+  "motivo": "precio normal (106 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Mens 44mm Black ADLC Automatic Divers Watch ref.3729 w Box",
+  "total": 3999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/800994622848",
+  "item_id": "v1|800994622848|0",
+  "referencia": "3729",
+  "mercado": {
+   "n": 5,
+   "p25": 4995,
+   "mediana": 5891
+  },
+  "ratio_mercado": 0.801,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 4350,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Bueno, con desgaste visible en el recubrimiento ADLC de la caja; sin caja ni papeles y sin historial de servicio"
+  },
+  "ratio_justo": 0.92,
+  "motivo": "precio normal segun revision (92 % del justo 4350)"
+ },
+ {
+  "fecha": "2026-12-02T20:20:25.654949+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 54 Full Kit ",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128229856739",
+  "item_id": "v1|128229856739|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 (según título; la foto muestra un reloj de estilo Submariner, no un BB54)",
+   "referencia": "79000N",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "La foto parece un Rolex Submariner de estilo vintage, no un Tudor BB54: posible listado engañoso o foto errónea. Pedir fotos del caso, movimiento y papeles antes de comprar."
+  },
+  "motivo": "triage: La foto parece un Rolex Submariner de estilo vintage, no un Tudor BB54: posible listado engañoso o foto errónea. Pedir fotos del caso, movimiento y papeles antes de comprar. (justo 2800)"
  }
 ]
