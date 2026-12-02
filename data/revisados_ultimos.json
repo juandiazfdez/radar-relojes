@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-11-30T16:18:30.627322+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Black Stainless Steel Oyster Perpetual 77080 31mm - WGACA",
-  "total": 8262.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820417742021",
-  "item_id": "v1|820417742021|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 mm (esfera negra, numerales arábigos, bisel liso)",
-   "referencia": "77080",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "El precio pedido de US$8263 está muy por encima del mercado para un 77080 de segunda mano en estado Good, aunque tenga autenticación WGACA."
-  },
-  "motivo": "triage: El precio pedido de US$8263 está muy por encima del mercado para un 77080 de segunda mano en estado Good, aunque tenga autenticación WGACA. (justo 5000)"
- },
- {
-  "fecha": "2026-11-30T16:18:30.627322+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Stainless Steel Datejust 68240 31mm - WGACA",
-  "total": 9762.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820417742023",
-  "item_id": "v1|820417742023|0",
-  "referencia": "68240",
-  "mercado": {
-   "n": 20,
-   "p25": 6025,
-   "mediana": 6710
-  },
-  "ratio_mercado": 1.62,
-  "motivo": "precio normal (162 % del cuartil bajo de 68240)"
- },
- {
-  "fecha": "2026-11-30T16:18:30.627322+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Blue Stainless Steel Oyster Perpetual Datejust 69160 26mm - WGACA",
-  "total": 7962.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820417742024",
-  "item_id": "v1|820417742024|0",
-  "referencia": "69160",
-  "mercado": {
-   "n": 8,
-   "p25": 4150,
-   "mediana": 4475
-  },
-  "ratio_mercado": 1.919,
-  "motivo": "precio normal (192 % del cuartil bajo de 69160)"
- },
- {
-  "fecha": "2026-11-30T16:18:30.627322+00:00",
   "marca": "Cartier",
   "titulo": "Cartier - Must de Cartier Vendôme Women’s Vintage Watch",
   "total": 246.0,
@@ -10896,5 +10845,62 @@
    "nota": "Nuevo con caja y papeles; el precio es unos 12 % menor que el estimado de mercado gris, sin margen suficiente para el umbral del 15 %. Verificar la referencia exacta y los papeles."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio es unos 12 % menor que el estimado de mercado gris, sin margen suficiente para el umbral del 15 %. Verificar la referencia exacta y los papeles. (justo 2500)"
+ },
+ {
+  "fecha": "2026-12-02T21:05:26.667403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 SS/Rose Gold 126331 Sundust Mint + Warranty",
+  "total": 14150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377697234037",
+  "item_id": "v1|377697234037|0",
+  "referencia": "126331",
+  "mercado": {
+   "n": 45,
+   "p25": 15995,
+   "mediana": 16540
+  },
+  "ratio_mercado": 0.885,
+  "motivo": "precio normal (88 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-12-02T21:05:26.667403+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo 18k gold Ref W6700355 Watch Only",
+  "total": 3550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920206933475",
+  "item_id": "v1|920206933475|0",
+  "referencia": "W6700355",
+  "mercado": {
+   "n": 6,
+   "p25": 3930,
+   "mediana": 4050
+  },
+  "ratio_mercado": 0.903,
+  "motivo": "precio normal (90 % del cuartil bajo de W6700355)"
+ },
+ {
+  "fecha": "2026-12-02T21:05:26.667403+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 39 79660-0002 Blue Mens 39mm Steel Automatic Watch Box & Card",
+  "total": 3499.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/800994712382",
+  "item_id": "v1|800994712382|0",
+  "referencia": "79660-0002",
+  "mercado": {
+   "n": 2,
+   "p25": 3999,
+   "mediana": 4100
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 39 (esfera azul, brazalete Jubilee de acero)",
+   "referencia": "79660-0002 (según el listado; no verificable en la imagen)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Modelo de producción actual; con caja y tarjeta en usado, el precio de venta real ronda US$3.100-3.400, así que US$3.500 con envío no está por debajo del mercado."
+  },
+  "motivo": "triage: Modelo de producción actual; con caja y tarjeta en usado, el precio de venta real ronda US$3.100-3.400, así que US$3.500 con envío no está por debajo del mercado. (justo 3300)"
  }
 ]
