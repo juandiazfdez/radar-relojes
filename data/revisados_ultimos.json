@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T22:32:26.142789+00:00",
-  "marca": "Rolex",
-  "titulo": "1987 Rolex 67198 Solid 18KYG 25mm Jubilee Oyster Wristwatch (AM1098526)",
-  "total": 4999.99,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/267857469112",
-  "item_id": "v1|267857469112|0",
-  "referencia": "67198",
-  "mercado": {
-   "n": 2,
-   "p25": 9999,
-   "mediana": 11213
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust, oro amarillo 18k, esfera negra, bisel acanalado, brazalete Jubilee",
-   "referencia": "67198",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido US$5000 supera el valor estimado para estado Fair. El listado dice 25 mm; conviene verificar el diámetro real y la autenticidad."
-  },
-  "motivo": "triage: Precio pedido US$5000 supera el valor estimado para estado Fair. El listado dice 25 mm; conviene verificar el diámetro real y la autenticidad. (justo 3800)"
- },
- {
-  "fecha": "2026-11-28T22:32:26.142789+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Classic 41mm Stainless Steel 23010 B&P",
-  "total": 2380.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257876843895",
-  "item_id": "v1|257876843895|0",
-  "referencia": "23010",
-  "mercado": {
-   "n": 1,
-   "p25": 2200,
-   "mediana": 2200
-  },
-  "triage": {
-   "modelo": "Tudor Classic 41 mm acero con brazalete (con caja y papeles)",
-   "referencia": "23010",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de US$2,380 está solo ~8% por debajo de un valor estimado conservador; no alcanza el umbral del 15%. La foto confirma caja y papeles Tudor, pero no se distingue bien la esfera; verificar la referencia y el año antes de comprar."
-  },
-  "motivo": "triage: Precio pedido de US$2,380 está solo ~8% por debajo de un valor estimado conservador; no alcanza el umbral del 15%. La foto confirma caja y papeles Tudor, pero no se distingue bien la esfera; verificar la referencia y el año antes de comprar. (justo 2600)"
- },
- {
   "fecha": "2026-11-28T22:47:26.554286+00:00",
   "marca": "Cartier",
   "titulo": "1970's Vintage Vermeil Cartier Must de Tank Large Model Watch - Serviced",
@@ -10950,5 +10904,52 @@
    "nota": "Por la foto parece un Pasha de acero de cuarzo, usado y de tamaño pequeño; no se distingue la referencia exacta. Con US$3,908 queda muy por encima de lo que se vende realmente, y la condición 'new' no encaja con un reloj de uso."
   },
   "motivo": "triage: Por la foto parece un Pasha de acero de cuarzo, usado y de tamaño pequeño; no se distingue la referencia exacta. Con US$3,908 queda muy por encima de lo que se vende realmente, y la condición 'new' no encaja con un reloj de uso. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-02T02:34:39.372277+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Watch - Must de Cartier 21  Authoscaph 2427 Automatic.",
+  "total": 1700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257881388503",
+  "item_id": "v1|257881388503|0",
+  "referencia": "2427",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Must de Cartier 21 Autoscaph (automático, acero, esfera azul texturizada, numerales romanos)",
+   "referencia": "2427",
+   "precio_justo_usd": 1400,
+   "interesante": false,
+   "nota": "Precio pedido de US$1,700 supera el valor de venta estimado (~US$1,400) para un Must 21 automático de acero en estado Good; no cumple el umbral de 15 % por debajo del mercado."
+  },
+  "motivo": "triage: Precio pedido de US$1,700 supera el valor de venta estimado (~US$1,400) para un Must 21 automático de acero en estado Good; no cumple el umbral de 15 % por debajo del mercado. (justo 1400)"
+ },
+ {
+  "fecha": "2026-12-02T02:34:39.372277+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 1840 Automatic 18K Gold Women's  Watch.",
+  "total": 7200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257881380952",
+  "item_id": "v1|257881380952|0",
+  "referencia": "1840",
+  "mercado": {
+   "n": 12,
+   "p25": 9998,
+   "mediana": 20218
+  },
+  "ratio_mercado": 0.72,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible en la caja de oro (rayones y marcas en laterales y asas), sin caja ni papeles"
+  },
+  "ratio_justo": 1.358,
+  "motivo": "precio normal segun revision (136 % del justo 5300)"
  }
 ]
