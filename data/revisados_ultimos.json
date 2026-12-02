@@ -1,125 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T19:17:15.772729+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $10,000 ROLEX DATEJUST Emerald Diamond 18k Yellow Gold SS Ladies Watch",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307307327482",
-  "item_id": "v1|307307327482|0",
-  "triage": {
-   "modelo": "Rolex Datejust Lady 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera de nácar con marcadores verdes (posible esfera personalizada)",
-   "referencia": "179173 (probable, sujeto a verificar número de serie y referencia)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio cercano a mercado, pero la esfera con piedras verdes puede ser personalizada y reducir el valor; el descuento no llega al 15 %."
-  },
-  "motivo": "triage: Precio cercano a mercado, pero la esfera con piedras verdes puede ser personalizada y reducir el valor; el descuento no llega al 15 %. (justo 4300)"
- },
- {
-  "fecha": "2026-11-28T19:17:15.772729+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Classic Day Date 41mm Men’s Watch - Ref. 23010 (2013 w/ Card)",
-  "total": 2299.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327482221464",
-  "item_id": "v1|327482221464|0",
-  "referencia": "23010",
-  "mercado": {
-   "n": 1,
-   "p25": 2200,
-   "mediana": 2200
-  },
-  "triage": {
-   "modelo": "Tudor Classic Day-Date 41 mm (acero, esfera plateada, brazalete), 2013, con tarjeta",
-   "referencia": "23010",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido de US$2299 queda unos 15 % por encima de la estimación conservadora de venta real; la foto solo muestra caja y esfera, así que la identificación depende del listado."
-  },
-  "motivo": "triage: Precio pedido de US$2299 queda unos 15 % por encima de la estimación conservadora de venta real; la foto solo muestra caja y esfera, así que la identificación depende del listado. (justo 2000)"
- },
- {
-  "fecha": "2026-11-28T19:32:16.331358+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Heritage Black Bay 79220R 41mm Burgundy 2017 Full Set",
-  "total": 3400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257876644394",
-  "item_id": "v1|257876644394|0",
-  "referencia": "79220R",
-  "mercado": {
-   "n": 4,
-   "p25": 3800,
-   "mediana": 3872
-  },
-  "triage": {
-   "modelo": "Tudor Heritage Black Bay Burgundy (bisel rojo), 41 mm, acero con correa de cuero",
-   "referencia": "79220R",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3400 con envío está por encima del valor de venta cerrada para esta referencia en buen estado con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$3400 con envío está por encima del valor de venta cerrada para esta referencia en buen estado con caja y papeles; no es una oportunidad. (justo 3000)"
- },
- {
-  "fecha": "2026-11-28T19:47:16.126834+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX SPEEDKING 1957 PRECISION \"6418\" WRIST WATCH L@@K",
-  "total": 2769.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117547832810",
-  "item_id": "v1|117547832810|0",
-  "referencia": "6418",
-  "mercado": {
-   "n": 2,
-   "p25": 3040,
-   "mediana": 6582
-  },
-  "triage": {
-   "modelo": "Rolex Precision, caja de oro laminado (gold-filled), esfera texturizada, cuerda manual, c. 1950s",
-   "referencia": "6418",
-   "precio_justo_usd": 1100,
-   "interesante": false,
-   "nota": "Caja de oro laminado, no macizo, y el precio pedido de US$2769 supera con creces lo que se vende esta referencia en estado Good."
-  },
-  "motivo": "triage: Caja de oro laminado, no macizo, y el precio pedido de US$2769 supera con creces lo que se vende esta referencia en estado Good. (justo 1100)"
- },
- {
-  "fecha": "2026-11-28T20:02:16.445101+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date 18948 “Tridor Meteorite Diamond Dial” Full Set",
-  "total": 58850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206733160532",
-  "item_id": "v1|206733160532|0",
-  "referencia": "18948",
-  "mercado": {
-   "n": 16,
-   "p25": 50088,
-   "mediana": 53794
-  },
-  "ratio_mercado": 1.175,
-  "motivo": "precio normal (117 % del cuartil bajo de 18948)"
- },
- {
-  "fecha": "2026-11-28T20:02:16.445101+00:00",
-  "marca": "Rolex",
-  "titulo": "1989 Rolex Submariner (Ref. 16610) W/ Box, Accessories, and Papers",
-  "total": 10025.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257876672557",
-  "item_id": "v1|257876672557|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 81,
-   "p25": 9878,
-   "mediana": 10395
-  },
-  "ratio_mercado": 1.015,
-  "motivo": "precio normal (101 % del cuartil bajo de 16610)"
- },
- {
   "fecha": "2026-11-28T20:02:16.445101+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos de Cartier Watch Women's 18k Gold Steel Two Tone Automatic",
@@ -10944,5 +10824,113 @@
    "nota": "Precio cercano al mercado para usado en condición Good; sin caja ni papeles visibles, el descuento no llega al 15 %."
   },
   "motivo": "triage: Precio cercano al mercado para usado en condición Good; sin caja ni papeles visibles, el descuento no llega al 15 %. (justo 1550)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 34 mm Yellow Gold Leather Automatic Watch 1002 Circa 1966",
+  "total": 7550.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147708294199",
+  "item_id": "v1|147708294199|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm, oro amarillo, circa 1966",
+   "referencia": "1002",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido de US$7550 muy por encima del valor de cierre estimado si es oro macizo de 14k. Si es chapado o gold-filled, vale mucho menos. Verificar marcas de metal en la caja."
+  },
+  "motivo": "triage: Precio pedido de US$7550 muy por encima del valor de cierre estimado si es oro macizo de 14k. Si es chapado o gold-filled, vale mucho menos. Verificar marcas de metal en la caja. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Cartier",
+  "titulo": "Full Set Cartier Santos Ladies 24 mm 18K Yellow Gold Automatic White Watch",
+  "total": 20500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147708288763",
+  "item_id": "v1|147708288763|0",
+  "triage": {
+   "modelo": "Cartier Santos Ladies (Santos Galbée) 24 mm, oro amarillo 18K, esfera blanca con numerales romanos",
+   "referencia": null,
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$20.500 casi duplica el valor de venta estimado; la referencia exacta no se puede verificar desde la foto."
+  },
+  "motivo": "triage: Precio pedido de US$20.500 casi duplica el valor de venta estimado; la referencia exacta no se puede verificar desde la foto. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 41mm Stainless Steel M7941A1A0NU-0003",
+  "total": 4495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880169832493",
+  "item_id": "v1|880169832493|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 (acero, bisel negro, brazalete Jubilee)",
+   "referencia": "M7941A1A0NU-0003",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "El precio pedido de US$4,495 supera el retail y el mercado secundario de esta referencia nueva, por lo que no hay descuento. La foto no permite confirmar el tamaño de 41 mm."
+  },
+  "motivo": "triage: El precio pedido de US$4,495 supera el retail y el mercado secundario de esta referencia nueva, por lo que no hay descuento. La foto no permite confirmar el tamaño de 41 mm. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 41mm Ceramic M79210CNU-0001",
+  "total": 4695.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880169826940",
+  "item_id": "v1|880169826940|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Ceramic (caja negra, esfera negra, correa de tela)",
+   "referencia": "M79210CNU-0001",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario nuevo con caja y papeles; no hay descuento de al menos 15 %. La referencia y el modelo exacto no se confirman solo con la foto."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario nuevo con caja y papeles; no hay descuento de al menos 15 %. La referencia y el modelo exacto no se confirman solo con la foto. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 GMT 39mm Stainless Steel M7939G1A0NRU-0001",
+  "total": 4795.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880169818353",
+  "item_id": "v1|880169818353|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 39 mm, bisel bicolor negro/rojo (Pepsi), acero",
+   "referencia": "M7939G1A0NRU-0001",
+   "precio_justo_usd": 4100,
+   "interesante": false,
+   "nota": "Pedido por encima del precio de mercado gris para un modelo nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportunidad."
+  },
+  "motivo": "triage: Pedido por encima del precio de mercado gris para un modelo nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportunidad. (justo 4100)"
+ },
+ {
+  "fecha": "2026-12-02T00:49:39.043837+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Ranger 36mm Stainless Steel M79930-0001",
+  "total": 3395.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880169815942",
+  "item_id": "v1|880169815942|0",
+  "referencia": "M79930-0001",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Ranger 36 mm (acero, bisel fluteado, brazalete Oyster)",
+   "referencia": "M79930-0001",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Esfera negra con números arábigos y manecillas luminosas, consistente con el Ranger. Con caja y papeles nuevos, el precio de mercado gris ronda los US$3.000-3.200, así que US$3.395 está por encima, no por debajo."
+  },
+  "motivo": "triage: Esfera negra con números arábigos y manecillas luminosas, consistente con el Ranger. Con caja y papeles nuevos, el precio de mercado gris ronda los US$3.000-3.200, así que US$3.395 está por encima, no por debajo. (justo 3100)"
  }
 ]
