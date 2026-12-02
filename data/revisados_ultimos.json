@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T04:33:11.492184+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master 2 126718  Gold Bracelet Box Paper",
-  "total": 45999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960255659082",
-  "item_id": "v1|960255659082|0",
-  "referencia": "126718",
-  "mercado": {
-   "n": 17,
-   "p25": 47650,
-   "mediana": 48500
-  },
-  "ratio_mercado": 0.965,
-  "motivo": "precio normal (97 % del cuartil bajo de 126718)"
- },
- {
   "fecha": "2026-11-30T05:33:11.299459+00:00",
   "marca": "Rolex",
   "titulo": "GENUINE ROLEX CALIBER 2130 PART #2130-225 SET LEVER",
@@ -10888,5 +10871,28 @@
    "nota": "Precio pedido de US$4600 muy por encima del valor de venta cerrada de este modelo de acero y oro, incluso con servicio y en excelente estado."
   },
   "motivo": "triage: Precio pedido de US$4600 muy por encima del valor de venta cerrada de este modelo de acero y oro, incluso con servicio y en excelente estado. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-02T19:20:26.418833+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos-Dumont Large WSSA0085 Stainless Steel NEW UNWORN Full Set 2026",
+  "total": 4999.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/900140509843",
+  "item_id": "v1|900140509843|0",
+  "referencia": "WSSA0085",
+  "mercado": {
+   "n": 2,
+   "p25": 5150,
+   "mediana": 6025
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont Large, acero (no verificable en la foto, que muestra caja, papeles y tarjeta de garantía)",
+   "referencia": "WSSA0085 (según título; no confirmada en las imágenes)",
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles en mercado gris, este modelo suele venderse en torno a 5.500 USD. El precio de 4.999 USD es un descuento normal, no una oportunidad clara, y la referencia no se puede confirmar en la foto."
+  },
+  "motivo": "triage: Nuevo con caja y papeles en mercado gris, este modelo suele venderse en torno a 5.500 USD. El precio de 4.999 USD es un descuento normal, no una oportunidad clara, y la referencia no se puede confirmar en la foto. (justo 5500)"
  }
 ]
