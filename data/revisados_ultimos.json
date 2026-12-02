@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T22:17:25.968901+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Air King 40mm November 2026",
-  "total": 9950.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168890873725",
-  "item_id": "v1|168890873725|0",
-  "triage": {
-   "modelo": "Rolex Air-King 40 mm, esfera negra con numerales arábigos, brazalete Oyster",
-   "referencia": "126900 (generación actual, probable)",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Precio pedido de US$9.950 es más alto que el valor de mercado secundario estimado; el título menciona 'November 2026', fecha que debe verificarse en el listado."
-  },
-  "motivo": "triage: Precio pedido de US$9.950 es más alto que el valor de mercado secundario estimado; el título menciona 'November 2026', fecha que debe verificarse en el listado. (justo 8500)"
- },
- {
-  "fecha": "2026-11-28T22:32:26.142789+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Steel Rose Gold Mother of Pearl Diamond Ladies Watch 179171",
-  "total": 13690.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940130086436",
-  "item_id": "v1|940130086436|0",
-  "referencia": "179171",
-  "mercado": {
-   "n": 20,
-   "p25": 10649,
-   "mediana": 11438
-  },
-  "ratio_mercado": 1.286,
-  "motivo": "precio normal (129 % del cuartil bajo de 179171)"
- },
- {
   "fecha": "2026-11-28T22:32:26.142789+00:00",
   "marca": "Rolex",
   "titulo": "1987 Rolex 67198 Solid 18KYG 25mm Jubilee Oyster Wristwatch (AM1098526)",
@@ -10950,5 +10916,39 @@
    "nota": "Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles."
   },
   "motivo": "triage: Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-02T02:19:39.387827+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master 42 18k Yellow Gold Oysterflex Bracelet 226658 - 100% Complete",
+  "total": 39950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840183880406",
+  "item_id": "v1|840183880406|0",
+  "referencia": "226658",
+  "mercado": {
+   "n": 12,
+   "p25": 33999,
+   "mediana": 35997
+  },
+  "ratio_mercado": 1.175,
+  "motivo": "precio normal (118 % del cuartil bajo de 226658)"
+ },
+ {
+  "fecha": "2026-12-02T02:19:39.387827+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha watch pink",
+  "total": 3908.47,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/336925395783",
+  "item_id": "v1|336925395783|0",
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier (acero, esfera rosa, posiblemente tamaño reducido, cuarzo)",
+   "referencia": null,
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Por la foto parece un Pasha de acero de cuarzo, usado y de tamaño pequeño; no se distingue la referencia exacta. Con US$3,908 queda muy por encima de lo que se vende realmente, y la condición 'new' no encaja con un reloj de uso."
+  },
+  "motivo": "triage: Por la foto parece un Pasha de acero de cuarzo, usado y de tamaño pequeño; no se distingue la referencia exacta. Con US$3,908 queda muy por encima de lo que se vende realmente, y la condición 'new' no encaja con un reloj de uso. (justo 2200)"
  }
 ]
