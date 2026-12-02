@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T20:32:26.811887+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner No Date 114060 40mm Black Ceramic Oyster 2019 Box Papers",
-  "total": 11980.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198831740989",
-  "item_id": "v1|198831740989|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 44,
-   "p25": 11612,
-   "mediana": 12492
-  },
-  "ratio_mercado": 1.032,
-  "motivo": "precio normal (103 % del cuartil bajo de 114060)"
- },
- {
-  "fecha": "2026-11-28T20:47:25.868491+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 Ref.116233 Mother of Pearl Diamond Dial/Two Tone Jubilee",
-  "total": 13250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137971154475",
-  "item_id": "v1|137971154475|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 60,
-   "p25": 10950,
-   "mediana": 11258
-  },
-  "ratio_mercado": 1.21,
-  "motivo": "precio normal (121 % del cuartil bajo de 116233)"
- },
- {
-  "fecha": "2026-11-28T20:47:25.868491+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Date 6517 Lady 2Tone 14K Yellow Gold Steel Watch White 6517 70’s",
-  "total": 3545.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137971147130",
-  "item_id": "v1|137971147130|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 20,
-   "p25": 4000,
-   "mediana": 4798
-  },
-  "ratio_mercado": 0.886,
-  "motivo": "precio normal (89 % del cuartil bajo de 6517)"
- },
- {
   "fecha": "2026-11-28T20:47:25.868491+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise Made Two-Tone steel/yellow gold. ",
@@ -10938,5 +10887,62 @@
   },
   "ratio_mercado": 0.888,
   "motivo": "precio normal (89 % del cuartil bajo de WSSA0018)"
+ },
+ {
+  "fecha": "2026-12-02T01:34:39.555053+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126713GRNR Zombie Jubilee Yellow Gold Full Set Apr 2026",
+  "total": 23995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227642176995",
+  "item_id": "v1|227642176995|0",
+  "referencia": "126713GRNR",
+  "mercado": {
+   "n": 37,
+   "p25": 22897,
+   "mediana": 23600
+  },
+  "ratio_mercado": 1.048,
+  "motivo": "precio normal (105 % del cuartil bajo de 126713GRNR)"
+ },
+ {
+  "fecha": "2026-12-02T01:34:39.555053+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 116900 2022 Full Set New Old Stock Warranty Until 05/27",
+  "total": 7980.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/900138366714",
+  "item_id": "v1|900138366714|0",
+  "referencia": "116900",
+  "mercado": {
+   "n": 4,
+   "p25": 9445,
+   "mediana": 9620
+  },
+  "triage": {
+   "modelo": "Rolex Air-King 40 mm (acero, esfera negra, pulsera Oyster)",
+   "referencia": "116900",
+   "precio_justo_usd": 8300,
+   "interesante": false,
+   "nota": "Precio pedido algo por debajo del mercado secundario, pero el margen es menor al 15 %. Al ser un modelo de la generación previa a la 126900, su precio de reventa ya se ha ajustado."
+  },
+  "motivo": "triage: Precio pedido algo por debajo del mercado secundario, pero el margen es menor al 15 %. Al ser un modelo de la generación previa a la 126900, su precio de reventa ya se ha ajustado. (justo 8300)"
+ },
+ {
+  "fecha": "2026-12-02T01:34:39.555053+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Large Silver Roman Steel & Yellow Gold Bracelet W51005Q4",
+  "total": 5495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198838785735",
+  "item_id": "v1|198838785735|0",
+  "triage": {
+   "modelo": "Cartier Tank Française Large, acero y oro amarillo, esfera plateada con numerales romanos",
+   "referencia": "W51005Q4",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Cuarzo bicolor grande; con caja y papeles se vende en torno a US$3,000-3,600. El precio pedido de US$5,495 está muy por encima del mercado."
+  },
+  "motivo": "triage: Cuarzo bicolor grande; con caja y papeles se vende en torno a US$3,000-3,600. El precio pedido de US$5,495 está muy por encima del mercado. (justo 3300)"
  }
 ]
