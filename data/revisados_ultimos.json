@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T12:47:43.811445+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier Must de Tank Gold Vermeil Ladies Watch Original Box & Papers ",
-  "total": 3850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237215360938",
-  "item_id": "v1|237215360938|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier Tank (vermeil, chapado en oro, cuarzo, talla pequeña)",
-   "referencia": null,
-   "precio_justo_usd": 1100,
-   "interesante": false,
-   "nota": "Must de Cartier en vermeil de cuarzo, caja y papeles; el precio pedido de US$3850 está muy por encima de su valor de reventa."
-  },
-  "motivo": "triage: Must de Cartier en vermeil de cuarzo, caja y papeles; el precio pedido de US$3850 está muy por encima de su valor de reventa. (justo 1100)"
- },
- {
   "fecha": "2026-11-29T13:32:44.190739+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex GMT-Master II Bruce Wayne Jubilee Bracelet Box + Papers ",
@@ -10920,5 +10903,22 @@
   },
   "ratio_mercado": 1.038,
   "motivo": "precio normal (104 % del cuartil bajo de M79830RB-0010)"
+ },
+ {
+  "fecha": "2026-12-02T07:19:54.395595+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 40mm 16570 White Polar 2002",
+  "total": 9499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147708890810",
+  "item_id": "v1|147708890810|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 39,
+   "p25": 8500,
+   "mediana": 9000
+  },
+  "ratio_mercado": 1.118,
+  "motivo": "precio normal (112 % del cuartil bajo de 16570)"
  }
 ]
