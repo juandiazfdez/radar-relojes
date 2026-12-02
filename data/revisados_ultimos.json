@@ -1,68 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T21:47:26.695242+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX 14233 Oyster Perpetual No Date 2000 Steel &18k Gold Papers",
-  "total": 4999.99,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/860185643576",
-  "item_id": "v1|860185643576|0",
-  "referencia": "14233",
-  "mercado": {
-   "n": 2,
-   "p25": 5495,
-   "mediana": 6010
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual No Date 34 mm, acero y oro amarillo de 18k (bicolor), con caja y papeles",
-   "referencia": "14233",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Bicolor de principios de los 2000 en estado Fair; el precio pedido de US$5000 supera claramente lo que se vende este modelo, incluso con caja y papeles."
-  },
-  "motivo": "triage: Bicolor de principios de los 2000 en estado Fair; el precio pedido de US$5000 supera claramente lo que se vende este modelo, incluso con caja y papeles. (justo 3000)"
- },
- {
-  "fecha": "2026-11-28T22:02:26.207247+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Midsize Steel Yellow Gold Ladies Watch W51012Q4 Papers",
-  "total": 5820.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336921298815",
-  "item_id": "v1|336921298815|0",
-  "triage": {
-   "modelo": "Cartier Tank Française Midsize acero y oro amarillo (bicolor), cuarzo",
-   "referencia": "W51012Q4",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,820 está muy por encima del valor de venta cerrada de esta referencia bicolor midsize con papeles, que ronda US$2,800-3,200."
-  },
-  "motivo": "triage: Precio pedido de US$5,820 está muy por encima del valor de venta cerrada de esta referencia bicolor midsize con papeles, que ronda US$2,800-3,200. (justo 3000)"
- },
- {
-  "fecha": "2026-11-28T22:02:26.207247+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 Automatic 37mm M79000B-0001 Blue Box Papers Warranty",
-  "total": 3700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860185659404",
-  "item_id": "v1|860185659404|0",
-  "referencia": "M79000B-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 3950,
-   "mediana": 4062
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54 Automatic, esfera y bisel azules, brazalete de acero",
-   "referencia": "M79000B-0001 (según listado; no verificable en la foto)",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$3700 está por encima del valor de venta cerrada de un Black Bay 54 azul usado en buen estado con caja y papeles; la foto no permite confirmar la referencia exacta."
-  },
-  "motivo": "triage: Precio pedido de US$3700 está por encima del valor de venta cerrada de un Black Bay 54 azul usado en buen estado con caja y papeles; la foto no permite confirmar la referencia exacta. (justo 3200)"
- },
- {
   "fecha": "2026-11-28T22:17:25.968901+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Air King 40mm November 2026",
@@ -10956,5 +10893,62 @@
   },
   "ratio_mercado": 1.031,
   "motivo": "precio normal (103 % del cuartil bajo de 79230DK)"
+ },
+ {
+  "fecha": "2026-12-02T02:04:39.126563+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 278275 18k Rose Gold Watch with Diamond Markers",
+  "total": 33500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257881336123",
+  "item_id": "v1|257881336123|0",
+  "referencia": "278275",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 (Everose/oro rosa 18k, bisel acanalado, brazalete President, esfera marrón con marcadores de diamante)",
+   "referencia": "278275",
+   "precio_justo_usd": 29000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta estimado para esta referencia en estado usado; no cumple el umbral de 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta estimado para esta referencia en estado usado; no cumple el umbral de 15 % por debajo. (justo 29000)"
+ },
+ {
+  "fecha": "2026-12-02T02:04:39.126563+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona 126503 18k Gold & Steel 40mm Watch",
+  "total": 28500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257881336117",
+  "item_id": "v1|257881336117|0",
+  "referencia": "126503",
+  "mercado": {
+   "n": 19,
+   "p25": 26000,
+   "mediana": 28137
+  },
+  "ratio_mercado": 1.096,
+  "motivo": "precio normal (110 % del cuartil bajo de 126503)"
+ },
+ {
+  "fecha": "2026-12-02T02:04:39.126563+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Clé de Cartier Automatic Stainless Steel Watch 35mm",
+  "total": 3499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117553136902",
+  "item_id": "v1|117553136902|0",
+  "triage": {
+   "modelo": "Cartier Clé de Cartier Automatic, acero, esfera crema con números romanos",
+   "referencia": null,
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles."
+  },
+  "motivo": "triage: Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles. (justo 3900)"
  }
 ]
