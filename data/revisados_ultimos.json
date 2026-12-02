@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T03:33:11.168807+00:00",
-  "marca": "Rolex",
-  "titulo": "$13,000 ROLEX DATEJUST Blue Tiffany & Co Diamond 14k Yellow Gold SS Ladies Watch",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307309491293",
-  "item_id": "v1|307309491293|0",
-  "triage": {
-   "modelo": "Rolex Datejust 26 mm, acero y oro amarillo de 14k, esfera azul estilo Tiffany (posible versión con marcadores de diamante)",
-   "referencia": "69173 o 79173 (probable; no se distingue con certeza en la foto)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "El precio es muy bajo para un Datejust bicolor con esfera Tiffany, y el título tiene un precio tachado inflado y palabras de marketing. Alta probabilidad de esfera o pieza no original; requiere verificación presencial antes de considerarlo."
-  },
-  "motivo": "triage: El precio es muy bajo para un Datejust bicolor con esfera Tiffany, y el título tiene un precio tachado inflado y palabras de marketing. Alta probabilidad de esfera o pieza no original; requiere verificación presencial antes de considerarlo. (justo 6000)"
- },
- {
-  "fecha": "2026-11-30T03:33:11.168807+00:00",
-  "marca": "Rolex",
-  "titulo": "$10,000 ROLEX Oyster Perpetural Tiffany & Co Diamond SS Ladies Watch SERVICED",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307309499352",
-  "item_id": "v1|307309499352|0",
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual de acero con esfera turquesa tipo Tiffany y marcadores de diamante",
-   "referencia": null,
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Precio pedido ~13% bajo una estimación conservadora; la esfera (posible reesmaltado o esfera no original) y el título engañoso ($10,000) exigen verificación de autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio pedido ~13% bajo una estimación conservadora; la esfera (posible reesmaltado o esfera no original) y el título engañoso ($10,000) exigen verificación de autenticidad antes de cualquier oferta. (justo 4200)"
- },
- {
-  "fecha": "2026-11-30T04:03:10.619301+00:00",
-  "marca": "Tudor",
-  "titulo": "'26 Tudor Black Bay 58 Black Burgundy \"Coke\" 39mm 5-Link Steel M7939G1A0NRU-0003",
-  "total": 5347.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/117549958467",
-  "item_id": "v1|117549958467|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (bisel bicolor negro/burdeos \"Coke\", 39 mm, acero, brazalete de 5 eslabones)",
-   "referencia": "M7939G1A0NRU-0003 (según título; no verificable en la imagen)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles se vende cerca o algo por debajo de retail (~US$3.800-4.200); el pedido de US$5.347 está muy por encima del mercado."
-  },
-  "motivo": "triage: Nuevo con caja y papeles se vende cerca o algo por debajo de retail (~US$3.800-4.200); el pedido de US$5.347 está muy por encima del mercado. (justo 4000)"
- },
- {
   "fecha": "2026-11-30T04:33:11.492184+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master 2 126718  Gold Bracelet Box Paper",
@@ -10888,5 +10837,56 @@
    "nota": "Nuevo con caja y papeles; el precio pedido de US$5295 está por encima del mercado secundario estimado. El título menciona 'Black Bay One', que no coincide con la referencia indicada; conviene verificar."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$5295 está por encima del mercado secundario estimado. El título menciona 'Black Bay One', que no coincide con la referencia indicada; conviene verificar. (justo 4700)"
+ },
+ {
+  "fecha": "2026-12-02T19:05:26.015371+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28 Steel Yellow Gold Diamond Ladies Watch 279383 Box Card",
+  "total": 22930.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257882608383",
+  "item_id": "v1|257882608383|0",
+  "referencia": "279383",
+  "mercado": {
+   "n": 7,
+   "p25": 21990,
+   "mediana": 22930
+  },
+  "ratio_mercado": 1.043,
+  "motivo": "precio normal (104 % del cuartil bajo de 279383)"
+ },
+ {
+  "fecha": "2026-12-02T19:05:26.015371+00:00",
+  "marca": "Rolex",
+  "titulo": "2015 Rolex Datejust 116334 41MM Silver Stick Fluted Oyster Steel B/p",
+  "total": 10250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880172115201",
+  "item_id": "v1|880172115201|0",
+  "referencia": "116334",
+  "mercado": {
+   "n": 21,
+   "p25": 10592,
+   "mediana": 10950
+  },
+  "ratio_mercado": 0.968,
+  "motivo": "precio normal (97 % del cuartil bajo de 116334)"
+ },
+ {
+  "fecha": "2026-12-02T19:05:26.015371+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Medium 25x30mm 18k Gold & Steel Ladies Watch + Service",
+  "total": 4599.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206742327093",
+  "item_id": "v1|206742327093|0",
+  "triage": {
+   "modelo": "Cartier Tank Française Medium (25x30 mm) acero y oro amarillo de 18k, cuarzo",
+   "referencia": "W51007Q4 (probable; confirmar en el fondo de la caja)",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$4600 muy por encima del valor de venta cerrada de este modelo de acero y oro, incluso con servicio y en excelente estado."
+  },
+  "motivo": "triage: Precio pedido de US$4600 muy por encima del valor de venta cerrada de este modelo de acero y oro, incluso con servicio y en excelente estado. (justo 2600)"
  }
 ]
