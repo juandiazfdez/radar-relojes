@@ -1,125 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T06:33:11.251782+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 Steel White Gold Diamond Ladies Watch 178344 Box Card",
-  "total": 9910.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257878639622",
-  "item_id": "v1|257878639622|0",
-  "referencia": "178344",
-  "mercado": {
-   "n": 6,
-   "p25": 12200,
-   "mediana": 14152
-  },
-  "ratio_mercado": 0.812,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 6800,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Usado en buen estado según el listado; fotos de catálogo limpias, sin defectos visibles ni descripción de condición"
-  },
-  "motivo": "Claude descarto: Precio pedido US$9,910 muy por encima de lo que se cierra realmente. Un 178344 de 2009-2010 con caja y tarjeta se vende normalmente en US$6,300-7,500. Los comparables (mediana 14,152) son precios pedidos inflados y no sirven de referencia.; Sin margen de reventa. Con un costo de ~US$9,900 no se llega a ganar en el mercado de RD, donde el techo realista es ~US$7,500-8,000."
- },
- {
-  "fecha": "2026-11-30T07:33:19.617479+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 41 Red: METAS Box & Papers",
-  "total": 3900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307309704742",
-  "item_id": "v1|307309704742|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Red (edición METAS, nuevo con caja y papeles)",
-   "referencia": null,
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido cercano al retail; en mercado gris nuevo con caja y papeles suele estar algo por debajo. No hay descuento de al menos 15 % y la referencia exacta no se confirma en la imagen."
-  },
-  "motivo": "triage: Precio pedido cercano al retail; en mercado gris nuevo con caja y papeles suele estar algo por debajo. No hay descuento de al menos 15 % y la referencia exacta no se confirma en la imagen. (justo 3400)"
- },
- {
-  "fecha": "2026-11-30T09:33:20.370392+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Large — Ref. WGSA0011",
-  "total": 17585.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860189735657",
-  "item_id": "v1|860189735657|0",
-  "referencia": "WGSA0011",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Large (LM) en oro rosa, automático, esfera plateada con numerales romanos y correa de cocodrilo negra",
-   "referencia": "WGSA0011 (según el título; la foto muestra caja de oro rosa, así que conviene verificar la referencia)",
-   "precio_justo_usd": 15500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del rango de venta real estimado para una Large de oro en estado excelente; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido por encima del rango de venta real estimado para una Large de oro en estado excelente; no hay descuento suficiente. (justo 15500)"
- },
- {
-  "fecha": "2026-11-30T10:03:20.152897+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 CARD ROLEX DAYTONA COSMOGRAPH 126500LN PANDA WHITE 40MM OYSTER STEEL WATCH",
-  "total": 36590.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840178385411",
-  "item_id": "v1|840178385411|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 16,
-   "p25": 33895,
-   "mediana": 35991
-  },
-  "ratio_mercado": 1.08,
-  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-11-30T10:03:20.152897+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX MENS DATEJUST 16234 18K GOLD STAINLESS STEEL GREEN BLACK LEATHER WATCH",
-  "total": 6299.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880164888020",
-  "item_id": "v1|880164888020|0",
-  "referencia": "16234",
-  "mercado": {
-   "n": 35,
-   "p25": 6160,
-   "mediana": 6424
-  },
-  "ratio_mercado": 1.023,
-  "motivo": "precio normal (102 % del cuartil bajo de 16234)"
- },
- {
-  "fecha": "2026-11-30T12:18:20.589255+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor 1926 28mm 91351 Two Tone 2023",
-  "total": 2999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147705124170",
-  "item_id": "v1|147705124170|0",
-  "referencia": "91351",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor 1926 28 mm bicolor (acero y oro rosa), esfera plateada guilloché",
-   "referencia": "91351",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado de segunda mano para esta referencia; no hay descuento claro de al menos 15 %. Falta confirmar caja, papeles y estado real."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano para esta referencia; no hay descuento claro de al menos 15 %. Falta confirmar caja, papeles y estado real. (justo 3000)"
- },
- {
   "fecha": "2026-11-30T13:48:30.388157+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Pelagos 42mm Blue Titanium 25600TB Full Set 2023 Warranty Original Owner",
@@ -10900,5 +10780,113 @@
    "nota": "Precio pedido de US$3200 supera el valor de venta cerrada del Tank Solo de acero de cuarzo usado, incluso con estado excelente."
   },
   "motivo": "triage: Precio pedido de US$3200 supera el valor de venta cerrada del Tank Solo de acero de cuarzo usado, incluso con estado excelente. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Rolex",
+  "titulo": "1999 Rolex Cosmograph Daytona 4030, 40MM, Two-Tone Stainless & 18K Men’s Watch",
+  "total": 18000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840186163880",
+  "item_id": "v1|840186163880|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona bicolor (acero y oro amarillo 18k), esfera blanca",
+   "referencia": "16523",
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "El 4030 del título es el calibre Zenith, no la referencia; el 16523 de 1999 con estado 'Good' se vende en torno a US$18-20k, así que US$18.000 está solo ~5% por debajo, sin llegar al 15%."
+  },
+  "motivo": "triage: El 4030 del título es el calibre Zenith, no la referencia; el 16523 de 1999 con estado 'Good' se vende en torno a US$18-20k, así que US$18.000 está solo ~5% por debajo, sin llegar al 15%. (justo 19000)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX - 43mm Stainless Steel RED Sea Dweller Mark II w/ CARD all original 126600",
+  "total": 11500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287775019538",
+  "item_id": "v1|287775019538|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 53,
+   "p25": 12550,
+   "mediana": 13925
+  },
+  "ratio_mercado": 0.916,
+  "motivo": "precio normal (92 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 126300 Wimbledon Oystersteel Automatic Men's Watch 41mm",
+  "total": 11869.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307314926526",
+  "item_id": "v1|307314926526|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 15,
+   "p25": 9992,
+   "mediana": 10450
+  },
+  "ratio_mercado": 1.188,
+  "motivo": "precio normal (119 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère Small WSPN0006 22 × 30 mm Stainless Steel | Fully Iced Out Min",
+  "total": 6500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/800994538246",
+  "item_id": "v1|800994538246|0",
+  "referencia": "WSPN0006",
+  "mercado": {
+   "n": 2,
+   "p25": 5500,
+   "mediana": 7600
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, tamaño pequeño, cuarzo, acero, versión con diamantes (aparente)",
+   "referencia": "WSPN0006 (según título; la foto muestra bisel y brazalete con diamantes, que no corresponde a la referencia de fábrica sin piedras)",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "La referencia de acero WSPN0006 se vende nueva en torno a US$2,800-3,200; el 'fully iced out' parece modificación de terceros, que casi no suma valor de reventa, y la descripción 'nueva con caja y papeles' debe verificarse."
+  },
+  "motivo": "triage: La referencia de acero WSPN0006 se vende nueva en torno a US$2,800-3,200; el 'fully iced out' parece modificación de terceros, que casi no suma valor de reventa, y la descripción 'nueva con caja y papeles' debe verificarse. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Tudor",
+  "titulo": "Brand New Tudor Black Bay Chrono Pink M79360N-0019 Complete 2026",
+  "total": 8900.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287775017643",
+  "item_id": "v1|287775017643|0",
+  "referencia": "M79360N-0019",
+  "mercado": {
+   "n": 25,
+   "p25": 6249,
+   "mediana": 9199
+  },
+  "ratio_mercado": 1.424,
+  "motivo": "precio normal (142 % del cuartil bajo de M79360N-0019)"
+ },
+ {
+  "fecha": "2026-12-02T19:50:26.206517+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono Flamingo Blue | M79360N-0024 | Brand New, Unworn 2026",
+  "total": 9100.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287775015963",
+  "item_id": "v1|287775015963|0",
+  "referencia": "M79360N-0024",
+  "mercado": {
+   "n": 25,
+   "p25": 6249,
+   "mediana": 9199
+  },
+  "ratio_mercado": 1.456,
+  "motivo": "precio normal (146 % del cuartil bajo de M79360N-0024)"
  }
 ]
