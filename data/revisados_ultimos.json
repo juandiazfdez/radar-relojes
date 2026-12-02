@@ -1,159 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T15:48:29.795436+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo XL 42mm Automatic Men’s Watch Ref. 3302 Swiss Made",
-  "total": 3235.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327485186821",
-  "item_id": "v1|327485186821|0",
-  "referencia": "3302",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier XL 42 mm automático, acero, esfera plateada, numerales romanos, correa de cuero negro",
-   "referencia": "WSRO0002 (probable; el título dice 3302, que no corresponde a este modelo)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio cerca del mercado secundario para pre-owned excelente, pero solo unos 5% por debajo; la referencia del título parece incorrecta, hay que verificarla."
-  },
-  "motivo": "triage: Precio cerca del mercado secundario para pre-owned excelente, pero solo unos 5% por debajo; la referencia del título parece incorrecta, hay que verificarla. (justo 3400)"
- },
- {
-  "fecha": "2026-11-30T15:48:29.795436+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 Stainless Steel Watch M7939A1A0NU",
-  "total": 4800.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/407399882423",
-  "item_id": "v1|407399882423|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (39 mm, esfera negra, bisel negro, pulsera de acero)",
-   "referencia": "M7939A1A0NU (según título; verificar en el caso, la referencia de pulsera más común es M79030N)",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido de US$4800 bastante por encima del mercado secundario para un BB58 nuevo con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4800 bastante por encima del mercado secundario para un BB58 nuevo con caja y papeles; no es una oportunidad. (justo 3600)"
- },
- {
-  "fecha": "2026-11-30T15:48:29.795436+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Classic Date 21013 38mm Two Tone Auto",
-  "total": 1285.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267858934300",
-  "item_id": "v1|267858934300|0",
-  "referencia": "21013",
-  "mercado": {
-   "n": 1,
-   "p25": 1750,
-   "mediana": 1750
-  },
-  "triage": {
-   "modelo": "Tudor Classic Date (two-tone, bisel acanalado, esfera champán)",
-   "referencia": "21013",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio unos 35 % por debajo del mercado para este modelo; con una sola foto y un precio tan bajo hay riesgo de replica o pieza, así que no se considera oportunidad sin verificarlo."
-  },
-  "motivo": "triage: Precio unos 35 % por debajo del mercado para este modelo; con una sola foto y un precio tan bajo hay riesgo de replica o pieza, así que no se considera oportunidad sin verificarlo. (justo 2000)"
- },
- {
-  "fecha": "2026-11-30T16:03:29.994290+00:00",
-  "marca": "Rolex",
-  "titulo": "Pre-Owned Rolex 69174 Datejust 26mm Stainless Steel Watch",
-  "total": 6995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327485206238",
-  "item_id": "v1|327485206238|0",
-  "referencia": "69174",
-  "mercado": {
-   "n": 40,
-   "p25": 5280,
-   "mediana": 5494
-  },
-  "ratio_mercado": 1.325,
-  "motivo": "precio normal (132 % del cuartil bajo de 69174)"
- },
- {
-  "fecha": "2026-11-30T16:03:29.994290+00:00",
-  "marca": "Rolex",
-  "titulo": "2007 Rolex DateJust President 179138 White Diamond 26mm 18K Gold Box Papers",
-  "total": 23648.08,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940134409394",
-  "item_id": "v1|940134409394|0",
-  "referencia": "179138",
-  "mercado": {
-   "n": 8,
-   "p25": 20990,
-   "mediana": 23145
-  },
-  "ratio_mercado": 1.127,
-  "motivo": "precio normal (113 % del cuartil bajo de 179138)"
- },
- {
-  "fecha": "2026-11-30T16:03:29.994290+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 Steel White Gold Diamond Ladies Watch 178344 Box Card",
-  "total": 9910.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940134406777",
-  "item_id": "v1|940134406777|0",
-  "referencia": "178344",
-  "mercado": {
-   "n": 6,
-   "p25": 12200,
-   "mediana": 14152
-  },
-  "ratio_mercado": 0.812,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 6600,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Usado, condición 'Good' sin detalle; fotos de catálogo de dealer que no muestran desgaste real"
-  },
-  "motivo": "Claude descarto: El precio de US$9,910 es demasiado alto. Los comparables de US$12k-14k son precios pedidos e inflados, y no sirven de referencia. Las ventas cerradas de esta referencia (DJ31 con bisel de diamantes y esfera Jubilee de diamantes) suelen estar en US$6,000-7,500.; No deja margen de reventa. Pagar cerca de US$10k obligaría a revender por encima del precio real de mercado, y el reloj es de nicho (señora, 31 mm, diamantes)."
- },
- {
-  "fecha": "2026-11-30T16:18:30.627322+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Two-Tone Oyster Perpetual 76183 24mm - WGACA",
-  "total": 8462.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820417742015",
-  "item_id": "v1|820417742015|0",
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual 24mm acero y oro amarillo, esfera gris",
-   "referencia": "76183",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado para esta referencia de Lady OP bicolor, aunque sea de WGACA y en buen estado."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado para esta referencia de Lady OP bicolor, aunque sea de WGACA y en buen estado. (justo 3500)"
- },
- {
-  "fecha": "2026-11-30T16:18:30.627322+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Brown Two-Tone Root Beer GMT-Master 40MM - WGACA",
-  "total": 17962.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820417742017",
-  "item_id": "v1|820417742017|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master (bisel 'Root Beer' bicolor, acero y oro, brazalete Jubilee)",
-   "referencia": "16713 (probable; a confirmar en el reverso de la caja y los eslabones)",
-   "precio_justo_usd": 18000,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado para un 16713 Root Beer de 40 mm en estado Good; no está 15% por debajo del valor de venta real."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado para un 16713 Root Beer de 40 mm en estado Good; no está 15% por debajo del valor de venta real. (justo 18000)"
- },
- {
   "fecha": "2026-11-30T16:18:30.627322+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Black Stainless Steel Oyster Perpetual 77080 31mm - WGACA",
@@ -10896,5 +10742,159 @@
   },
   "ratio_justo": 1.089,
   "motivo": "precio normal segun revision (109 % del justo 2750)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Explorer 40mm 224270 Full Set – Original Owner",
+  "total": 9695.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840186279461",
+  "item_id": "v1|840186279461|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 16,
+   "p25": 9549,
+   "mediana": 9853
+  },
+  "ratio_mercado": 1.015,
+  "motivo": "precio normal (102 % del cuartil bajo de 224270)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Precision 6426 Silver",
+  "total": 2500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960266101058",
+  "item_id": "v1|960266101058|0",
+  "referencia": "6426",
+  "mercado": {
+   "n": 6,
+   "p25": 3000,
+   "mediana": 3448
+  },
+  "ratio_mercado": 0.833,
+  "motivo": "descripcion: as is, needs to be serviced"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126613LB Bluesy Two Tone 18K Gold Blue 41mm Full Set 2023",
+  "total": 17350.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137979366734",
+  "item_id": "v1|137979366734|0",
+  "referencia": "126613LB",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Submariner Date bicolor oro amarillo 18k y acero, bisel y esfera azules",
+   "referencia": "126613LB",
+   "precio_justo_usd": 29000,
+   "interesante": false,
+   "nota": "Precio muy por debajo del mercado secundario (cerca de retail), lo que sugiere replica o listado enganoso; verificar autenticidad antes de considerarlo."
+  },
+  "motivo": "triage: Precio muy por debajo del mercado secundario (cerca de retail), lo que sugiere replica o listado enganoso; verificar autenticidad antes de considerarlo. (justo 29000)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Mini Stainless Steel 22mm Quartz Watch 1320",
+  "total": 4400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336926594754",
+  "item_id": "v1|336926594754|0",
+  "referencia": "1320",
+  "mercado": {
+   "n": 10,
+   "p25": 4650,
+   "mediana": 4737
+  },
+  "ratio_mercado": 0.946,
+  "motivo": "precio normal (95 % del cuartil bajo de 1320)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Baignoire WGBA0018 White Roman Yellow Gold on Yellow Gold",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267861567326",
+  "item_id": "v1|267861567326|0",
+  "referencia": "WGBA0018",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Baignoire, oro amarillo, esfera blanca con numerales romanos",
+   "referencia": "WGBA0018 (según el título; no verificable en la imagen)",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta cerrada estimado para una Baignoire de oro amarillo de uso; sin ver caja, papeles y tamaño exacto, no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para una Baignoire de oro amarillo de uso; sin ver caja, papeles y tamaño exacto, no es una oportunidad. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Royal 36mm Stainless Steel/Yellow Gold M2836C1A3-0002",
+  "total": 4995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880172331543",
+  "item_id": "v1|880172331543|0",
+  "triage": {
+   "modelo": "Tudor Royal bicolor (acero y oro amarillo), esfera champán con numerales romanos",
+   "referencia": null,
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado para un Royal bicolor nuevo con caja y papeles; la referencia del listado no pude verificarla en la foto."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado para un Royal bicolor nuevo con caja y papeles; la referencia del listado no pude verificarla en la foto. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay S&G 79733N Mens 41mm Steel Automatic Divers Watch Box Card",
+  "total": 4249.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/800994692801",
+  "item_id": "v1|800994692801|0",
+  "referencia": "79733N",
+  "mercado": {
+   "n": 6,
+   "p25": 4000,
+   "mediana": 4298
+  },
+  "ratio_mercado": 1.062,
+  "motivo": "precio normal (106 % del cuartil bajo de 79733N)"
+ },
+ {
+  "fecha": "2026-12-02T20:50:26.715770+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor 1926 41mm Stainless Steel M91650-0003",
+  "total": 2195.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880172327545",
+  "item_id": "v1|880172327545|0",
+  "referencia": "M91650-0003",
+  "mercado": {
+   "n": 3,
+   "p25": 1995,
+   "mediana": 2275
+  },
+  "triage": {
+   "modelo": "Tudor 1926 41mm acero, esfera plateada con índices aplicados y numerales arábigos",
+   "referencia": "M91650-0003",
+   "precio_justo_usd": 2500,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles; el precio es unos 12 % menor que el estimado de mercado gris, sin margen suficiente para el umbral del 15 %. Verificar la referencia exacta y los papeles."
+  },
+  "motivo": "triage: Nuevo con caja y papeles; el precio es unos 12 % menor que el estimado de mercado gris, sin margen suficiente para el umbral del 15 %. Verificar la referencia exacta y los papeles. (justo 2500)"
  }
 ]
