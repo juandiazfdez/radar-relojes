@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T23:33:01.819634+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR 28mm Reference M12100-0004",
-  "total": 1675.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920199445584",
-  "item_id": "v1|920199445584|0",
-  "referencia": "M12100-0004",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor 1926 (línea 28 mm, esfera negra, brazalete de acero)",
-   "referencia": "M12100-0004 (no verificada en la imagen)",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio muy bajo para un Tudor 28 mm reciente con caja; posible replica o listado engañoso. Verificar referencia, papeles y autenticidad antes de comprar."
-  },
-  "motivo": "triage: Precio muy bajo para un Tudor 28 mm reciente con caja; posible replica o listado engañoso. Verificar referencia, papeles y autenticidad antes de comprar. (justo 2400)"
- },
- {
-  "fecha": "2026-11-29T23:48:02.122458+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee Steel Yellow Gold Automatic Bracelet Watch 81036283",
-  "total": 5450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287768370905",
-  "item_id": "v1|287768370905|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée (acero y oro amarillo, esfera con números romanos y ventana de fecha)",
-   "referencia": null,
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "La referencia exacta no es verificable en la imagen; el título no coincide con el formato habitual de referencias Cartier. Precio pedido muy por encima del rango de venta real."
-  },
-  "motivo": "triage: La referencia exacta no es verificable en la imagen; el título no coincide con el formato habitual de referencias Cartier. Precio pedido muy por encima del rango de venta real. (justo 3200)"
- },
- {
   "fecha": "2026-11-30T00:18:02.168018+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Date 34mm Silver On Silver Stainless Steel W/ Papers",
@@ -10901,5 +10861,39 @@
   },
   "ratio_mercado": 0.999,
   "motivo": "precio normal (100 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-02T17:20:26.463633+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 126715CHNR GMT Master II Root Beer 18K Rose Gold 40mm BOX PAPER 2025",
+  "total": 46995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227643368148",
+  "item_id": "v1|227643368148|0",
+  "referencia": "126715CHNR",
+  "mercado": {
+   "n": 33,
+   "p25": 43720,
+   "mediana": 45950
+  },
+  "ratio_mercado": 1.075,
+  "motivo": "precio normal (107 % del cuartil bajo de 126715CHNR)"
+ },
+ {
+  "fecha": "2026-12-02T17:20:26.463633+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay Monochrome Steel Black 41mm Auto Mens Watch 7941A1A0NU",
+  "total": 4195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257882434457",
+  "item_id": "v1|257882434457|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Monochrome 41mm (esfera negra, bisel negro, brazalete Jubilee de acero)",
+   "referencia": "M7941A1A0NU",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$4195 por encima del mercado secundario para un 2025 usado; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$4195 por encima del mercado secundario para un 2025 usado; no hay descuento claro. (justo 3400)"
  }
 ]
