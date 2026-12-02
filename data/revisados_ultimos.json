@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T16:48:30.352062+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 25mm Santos Octagon 187903 18K Solid Yellow Gold & Steel Quartz",
-  "total": 3900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257879222692",
-  "item_id": "v1|257879222692|0",
-  "triage": {
-   "modelo": "Cartier Santos Octagon Quartz 25 mm, acero y oro amarillo 18K (bicolor)",
-   "referencia": "187903",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de US$3900 está muy por encima del valor de venta cerrada en EE. UU. para este modelo bicolor de cuarzo en estado Good."
-  },
-  "motivo": "triage: Precio pedido de US$3900 está muy por encima del valor de venta cerrada en EE. UU. para este modelo bicolor de cuarzo en estado Good. (justo 2600)"
- },
- {
-  "fecha": "2026-11-30T17:03:30.571753+00:00",
-  "marca": "Rolex",
-  "titulo": "41505: Rolex Red Anniversary Sea-Dweller, Ref. 126600, Box and 2020 Card",
-  "total": 13000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900134824964",
-  "item_id": "v1|900134824964|0",
-  "referencia": "126600",
-  "mercado": {
-   "n": 53,
-   "p25": 12775,
-   "mediana": 13999
-  },
-  "ratio_mercado": 1.018,
-  "motivo": "precio normal (102 % del cuartil bajo de 126600)"
- },
- {
-  "fecha": "2026-11-30T17:03:30.571753+00:00",
-  "marca": "Rolex",
-  "titulo": "2019 Rolex Submariner Date 116613LB Bluesy very clean with box/papers",
-  "total": 15899.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/137976030263",
-  "item_id": "v1|137976030263|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 63,
-   "p25": 15445,
-   "mediana": 15990
-  },
-  "ratio_mercado": 1.029,
-  "motivo": "precio normal (103 % del cuartil bajo de 116613LB)"
- },
- {
   "fecha": "2026-11-30T17:03:30.571753+00:00",
   "marca": "Rolex",
   "titulo": "NOS Rolex Submariner Kermit Green 40mm Watch 16610V BOX & PAPERS STICKERS 2005/6",
@@ -10927,5 +10876,62 @@
    "nota": "Precio pedido de US$4,225 con envío, por encima de la estimación de venta cerrada en mercado secundario; no cumple el umbral del 15 % por debajo."
   },
   "motivo": "triage: Precio pedido de US$4,225 con envío, por encima de la estimación de venta cerrada en mercado secundario; no cumple el umbral del 15 % por debajo. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-02T21:35:26.582136+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20×27mm WE1001RC 18K Yellow Gold Women's Watch",
+  "total": 25020.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168901117594",
+  "item_id": "v1|168901117594|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (versión pequeña 20×27 mm, oro amarillo 18K con diamantes en bisel y brazalete)",
+   "referencia": "WE1001RC",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$25,020 muy por encima del valor de venta usado de esta versión en oro con diamantes; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$25,020 muy por encima del valor de venta usado de esta versión en oro con diamantes; no es una oportunidad. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-02T21:35:26.582136+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20X25mm W50002N2 18K Yellow Gold Women's Watch",
+  "total": 19870.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840186337843",
+  "item_id": "v1|840186337843|0",
+  "triage": {
+   "modelo": "Cartier Tank Française 20x25 mm, oro amarillo 18K, cuarzo, esfera plateada",
+   "referencia": "W50002N2",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta real de esta referencia de segunda mano; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta real de esta referencia de segunda mano; no es una oportunidad. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-02T21:35:26.582136+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Advisor 79620 Mens 42mm Steel Alarm Calendar Watch w Bracelet Box & Card",
+  "total": 4249.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/800994786205",
+  "item_id": "v1|800994786205|0",
+  "referencia": "79620",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Advisor (alarma, calendario, acero 42 mm, esfera plateada)",
+   "referencia": "79620",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "El precio pedido de US$4.250 está muy por encima del valor de venta real de esta referencia usada, aun con caja y tarjeta."
+  },
+  "motivo": "triage: El precio pedido de US$4.250 está muy por encima del valor de venta real de esta referencia usada, aun con caja y tarjeta. (justo 2600)"
  }
 ]
