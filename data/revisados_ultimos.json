@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T17:17:51.309960+00:00",
-  "marca": "Rolex",
-  "titulo": "VTG 1981 Rolex Stainless Steel Explorer II \"Steve McQueen\" Wristwatch Serviced",
-  "total": 16747.5,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860187820214",
-  "item_id": "v1|860187820214|0",
-  "triage": {
-   "modelo": "Rolex Explorer II (aparente 1655, \"Steve McQueen\")",
-   "referencia": "1655",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "Esfera negra con manecilla de 24 h naranja y bisel fijo compatibles con Explorer II; el precio está muy por debajo de un 1655 auténtico en buen estado, y el apodo \"Steve McQueen\" en el título sugiere listado engañoso o posible replica. Verificar autenticidad y papeles antes de considerar."
-  },
-  "motivo": "triage: Esfera negra con manecilla de 24 h naranja y bisel fijo compatibles con Explorer II; el precio está muy por debajo de un 1655 auténtico en buen estado, y el apodo \"Steve McQueen\" en el título sugiere listado engañoso o posible replica. Verificar autenticidad y papeles antes de considerar. (justo 26000)"
- },
- {
   "fecha": "2026-11-29T17:47:50.834551+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Men's Date  Steel Bracelet",
@@ -10908,5 +10891,22 @@
   },
   "ratio_mercado": 1.372,
   "motivo": "precio normal (137 % del cuartil bajo de 116243)"
+ },
+ {
+  "fecha": "2026-12-02T14:05:14.320299+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex Yacht-Master 40 126622 RHODIUM! FULL SET! MINT! WHITE TAG!",
+  "total": 14900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/327488837632",
+  "item_id": "v1|327488837632|0",
+  "referencia": "126622",
+  "mercado": {
+   "n": 22,
+   "p25": 14978,
+   "mediana": 15992
+  },
+  "ratio_mercado": 0.995,
+  "motivo": "precio normal (99 % del cuartil bajo de 126622)"
  }
 ]
