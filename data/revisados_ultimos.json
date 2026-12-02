@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T22:47:26.554286+00:00",
-  "marca": "Cartier",
-  "titulo": "1970's Vintage Vermeil Cartier Must de Tank Large Model Watch - Serviced",
-  "total": 3100.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407396142719",
-  "item_id": "v1|407396142719|0",
-  "triage": {
-   "modelo": "Cartier Must de Tank Large (vermeil), esfera negra, correa de cocodrilo negra, c. 1970s",
-   "referencia": null,
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del rango de venta cerrada para un Must de Tank vermeil grande; la referencia exacta no es legible en la imagen."
-  },
-  "motivo": "triage: Precio pedido por encima del rango de venta cerrada para un Must de Tank vermeil grande; la referencia exacta no es legible en la imagen. (justo 2000)"
- },
- {
-  "fecha": "2026-11-28T23:02:25.873361+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo XL W5200027 (W5200028 bracelet configuration) w Box and Paper",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/117548059381",
-  "item_id": "v1|117548059381|0",
-  "referencia": "W5200027",
-  "mercado": {
-   "n": 6,
-   "p25": 3650,
-   "mediana": 3800
-  },
-  "ratio_mercado": 1.096,
-  "motivo": "precio normal (110 % del cuartil bajo de W5200027)"
- },
- {
   "fecha": "2026-11-28T23:17:25.790923+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ronde Solo 3600 W6701007 18K Rose Gold Steel 29.5mm Ladies Watch",
@@ -10951,5 +10917,39 @@
   },
   "ratio_justo": 1.358,
   "motivo": "precio normal segun revision (136 % del justo 5300)"
+ },
+ {
+  "fecha": "2026-12-02T02:49:38.918317+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner (No Date) Ref. 14060M / Box & Papers / 40mm",
+  "total": 10950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147708485823",
+  "item_id": "v1|147708485823|0",
+  "referencia": "14060M",
+  "mercado": {
+   "n": 18,
+   "p25": 11310,
+   "mediana": 11812
+  },
+  "ratio_mercado": 0.968,
+  "motivo": "precio normal (97 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2026-12-02T02:49:38.918317+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono 41mm \"Reverse Panda\" 79360N | September 2026 Full Set",
+  "total": 5380.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900138500755",
+  "item_id": "v1|900138500755|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 61,
+   "p25": 4500,
+   "mediana": 4675
+  },
+  "ratio_mercado": 1.196,
+  "motivo": "precio normal (120 % del cuartil bajo de 79360N)"
  }
 ]
