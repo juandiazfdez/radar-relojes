@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T01:02:25.948008+00:00",
-  "marca": "Cartier",
-  "titulo": "Cupillard Rieme Vintage Watch Bagnoire Bathtub Cartier Vibes",
-  "total": 125.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880160689010",
-  "item_id": "v1|880160689010|0",
-  "triage": {
-   "modelo": "Cupillard Rieme (no Cartier), reloj vintage de estilo Cartier con caja redonda, esfera oscura y correa de piel negra",
-   "referencia": null,
-   "precio_justo_usd": 100,
-   "interesante": false,
-   "nota": "Es de la marca Cupillard Rieme, no Cartier; el título usa 'Cartier vibes' para asociarlo con la marca. La caja se ve redonda, no de bañera, y su valor de reventa es bajo."
-  },
-  "motivo": "triage: Es de la marca Cupillard Rieme, no Cartier; el título usa 'Cartier vibes' para asociarlo con la marca. La caja se ve redonda, no de bañera, y su valor de reventa es bajo. (justo 100)"
- },
- {
-  "fecha": "2026-11-29T01:02:25.948008+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Drive de Cartier - WSNM0004- Full Set",
-  "total": 4450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168891096749",
-  "item_id": "v1|168891096749|0",
-  "referencia": "WSNM0004",
-  "mercado": {
-   "n": 2,
-   "p25": 5045,
-   "mediana": 5314
-  },
-  "triage": {
-   "modelo": "Cartier Drive de Cartier, acero, esfera plateada, numerales romanos, segundero pequeño y fecha",
-   "referencia": "WSNM0004",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor secundario típico para este modelo de acero con caja y papeles; la referencia debe verificarse con el número de serie."
-  },
-  "motivo": "triage: Precio pedido por encima del valor secundario típico para este modelo de acero con caja y papeles; la referencia debe verificarse con el número de serie. (justo 3300)"
- },
- {
   "fecha": "2026-11-29T01:17:26.044917+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Heritage Black Bay 79230N Automatic Men's Watch 41MM With Box",
@@ -10951,5 +10911,39 @@
   },
   "ratio_mercado": 1.715,
   "motivo": "precio normal (171 % del cuartil bajo de 116655)"
+ },
+ {
+  "fecha": "2026-12-02T05:04:57.860476+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126610LN 41mm Black Dial/Bezel Steel Box Papers 2021",
+  "total": 12490.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206740764962",
+  "item_id": "v1|206740764962|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 87,
+   "p25": 14264,
+   "mediana": 14950
+  },
+  "ratio_mercado": 0.876,
+  "motivo": "precio normal (88 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-02T05:04:57.860476+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 GMT Stainless Steel / / Bracelet M7939G1A0NRU-0003",
+  "total": 5250.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/128228468511",
+  "item_id": "v1|128228468511|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT (acero, bisel negro/rojo)",
+   "referencia": "M7939G1A0NRU-0003",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$5250 muy por encima del mercado secundario para un modelo nuevo; la referencia exacta no pude verificarla con certeza en la imagen."
+  },
+  "motivo": "triage: Precio pedido de US$5250 muy por encima del mercado secundario para un modelo nuevo; la referencia exacta no pude verificarla con certeza en la imagen. (justo 3400)"
  }
 ]
