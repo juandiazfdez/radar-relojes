@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T13:32:44.190739+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex GMT-Master II Bruce Wayne Jubilee Bracelet Box + Papers ",
-  "total": 23795.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800981033555",
-  "item_id": "v1|800981033555|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II \"Bruce Wayne\" (bisel negro/azul, brazalete Jubilee)",
-   "referencia": "126710BLNR (generación 2018 en adelante)",
-   "precio_justo_usd": 18500,
-   "interesante": false,
-   "nota": "El precio pedido de US$23.795 está muy por encima del valor de venta real de esta referencia en acero con Jubilee, aunque caja y papeles lo mantienen como pieza auténtica."
-  },
-  "motivo": "triage: El precio pedido de US$23.795 está muy por encima del valor de venta real de esta referencia en acero con Jubilee, aunque caja y papeles lo mantienen como pieza auténtica. (justo 18500)"
- },
- {
-  "fecha": "2026-11-29T14:02:51.251181+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster 2675 Stainless Steel Quartz Date Watch with Cartier Box",
-  "total": 3352.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307308537632",
-  "item_id": "v1|307308537632|0",
-  "referencia": "2675",
-  "mercado": {
-   "n": 10,
-   "p25": 3758,
-   "mediana": 4260
-  },
-  "ratio_mercado": 0.892,
-  "motivo": "precio normal (89 % del cuartil bajo de 2675)"
- },
- {
   "fecha": "2026-11-29T14:47:51.057406+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 36 mm Jubilee Champagne Watch 16233 1987",
@@ -10920,5 +10886,39 @@
   },
   "ratio_mercado": 1.118,
   "motivo": "precio normal (112 % del cuartil bajo de 16570)"
+ },
+ {
+  "fecha": "2026-12-02T08:49:54.070035+00:00",
+  "marca": "Rolex",
+  "titulo": "STICKERED Rolex GMT-Master II 40mm 126710GRNR Bruce Wayne 2026",
+  "total": 20150.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147709034271",
+  "item_id": "v1|147709034271|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 72,
+   "p25": 21410,
+   "mediana": 22630
+  },
+  "ratio_mercado": 0.941,
+  "motivo": "precio normal (94 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-02T08:49:54.070035+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm 126710GRNR \"Bruce Wayne\" 2025",
+  "total": 21750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147709025050",
+  "item_id": "v1|147709025050|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 94,
+   "p25": 22149,
+   "mediana": 22996
+  },
+  "ratio_mercado": 0.982,
+  "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
  }
 ]
