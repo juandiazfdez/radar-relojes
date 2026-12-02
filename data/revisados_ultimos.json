@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T14:47:51.057406+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 mm Jubilee Champagne Watch 16233 1987",
-  "total": 6750.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900132059655",
-  "item_id": "v1|900132059655|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 26,
-   "p25": 5695,
-   "mediana": 6165
-  },
-  "ratio_mercado": 1.185,
-  "motivo": "precio normal (119 % del cuartil bajo de 16233)"
- },
- {
-  "fecha": "2026-11-29T15:32:50.598559+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Royal 40mm Day/Date (M2840D1A0-0003) - 2026 Full Kit",
-  "total": 3000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147703947723",
-  "item_id": "v1|147703947723|0",
-  "triage": {
-   "modelo": "Tudor Royal 40mm Day/Date, esfera verde, brazalete de acero",
-   "referencia": "M2840D1A0-0003",
-   "precio_justo_usd": 2900,
-   "interesante": false,
-   "nota": "Precio cercano al mercado gris para un kit completo de 2026; no hay descuento de al menos 15% sobre la venta real."
-  },
-  "motivo": "triage: Precio cercano al mercado gris para un kit completo de 2026; no hay descuento de al menos 15% sobre la venta real. (justo 2900)"
- },
- {
   "fecha": "2026-11-29T15:47:51.082136+00:00",
   "marca": "Rolex",
   "titulo": "UP FOR SALE ARE 4 ROLEX WRIST WATCH LADYS CASES",
@@ -10920,5 +10886,39 @@
   },
   "ratio_mercado": 0.982,
   "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-02T10:19:54.580963+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 mm Two Tone Champagne Roman Jubilee Watch 16013 Circa 1981",
+  "total": 5990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407404487977",
+  "item_id": "v1|407404487977|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 20,
+   "p25": 1815,
+   "mediana": 4370
+  },
+  "ratio_mercado": 3.3,
+  "motivo": "precio normal (330 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-02T10:19:54.580963+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 mm Two Tone Oyster Automatic Watch 16013 Circa 1983",
+  "total": 6450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407404476058",
+  "item_id": "v1|407404476058|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 20,
+   "p25": 1815,
+   "mediana": 4370
+  },
+  "ratio_mercado": 3.554,
+  "motivo": "precio normal (355 % del cuartil bajo de 16013)"
  }
 ]
