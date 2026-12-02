@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T20:33:02.395626+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 WITH PAPERS Rolex Air-King 126900 Green Arabic 40mm Steel Oyster Watch Box",
-  "total": 8950.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237216078914",
-  "item_id": "v1|237216078914|0",
-  "referencia": "126900",
-  "mercado": {
-   "n": 27,
-   "p25": 9500,
-   "mediana": 10120
-  },
-  "ratio_mercado": 0.942,
-  "motivo": "precio normal (94 % del cuartil bajo de 126900)"
- },
- {
-  "fecha": "2026-11-29T20:33:02.395626+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Datejust 41 126333 Fluted 18k Gold Jubilee Black Diamond FULLSET MINT",
-  "total": 19888.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920198960676",
-  "item_id": "v1|920198960676|0",
-  "referencia": "126333",
-  "mercado": {
-   "n": 34,
-   "p25": 14468,
-   "mediana": 14964
-  },
-  "ratio_mercado": 1.375,
-  "motivo": "precio normal (137 % del cuartil bajo de 126333)"
- },
- {
-  "fecha": "2026-11-29T20:48:02.616556+00:00",
-  "marca": "Rolex",
-  "titulo": "eLive- Rolex GMT-Master II Bruce Wayne Oyster Bracelet 126710GRNR",
-  "total": 1.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/128224073053",
-  "item_id": "v1|128224073053|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 69,
-   "p25": 21325,
-   "mediana": 22570
-  },
-  "ratio_mercado": 0.0,
-  "motivo": "demasiado barato (0 % del cuartil bajo): sospechoso"
- },
- {
   "fecha": "2026-11-29T20:48:02.616556+00:00",
   "marca": "Rolex",
   "titulo": "eLive- Rolex Submariner Date 41mm Starbucks 126610LV",
@@ -10920,5 +10869,63 @@
   },
   "ratio_mercado": 1.167,
   "motivo": "precio normal (117 % del cuartil bajo de 25807KN)"
+ },
+ {
+  "fecha": "2026-12-02T16:20:13.967314+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 RSC Rolex Submariner Date Starbucks 126610LV Black 41mm Green Ceramic Watch",
+  "total": 14783.28,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307314553801",
+  "item_id": "v1|307314553801|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 79,
+   "p25": 15488,
+   "mediana": 15999
+  },
+  "ratio_mercado": 0.954,
+  "motivo": "precio normal (95 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-02T16:20:13.967314+00:00",
+  "marca": "Rolex",
+  "titulo": "New Rolex GMT-Master II 126710BLNR Batman Oyster 2026 Full Set",
+  "total": 19060.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257882352057",
+  "item_id": "v1|257882352057|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 69,
+   "p25": 19695,
+   "mediana": 20550
+  },
+  "ratio_mercado": 0.968,
+  "motivo": "precio normal (97 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-02T16:20:13.967314+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Fifty-Eight reference M79030N-0003",
+  "total": 2750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880171808272",
+  "item_id": "v1|880171808272|0",
+  "referencia": "M79030N-0003",
+  "mercado": {
+   "n": 6,
+   "p25": 3899,
+   "mediana": 3997
+  },
+  "ratio_mercado": 0.705,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2900,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: marcas o daño en el cristal (zona de las 3-4) y reflejos que distorsionan la esfera"
+  },
+  "ratio_justo": 0.948,
+  "motivo": "precio normal segun revision (95 % del justo 2900)"
  }
 ]
