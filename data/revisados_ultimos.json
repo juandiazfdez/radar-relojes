@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T20:03:02.580091+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince-Quartz Oysterdate Gray Dial, Oyster and Steel Bracelet, 34mm Case",
-  "total": 1400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257878053853",
-  "item_id": "v1|257878053853|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Quartz (esfera gris, 34 mm, acero)",
-   "referencia": null,
-   "precio_justo_usd": 750,
-   "interesante": false,
-   "nota": "Cuarzo de acero de 34 mm, usado. Se vende aprox. US$600-900 y el pedido de US$1400 está muy por encima. La referencia no se distingue en la foto."
-  },
-  "motivo": "triage: Cuarzo de acero de 34 mm, usado. Se vende aprox. US$600-900 y el pedido de US$1400 está muy por encima. La referencia no se distingue en la foto. (justo 750)"
- },
- {
-  "fecha": "2026-11-29T20:18:02.501609+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea Dweller Stainless Steel Watch 16600 w/date",
-  "total": 8505.71,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137973768520",
-  "item_id": "v1|137973768520|0",
-  "referencia": "16600",
-  "mercado": {
-   "n": 55,
-   "p25": 9845,
-   "mediana": 10325
-  },
-  "ratio_mercado": 0.864,
-  "motivo": "precio normal (86 % del cuartil bajo de 16600)"
- },
- {
-  "fecha": "2026-11-29T20:18:02.501609+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must Steel Large WSTA0052- Box and Papers- Excellent Condition",
-  "total": 2700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940132293209",
-  "item_id": "v1|940132293209|0",
-  "referencia": "WSTA0052",
-  "mercado": {
-   "n": 3,
-   "p25": 4020,
-   "mediana": 4100
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must (Large), cuarzo, acero",
-   "referencia": "WSTA0052 (según el título del listado; la foto no permite confirmarla)",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido de US$2700 está por encima del valor de venta cerrada estimado (~US$2200) para esta referencia usada con caja y papeles; la foto muestra un reloj que podría ser una Tank Française, así que conviene verificar la referencia."
-  },
-  "motivo": "triage: Precio pedido de US$2700 está por encima del valor de venta cerrada estimado (~US$2200) para esta referencia usada con caja y papeles; la foto muestra un reloj que podría ser una Tank Française, así que conviene verificar la referencia. (justo 2200)"
- },
- {
   "fecha": "2026-11-29T20:33:02.395626+00:00",
   "marca": "Rolex",
   "titulo": "2024 WITH PAPERS Rolex Air-King 126900 Green Arabic 40mm Steel Oyster Watch Box",
@@ -10926,5 +10869,56 @@
   },
   "ratio_mercado": 1.021,
   "motivo": "precio normal (102 % del cuartil bajo de 126720)"
+ },
+ {
+  "fecha": "2026-12-02T16:05:14.459238+00:00",
+  "marca": "Rolex",
+  "titulo": "New Rolex Oyster Perpetual 41 OP41 Beige 134300 New Wood Card",
+  "total": 10860.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257882339246",
+  "item_id": "v1|257882339246|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 43,
+   "p25": 11299,
+   "mediana": 11895
+  },
+  "ratio_mercado": 0.961,
+  "motivo": "precio normal (96 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-02T16:05:14.459238+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster W62031Y4 Large  Yellow Gold Stainless Steel Two-Tone Automatic ",
+  "total": 7999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920210165959",
+  "item_id": "v1|920210165959|0",
+  "triage": {
+   "modelo": "Cartier Roadster XL automático, acero y oro amarillo (dos tonos)",
+   "referencia": "W62031Y4",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido US$7999 queda por encima del valor de venta cerrada estimado para este estado Good, sin confirmar caja ni papeles."
+  },
+  "motivo": "triage: Precio pedido US$7999 queda por encima del valor de venta cerrada estimado para este estado Good, sin confirmar caja ni papeles. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-02T16:05:14.459238+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing Edition (Ref. 25807KN / M25807",
+  "total": 4850.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880171780976",
+  "item_id": "v1|880171780976|0",
+  "referencia": "25807KN",
+  "mercado": {
+   "n": 5,
+   "p25": 4155,
+   "mediana": 4270
+  },
+  "ratio_mercado": 1.167,
+  "motivo": "precio normal (117 % del cuartil bajo de 25807KN)"
  }
 ]
