@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T18:32:51.524991+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26 69178, President Bracelet, Yellow Gold, Champa...",
-  "total": 15368.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206735100343",
-  "item_id": "v1|206735100343|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 5740
-  },
-  "ratio_mercado": 2.82,
-  "motivo": "precio normal (282 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-11-29T18:32:51.524991+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1506 OP Date Chine Finish 1966",
-  "total": 16500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800981847409",
-  "item_id": "v1|800981847409|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (vintage, caja de oro amarillo, brazalete tipo President)",
-   "referencia": "1506",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta real estimado; verificar que sea oro macizo (no chapado/gold-filled) y la autenticidad del reloj y del brazalete."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta real estimado; verificar que sea oro macizo (no chapado/gold-filled) y la autenticidad del reloj y del brazalete. (justo 11000)"
- },
- {
   "fecha": "2026-11-29T18:47:50.819286+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX OYSTER PERPETUAL DATE NEEDS PARTS BUT RUNS",
@@ -10920,5 +10886,39 @@
    "nota": "Precio pedido de US$5190 muy por encima del valor de venta cerrada para este cuarzo bicolor de 28 mm en estado bueno; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$5190 muy por encima del valor de venta cerrada para este cuarzo bicolor de 28 mm en estado bueno; no es una oportunidad. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-02T15:35:13.935786+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex Submariner Date 116610LN Full Set",
+  "total": 11995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137981563025",
+  "item_id": "v1|137981563025|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 59,
+   "p25": 12790,
+   "mediana": 13500
+  },
+  "ratio_mercado": 0.938,
+  "motivo": "precio normal (94 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-02T15:35:13.935786+00:00",
+  "marca": "Tudor",
+  "titulo": "2024 Tudor Black Bay Monochrome Steel Black 41mm Auto Mens Watch 7941A1A0NU",
+  "total": 4495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257882301238",
+  "item_id": "v1|257882301238|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Monochrome 41 (acero, esfera negra, brazalete Jubilee)",
+   "referencia": "M7941A1A0NU",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$4495 supera el valor de reventa actual de este modelo de 2024, que ronda US$3300-3700 con caja y papeles; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$4495 supera el valor de reventa actual de este modelo de 2024, que ronda US$3300-3700 con caja y papeles; no hay descuento. (justo 3400)"
  }
 ]
