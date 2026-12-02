@@ -1,64 +1,6 @@
 [
  {
   "fecha": "2026-11-30T18:33:40.437477+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Sea-Dweller Deepsea James Cameron 136660 44mm Full Set",
-  "total": 14500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880165971252",
-  "item_id": "v1|880165971252|0",
-  "referencia": "136660",
-  "mercado": {
-   "n": 24,
-   "p25": 17495,
-   "mediana": 18000
-  },
-  "ratio_mercado": 0.829,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 16000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Nuevo/sin uso aparente según las fotos; bisel, cristal y brazalete impecables"
-  },
-  "ratio_justo": 0.906,
-  "motivo": "precio normal segun revision (91 % del justo 16000)"
- },
- {
-  "fecha": "2026-11-30T18:33:40.437477+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 15223 34mm Yellow Rolesor Black 2005 Box Papers",
-  "total": 8450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336923563187",
-  "item_id": "v1|336923563187|0",
-  "referencia": "15223",
-  "mercado": {
-   "n": 21,
-   "p25": 6900,
-   "mediana": 7098
-  },
-  "ratio_mercado": 1.225,
-  "motivo": "precio normal (122 % del cuartil bajo de 15223)"
- },
- {
-  "fecha": "2026-11-30T18:33:40.437477+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206737495178",
-  "item_id": "v1|206737495178|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 (tamaño XL, caja tonneau, bisel bicolor o de oro rosa)",
-   "referencia": null,
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Por la foto no se puede confirmar la referencia exacta; el precio pedido está en el rango de mercado para este modelo, sin descuento suficiente."
-  },
-  "motivo": "triage: Por la foto no se puede confirmar la referencia exacta; el precio pedido está en el rango de mercado para este modelo, sin descuento suficiente. (justo 5800)"
- },
- {
-  "fecha": "2026-11-30T18:33:40.437477+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Submariner Snowflake Stainless Steel Watch 7021/0 stainless steel 40mm",
   "total": 8475.0,
@@ -10951,5 +10893,56 @@
    "nota": "Precio pedido de US$4695 queda muy por encima del mercado secundario para un 2026 nuevo con caja y papeles; la foto no permite confirmar con certeza la referencia."
   },
   "motivo": "triage: Precio pedido de US$4695 queda muy por encima del mercado secundario para un 2026 nuevo con caja y papeles; la foto no permite confirmar con certeza la referencia. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-02T22:35:37.939349+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 1680 40mm 1975 vintage oyster perpetual ",
+  "total": 10515.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/336926718366",
+  "item_id": "v1|336926718366|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (Oyster Perpetual)",
+   "referencia": "1680",
+   "precio_justo_usd": 11500,
+   "interesante": false,
+   "nota": "Ref. 1680 de 1975 en condición Fair; el precio pedido queda cerca del mercado (~9 % por debajo). Verificar esfera, manecillas y autenticidad, ya que los vintage Submariner son muy falsificados."
+  },
+  "motivo": "triage: Ref. 1680 de 1975 en condición Fair; el precio pedido queda cerca del mercado (~9 % por debajo). Verificar esfera, manecillas y autenticidad, ya que los vintage Submariner son muy falsificados. (justo 11500)"
+ },
+ {
+  "fecha": "2026-12-02T22:35:37.939349+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Date 26mm Two Tone Oyster Champagne Automatic Watch 6916 Circa 1979",
+  "total": 4025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206742612483",
+  "item_id": "v1|206742612483|0",
+  "referencia": "6916",
+  "mercado": {
+   "n": 34,
+   "p25": 3500,
+   "mediana": 3774
+  },
+  "ratio_mercado": 1.15,
+  "motivo": "precio normal (115 % del cuartil bajo de 6916)"
+ },
+ {
+  "fecha": "2026-12-02T22:35:37.939349+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere de Cartier Quartz Watch Stainless Steel 19",
+  "total": 5310.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128230031559",
+  "item_id": "v1|128230031559|0",
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, cuarzo, acero inoxidable, esfera blanca con números romanos y corona con cabujón azul",
+   "referencia": "1320 o WSPN0006 (no confirmable en la foto)",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,310 muy por encima del valor de venta cerrada de este modelo de cuarzo en acero (aprox. US$2,500-3,200 según estado, caja y papeles). Revisar referencia exacta y autenticidad antes de cualquier oferta."
+  },
+  "motivo": "triage: Precio pedido de US$5,310 muy por encima del valor de venta cerrada de este modelo de cuarzo en acero (aprox. US$2,500-3,200 según estado, caja y papeles). Revisar referencia exacta y autenticidad antes de cualquier oferta. (justo 2800)"
  }
 ]
