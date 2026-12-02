@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-11-29T17:47:50.834551+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Men's Date  Steel Bracelet",
-  "total": 4200.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/820413768395",
-  "item_id": "v1|820413768395|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual vintage (acero, bisel liso, esfera champán con marcadores dorados, brazalete Oyster)",
-   "referencia": "posiblemente 1002 o 1003 (no confirmable con la foto)",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado para estado Fair; la foto no muestra claramente ventana de fecha, aunque el título dice Date."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado para estado Fair; la foto no muestra claramente ventana de fecha, aunque el título dice Date. (justo 2800)"
- },
- {
-  "fecha": "2026-11-29T17:47:50.834551+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince OysterDate Vintage 1984 Automatic Date Men's 34mm Watch Ref. 74000",
-  "total": 2031.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920195179181",
-  "item_id": "v1|920195179181|0",
-  "referencia": "74000",
-  "mercado": {
-   "n": 6,
-   "p25": 1850,
-   "mediana": 2350
-  },
-  "ratio_mercado": 1.098,
-  "motivo": "precio normal (110 % del cuartil bajo de 74000)"
- },
- {
-  "fecha": "2026-11-29T18:02:51.315474+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Air-King 116900 Green Black Stainless Steel Automatic Oyster 40mm Watch",
-  "total": 8500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287767827791",
-  "item_id": "v1|287767827791|0",
-  "referencia": "116900",
-  "mercado": {
-   "n": 26,
-   "p25": 8145,
-   "mediana": 8566
-  },
-  "ratio_mercado": 1.044,
-  "motivo": "precio normal (104 % del cuartil bajo de 116900)"
- },
- {
   "fecha": "2026-11-29T18:02:51.315474+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust President Gold 79178 Mother of Pearl Diamond - Pre-owned",
@@ -10908,5 +10857,68 @@
   },
   "ratio_mercado": 0.995,
   "motivo": "precio normal (99 % del cuartil bajo de 126622)"
+ },
+ {
+  "fecha": "2026-12-02T14:20:14.465742+00:00",
+  "marca": "Rolex",
+  "titulo": "1967 Rare Vintage Rolex Cosmograph Daytona ref. 6240 \"Barn Find\"",
+  "total": 55050.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206741752586",
+  "item_id": "v1|206741752586|0",
+  "referencia": "6240",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona (esfera plateada con subesferas negras, posible variante tipo 'Paul Newman')",
+   "referencia": "6240 (según título; la esfera de la foto no es típica de esa referencia, verificar)",
+   "precio_justo_usd": 48000,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación; la esfera no coincide con el 6240 estándar y el 'barn find' sugiere restauración o estado incierto. Requiere verificación de autenticidad y originalidad antes de considerarlo."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación; la esfera no coincide con el 6240 estándar y el 'barn find' sugiere restauración o estado incierto. Requiere verificación de autenticidad y originalidad antes de considerarlo. (justo 48000)"
+ },
+ {
+  "fecha": "2026-12-02T14:20:14.465742+00:00",
+  "marca": "Rolex",
+  "titulo": "2013 Rolex Submariner Date 40mm 116610LN - MINT - Stainless Steel / Complete Set",
+  "total": 12650.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820426385936",
+  "item_id": "v1|820426385936|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 59,
+   "p25": 12790,
+   "mediana": 13500
+  },
+  "ratio_mercado": 0.989,
+  "motivo": "precio normal (99 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-02T14:20:14.465742+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR HERITAGE Black Bay Bronze 43mm M79250BM-001 Wristwatch w/ Bx & Bk",
+  "total": 3899.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128229309746",
+  "item_id": "v1|128229309746|0",
+  "referencia": "M79250BM",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Bronze 43mm (caja de bronce, bisel bronce, esfera marrón, correa de caucho naranja)",
+   "referencia": "M79250BM-001 (según el título; no verificable en la imagen)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Pedido de US$3899 por encima del rango de venta usado (aprox. US$3300-3600) para estado Good con caja y manual, sin papeles mencionados; no es una oportunidad."
+  },
+  "motivo": "triage: Pedido de US$3899 por encima del rango de venta usado (aprox. US$3300-3600) para estado Good con caja y manual, sin papeles mencionados; no es una oportunidad. (justo 3400)"
  }
 ]
