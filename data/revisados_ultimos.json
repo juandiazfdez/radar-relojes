@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-29T01:02:25.948008+00:00",
-  "marca": "Rolex",
-  "titulo": "Original Vintage Rolex 3116 Oyster Precision Viceroy 1943-1947 Gold Capped",
-  "total": 3269.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960251382754",
-  "item_id": "v1|960251382754|0",
-  "triage": {
-   "modelo": "Rolex Precision (vintage, caja cojín chapada en oro, cuerda manual)",
-   "referencia": "null",
-   "precio_justo_usd": 1200,
-   "interesante": false,
-   "nota": "La foto muestra una Rolex Precision de los años 40 en caja chapada en oro, pero 'Viceroy' no es un modelo Rolex y la referencia 3116 no es verificable desde la imagen. Con desgaste y sin caja ni papeles, el precio pedido de US$3270 está muy por encima del mercado."
-  },
-  "motivo": "triage: La foto muestra una Rolex Precision de los años 40 en caja chapada en oro, pero 'Viceroy' no es un modelo Rolex y la referencia 3116 no es verificable desde la imagen. Con desgaste y sin caja ni papeles, el precio pedido de US$3270 está muy por encima del mercado. (justo 1200)"
- },
- {
-  "fecha": "2026-11-29T01:02:25.948008+00:00",
   "marca": "Cartier",
   "titulo": "Cupillard Rieme Vintage Watch Bagnoire Bathtub Cartier Vibes",
   "total": 125.0,
@@ -10951,5 +10934,22 @@
   },
   "ratio_mercado": 1.031,
   "motivo": "precio normal (103 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-02T04:49:38.911739+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Yacht-Master 40 116655 40mm (Pavé dial)",
+  "total": 47999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168899432180",
+  "item_id": "v1|168899432180|0",
+  "referencia": "116655",
+  "mercado": {
+   "n": 22,
+   "p25": 27990,
+   "mediana": 30100
+  },
+  "ratio_mercado": 1.715,
+  "motivo": "precio normal (171 % del cuartil bajo de 116655)"
  }
 ]
