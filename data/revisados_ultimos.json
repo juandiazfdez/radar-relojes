@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-11-28T18:17:16.491762+00:00",
-  "marca": "Rolex",
-  "titulo": "VINTAGE Rolex Submariner BLACK Stainless Steel 40mm 1680 Dive Date Watch",
-  "total": 9878.36,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940129735294",
-  "item_id": "v1|940129735294|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date (vintage, bisel negro, esfera negra con ventana de fecha)",
-   "referencia": "1680",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Ref. 1680 vintage en buen estado; el precio pedido está ~6 % por debajo de la estimación, sin margen suficiente para considerarlo oportunidad. Verificar autenticidad, año y estado de esfera y bisel."
-  },
-  "motivo": "triage: Ref. 1680 vintage en buen estado; el precio pedido está ~6 % por debajo de la estimación, sin margen suficiente para considerarlo oportunidad. Verificar autenticidad, año y estado de esfera y bisel. (justo 10500)"
- },
- {
-  "fecha": "2026-11-28T18:17:16.491762+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor M79350-0005  Black Bay Chrono Automatic Brown Leather Watch. NY Yankees",
-  "total": 6900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227637007409",
-  "item_id": "v1|227637007409|0",
-  "referencia": "M79350-0005",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono (cronógrafo automático, caja de acero, correa de cuero marrón, esfera negra; posible edición especial 'NY Yankees')",
-   "referencia": "M79350-0005 (según título del listado, no verificable en la foto)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado estimado para un Black Bay Chrono usado en excelente estado; la referencia y la edición especial no se pueden confirmar con la foto."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado estimado para un Black Bay Chrono usado en excelente estado; la referencia y la edición especial no se pueden confirmar con la foto. (justo 5000)"
- },
- {
-  "fecha": "2026-11-28T18:32:15.946010+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 216570 Explorer II “Polar” 2019 Box + Papers",
-  "total": 10550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137970899106",
-  "item_id": "v1|137970899106|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 13,
-   "p25": 9745,
-   "mediana": 10000
-  },
-  "ratio_mercado": 1.083,
-  "motivo": "precio normal (108 % del cuartil bajo de 216570)"
- },
- {
   "fecha": "2026-11-28T19:02:15.857696+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Watch Panthere Vendome Two-Row Medium  Yellow Gold & Steel",
@@ -10951,5 +10894,68 @@
   },
   "ratio_mercado": 1.348,
   "motivo": "precio normal (135 % del cuartil bajo de 69158)"
+ },
+ {
+  "fecha": "2026-12-02T00:04:38.791738+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Midsize Datejust 278343RBR 31mm 18K Yellow Gold Steel BOX PAPER 2022",
+  "total": 18495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227642089195",
+  "item_id": "v1|227642089195|0",
+  "referencia": "278343RBR",
+  "mercado": {
+   "n": 1,
+   "p25": 24750,
+   "mediana": 24750
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 bicolor (acero y oro amarillo 18K), bisel acanalado, brazalete Jubilee, esfera plateada con marcadores de diamante",
+   "referencia": "278343RBR",
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Precio pedido de US$18.495 está muy por encima del mercado secundario (~US$13.000-15.000 con caja y papeles); no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$18.495 está muy por encima del mercado secundario (~US$13.000-15.000 con caja y papeles); no es una oportunidad. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-02T00:04:38.791738+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Chronograph XL 43mm Automatic Watch 2618",
+  "total": 4700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336924945557",
+  "item_id": "v1|336924945557|0",
+  "referencia": "2618",
+  "mercado": {
+   "n": 15,
+   "p25": 5289,
+   "mediana": 5852
+  },
+  "ratio_mercado": 0.889,
+  "motivo": "precio normal (89 % del cuartil bajo de 2618)"
+ },
+ {
+  "fecha": "2026-12-02T00:04:38.791738+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos 39 25407N Titanium - MODIFIED (Replacement Movement) - READ",
+  "total": 1800.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/137979422622",
+  "item_id": "v1|137979422622|0",
+  "referencia": "25407N",
+  "mercado": {
+   "n": 14,
+   "p25": 4699,
+   "mediana": 4750
+  },
+  "ratio_mercado": 0.383,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 1500,
+   "riesgo_autenticidad": "alto",
+   "estado": "Regular, desgaste visible en todo el reloj; movimiento NO original (reemplazado), sin caja ni papeles"
+  },
+  "motivo": "Claude descarto: El vendedor admite que eBay Authenticity Guarantee rechazó el reloj porque el movimiento no es original de la ref. 25407N (calibre MT5400 COSC). Es un reloj Frankenwatch/modificado.; Un movimiento reemplazado destruye la certificación cronómetro (COSC) que figura en la esfera, así que la esfera dice 'Chronometer Officially Certified' pero ya no es cierto. Casi imposible de revender a dealers serios o con garantía de autenticidad."
  }
 ]

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:49:39.333237+00:00",
+ "actualizado": "2026-12-02T00:04:38.791738+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,154 +7,16 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 4,
+  "nuevos_vistos": 8,
   "descartes": {
-   "precio_normal": 2,
-   "titulo": 2
+   "titulo": 5,
+   "triage": 1,
+   "precio_normal": 1,
+   "claude": 1
   },
   "alertas_nuevas": 0,
-  "llamadas_ebay": 3,
+  "llamadas_ebay": 7,
   "cuota_agotada": false
  },
- "alertas_hoy": [
-  {
-   "fecha": "2026-12-01T00:48:53.479908+00:00",
-   "marca": "Rolex",
-   "titulo": "Rolex Sea-Dweller 116660-0001 Pre-owned Watch Only",
-   "precio": 8430.0,
-   "envio": 0.0,
-   "total": 8430.0,
-   "mercado": {
-    "fecha": "2026-12-01",
-    "consulta": "Rolex 116660",
-    "n": 45,
-    "mediana": 12428,
-    "p25": 10185,
-    "p75": 12938,
-    "min": 8850,
-    "max": 13900
-   },
-   "triage": null,
-   "vendedor": "luxurydna",
-   "valoraciones": 93,
-   "pct_positivo": "100.0",
-   "url": "https://www.ebay.com/itm/137977007968",
-   "item_id": "v1|137977007968|0",
-   "info": {
-    "departamento": "Men",
-    "referencia": "116660-0001",
-    "modelo_esp": "Sea-Dweller",
-    "caja_mm": null,
-    "material": null,
-    "ano": null,
-    "movimiento": "Automatic",
-    "caja_original": "No",
-    "papeles": "No",
-    "condicion": "Pre-owned - Good",
-    "condicion_id": "3000",
-    "condicion_desc": "",
-    "garantia_autenticidad": false,
-    "devoluciones": false,
-    "amarillas": [],
-    "imagenes": [
-     "https://i.ebayimg.com/images/g/MnQAAeSwHQtrDhYa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/Q-cAAeSwY7JrDhYa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/fgoAAeSwTJJrDhYa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/8z4AAeSwRZ9rDhYa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/v8YAAeSwgmdrDhYa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/W2gAAeSw45VrDhYa/s-l1600.jpg"
-    ]
-   },
-   "claude": {
-    "veredicto": "alerta",
-    "modelo": "Rolex Sea-Dweller Deepsea 116660-0001 (acero, 44mm, esfera negra, sin caja ni papeles)",
-    "estado": "Usado en buen estado, con desgaste leve en caja y brazalete; solo el reloj",
-    "riesgo_autenticidad": "medio",
-    "completo": false,
-    "razones": [
-     "US$8,430 está bastante por debajo de los comparables pedidos (cuartil bajo 10,185 y mediana 12,428). Para un 116660 solo reloj, un cierre real ronda US$9.8-10.5k, así que el margen es de aprox. 15-20 %.",
-     "Las fotos parecen propias y de macro, no de catálogo. La esfera negra tiene el texto correcto (Rolex Oyster Perpetual, Deepsea, Sea-Dweller, 12800ft = 3900m, Superlative Chronometer). Hay fecha sin cyclops y plots y manecillas con lume uniforme. El bisel de cerámica dice 'Original Gas Escape Valve' y 'Ring Lock System' con buena impresión y bordes limpios. La corona lleva el logo Triplock y la válvula de helio es coherente.",
-     "Las cajas laterales y los cuernos están pulidos y con buen aspecto. No se ven señales claras de pulido agresivo ni de piezas no originales, pero la esfera, la corona y las manecillas necesitan revisión en persona.",
-     "Faltan fotos del fondo de caja, del número de serie y de la referencia entre los cuernos, y no hay foto del movimiento ni del cierre con el brazalete completo. Eso impide verificar el serial, el año ni si el cal. 3135 es original.",
-     "El anuncio no ofrece garantía de autenticidad ni devoluciones, y no incluye caja ni papeles. La afirmación '100% authentic' es solo texto. Un precio tan bajo en un Deepsea de acero, sin respaldo, exige cautela ante réplica de alta calidad o piezas mezcladas.",
-     "La descripción es genérica y no da año ni tamaño, ni menciona servicio, pulido o defectos. Solo declara 'Good', sin más detalle.",
-     "Condición para comprar: pedir fotos del fondo de caja, del serial y de la referencia, y exigir devolución o autenticación de un tercero antes de pagar. Sin eso, el riesgo supera el margen."
-    ],
-    "precio_justo_usd": 10000,
-    "precio_reventa_rd_usd": 10800
-   },
-   "ratio_justo": 0.843
-  },
-  {
-   "fecha": "2026-12-01T07:04:03.712385+00:00",
-   "marca": "Rolex",
-   "titulo": "ROLEX MENS DATEJUST 1603 STAINLESS STEEL SILVER 36MM JUBILEE $1 NR 12/4",
-   "precio": 1.0,
-   "envio": 0.0,
-   "total": 1.0,
-   "mercado": {
-    "fecha": "2026-12-01",
-    "consulta": "Rolex 1603",
-    "n": 20,
-    "mediana": 408,
-    "p25": 388,
-    "p75": 4500,
-    "min": 238,
-    "max": 4955
-   },
-   "triage": {
-    "modelo": "Rolex Oyster Perpetual Datejust (acero, bisel acanalado, esfera plateada con marcadores de barra, brazalete Jubilee)",
-    "referencia": "1603",
-    "precio_justo_usd": 3500,
-    "interesante": true,
-    "nota": "Ref. 1603 de los años 70 en buen estado, valor de mercado aprox. US$3,000-4,500; el $1 es subasta sin reserva, así que el precio final dependerá de las pujas y conviene verificar autenticidad y estado real antes de pujar."
-   },
-   "vendedor": "purewatches",
-   "valoraciones": 6750,
-   "pct_positivo": "100.0",
-   "url": "https://www.ebay.com/itm/880167551700",
-   "item_id": "v1|880167551700|0",
-   "info": {
-    "departamento": "Men",
-    "referencia": "1603",
-    "modelo_esp": "Rolex Datejust",
-    "caja_mm": "36mm",
-    "material": "Stainless Steel",
-    "ano": null,
-    "movimiento": "Mechanical (Automatic)",
-    "caja_original": null,
-    "papeles": null,
-    "condicion": "Pre-owned - Excellent",
-    "condicion_id": "2990",
-    "condicion_desc": "This Rolex watch is as seen on eBay Live.",
-    "garantia_autenticidad": false,
-    "devoluciones": false,
-    "amarillas": [],
-    "imagenes": [
-     "https://i.ebayimg.com/images/g/PDkAAeSw6eRrDnBd/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/M4kAAeSwvkprDnBd/s-l1600.jpg"
-    ]
-   },
-   "claude": {
-    "veredicto": "dudoso",
-    "modelo": "Rolex Oyster Perpetual Datejust 1603 (acero, bisel acanalado, esfera plateada 'wide boy' con marcadores de barra, Jubilee), de aprox. 1972-73 según el serial 32XXXXX",
-    "estado": "Reloj vintage con desgaste y pátina visibles: esfera con manchas y decoloración en el riel exterior, lúmen envejecido, caja y brazalete con cepillado aceptable",
-    "riesgo_autenticidad": "medio",
-    "completo": false,
-    "razones": [
-     "El precio de US$1 es solo la puja inicial de una subasta sin reserva en eBay Live. No es un precio real. Un 1603 con esfera wide-boy y brazalete Jubilee vale unos US$3,000-4,000 en ventas cerradas, así que solo hay oportunidad si la puja final queda claramente por debajo de ese rango.",
-     "Los comparables de eBay (mediana US$408) no sirven para esta referencia. Parecen piezas sueltas, partes o publicaciones con precios de inicio, y no reflejan ventas reales de un reloj completo.",
-     "La esfera, el bisel acanalado, la fecha con el '6' estilo wide-boy, la marca 'T SWISS T' (tritio) y la corona coinciden con un 1603 de principios de los 70. En las fotos no veo señales claras de réplica.",
-     "La esfera tiene manchas y decoloración en el riel, sobre todo abajo a la derecha, y los marcadores muestran lúmen envejecido. Eso es normal en un reloj de esta edad y no indica repintado. Las agujas se ven grises y sin lúmen visible, y podrían ser de reemplazo o haber sido repasadas. Hay que confirmarlo.",
-     "Faltan fotos del fondo de caja, del movimiento (calibre 1570) y de los números de serie y referencia entre las asas. Sin ellas no puedo verificar si la caja, el cristal y el bisel son originales ni si el movimiento es el correcto.",
-     "La descripción es genérica: 'great condition' y 'tested', con caja y papeles 'as seen on eBay Live'. No dice nada de servicio reciente, pulido ni elongación del brazalete. El anuncio indica que no hay devoluciones ni garantía de autenticidad.",
-     "El vendedor (purewatches, 6,750 valoraciones, 100% positivo) es un dealer establecido. Es solo información y no cambia la valoración del reloj.",
-     "Es probable que se venda sin caja ni papeles. El 1603 vintage es líquido, pero un reloj con la esfera manchada se vende por debajo de uno impecable. Solo conviene pujar con un tope bajo, aproximadamente US$2,300-2,600, para dejar margen a la reventa y a un posible servicio."
-    ],
-    "precio_justo_usd": 3300,
-    "precio_reventa_rd_usd": 3900
-   },
-   "ratio_justo": 0.0
-  }
- ]
+ "alertas_hoy": []
 }
