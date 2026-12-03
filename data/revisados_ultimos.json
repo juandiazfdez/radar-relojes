@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-11-30T20:48:40.194760+00:00",
-  "marca": "Rolex",
-  "titulo": "2016 Rolex GMT-Master II Batman 116710 BLNR Black Steel 40mm Watch Box Papers",
-  "total": 15896.38,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940134990888",
-  "item_id": "v1|940134990888|0",
-  "referencia": "116710",
-  "mercado": {
-   "n": 48,
-   "p25": 12999,
-   "mediana": 13884
-  },
-  "ratio_mercado": 1.223,
-  "motivo": "precio normal (122 % del cuartil bajo de 116710)"
- },
- {
-  "fecha": "2026-11-30T20:48:40.194760+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthere WF3250B9 1280 22mm Small Yellow Gold Diamond Ladies Watch Box",
   "total": 22025.0,
@@ -10980,5 +10963,22 @@
    "nota": "Modelo identificado por la caja octagonal y la esfera blanca con números romanos; la referencia exacta no se distingue en la foto. Con condición Good, el precio pedido de US$3700 está por encima del valor de venta cerrada."
   },
   "motivo": "triage: Modelo identificado por la caja octagonal y la esfera blanca con números romanos; la referencia exacta no se distingue en la foto. Con condición Good, el precio pedido de US$3700 está por encima del valor de venta cerrada. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-03T02:05:37.126674+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Men's Date  Steel Bracelet Watch Only",
+  "total": 3950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920207774424",
+  "item_id": "v1|920207774424|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (aparente vintage, esfera champán con índices, brazalete Oyster de acero)",
+   "referencia": "1501 (probable, no verificable con certeza en la foto)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle."
+  },
+  "motivo": "triage: Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle. (justo 3300)"
  }
 ]
