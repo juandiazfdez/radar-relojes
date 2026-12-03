@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T15:19:16.824131+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $10,000 ROLEX DATEJUST Emerald Diamond 18k Yellow Gold SS Ladies Watch",
-  "total": 3659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307312386323",
-  "item_id": "v1|307312386323|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera de nácar con marcadores verdes (posible esmeralda/diamante)",
-   "referencia": "69173 (probable, por el bisel acanalado y la combinación de metales; confirmar con número de serie y esfera)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor estimado. La esfera con marcadores verdes puede ser personalizada y restar valor; verificar autenticidad y originalidad de la esfera antes de comprar."
-  },
-  "motivo": "triage: Precio pedido cercano al valor estimado. La esfera con marcadores verdes puede ser personalizada y restar valor; verificar autenticidad y originalidad de la esfera antes de comprar. (justo 3400)"
- },
- {
-  "fecha": "2026-12-01T15:19:16.824131+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Lady Tank Solo 3168 W5200002 18K Gold White Quartz 31mm x 24mm Watch",
-  "total": 5288.82,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960261528557",
-  "item_id": "v1|960261528557|0",
-  "referencia": "3168",
-  "mercado": {
-   "n": 1,
-   "p25": 6550,
-   "mediana": 6550
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo (Lady, 31x24 mm), oro amarillo 18K, cuarzo, esfera plateada con números romanos",
-   "referencia": "W5200002",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "El precio pedido de US$5289 supera con holgura el valor de venta real de este modelo de oro amarillo de segunda mano. El título dice 'white' pero la caja de la foto es dorada; conviene verificar el material."
-  },
-  "motivo": "triage: El precio pedido de US$5289 supera con holgura el valor de venta real de este modelo de oro amarillo de segunda mano. El título dice 'white' pero la caja de la foto es dorada; conviene verificar el material. (justo 3800)"
- },
- {
-  "fecha": "2026-12-01T15:19:16.824131+00:00",
-  "marca": "Cartier",
-  "titulo": "Ladies Cartier Tank Française 2384 W51008Q3 Ivory Roman Quartz 20mm Steel Watch",
-  "total": 3248.8,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940136984770",
-  "item_id": "v1|940136984770|0",
-  "referencia": "2384",
-  "mercado": {
-   "n": 35,
-   "p25": 3785,
-   "mediana": 4440
-  },
-  "ratio_mercado": 0.858,
-  "motivo": "precio normal (86 % del cuartil bajo de 2384)"
- },
- {
   "fecha": "2026-12-01T15:34:16.833207+00:00",
   "marca": "Rolex",
   "titulo": "1987 Rolex DateJust 69173 Black Tapestry 18K Yellow Gold Steel Fluted 26mm Watch",
@@ -10882,5 +10825,62 @@
    "nota": "Precio pedido de US$15.000 solo ~6% bajo la estimación conservadora de venta cerrada; sin confirmar caja, papeles ni estado real, no cumple el umbral del 15%."
   },
   "motivo": "triage: Precio pedido de US$15.000 solo ~6% bajo la estimación conservadora de venta cerrada; sin confirmar caja, papeles ni estado real, no cumple el umbral del 15%. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-03T19:36:20.918600+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 18038 36mm 18K Yellow Gold, Champagne Dial, Automatic President",
+  "total": 23999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117555692937",
+  "item_id": "v1|117555692937|0",
+  "referencia": "18038",
+  "mercado": {
+   "n": 20,
+   "p25": 9165,
+   "mediana": 10484
+  },
+  "ratio_mercado": 2.619,
+  "motivo": "precio normal (262 % del cuartil bajo de 18038)"
+ },
+ {
+  "fecha": "2026-12-03T19:36:20.918600+00:00",
+  "marca": "Rolex",
+  "titulo": "Authentic Rolex President Day-Date 228238 228235 228239 Large Watch Box 39141",
+  "total": 649.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168903007903",
+  "item_id": "v1|168903007903|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 33,
+   "p25": 48500,
+   "mediana": 48995
+  },
+  "ratio_mercado": 0.013,
+  "motivo": "demasiado barato (1 % del cuartil bajo): sospechoso"
+ },
+ {
+  "fecha": "2026-12-03T19:36:20.918600+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise W4TA0009 3751 25mm Diamond Steel Ladies Watch Card 2017",
+  "total": 6825.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267862553717",
+  "item_id": "v1|267862553717|0",
+  "referencia": "W4TA0009",
+  "mercado": {
+   "n": 1,
+   "p25": 7990,
+   "mediana": 7990
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française (mediana, acero con bisel de diamantes, esfera plateada con números romanos)",
+   "referencia": "W4TA0009 (3751 según el título)",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado de venta cerrada para este modelo usado en buen estado; no alcanza el descuento del 15 % necesario."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para este modelo usado en buen estado; no alcanza el descuento del 15 % necesario. (justo 5800)"
  }
 ]
