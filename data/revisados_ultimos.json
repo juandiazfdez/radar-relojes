@@ -1,70 +1,6 @@
 [
  {
   "fecha": "2026-12-01T17:49:28.097402+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 116680 Yachtmaster II",
-  "total": 22725.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920206427620",
-  "item_id": "v1|920206427620|0",
-  "referencia": "116680",
-  "mercado": {
-   "n": 27,
-   "p25": 17733,
-   "mediana": 18987
-  },
-  "ratio_mercado": 1.282,
-  "motivo": "precio normal (128 % del cuartil bajo de 116680)"
- },
- {
-  "fecha": "2026-12-01T17:49:28.097402+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Leather 2878",
-  "total": 3907.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128227667058",
-  "item_id": "v1|128227667058|0",
-  "referencia": "2878",
-  "mercado": {
-   "n": 20,
-   "p25": 5235,
-   "mediana": 5498
-  },
-  "ratio_mercado": 0.747,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3100,
-   "riesgo_autenticidad": "medio",
-   "estado": "Desgaste fuerte: bisel y caja muy rayados, posible marca en el cristal, correa gastada. No es 'Excellent'."
-  },
-  "ratio_justo": 1.261,
-  "motivo": "precio normal segun revision (126 % del justo 3100)"
- },
- {
-  "fecha": "2026-12-01T17:49:28.097402+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 1040",
-  "total": 2407.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128227663079",
-  "item_id": "v1|128227663079|0",
-  "referencia": "1040",
-  "mercado": {
-   "n": 3,
-   "p25": 3000,
-   "mediana": 3295
-  },
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier (caja de acero con protector de corona, esfera clara), probablemente cuarzo",
-   "referencia": "1040 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido de US$2408 está unos 20% por encima de un estimado de venta cerrada de ~US$2000 para acero usado en excelente estado; sin caja ni papeles visibles y la referencia no se confirma en la imagen."
-  },
-  "motivo": "triage: Precio pedido de US$2408 está unos 20% por encima de un estimado de venta cerrada de ~US$2000 para acero usado en excelente estado; sin caja ni papeles visibles y la referencia no se confirma en la imagen. (justo 2000)"
- },
- {
-  "fecha": "2026-12-01T17:49:28.097402+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Fastrider Blackshield Auto Chronograph Tachymeter 42mm Black/Red",
   "total": 3799.0,
@@ -10870,5 +10806,56 @@
    "nota": "Precio pedido de US$4000 con envío está por encima del valor de venta cerrada estimado para un 70330B usado en excelente estado; no alcanza el 15 % de descuento."
   },
   "motivo": "triage: Precio pedido de US$4000 con envío está por encima del valor de venta cerrada estimado para un 70330B usado en excelente estado; no alcanza el 15 % de descuento. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-03T21:51:30.667976+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 Rolex Sky-Dweller 326934 Black Stainless Steel Jubilee 18K 42mm Box Papers",
+  "total": 20393.79,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307317108292",
+  "item_id": "v1|307317108292|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller (acero y oro blanco, esfera negra, brazalete Jubilee)",
+   "referencia": "326934",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Precio pedido unos 7% por debajo de una estimación conservadora; no supera el umbral del 15%. La referencia 326934 y el 2021 coinciden con el listado."
+  },
+  "motivo": "triage: Precio pedido unos 7% por debajo de una estimación conservadora; no supera el umbral del 15%. La referencia 326934 y el 2021 coinciden con el listado. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-03T21:51:30.667976+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Skydweller Stainless Steel Blue Oyster 326934 Mint",
+  "total": 20275.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940142972118",
+  "item_id": "v1|940142972118|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, acero con bisel de oro blanco, esfera azul, brazalete Oyster",
+   "referencia": "326934",
+   "precio_justo_usd": 23000,
+   "interesante": false,
+   "nota": "Precio pedido unos 12 % por debajo de la estimación de venta real; no supera el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido unos 12 % por debajo de la estimación de venta real; no supera el umbral del 15 %. (justo 23000)"
+ },
+ {
+  "fecha": "2026-12-03T21:51:30.667976+00:00",
+  "marca": "Cartier",
+  "titulo": "2019 Cartier Ronde Solo 42mm | W6701011 | Full Set",
+  "total": 3295.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940142969927",
+  "item_id": "v1|940142969927|0",
+  "referencia": "W6701011",
+  "mercado": {
+   "n": 13,
+   "p25": 3355,
+   "mediana": 3650
+  },
+  "ratio_mercado": 0.982,
+  "motivo": "precio normal (98 % del cuartil bajo de W6701011)"
  }
 ]
