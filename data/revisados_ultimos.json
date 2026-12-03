@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-30T20:48:40.194760+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Silver Roman Dial, Steel & Yellow Gold, 279173",
-  "total": 19161.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366850209196",
-  "item_id": "v1|366850209196|0",
-  "referencia": "279173",
-  "mercado": {
-   "n": 23,
-   "p25": 17165,
-   "mediana": 18795
-  },
-  "ratio_mercado": 1.116,
-  "motivo": "precio normal (112 % del cuartil bajo de 279173)"
- },
- {
-  "fecha": "2026-11-30T20:48:40.194760+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex 2023 Sea-Dweller 43 With Box Papers & Tags Ref. 126600",
   "total": 12395.0,
   "condicion": "Pre-owned - Excellent",
@@ -10974,5 +10957,28 @@
    "nota": "Precio pedido por encima del retail aproximado (~US$5.200-5.400) y de lo que se cierra en el mercado secundario; no hay descuento suficiente. Referencia no confirmable solo con la foto."
   },
   "motivo": "triage: Precio pedido por encima del retail aproximado (~US$5.200-5.400) y de lo que se cierra en el mercado secundario; no hay descuento suficiente. Referencia no confirmable solo con la foto. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-03T01:35:37.042656+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Chronograph Black Bay - 41mm - 79350 - FULL SET",
+  "total": 3950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920211822733",
+  "item_id": "v1|920211822733|0",
+  "referencia": "79350",
+  "mercado": {
+   "n": 2,
+   "p25": 4919,
+   "mediana": 5909
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41mm (esfera negra, bisel de acero, brazalete de acero)",
+   "referencia": "79350",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$3950 está en línea con el mercado de segunda mano para esta referencia con set completo; no alcanza el descuento del 15 % necesario."
+  },
+  "motivo": "triage: Precio pedido de US$3950 está en línea con el mercado de segunda mano para esta referencia con set completo; no alcanza el descuento del 15 % necesario. (justo 4000)"
  }
 ]
