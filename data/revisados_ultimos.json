@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T02:03:53.005263+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Americaine 2482 18K Yellow Gold Factory Diamond Quartz Full Set",
-  "total": 26495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/117551428393",
-  "item_id": "v1|117551428393|0",
-  "referencia": "2482",
-  "mercado": {
-   "n": 3,
-   "p25": 10925,
-   "mediana": 13495
-  },
-  "triage": {
-   "modelo": "Cartier Tank Américaine (versión pequeña, oro amarillo 18K con bisel de diamantes y brazalete integrado)",
-   "referencia": "2482",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "El precio pedido de US$26,495 supera con mucho el valor de venta cerrada de un Tank Américaine 2482 de oro amarillo con diamantes, aunque esté completo y en buen estado. Aun con caja y papeles, no hay margen de compra."
-  },
-  "motivo": "triage: El precio pedido de US$26,495 supera con mucho el valor de venta cerrada de un Tank Américaine 2482 de oro amarillo con diamantes, aunque esté completo y en buen estado. Aun con caja y papeles, no hay margen de compra. (justo 12000)"
- },
- {
-  "fecha": "2026-12-01T02:18:53.334428+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Chellini Danaos",
-  "total": 9800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257879801051",
-  "item_id": "v1|257879801051|0",
-  "triage": {
-   "modelo": "Rolex Cellini Danaos (posible, bicolor acero/oro rosa con correa de cocodrilo marrón; título con error ortográfico 'Chellini')",
-   "referencia": null,
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "No se puede confirmar la referencia ni el material desde la foto; el título mal escrito y la caja bicolor requieren verificación de autenticidad antes de comprar."
-  },
-  "motivo": "triage: No se puede confirmar la referencia ni el material desde la foto; el título mal escrito y la caja bicolor requieren verificación de autenticidad antes de comprar. (justo 8000)"
- },
- {
-  "fecha": "2026-12-01T02:33:52.828077+00:00",
-  "marca": "Rolex",
-  "titulo": "2017 Rolex DateJust 116263 Turn-O-Graph 36mm Slate 18K Jubilee B&P No Reserve!",
-  "total": 12459.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960259290509",
-  "item_id": "v1|960259290509|0",
-  "referencia": "116263",
-  "mercado": {
-   "n": 10,
-   "p25": 10977,
-   "mediana": 10990
-  },
-  "ratio_mercado": 1.135,
-  "motivo": "precio normal (114 % del cuartil bajo de 116263)"
- },
- {
   "fecha": "2026-12-01T02:48:53.074313+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX Oyster Perpetual Submariner",
@@ -10877,5 +10820,56 @@
    "nota": "Precio pedido de US$23.288 muy por encima del valor de mercado de este modelo de acero, incluso con caja y papeles. Descartado."
   },
   "motivo": "triage: Precio pedido de US$23.288 muy por encima del valor de mercado de este modelo de acero, incluso con caja y papeles. Descartado. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-03T16:51:20.389480+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX SUBMARINER 40MM NO DATE 114060 BLACK CERAMIC STAINLESS STEEL",
+  "total": 11795.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287777051707",
+  "item_id": "v1|287777051707|0",
+  "referencia": "114060",
+  "mercado": {
+   "n": 46,
+   "p25": 11600,
+   "mediana": 12498
+  },
+  "ratio_mercado": 1.017,
+  "motivo": "precio normal (102 % del cuartil bajo de 114060)"
+ },
+ {
+  "fecha": "2026-12-03T16:51:20.389480+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust 16030 SS Mens 36mm Jubilee NICE",
+  "total": 5450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237225434604",
+  "item_id": "v1|237225434604|0",
+  "referencia": "16030",
+  "mercado": {
+   "n": 8,
+   "p25": 710,
+   "mediana": 4028
+  },
+  "ratio_mercado": 7.676,
+  "motivo": "precio normal (768 % del cuartil bajo de 16030)"
+ },
+ {
+  "fecha": "2026-12-03T16:51:20.389480+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Day-Date 36, 18238, Yellow Gold, Champagne Linen Dial, Presiden...",
+  "total": 23055.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/800998279034",
+  "item_id": "v1|800998279034|0",
+  "referencia": "18238",
+  "mercado": {
+   "n": 37,
+   "p25": 15125,
+   "mediana": 20990
+  },
+  "ratio_mercado": 1.524,
+  "motivo": "precio normal (152 % del cuartil bajo de 18238)"
  }
 ]
