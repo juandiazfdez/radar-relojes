@@ -2,23 +2,6 @@
  {
   "fecha": "2026-11-30T23:48:40.716502+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise W51008Q3 Silver Stainless Steel on Bracelet",
-  "total": 3600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267859316285",
-  "item_id": "v1|267859316285|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (tamaño mediano, acero, cuarzo, esfera plateada con números romanos)",
-   "referencia": "W51008Q3",
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "El precio pedido de US$3600 está muy por encima de lo que se vende realmente este modelo de segunda mano en EE. UU., aunque el estado sea excelente."
-  },
-  "motivo": "triage: El precio pedido de US$3600 está muy por encima de lo que se vende realmente este modelo de segunda mano en EE. UU., aunque el estado sea excelente. (justo 2500)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Tank Francaise w51028Q3 Mother Of Pearl Stainless Steel on Steel",
   "total": 4350.0,
   "condicion": "Pre-owned - Excellent",
@@ -10897,5 +10880,22 @@
   },
   "ratio_mercado": 0.948,
   "motivo": "precio normal (95 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-03T15:51:20.480237+00:00",
+  "marca": "Rolex",
+  "titulo": "2003 Rolex Submariner \"Bluesy\" 16613 40mm Two-Tone 18K W/ Box & Papers Serviced",
+  "total": 12000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128231410728",
+  "item_id": "v1|128231410728|0",
+  "referencia": "16613",
+  "mercado": {
+   "n": 88,
+   "p25": 11695,
+   "mediana": 12000
+  },
+  "ratio_mercado": 1.026,
+  "motivo": "precio normal (103 % del cuartil bajo de 16613)"
  }
 ]
