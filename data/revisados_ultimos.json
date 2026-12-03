@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1991 Datejust 36 16234",
-  "total": 8540.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407400607367",
-  "item_id": "v1|407400607367|0",
-  "referencia": "16234",
-  "mercado": {
-   "n": 35,
-   "p25": 6160,
-   "mediana": 6424
-  },
-  "ratio_mercado": 1.386,
-  "motivo": "precio normal (139 % del cuartil bajo de 16234)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K White Gold Datejust 36mm Watch Factory Box And Papers 116189",
-  "total": 26500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960258887325",
-  "item_id": "v1|960258887325|0",
-  "referencia": "116189",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 36 oro blanco 18K, bisel de diamantes, esfera chocolate",
-   "referencia": "116189",
-   "precio_justo_usd": 23000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26,500 queda por encima del rango de venta cerrada estimado; correa no estándar y estado 'Good' limitan el valor. Conviene verificar referencia y diamantes."
-  },
-  "motivo": "triage: Precio pedido de US$26,500 queda por encima del rango de venta cerrada estimado; correa no estándar y estado 'Good' limitan el valor. Conviene verificar referencia y diamantes. (justo 23000)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise W51008Q3 Silver Stainless Steel on Bracelet",
   "total": 3600.0,
@@ -10903,5 +10863,39 @@
    "nota": "Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar."
   },
   "motivo": "triage: Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-03T15:36:20.223840+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 18k Rose Gold/Steel Wimbledon Watch +Card '23 126231",
+  "total": 16950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117555435371",
+  "item_id": "v1|117555435371|0",
+  "referencia": "126231",
+  "mercado": {
+   "n": 28,
+   "p25": 16025,
+   "mediana": 17120
+  },
+  "ratio_mercado": 1.058,
+  "motivo": "precio normal (106 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-03T15:36:20.223840+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Reverse Pand Chronograph 79360N",
+  "total": 4265.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206744231394",
+  "item_id": "v1|206744231394|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 60,
+   "p25": 4500,
+   "mediana": 4682
+  },
+  "ratio_mercado": 0.948,
+  "motivo": "precio normal (95 % del cuartil bajo de 79360N)"
  }
 ]
