@@ -1,90 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T03:48:52.875150+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41mm jubilee two tone",
-  "total": 19000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327486154397",
-  "item_id": "v1|327486154397|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 bicolor (Oystersteel y oro amarillo 18k) con brazalete Jubilee, esfera plateada y bisel liso",
-   "referencia": "126303",
-   "precio_justo_usd": 14500,
-   "interesante": false,
-   "nota": "El precio pedido supera en unos 30 % el valor de venta cerrada estimado para esta referencia en estado bueno; no es una oportunidad."
-  },
-  "motivo": "triage: El precio pedido supera en unos 30 % el valor de venta cerrada estimado para esta referencia en estado bueno; no es una oportunidad. (justo 14500)"
- },
- {
-  "fecha": "2026-12-01T03:48:52.875150+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster Men's Auto SS Bracelet Chrono XL w/ Box",
-  "total": 4650.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206738280988",
-  "item_id": "v1|206738280988|0",
-  "triage": {
-   "modelo": "Cartier Roadster Chronograph XL, acero, pulsera, automático (caja con texto 'Automatic, Stainless Steel, Chronograph, Swiss Made')",
-   "referencia": "2618 o W62020X6 (probable, no confirmada en la imagen)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido un ~7% por debajo de la estimación conservadora de venta cerrada con caja; no alcanza el umbral del 15%. Verificar referencia, papeles y estado real."
-  },
-  "motivo": "triage: Precio pedido un ~7% por debajo de la estimación conservadora de venta cerrada con caja; no alcanza el umbral del 15%. Verificar referencia, papeles y estado real. (justo 5000)"
- },
- {
-  "fecha": "2026-12-01T04:03:53.447610+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 126613LN 41mm Black Ceramic Stainless Steel Box Paper",
-  "total": 17195.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206698759730",
-  "item_id": "v1|206698759730|0",
-  "referencia": "126613LN",
-  "mercado": {
-   "n": 20,
-   "p25": 17250,
-   "mediana": 17498
-  },
-  "ratio_mercado": 0.997,
-  "motivo": "precio normal (100 % del cuartil bajo de 126613LN)"
- },
- {
-  "fecha": "2026-12-01T04:03:53.447610+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Oyster Prince Big Rose Automatic",
-  "total": 1450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920203998795",
-  "item_id": "v1|920203998795|0",
-  "triage": {
-   "modelo": "Tudor Oyster Prince Big Rose Automatic (vintage)",
-   "referencia": null,
-   "precio_justo_usd": 1600,
-   "interesante": false,
-   "nota": "Esfera de la era Big Rose; la referencia no es legible en la foto. Precio justo estimado a la baja por estado 'Good' y posible servicio o piezas no originales. Con 1450 USD el margen no alcanza el 15 %."
-  },
-  "motivo": "triage: Esfera de la era Big Rose; la referencia no es legible en la foto. Precio justo estimado a la baja por estado 'Good' y posible servicio o piezas no originales. Con 1450 USD el margen no alcanza el 15 %. (justo 1600)"
- },
- {
-  "fecha": "2026-12-01T04:33:53.049089+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 Rolex Submariner Date 126610LN 41mm Black Ceramic Stainless Steel Box Paper",
-  "total": 14795.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206708569331",
-  "item_id": "v1|206708569331|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 86,
-   "p25": 14264,
-   "mediana": 14952
-  },
-  "ratio_mercado": 1.037,
-  "motivo": "precio normal (104 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-01T04:33:53.049089+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust 179173 26mm 2009 Fullset 18k Gold & Steel Watch",
@@ -10877,5 +10792,102 @@
    "nota": "Precio pedido por encima del mercado gris para un Pelagos FXD GMT nuevo. La referencia 2542G267NU no tiene el formato habitual de Tudor, así que conviene verificarla."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para un Pelagos FXD GMT nuevo. La referencia 2542G267NU no tiene el formato habitual de Tudor, así que conviene verificarla. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-03T17:21:20.090510+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Submariner Date 126610LN, One Owner - Full Set & Warranty",
+  "total": 14895.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307316641037",
+  "item_id": "v1|307316641037|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 85,
+   "p25": 14264,
+   "mediana": 14990
+  },
+  "ratio_mercado": 1.044,
+  "motivo": "precio normal (104 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-03T17:21:20.090510+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 2 RED/BLUE 16710N Stainless Steel 40MM Preowned BOX & PAPERS",
+  "total": 17322.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336927796603",
+  "item_id": "v1|336927796603|0",
+  "referencia": "16710N",
+  "mercado": {
+   "n": 1,
+   "p25": 14468,
+   "mediana": 14468
+  },
+  "triage": {
+   "modelo": "Rolex GMT-Master II 'Pepsi' (bisel rojo/azul), acero 40 mm",
+   "referencia": "16710 según el título; la foto parece una GMT-Master II Pepsi más reciente (posiblemente 126710BLRO), por verificar",
+   "precio_justo_usd": 12500,
+   "interesante": false,
+   "nota": "El título indica 16710 (~US$11-13k con caja y papeles), pero la referencia no se puede confirmar en la foto. Si fuera 126710BLRO el precio sería mayor, pero el precio pedido no supera el umbral del 15 %. Pedir fotos del caso y del número de referencia."
+  },
+  "motivo": "triage: El título indica 16710 (~US$11-13k con caja y papeles), pero la referencia no se puede confirmar en la foto. Si fuera 126710BLRO el precio sería mayor, pero el precio pedido no supera el umbral del 15 %. Pedir fotos del caso y del número de referencia. (justo 12500)"
+ },
+ {
+  "fecha": "2026-12-03T17:21:20.090510+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sky-Dweller 42mm 336934-0002 2026 Unworn – Watch & Card",
+  "total": 27500.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/147710114596",
+  "item_id": "v1|147710114596|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller 42mm (acero Oystersteel y oro blanco, esfera verde, brazalete Jubilee)",
+   "referencia": "336934",
+   "precio_justo_usd": 28000,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado sin caja ni papeles; solo tarjeta de garantía. Verificar la referencia y la autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado sin caja ni papeles; solo tarjeta de garantía. Verificar la referencia y la autenticidad antes de comprar. (justo 28000)"
+ },
+ {
+  "fecha": "2026-12-03T17:21:20.090510+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II, 126715CHNR, Rose Gold, Black Dial, Black & Brown \"Root B...",
+  "total": 42507.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366857181104",
+  "item_id": "v1|366857181104|0",
+  "referencia": "126715CHNR",
+  "mercado": {
+   "n": 10,
+   "p25": 47270,
+   "mediana": 48494
+  },
+  "ratio_mercado": 0.899,
+  "motivo": "precio normal (90 % del cuartil bajo de 126715CHNR)"
+ },
+ {
+  "fecha": "2026-12-03T17:21:20.090510+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 1926 Automatic 36mm Box Papers Card White Tag model 91450-0001 Year 2026",
+  "total": 1995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128231531441",
+  "item_id": "v1|128231531441|0",
+  "referencia": "91450-0001",
+  "mercado": {
+   "n": 1,
+   "p25": 1500,
+   "mediana": 1500
+  },
+  "triage": {
+   "modelo": "Tudor 1926 Automatic 36mm, esfera blanca texturizada, indices y manecillas doradas, acero, ventana de fecha",
+   "referencia": "91450-0001",
+   "precio_justo_usd": 2900,
+   "interesante": false,
+   "nota": "Precio ~31% bajo mercado, pero el titulo dice 'Year 2026' y la foto es borrosa; tanta diferencia con el precio de venta cerrada sugiere replica o listado enganoso. Verificar serie y papeles antes de comprar."
+  },
+  "motivo": "triage: Precio ~31% bajo mercado, pero el titulo dice 'Year 2026' y la foto es borrosa; tanta diferencia con el precio de venta cerrada sugiere replica o listado enganoso. Verificar serie y papeles antes de comprar. (justo 2900)"
  }
 ]
