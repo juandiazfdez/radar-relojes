@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T20:48:40.194760+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere WF3250B9 1280 22mm Small Yellow Gold Diamond Ladies Watch Box",
-  "total": 22025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257879499250",
-  "item_id": "v1|257879499250|0",
-  "referencia": "1280",
-  "mercado": {
-   "n": 1,
-   "p25": 8967,
-   "mediana": 8967
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de tamaño pequeño, oro amarillo con bisel de diamantes, cuarzo, esfera plateada texturizada",
-   "referencia": "WF3250B9",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido de US$22,025 está muy por encima del valor de venta real de esta referencia en oro amarillo con diamantes, incluso con caja. No es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$22,025 está muy por encima del valor de venta real de esta referencia en oro amarillo con diamantes, incluso con caja. No es una oportunidad. (justo 13000)"
- },
- {
-  "fecha": "2026-11-30T21:03:40.584608+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust 28, 279174, Steel & White Gold, White Roman, Oyster Bracelet",
-  "total": 14369.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800986499315",
-  "item_id": "v1|800986499315|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 14,
-   "p25": 13999,
-   "mediana": 15148
-  },
-  "ratio_mercado": 1.026,
-  "motivo": "precio normal (103 % del cuartil bajo de 279174)"
- },
- {
   "fecha": "2026-11-30T21:03:40.584608+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Steel Yellow Gold Anniversary MOP Diamond Ladies Watch 179173",
@@ -10980,5 +10940,45 @@
    "nota": "Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle."
   },
   "motivo": "triage: Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-03T02:20:36.793846+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126619LB",
+  "total": 38850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267861858259",
+  "item_id": "v1|267861858259|0",
+  "referencia": "126619LB",
+  "mercado": {
+   "n": 15,
+   "p25": 39900,
+   "mediana": 39990
+  },
+  "ratio_mercado": 0.974,
+  "motivo": "precio normal (97 % del cuartil bajo de 126619LB)"
+ },
+ {
+  "fecha": "2026-12-03T02:20:36.793846+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos LM Watch Santos de Large Green WSSA0062 - Inventory 9534",
+  "total": 7899.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287775738711",
+  "item_id": "v1|287775738711|0",
+  "referencia": "WSSA0062",
+  "mercado": {
+   "n": 3,
+   "p25": 7899,
+   "mediana": 8200
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (LM), esfera verde, brazalete de acero",
+   "referencia": "WSSA0062",
+   "precio_justo_usd": 6300,
+   "interesante": false,
+   "nota": "Precio pedido cercano al retail; el usado de esta referencia suele venderse unos 15-20 % por debajo, sin descuento claro."
+  },
+  "motivo": "triage: Precio pedido cercano al retail; el usado de esta referencia suele venderse unos 15-20 % por debajo, sin descuento claro. (justo 6300)"
  }
 ]
