@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu W69001Z2 18K Yellow Gold Ladies Watch",
-  "total": 14999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366850277292",
-  "item_id": "v1|366850277292|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33 mm, oro amarillo 18K, esfera plateada, cuarzo, damas",
-   "referencia": "W69001Z2",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de reventa estimado para esta referencia de oro amarillo, sin caja ni papeles confirmados; no cumple el margen mínimo del 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de reventa estimado para esta referencia de oro amarillo, sin caja ni papeles confirmados; no cumple el margen mínimo del 15 %. (justo 11000)"
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Pelagos Ultra 43mm Titanium M2543C1A7NU-0001",
-  "total": 5795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880166324087",
-  "item_id": "v1|880166324087|0",
-  "triage": {
-   "modelo": "Tudor Pelagos (titanio, bisel cerámico negro, esfera negra, brazalete de titanio)",
-   "referencia": null,
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "La referencia M2543C1A7NU no corresponde a un Pelagos conocido; el precio pedido supera el retail y el mercado secundario de un Pelagos de titanio nuevo, y el listado parece poco fiable."
-  },
-  "motivo": "triage: La referencia M2543C1A7NU no corresponde a un Pelagos conocido; el precio pedido supera el retail y el mercado secundario de un Pelagos de titanio nuevo, y el listado parece poco fiable. (justo 3600)"
- },
- {
   "fecha": "2026-11-30T21:48:40.690758+00:00",
   "marca": "Rolex",
   "titulo": "NEW 2026 Rolex GMT-Master II Bruce Wayne 40mm 126710GRNR Jubilee (STICKERED)",
@@ -10974,5 +10940,45 @@
    "nota": "Parece un 1680 de los años 70-80 con esfera y bisel azules, pero la foto es borrosa y no muestra caja de cierre, asa ni movimiento. Hay que verificar autenticidad, posible restauración de esfera o bisel y papeles antes de comprar."
   },
   "motivo": "triage: Parece un 1680 de los años 70-80 con esfera y bisel azules, pero la foto es borrosa y no muestra caja de cierre, asa ni movimiento. Hay que verificar autenticidad, posible restauración de esfera o bisel y papeles antes de comprar. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-03T04:50:48.147501+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 16610 stainless 40mm box & papers",
+  "total": 13999.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287775923405",
+  "item_id": "v1|287775923405|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 80,
+   "p25": 9900,
+   "mediana": 10370
+  },
+  "ratio_mercado": 1.414,
+  "motivo": "precio normal (141 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-03T04:50:48.147501+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Airking Precision 14010M Black K Serial 2000/01 3130 Cal",
+  "total": 2950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960267407856",
+  "item_id": "v1|960267407856|0",
+  "referencia": "14010M",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Air-King Precision (esfera negra, acero)",
+   "referencia": "14010M",
+   "precio_justo_usd": 2700,
+   "interesante": false,
+   "nota": "El precio pedido está por encima del valor estimado para un 14010M de 2000/01 en estado Good. La foto no permite confirmar el calibre 3130 ni la autenticidad, y la caja de Service Division no garantiza el origen del reloj."
+  },
+  "motivo": "triage: El precio pedido está por encima del valor estimado para un 14010M de 2000/01 en estado Good. La foto no permite confirmar el calibre 3130 ni la autenticidad, y la caja de Service Division no garantiza el origen del reloj. (justo 2700)"
  }
 ]
