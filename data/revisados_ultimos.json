@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T05:48:52.674329+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster Men's Auto SS Bracelet Chrono XL w/ Box",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206738424638",
-  "item_id": "v1|206738424638|0",
-  "triage": {
-   "modelo": "Cartier Roadster Chronograph XL, acero automático (caja con grabado de reverso visible)",
-   "referencia": "2618 (probable, no verificable en la imagen)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido cerca del valor de mercado para este modelo en estado excelente con caja; no hay descuento de al menos 15 %. Confirmar referencia y autenticidad con fotos del movimiento y los números de serie."
-  },
-  "motivo": "triage: Precio pedido cerca del valor de mercado para este modelo en estado excelente con caja; no hay descuento de al menos 15 %. Confirmar referencia y autenticidad con fotos del movimiento y los números de serie. (justo 4300)"
- },
- {
-  "fecha": "2026-12-01T06:04:03.683953+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Watch 36mm Oystersteel Datejust",
-  "total": 13000.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307311514806",
-  "item_id": "v1|307311514806|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 (acero Oystersteel, esfera clara)",
-   "referencia": "126200 (probable, no verificable en la foto)",
-   "precio_justo_usd": 9500,
-   "interesante": false,
-   "nota": "Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse."
-  },
-  "motivo": "triage: Precio pedido de US$13,000 muy por encima del mercado secundario para un Datejust 36 de acero nuevo con papeles; la foto es de baja resolución, así que la referencia debe confirmarse. (justo 9500)"
- },
- {
-  "fecha": "2026-12-01T06:34:04.455957+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm Blue Dial, Fluted Jubilee, Stainless Steel (68274)",
-  "total": 7307.29,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860189305211",
-  "item_id": "v1|860189305211|0",
-  "referencia": "68274",
-  "mercado": {
-   "n": 34,
-   "p25": 8000,
-   "mediana": 9378
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 68274)"
- },
- {
-  "fecha": "2026-12-01T07:04:03.712385+00:00",
-  "marca": "Rolex",
-  "titulo": "2006 PAPER ROLEX EXPLORER I 114270 36MM STEEL OYSTER BLACK 3-6-9 $1 NR 12/4",
-  "total": 1.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800988104397",
-  "item_id": "v1|800988104397|0",
-  "referencia": "114270",
-  "mercado": {
-   "n": 10,
-   "p25": 7125,
-   "mediana": 7654
-  },
-  "ratio_mercado": 0.0,
-  "motivo": "demasiado barato (0 % del cuartil bajo): sospechoso"
- },
- {
   "fecha": "2026-12-01T07:04:03.712385+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX MENS DATEJUST 1603 STAINLESS STEEL SILVER 36MM JUBILEE $1 NR 12/4",
@@ -10877,5 +10809,85 @@
   },
   "ratio_mercado": 1.096,
   "motivo": "precio normal (110 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2026-12-03T18:21:20.352239+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710BLNR Batgirl Jubilee 2020 Excellent Watch & Card",
+  "total": 19000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147710195589",
+  "item_id": "v1|147710195589|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 18149,
+   "mediana": 18900
+  },
+  "ratio_mercado": 1.047,
+  "motivo": "precio normal (105 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-03T18:21:20.352239+00:00",
+  "marca": "Cartier",
+  "titulo": "Authentic  Cartier Santos Demoiselle 2701 Stainless Steel 26mm  Watch Excellent ",
+  "total": 5969.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900143314664",
+  "item_id": "v1|900143314664|0",
+  "referencia": "2701",
+  "mercado": {
+   "n": 3,
+   "p25": 4030,
+   "mediana": 4888
+  },
+  "triage": {
+   "modelo": "Cartier Santos Demoiselle (acero, cuarzo, esfera crema con números romanos)",
+   "referencia": "2701",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado usado de la 2701 en acero; el listado de US$5969 no parece justificado."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado usado de la 2701 en acero; el listado de US$5969 no parece justificado. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-03T18:21:20.352239+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 New Tudor Ranger Black 11/26 Stickered Ref# 79930 36mm",
+  "total": 3448.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257884056201",
+  "item_id": "v1|257884056201|0",
+  "referencia": "79930",
+  "mercado": {
+   "n": 4,
+   "p25": 3495,
+   "mediana": 3589
+  },
+  "triage": {
+   "modelo": "Tudor Ranger 36 mm (esfera negra, numerales arábigos, brazalete de acero)",
+   "referencia": "M79930 (79930)",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Reloj nuevo de producción actual; el precio pedido (3448 con envío) está por encima del mercado gris estimado y no hay descuento suficiente."
+  },
+  "motivo": "triage: Reloj nuevo de producción actual; el precio pedido (3448 con envío) está por encima del mercado gris estimado y no hay descuento suficiente. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-03T18:21:20.352239+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor Black Bay 54 Lagoon Blue 37mm 11/26 Ref. 79000",
+  "total": 5198.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257884050913",
+  "item_id": "v1|257884050913|0",
+  "referencia": "79000",
+  "mercado": {
+   "n": 14,
+   "p25": 4049,
+   "mediana": 4199
+  },
+  "ratio_mercado": 1.284,
+  "motivo": "precio normal (128 % del cuartil bajo de 79000)"
  }
 ]
