@@ -1,119 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T23:18:39.868250+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee 1567 W20012C4 White Roman Steel on Steel & Gold",
-  "total": 5900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267859294237",
-  "item_id": "v1|267859294237|0",
-  "referencia": "1567",
-  "mercado": {
-   "n": 7,
-   "p25": 4500,
-   "mediana": 5395
-  },
-  "ratio_mercado": 1.311,
-  "motivo": "precio normal (131 % del cuartil bajo de 1567)"
- },
- {
-  "fecha": "2026-11-30T23:18:39.868250+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince Date+Day 36mm Ref. 76214 – Silver Sunburst Diamond– 18k White Gold",
-  "total": 2890.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287770482548",
-  "item_id": "v1|287770482548|0",
-  "referencia": "76214",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Prince Date+Day (Oyster Prince) con bisel de oro blanco de 18k y esfera plateada con marcadores de diamante",
-   "referencia": "76214",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado, sin descuento claro. Verificar que la esfera con diamantes sea original (son comunes las esferas reemplazadas o modificadas), la autenticidad del bisel de oro blanco y pedir caja y papeles."
-  },
-  "motivo": "triage: Precio cercano al mercado, sin descuento claro. Verificar que la esfera con diamantes sea original (son comunes las esferas reemplazadas o modificadas), la autenticidad del bisel de oro blanco y pedir caja y papeles. (justo 3000)"
- },
- {
-  "fecha": "2026-11-30T23:33:40.547790+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1978 Datejust 36 16014",
-  "total": 6770.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407400581747",
-  "item_id": "v1|407400581747|0",
-  "referencia": "16014",
-  "mercado": {
-   "n": 10,
-   "p25": 5099,
-   "mediana": 5099
-  },
-  "ratio_mercado": 1.328,
-  "motivo": "precio normal (133 % del cuartil bajo de 16014)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ref 6615 Oyster Perpetual 18k Solid Gold Ladies 1960s Automatic RA784B",
-  "total": 7600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257879685486",
-  "item_id": "v1|257879685486|0",
-  "referencia": "6615",
-  "mercado": {
-   "n": 1,
-   "p25": 5390,
-   "mediana": 5390
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual dama 18k oro amarillo, años 60 (automático)",
-   "referencia": "6615 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido de US$7600 muy por encima del valor de cierre estimado para un vintage de oro 18k en estado Good; correa verde no original. Requiere verificar referencia y calibre."
-  },
-  "motivo": "triage: Precio pedido de US$7600 muy por encima del valor de cierre estimado para un vintage de oro 18k en estado Good; correa verde no original. Requiere verificar referencia y calibre. (justo 4500)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Ref 1601 Datejust 1970s 36mm 18k SS Mens Vintage Automatic RA850S",
-  "total": 8990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267859314759",
-  "item_id": "v1|267859314759|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm, bisel acanalado de oro y acero, esfera negra (años 70)",
-   "referencia": "1601/1603 (probablemente 1603 por el bisel bicolor; el título indica 1601)",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para esta referencia bicolor de los 70 en estado Good. La referencia del título no coincide del todo con lo que se ve."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para esta referencia bicolor de los 70 en estado Good. La referencia del título no coincide del todo con lo que se ve. (justo 4800)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 2001 Datejust 36 16220",
-  "total": 7970.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407400611910",
-  "item_id": "v1|407400611910|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 35,
-   "p25": 6000,
-   "mediana": 6855
-  },
-  "ratio_mercado": 1.328,
-  "motivo": "precio normal (133 % del cuartil bajo de 16220)"
- },
- {
   "fecha": "2026-11-30T23:48:40.716502+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 1991 Datejust 36 16234",
@@ -10915,5 +10801,107 @@
   },
   "ratio_mercado": 1.112,
   "motivo": "precio normal (111 % del cuartil bajo de 116000)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex President 31mm 18K Yellow Gold",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940142285241",
+  "item_id": "v1|940142285241|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 mm en oro amarillo 18K con brazalete President (posible 68278)",
+   "referencia": "68278 (probable, verificar en el reverso de la caja)",
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Bisel acanalado, esfera champán y brazalete President en oro 18K; el precio pedido de US$16.500 queda por encima del valor de venta cerrada estimado."
+  },
+  "motivo": "triage: Bisel acanalado, esfera champán y brazalete President en oro 18K; el precio pedido de US$16.500 queda por encima del valor de venta cerrada estimado. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "Ladies’ Rolex Two-Tone Datejust with Jubilee Bracelet",
+  "total": 7500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940142285191",
+  "item_id": "v1|940142285191|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero y oro amarillo de 18 k, bisel acanalado, brazalete Jubilee",
+   "referencia": "69173 (posible 79173, según generación y detalles no visibles)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Modelo común y de mercado conocido; el precio pedido de US$7.500 está muy por encima de lo que se vende realmente para estado Good, incluso con la generación más reciente."
+  },
+  "motivo": "triage: Modelo común y de mercado conocido; el precio pedido de US$7.500 está muy por encima de lo que se vende realmente para estado Good, incluso con la generación más reciente. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Skydweller 326933 SS/18k Yellow Gold White Jubilee Mint",
+  "total": 20950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377700168013",
+  "item_id": "v1|377700168013|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, acero y oro amarillo 18k, bisel acanalado, esfera blanca, brazalete Jubilee",
+   "referencia": "326933",
+   "precio_justo_usd": 29000,
+   "interesante": false,
+   "nota": "Precio pedido ~28% bajo el mercado, demasiado bajo para un Sky-Dweller bicolor actual: alto riesgo de replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo."
+  },
+  "motivo": "triage: Precio pedido ~28% bajo el mercado, demasiado bajo para un Sky-Dweller bicolor actual: alto riesgo de replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo. (justo 29000)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "Pre-Owned Rolex Oyster Perpetual Date 15200, 34mm",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940142282837",
+  "item_id": "v1|940142282837|0",
+  "referencia": "15200",
+  "mercado": {
+   "n": 17,
+   "p25": 5000,
+   "mediana": 5500
+  },
+  "ratio_mercado": 1.3,
+  "motivo": "precio normal (130 % del cuartil bajo de 15200)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "Pre-Owned Rolex Submariner 116610LN, 40mm, Circa 2016",
+  "total": 14900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940142282748",
+  "item_id": "v1|940142282748|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 62,
+   "p25": 12750,
+   "mediana": 13494
+  },
+  "ratio_mercado": 1.169,
+  "motivo": "precio normal (117 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-03T15:21:00.054136+00:00",
+  "marca": "Rolex",
+  "titulo": "PAPERS Rolex Sky-Dweller BLACK 42mm 18K Gold Stainless Steel 326934 OYSTER BOX",
+  "total": 16313.38,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960269362682",
+  "item_id": "v1|960269362682|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller 42mm, acero y oro blanco, esfera negra, brazalete Oyster",
+   "referencia": "326934",
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar."
+  },
+  "motivo": "triage: Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar. (justo 20000)"
  }
 ]
