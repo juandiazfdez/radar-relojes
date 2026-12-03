@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-11-30T20:03:39.914398+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 16570 “Polar” P Serial 2001 w/SEL",
-  "total": 8065.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820418471848",
-  "item_id": "v1|820418471848|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 39,
-   "p25": 8500,
-   "mediana": 9000
-  },
-  "ratio_mercado": 0.949,
-  "motivo": "precio normal (95 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-11-30T20:03:39.914398+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Datejust Bluestick Jubilee 126300 41mm Full Set",
-  "total": 11500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880166145260",
-  "item_id": "v1|880166145260|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 17,
-   "p25": 10092,
-   "mediana": 10499
-  },
-  "ratio_mercado": 1.14,
-  "motivo": "precio normal (114 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-11-30T20:03:39.914398+00:00",
   "marca": "Cartier",
   "titulo": "Vintage Cartier Ellipse 18k Solid Gold 26MM Ladies Quartz Watch Serviced ",
   "total": 11999.0,
@@ -10951,5 +10917,59 @@
   },
   "ratio_mercado": 0.951,
   "motivo": "precio normal (95 % del cuartil bajo de W1018355)"
+ },
+ {
+  "fecha": "2026-12-03T00:20:36.809509+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier W2SA0009 Two Tone Large Model",
+  "total": 8530.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206740337565",
+  "item_id": "v1|206740337565|0",
+  "referencia": "W2SA0009",
+  "mercado": {
+   "n": 11,
+   "p25": 10300,
+   "mediana": 10495
+  },
+  "ratio_mercado": 0.828,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 7100,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: rayones en bisel de oro y golpes en caja y lados; caja incompleta"
+  },
+  "ratio_justo": 1.201,
+  "motivo": "precio normal segun revision (120 % del justo 7100)"
+ },
+ {
+  "fecha": "2026-12-03T00:20:36.809509+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Grantour 41mm Automatic 20050N Full Set",
+  "total": 2134.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147710857969",
+  "item_id": "v1|147710857969|0",
+  "referencia": "20050N",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "TUDOR Grantour 41mm (automático, esfera negra, brazalete de acero)",
+   "referencia": "20050N",
+   "precio_justo_usd": 2600,
+   "interesante": true,
+   "nota": "Precio ~18% bajo una estimación conservadora de venta cerrada; verificar autenticidad, fecha y que el juego completo esté incluido."
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado visual, con rayones leves en brazalete y caja; faltan fotos de fondo de caja, caja y papeles"
+  },
+  "ratio_justo": 1.067,
+  "motivo": "precio normal segun revision (107 % del justo 2000)"
  }
 ]
