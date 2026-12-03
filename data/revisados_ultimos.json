@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-01T18:34:28.000488+00:00",
   "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph M79360N 08/26 BNIB!!",
-  "total": 5500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257880812622",
-  "item_id": "v1|257880812622|0",
-  "referencia": "M79360N",
-  "mercado": {
-   "n": 23,
-   "p25": 6249,
-   "mediana": 9499
-  },
-  "ratio_mercado": 0.88,
-  "motivo": "precio normal (88 % del cuartil bajo de M79360N)"
- },
- {
-  "fecha": "2026-12-01T18:34:28.000488+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph Watch M79360N 10/26 BNIB",
-  "total": 5500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257880812626",
-  "item_id": "v1|257880812626|0",
-  "referencia": "M79360N",
-  "mercado": {
-   "n": 23,
-   "p25": 6249,
-   "mediana": 9499
-  },
-  "ratio_mercado": 0.88,
-  "motivo": "precio normal (88 % del cuartil bajo de M79360N)"
- },
- {
-  "fecha": "2026-12-01T18:34:28.000488+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Automatic Diver Watch 39mm Stainless Steel 10/2026 BNIB!!!",
-  "total": 5000.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257880812628",
-  "item_id": "v1|257880812628|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 39 (acero, bisel negro, brazalete Jubilee)",
-   "referencia": "M79030N (aproximada, no confirmada en la foto)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$5000 muy por encima del mercado gris para un Black Bay de acero nuevo. Además, la fecha de garantía 10/2026 en el título es inusual y conviene verificarla."
-  },
-  "motivo": "triage: Precio pedido de US$5000 muy por encima del mercado gris para un Black Bay de acero nuevo. Además, la fecha de garantía 10/2026 en el título es inusual y conviene verificarla. (justo 3300)"
- },
- {
-  "fecha": "2026-12-01T18:34:28.000488+00:00",
-  "marca": "Tudor",
   "titulo": "Tudor Black Bay Chrono Flamingo Blue | M79360N-0024 | Brand New, Unworn 2026",
   "total": 10400.0,
   "condicion": "New with box and papers",
@@ -10871,5 +10820,68 @@
    "nota": "Precio pedido de US$4500 está muy por encima del valor de venta cerrada estimado para un Vendôme de cuarzo en oro 18K de este estado; la referencia exacta no se identifica con certeza en la imagen."
   },
   "motivo": "triage: Precio pedido de US$4500 está muy por encima del valor de venta cerrada estimado para un Vendôme de cuarzo en oro 18K de este estado; la referencia exacta no se identifica con certeza en la imagen. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-03T22:21:29.807046+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 PAPERS Rolex GMT-Master II 126710BLNR Batgirl Jubilee 40mm Watch BOX",
+  "total": 18499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168903180322",
+  "item_id": "v1|168903180322|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 18149,
+   "mediana": 18900
+  },
+  "ratio_mercado": 1.019,
+  "motivo": "precio normal (102 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-03T22:21:29.807046+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Automatic 28mm Yellow Gold/Steel Silver Diamond Dial/Bezel 279383",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407408919389",
+  "item_id": "v1|407408919389|0",
+  "referencia": "279383RBR",
+  "mercado": {
+   "n": 8,
+   "p25": 22930,
+   "mediana": 22930
+  },
+  "ratio_mercado": 0.72,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 13800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, buen estado general, con arañazos visibles en el cierre y el brazalete. No es 'Excellent' como dice el listado."
+  },
+  "motivo": "Claude descarto: Sin caja ni papeles. Esta referencia con diamantes tiene un riesgo real de piezas posventa, y sin documentos no hay forma de verificar el origen de la esfera y el bisel.; El bisel parece tener muchas piedras pequeñas y uniformes. Un bisel posventa es común en estos relojes y no puedo confirmar que sea de fábrica. Si es posventa, el valor baja entre US$2,000 y 3,500."
+ },
+ {
+  "fecha": "2026-12-03T22:21:29.807046+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Medium WSTA0105 New - Box and Papers",
+  "total": 4800.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336928057336",
+  "item_id": "v1|336928057336|0",
+  "referencia": "WSTA0105",
+  "mercado": {
+   "n": 1,
+   "p25": 6790,
+   "mediana": 6790
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française Medium (acero, cuarzo, esfera plateada, brazalete integrado)",
+   "referencia": "WSTA0105",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia."
+  },
+  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia. (justo 3400)"
  }
 ]
