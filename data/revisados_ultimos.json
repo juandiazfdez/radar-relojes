@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T18:34:28.000488+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono Flamingo Blue | M79360N-0024 | Brand New, Unworn 2026",
-  "total": 10400.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206739716493",
-  "item_id": "v1|206739716493|0",
-  "referencia": "M79360N-0024",
-  "mercado": {
-   "n": 23,
-   "p25": 6249,
-   "mediana": 9499
-  },
-  "ratio_mercado": 1.664,
-  "motivo": "precio normal (166 % del cuartil bajo de M79360N-0024)"
- },
- {
-  "fecha": "2026-12-01T18:34:28.000488+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79230N Box And Papers Excellent Condition",
-  "total": 3695.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377693649920",
-  "item_id": "v1|377693649920|0",
-  "referencia": "79230N",
-  "mercado": {
-   "n": 19,
-   "p25": 3355,
-   "mediana": 3499
-  },
-  "ratio_mercado": 1.101,
-  "motivo": "precio normal (110 % del cuartil bajo de 79230N)"
- },
- {
-  "fecha": "2026-12-01T18:49:28.295475+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Chocolate Diamond Two Tone Scatter Diamond Oyster",
-  "total": 24995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800990204996",
-  "item_id": "v1|800990204996|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 Oystersteel y Everose, esfera chocolate con diamantes, brazalete Oyster",
-   "referencia": "278271",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$24.995 muy por encima del valor de mercado para este modelo nuevo (aprox. US$14.000-16.000); la referencia parece correcta, pero el precio no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$24.995 muy por encima del valor de mercado para este modelo nuevo (aprox. US$14.000-16.000); la referencia parece correcta, pero el precio no es una oportunidad. (justo 15000)"
- },
- {
   "fecha": "2026-12-01T18:49:28.295475+00:00",
   "marca": "Rolex",
   "titulo": "42161: Rolex Submariner 40, Ref. 16613, Circa 2001. Rolex Box",
@@ -10883,5 +10832,56 @@
    "nota": "Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-03T22:36:30.473913+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex GMT-Master II Bruce Wayne 40mm 126710GRNR Jubilee (STICKERED)",
+  "total": 24250.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147712926407",
+  "item_id": "v1|147712926407|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 72,
+   "p25": 21325,
+   "mediana": 22532
+  },
+  "ratio_mercado": 1.137,
+  "motivo": "precio normal (114 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-03T22:36:30.473913+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT 2 Tone Gold & Stainless Steel Men's Watch 79733 Box & Card",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940143036434",
+  "item_id": "v1|940143036434|0",
+  "referencia": "79733",
+  "mercado": {
+   "n": 7,
+   "p25": 4000,
+   "mediana": 4250
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 79733)"
+ },
+ {
+  "fecha": "2026-12-03T22:36:30.473913+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "total": 1500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920215388737",
+  "item_id": "v1|920215388737|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra, numerales arábigos)",
+   "referencia": "9050",
+   "precio_justo_usd": 1700,
+   "interesante": false,
+   "nota": "Referencia no verificable en la foto; el precio está solo ~12 % por debajo de una estimación conservadora, sin caja ni papeles y con estado 'Good'."
+  },
+  "motivo": "triage: Referencia no verificable en la foto; el precio está solo ~12 % por debajo de una estimación conservadora, sin caja ni papeles y con estado 'Good'. (justo 1700)"
  }
 ]
