@@ -2,57 +2,6 @@
  {
   "fecha": "2026-11-30T22:33:40.685658+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady Datejust - Ref. 6917 - 26mm Stainless Steel & Yellow Gold",
-  "total": 4595.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287770435139",
-  "item_id": "v1|287770435139|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 44,
-   "p25": 3990,
-   "mediana": 4070
-  },
-  "ratio_mercado": 1.152,
-  "motivo": "precio normal (115 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-11-30T22:33:40.685658+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Chocolate Roman, Steel & Rose Gold, 279381RBR",
-  "total": 26748.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206737826596",
-  "item_id": "v1|206737826596|0",
-  "referencia": "279381RBR",
-  "mercado": {
-   "n": 5,
-   "p25": 27447,
-   "mediana": 28146
-  },
-  "ratio_mercado": 0.975,
-  "motivo": "precio normal (97 % del cuartil bajo de 279381RBR)"
- },
- {
-  "fecha": "2026-11-30T22:33:40.685658+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust 28 279381RBR, Mother of Pearl Diamond, Steel & Rose Gold",
-  "total": 29843.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366850364737",
-  "item_id": "v1|366850364737|0",
-  "referencia": "279381RBR",
-  "mercado": {
-   "n": 5,
-   "p25": 27447,
-   "mediana": 28146
-  },
-  "ratio_mercado": 1.087,
-  "motivo": "precio normal (109 % del cuartil bajo de 279381RBR)"
- },
- {
-  "fecha": "2026-11-30T22:33:40.685658+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust, Mother of Pearl Diamond, Steel & Rose Gold, 279381RBR",
   "total": 28146.0,
   "condicion": "New with box and papers",
@@ -10962,5 +10911,63 @@
    "nota": "Precio cercano a mercado para estado Good; descuento de solo ~4-5 %, insuficiente para ser oportunidad. Referencia no confirmada."
   },
   "motivo": "triage: Precio cercano a mercado para estado Good; descuento de solo ~4-5 %, insuficiente para ser oportunidad. Referencia no confirmada. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-03T12:20:59.830937+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex 126000 Green Oyster Perpetual Full Set",
+  "total": 9550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257883689014",
+  "item_id": "v1|257883689014|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 41,
+   "p25": 11812,
+   "mediana": 12485
+  },
+  "ratio_mercado": 0.808,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 9500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto de poco uso, con rayones leves en el cierre; fotos aceptables pero incompletas"
+  },
+  "ratio_justo": 1.005,
+  "motivo": "precio normal segun revision (100 % del justo 9500)"
+ },
+ {
+  "fecha": "2026-12-03T12:20:59.830937+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm Stainless Steel Rhodium Oyster Watch 126300",
+  "total": 11999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147712009588",
+  "item_id": "v1|147712009588|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 15,
+   "p25": 9992,
+   "mediana": 10450
+  },
+  "ratio_mercado": 1.201,
+  "motivo": "precio normal (120 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-03T12:20:59.830937+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay 54 Blue Lagoon 37mm 79000 Full Set Stainless Steel",
+  "total": 5250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366856634751",
+  "item_id": "v1|366856634751|0",
+  "referencia": "79000",
+  "mercado": {
+   "n": 20,
+   "p25": 4253,
+   "mediana": 5385
+  },
+  "ratio_mercado": 1.234,
+  "motivo": "precio normal (123 % del cuartil bajo de 79000)"
  }
 ]
