@@ -1,119 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise w51028Q3 Mother Of Pearl Stainless Steel on Steel",
-  "total": 4350.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267859314364",
-  "item_id": "v1|267859314364|0",
-  "triage": {
-   "modelo": "Cartier Tank Française de acero, cuarzo, esfera de nácar (mother of pearl) rosa",
-   "referencia": "W51028Q3 (según el título del listado)",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "El precio pedido de US$4350 supera con holgura lo que este modelo de acero con esfera de nácar se vende realmente en EE. UU. Aunque sea de estado excelente, no hay margen de compra."
-  },
-  "motivo": "triage: El precio pedido de US$4350 supera con holgura lo que este modelo de acero con esfera de nácar se vende realmente en EE. UU. Aunque sea de estado excelente, no hay margen de compra. (justo 2600)"
- },
- {
-  "fecha": "2026-11-30T23:48:40.716502+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Pelagos FXD Black 42mm Titanium M25717N-0001 Warranty 2031",
-  "total": 4295.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267859314943",
-  "item_id": "v1|267859314943|0",
-  "referencia": "M25717N-0001",
-  "mercado": {
-   "n": 3,
-   "p25": 4150,
-   "mediana": 4500
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD Black 42mm (titanio)",
-   "referencia": "M25717N-0001",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Pelagos FXD de titanio en produccion actual; el precio pedido de US$4295 con envio supera el valor de mercado secundario, y el estado 'Pre-owned' con garantia 2031 es inconsistente."
-  },
-  "motivo": "triage: Pelagos FXD de titanio en produccion actual; el precio pedido de US$4295 con envio supera el valor de mercado secundario, y el estado 'Pre-owned' con garantia 2031 es inconsistente. (justo 3700)"
- },
- {
-  "fecha": "2026-12-01T00:03:40.705688+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Datejust 278381 Two Tone Rose Gold Diamond Dial/Bezel 31mm Automatic Watch",
-  "total": 18010.95,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257879649481",
-  "item_id": "v1|257879649481|0",
-  "referencia": "278381",
-  "mercado": {
-   "n": 4,
-   "p25": 22750,
-   "mediana": 23525
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor (acero y oro rosa) con bisel de diamantes, esfera rosa con marcadores de diamantes y brazalete Jubilee",
-   "referencia": "278381",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio pedido de US$18,011 está muy por encima del valor de mercado usado para esta referencia; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$18,011 está muy por encima del valor de mercado usado para esta referencia; no es una oportunidad. (justo 12000)"
- },
- {
-  "fecha": "2026-12-01T00:03:40.705688+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 1550 34mm Mens 1970s Gold-Capped Automatic RA779S",
-  "total": 8960.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257879704111",
-  "item_id": "v1|257879704111|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (gold-capped, bisel liso, esfera plateada con marcadores dorados)",
-   "referencia": "1550 (según título; la imagen sugiere serie Date 1500/1550 en chapa de oro)",
-   "precio_justo_usd": 1500,
-   "interesante": false,
-   "nota": "Chapado en oro, no macizo, y el código 'RA779S' no corresponde a una referencia Rolex. Con este material se vende muy por debajo de US$8960."
-  },
-  "motivo": "triage: Chapado en oro, no macizo, y el código 'RA779S' no corresponde a una referencia Rolex. Con este material se vende muy por debajo de US$8960. (justo 1500)"
- },
- {
-  "fecha": "2026-12-01T00:03:40.705688+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 116610ln-0001 Pre-owned Box & Papers 2012",
-  "total": 11480.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137976893196",
-  "item_id": "v1|137976893196|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 59,
-   "p25": 12750,
-   "mediana": 13500
-  },
-  "ratio_mercado": 0.9,
-  "motivo": "precio normal (90 % del cuartil bajo de 116610LN)"
- },
- {
-  "fecha": "2026-12-01T00:03:40.705688+00:00",
-  "marca": "Rolex",
-  "titulo": "Unpolished 1987 Pepsi Rolex GMT-Master 16750",
-  "total": 14850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960258920829",
-  "item_id": "v1|960258920829|0",
-  "referencia": "16750",
-  "mercado": {
-   "n": 15,
-   "p25": 12920,
-   "mediana": 15079
-  },
-  "ratio_mercado": 1.149,
-  "motivo": "precio normal (115 % del cuartil bajo de 16750)"
- },
- {
   "fecha": "2026-12-01T00:03:40.705688+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 6564 Oyster Perpetual Mens 1950s 34mm Gold-Capped Vintage Automatic RA789S",
@@ -10897,5 +10783,113 @@
   },
   "ratio_mercado": 1.026,
   "motivo": "precio normal (103 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26 179383, Steel & Yellow Gold, Mother of Pearl E...",
+  "total": 17963.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/800998114406",
+  "item_id": "v1|800998114406|0",
+  "referencia": "179383",
+  "mercado": {
+   "n": 22,
+   "p25": 13970,
+   "mediana": 14569
+  },
+  "ratio_mercado": 1.286,
+  "motivo": "precio normal (129 % del cuartil bajo de 179383)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date President 1803 18k Champagne 36mm Pie Pan Minute Track Watch",
+  "total": 16313.38,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307316578834",
+  "item_id": "v1|307316578834|0",
+  "triage": {
+   "modelo": "Rolex Day-Date President 1803 en oro amarillo 18k, esfera champán tipo pie pan, bisel acanalado de 36 mm",
+   "referencia": "1803",
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Precio pedido bajo para un 1803 pie pan en oro amarillo; podría ser descuento real, pero el listado requiere autenticación antes de considerarlo."
+  },
+  "motivo": "triage: Precio pedido bajo para un 1803 pie pan en oro amarillo; podría ser descuento real, pero el listado requiere autenticación antes de considerarlo. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Quartz Watch Stainless Steel and Yellow Gold 20",
+  "total": 6110.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128231435244",
+  "item_id": "v1|128231435244|0",
+  "triage": {
+   "modelo": "Cartier Tank Française, cuarzo, acero y oro amarillo (tamaño pequeño, aprox. 20 mm)",
+   "referencia": null,
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$6.110 muy por encima del valor de venta cerrada en EE. UU. para este modelo de dos tonos en estado Good; sin caja ni papeles visibles."
+  },
+  "motivo": "triage: Precio pedido de US$6.110 muy por encima del valor de venta cerrada en EE. UU. para este modelo de dos tonos en estado Good; sin caja ni papeles visibles. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier La Dona  2835 W660022I Large Stainless Steel Watch",
+  "total": 5850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147712470568",
+  "item_id": "v1|147712470568|0",
+  "referencia": "2835",
+  "mercado": {
+   "n": 1,
+   "p25": 5289,
+   "mediana": 5289
+  },
+  "triage": {
+   "modelo": "Cartier La Dona (large, acero, brazalete de eslabones)",
+   "referencia": "W660022I",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Precio pedido muy superior al valor de mercado de un La Dona grande de acero usado; el título menciona '2835', que no encaja con este modelo de cuarzo, así que conviene verificar el listado."
+  },
+  "motivo": "triage: Precio pedido muy superior al valor de mercado de un La Dona grande de acero usado; el título menciona '2835', que no encaja con este modelo de cuarzo, así que conviene verificar el listado. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo de Cartier Automatic Watch Stainless Steel 42",
+  "total": 3370.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128231430820",
+  "item_id": "v1|128231430820|0",
+  "triage": {
+   "modelo": "Cartier Ronde Solo de Cartier Automatic 42 mm, acero, esfera plateada con numerales romanos",
+   "referencia": "WSRN0019 (probable, no confirmada desde la imagen)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado para un modelo de acero usado en estado Good; el descuento no llega al 15 % y no se ven caja ni papeles."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado para un modelo de acero usado en estado Good; el descuento no llega al 15 % y no se ven caja ni papeles. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-03T16:06:20.551928+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Demoiselle Quartz Watch Stainless Steel 20",
+  "total": 4225.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128231428067",
+  "item_id": "v1|128231428067|0",
+  "triage": {
+   "modelo": "Cartier Santos Demoiselle (cuarzo, acero, 20 mm, esfera plateada con numerales romanos)",
+   "referencia": "W25064Z5",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4225 está por encima del valor de reventa de uso (aprox. US$2800-3300 con caja y papeles); no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4225 está por encima del valor de reventa de uso (aprox. US$2800-3300 con caja y papeles); no es una oportunidad. (justo 3000)"
  }
 ]
