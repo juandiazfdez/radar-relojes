@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-11-30T22:18:40.166013+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex DateJust 68274 Silver Tapestry Midsize 18K Steel Jubilee 31mm Watch Box",
-  "total": 7124.64,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267859257895",
-  "item_id": "v1|267859257895|0",
-  "referencia": "68274",
-  "mercado": {
-   "n": 33,
-   "p25": 8000,
-   "mediana": 9378
-  },
-  "ratio_mercado": 0.891,
-  "motivo": "precio normal (89 % del cuartil bajo de 68274)"
- },
- {
   "fecha": "2026-11-30T22:33:40.685658+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust, Rosé Diamond, Steel & Rose Gold, 279381RBR",
@@ -10962,5 +10945,22 @@
   },
   "ratio_mercado": 0.943,
   "motivo": "precio normal (94 % del cuartil bajo de 116503)"
+ },
+ {
+  "fecha": "2026-12-03T11:06:00.499748+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex geneve Cellini Women",
+  "total": 1505.47,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/227642893091",
+  "item_id": "v1|227642893091|0",
+  "triage": {
+   "modelo": "Reloj de pulsera femenino con brazalete dorado texturizado; posible modelo tipo Cellini, pero el título 'Geneve' sugiere una marca genérica o de fantasía, no Rolex",
+   "referencia": null,
+   "precio_justo_usd": 600,
+   "interesante": false,
+   "nota": "Vendido 'para piezas o no funciona' y con título que mezcla Rolex con 'Geneve'; sin número de referencia ni pruebas de autenticidad, el precio de US$1505 no es atractivo y el listado parece engañoso."
+  },
+  "motivo": "triage: Vendido 'para piezas o no funciona' y con título que mezcla Rolex con 'Geneve'; sin número de referencia ni pruebas de autenticidad, el precio de US$1505 no es atractivo y el listado parece engañoso. (justo 600)"
  }
 ]
