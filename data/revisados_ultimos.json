@@ -2,57 +2,6 @@
  {
   "fecha": "2026-11-30T21:33:40.215786+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Pink Roman, Steel & White Gold, 279174",
-  "total": 14569.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366850286850",
-  "item_id": "v1|366850286850|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 14,
-   "p25": 13999,
-   "mediana": 15148
-  },
-  "ratio_mercado": 1.041,
-  "motivo": "precio normal (104 % del cuartil bajo de 279174)"
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Pink Diamond, Steel & White Gold, 279174",
-  "total": 16965.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206737738310",
-  "item_id": "v1|206737738310|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 14,
-   "p25": 13999,
-   "mediana": 15148
-  },
-  "ratio_mercado": 1.212,
-  "motivo": "precio normal (121 % del cuartil bajo de 279174)"
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Silver Diamond, Steel & White Gold, 279174",
-  "total": 17564.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206737730941",
-  "item_id": "v1|206737730941|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 14,
-   "p25": 13999,
-   "mediana": 15148
-  },
-  "ratio_mercado": 1.255,
-  "motivo": "precio normal (125 % del cuartil bajo de 279174)"
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust, Dark Grey Roman, Steel & White Gold, 279174",
   "total": 13970.0,
   "condicion": "New with box and papers",
@@ -10980,5 +10929,56 @@
    "nota": "Modelo actual de producción; el precio pedido de US$4300 supera el retail y el mercado secundario. Estado 'Good' con set completo no justifica la prima."
   },
   "motivo": "triage: Modelo actual de producción; el precio pedido de US$4300 supera el retail y el mercado secundario. Estado 'Good' con set completo no justifica la prima. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-03T03:05:37.207412+00:00",
+  "marca": "Rolex",
+  "titulo": "31 MM Rolex datejust two tone",
+  "total": 6900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137982461211",
+  "item_id": "v1|137982461211|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero y oro amarillo (two-tone), esfera plateada/blanca",
+   "referencia": "178273 (probable; podría ser 68273 según año y bisel)",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para esta referencia en estado Good; no hay descuento de al menos 15%. Confirmar referencia y año con el número de serie y la caja."
+  },
+  "motivo": "triage: Precio cercano al mercado para esta referencia en estado Good; no hay descuento de al menos 15%. Confirmar referencia y año con el número de serie y la caja. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-03T03:05:37.207412+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Day-Date 40mm \"Money Green\" Roman 228238 18k Yellow Gold Full Set",
+  "total": 68250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820428821601",
+  "item_id": "v1|820428821601|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 33,
+   "p25": 48500,
+   "mediana": 48995
+  },
+  "ratio_mercado": 1.407,
+  "motivo": "precio normal (141 % del cuartil bajo de 228238)"
+ },
+ {
+  "fecha": "2026-12-03T03:05:37.207412+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 M7939G1A0NRU-0003 New Box & Papers 2026",
+  "total": 5240.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/137982743100",
+  "item_id": "v1|137982743100|0",
+  "triage": {
+   "modelo": "Tudor Black Bay GMT (bisel rojo/negro, brazalete Jubilee de acero)",
+   "referencia": "M7939G1A0NRU-0003 según el título; verificar, porque la imagen muestra un bisel GMT y el título dice Black Bay 58",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta."
+  },
+  "motivo": "triage: US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta. (justo 4000)"
  }
 ]
