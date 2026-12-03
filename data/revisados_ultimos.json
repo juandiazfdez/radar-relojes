@@ -2,46 +2,6 @@
  {
   "fecha": "2026-11-30T21:33:40.215786+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, Dark Grey Roman, Steel & White Gold, 279174",
-  "total": 13970.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366850270375",
-  "item_id": "v1|366850270375|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 14,
-   "p25": 13999,
-   "mediana": 15148
-  },
-  "ratio_mercado": 0.998,
-  "motivo": "precio normal (100 % del cuartil bajo de 279174)"
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ladies Datejust 26 mm Two Tone Oyster Watch 6517 ",
-  "total": 3137.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/960258561162",
-  "item_id": "v1|960258561162|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 21,
-   "p25": 3990,
-   "mediana": 4700
-  },
-  "ratio_mercado": 0.786,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 1800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Desgastado: esfera refinished, cristal con daño visible, brazalete con holgura y desgaste, sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: El vendedor admite que la esfera fue refinished (repintada). Rolex vintage con esfera no original pierde entre 30 y 50 % de su valor y es un descarte para reventa a coleccionistas.; El reloj dice 'Oyster Perpetual Date' en la esfera, pero en la foto se ve un defecto o burbuja en el cristal cerca de la ventana de fecha. El estado 'Fair' coincide con eso."
- },
- {
-  "fecha": "2026-11-30T21:33:40.215786+00:00",
-  "marca": "Rolex",
   "titulo": "Circa 1981 ROLEX AIR KING 5500 26 Jewel Stainless Steel 34mm Diamond Wristwatch",
   "total": 4619.0,
   "condicion": "Pre-owned - Good",
@@ -10980,5 +10940,39 @@
    "nota": "US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta."
   },
   "motivo": "triage: US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-03T03:20:37.376063+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II 116710LN Stainless Steel 40mm auto watch",
+  "total": 16204.45,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198841414206",
+  "item_id": "v1|198841414206|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 45,
+   "p25": 13500,
+   "mediana": 14539
+  },
+  "ratio_mercado": 1.2,
+  "motivo": "precio normal (120 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-03T03:20:37.376063+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Date 69240 Stainless Steel 26mm auto watch",
+  "total": 6449.26,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227644085201",
+  "item_id": "v1|227644085201|0",
+  "referencia": "69240",
+  "mercado": {
+   "n": 8,
+   "p25": 4950,
+   "mediana": 5108
+  },
+  "ratio_mercado": 1.303,
+  "motivo": "precio normal (130 % del cuartil bajo de 69240)"
  }
 ]
