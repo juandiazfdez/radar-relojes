@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T15:34:16.833207+00:00",
-  "marca": "Rolex",
-  "titulo": "1987 Rolex DateJust 69173 Black Tapestry 18K Yellow Gold Steel Fluted 26mm Watch",
-  "total": 5288.82,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267859957593",
-  "item_id": "v1|267859957593|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 23,
-   "p25": 4259,
-   "mediana": 4499
-  },
-  "ratio_mercado": 1.242,
-  "motivo": "precio normal (124 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-01T15:34:16.833207+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini Prince Dual Time 5441 Silver 18K White Gold 38mm x 28mm Box",
-  "total": 13958.18,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940137002242",
-  "item_id": "v1|940137002242|0",
-  "referencia": "5441",
-  "mercado": {
-   "n": 1,
-   "p25": 14978,
-   "mediana": 14978
-  },
-  "triage": {
-   "modelo": "Rolex Cellini Prince (Dual Time)",
-   "referencia": "5441",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido de US$13,958 muy por encima del valor de venta cerrada para esta referencia en oro blanco 18K; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$13,958 muy por encima del valor de venta cerrada para esta referencia en oro blanco 18K; no es una oportunidad. (justo 8000)"
- },
- {
-  "fecha": "2026-12-01T15:34:16.833207+00:00",
-  "marca": "Rolex",
-  "titulo": "42228: Rolex Vintage \"Big Red\" Daytona, Ref. 6265, Box and Papers, Circa 1986",
-  "total": 93000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900137240660",
-  "item_id": "v1|900137240660|0",
-  "referencia": "6265",
-  "mercado": {
-   "n": 6,
-   "p25": 76688,
-   "mediana": 95745
-  },
-  "ratio_mercado": 1.213,
-  "motivo": "precio normal (121 % del cuartil bajo de 6265)"
- },
- {
-  "fecha": "2026-12-01T15:34:16.833207+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX 114060 Submariner NO DATE Ceramic Steel 40mm Automatic Oyster Bracelet BOX",
-  "total": 10450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880168689723",
-  "item_id": "v1|880168689723|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 46,
-   "p25": 11612,
-   "mediana": 12498
-  },
-  "ratio_mercado": 0.9,
-  "motivo": "precio normal (90 % del cuartil bajo de 114060)"
- },
- {
   "fecha": "2026-12-01T15:49:16.501835+00:00",
   "marca": "Rolex",
   "titulo": "2024 Rolex DateJust 126334 Rhodium Diamond Steel 18K Jubilee 41mm Box Papers",
@@ -10882,5 +10808,85 @@
    "nota": "Precio pedido por encima del valor estimado de venta cerrada para este modelo usado en buen estado; no alcanza el descuento del 15 % necesario."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para este modelo usado en buen estado; no alcanza el descuento del 15 % necesario. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-03T19:51:20.557481+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Pepsi Steel Oyster Watch 126710BLRO",
+  "total": 30976.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198842988328",
+  "item_id": "v1|198842988328|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 15,
+   "p25": 23655,
+   "mediana": 24100
+  },
+  "ratio_mercado": 1.309,
+  "motivo": "precio normal (131 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-03T19:51:20.557481+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date Starbucks Steel Watch 126610LV",
+  "total": 17066.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198842988248",
+  "item_id": "v1|198842988248|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 77,
+   "p25": 15440,
+   "mediana": 15999
+  },
+  "ratio_mercado": 1.105,
+  "motivo": "precio normal (111 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-03T19:51:20.557481+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Rotonde de Cartier Large 2019 Steel Automatic Black Leather W1556368",
+  "total": 5315.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168903025324",
+  "item_id": "v1|168903025324|0",
+  "referencia": "W1556368",
+  "mercado": {
+   "n": 3,
+   "p25": 5355,
+   "mediana": 5500
+  },
+  "triage": {
+   "modelo": "Cartier Rotonde de Cartier Large Date (acero, automático, esfera plateada, correa de piel negra)",
+   "referencia": "W1556368",
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Precio cercano al valor de reventa de esta referencia; la diferencia con el precio pedido es menor al 15 %."
+  },
+  "motivo": "triage: Precio cercano al valor de reventa de esta referencia; la diferencia con el precio pedido es menor al 15 %. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-03T19:51:20.557481+00:00",
+  "marca": "Tudor",
+  "titulo": "💥Tudor HERITAGE ADVISOR ALARM Watch Titanium FULL SET REF M79620TN 42mm 💥",
+  "total": 3940.95,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840189410655",
+  "item_id": "v1|840189410655|0",
+  "referencia": "M79620TN",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Heritage Advisor (alarma), caja de 42 mm, esfera negra",
+   "referencia": "M79620TN",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado secundario para set completo; no hay descuento de al menos 15%."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado secundario para set completo; no hay descuento de al menos 15%. (justo 4000)"
  }
 ]
