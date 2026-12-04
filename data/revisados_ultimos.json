@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-02T03:19:38.696019+00:00",
-  "marca": "Rolex",
-  "titulo": "2023 Rolex Day-Date 40mm 228396 TBR Platinum Glacier Blue Baguette Box Papers",
-  "total": 112388.78,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960263224876",
-  "item_id": "v1|960263224876|0",
-  "referencia": "228396",
-  "mercado": {
-   "n": 3,
-   "p25": 127999,
-   "mediana": 155900
-  },
-  "triage": {
-   "modelo": "Rolex Day-Date 40 en platino, bisel de diamantes baguette, esfera azul hielo, brazalete President",
-   "referencia": "228396 TBR",
-   "precio_justo_usd": 108000,
-   "interesante": false,
-   "nota": "Precio pedido US$112.389, unos 4 % por encima de la estimación de venta real; no cumple el umbral de 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido US$112.389, unos 4 % por encima de la estimación de venta real; no cumple el umbral de 15 % por debajo. (justo 108000)"
- },
- {
-  "fecha": "2026-12-02T03:19:38.696019+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yachtmaster 40 Steel Rose Gold Mens Watch 126621 Box Card",
-  "total": 16840.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336925462873",
-  "item_id": "v1|336925462873|0",
-  "referencia": "126621",
-  "mercado": {
-   "n": 22,
-   "p25": 17370,
-   "mediana": 18434
-  },
-  "ratio_mercado": 0.969,
-  "motivo": "precio normal (97 % del cuartil bajo de 126621)"
- },
- {
-  "fecha": "2026-12-02T03:19:38.696019+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Roadster 3312 Stainless Steel 41mm auto watch",
   "total": 6286.68,
@@ -10869,5 +10829,39 @@
   },
   "ratio_mercado": 0.901,
   "motivo": "precio normal (90 % del cuartil bajo de 79030N)"
+ },
+ {
+  "fecha": "2026-12-04T20:22:15.007339+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126610LN 2026 41mm Black Ceramic Oyster Box & Papers",
+  "total": 15675.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960273973632",
+  "item_id": "v1|960273973632|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 84,
+   "p25": 14264,
+   "mediana": 14952
+  },
+  "ratio_mercado": 1.099,
+  "motivo": "precio normal (110 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-04T20:22:15.007339+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 2020 79030N-0001 with Box and Papers FULL SET",
+  "total": 3600.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407411391212",
+  "item_id": "v1|407411391212|0",
+  "referencia": "79030N-0001",
+  "mercado": {
+   "n": 10,
+   "p25": 3995,
+   "mediana": 3998
+  },
+  "ratio_mercado": 0.901,
+  "motivo": "precio normal (90 % del cuartil bajo de 79030N-0001)"
  }
 ]
