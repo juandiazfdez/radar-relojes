@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T14:05:14.320299+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex Yacht-Master 40 126622 RHODIUM! FULL SET! MINT! WHITE TAG!",
-  "total": 14900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327488837632",
-  "item_id": "v1|327488837632|0",
-  "referencia": "126622",
-  "mercado": {
-   "n": 22,
-   "p25": 14978,
-   "mediana": 15992
-  },
-  "ratio_mercado": 0.995,
-  "motivo": "precio normal (99 % del cuartil bajo de 126622)"
- },
- {
-  "fecha": "2026-12-02T14:20:14.465742+00:00",
-  "marca": "Rolex",
-  "titulo": "1967 Rare Vintage Rolex Cosmograph Daytona ref. 6240 \"Barn Find\"",
-  "total": 55050.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206741752586",
-  "item_id": "v1|206741752586|0",
-  "referencia": "6240",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona (esfera plateada con subesferas negras, posible variante tipo 'Paul Newman')",
-   "referencia": "6240 (según título; la esfera de la foto no es típica de esa referencia, verificar)",
-   "precio_justo_usd": 48000,
-   "interesante": false,
-   "nota": "Precio pedido por encima de la estimación; la esfera no coincide con el 6240 estándar y el 'barn find' sugiere restauración o estado incierto. Requiere verificación de autenticidad y originalidad antes de considerarlo."
-  },
-  "motivo": "triage: Precio pedido por encima de la estimación; la esfera no coincide con el 6240 estándar y el 'barn find' sugiere restauración o estado incierto. Requiere verificación de autenticidad y originalidad antes de considerarlo. (justo 48000)"
- },
- {
-  "fecha": "2026-12-02T14:20:14.465742+00:00",
-  "marca": "Rolex",
-  "titulo": "2013 Rolex Submariner Date 40mm 116610LN - MINT - Stainless Steel / Complete Set",
-  "total": 12650.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820426385936",
-  "item_id": "v1|820426385936|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 59,
-   "p25": 12790,
-   "mediana": 13500
-  },
-  "ratio_mercado": 0.989,
-  "motivo": "precio normal (99 % del cuartil bajo de 116610LN)"
- },
- {
   "fecha": "2026-12-02T14:20:14.465742+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR HERITAGE Black Bay Bronze 43mm M79250BM-001 Wristwatch w/ Bx & Bk",
@@ -10914,5 +10857,56 @@
   },
   "ratio_mercado": 1.079,
   "motivo": "precio normal (108 % del cuartil bajo de W1529856)"
+ },
+ {
+  "fecha": "2026-12-04T22:22:14.001626+00:00",
+  "marca": "Rolex",
+  "titulo": "2015 Rolex Datejust II Black Roman Yellow Gold/Steel 41mm 116333 Box/Papers/Tag",
+  "total": 12620.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257885782089",
+  "item_id": "v1|257885782089|0",
+  "referencia": "116333",
+  "mercado": {
+   "n": 60,
+   "p25": 13445,
+   "mediana": 14494
+  },
+  "ratio_mercado": 0.939,
+  "motivo": "precio normal (94 % del cuartil bajo de 116333)"
+ },
+ {
+  "fecha": "2026-12-04T22:22:14.001626+00:00",
+  "marca": "Rolex",
+  "titulo": "$10,000 ROLEX Oyster Perpetual Emerald Diamond Ladies 14k Yellow Gold SS Watch",
+  "total": 2959.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307318942798",
+  "item_id": "v1|307318942798|0",
+  "triage": {
+   "modelo": "Rolex Lady Oyster Perpetual bicolor (acero y oro amarillo), posible esfera con diamantes modificada",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "El título dice 14k, pero Rolex usa 18k en sus bicolor; la esfera con diamantes/esmeraldas parece personalizada y el precio tachado de $10,000 es engañoso. Requiere verificación de autenticidad antes de considerarlo."
+  },
+  "motivo": "triage: El título dice 14k, pero Rolex usa 18k en sus bicolor; la esfera con diamantes/esmeraldas parece personalizada y el precio tachado de $10,000 es engañoso. Requiere verificación de autenticidad antes de considerarlo. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-04T22:22:14.001626+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT Coke 39mm Steel Date  Watch 7939G1AONRU Full Set",
+  "total": 4900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287780175660",
+  "item_id": "v1|287780175660|0",
+  "triage": {
+   "modelo": "Tudor Black Bay GMT 'Coke' 39 mm, acero, bisel bicolor negro/rojo, brazalete de acero",
+   "referencia": "7939G1A0NRU (según el título; no verificable en la foto)",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,900 por encima del valor de mercado secundario estimado para un Black Bay GMT Coke de acero en excelente estado con caja y papeles. Verificar la referencia exacta y el año."
+  },
+  "motivo": "triage: Precio pedido de US$4,900 por encima del valor de mercado secundario estimado para un Black Bay GMT Coke de acero en excelente estado con caja y papeles. Verificar la referencia exacta y el año. (justo 4000)"
  }
 ]
