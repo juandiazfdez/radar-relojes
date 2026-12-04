@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T00:04:38.791738+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster Chronograph XL 43mm Automatic Watch 2618",
-  "total": 4700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336924945557",
-  "item_id": "v1|336924945557|0",
-  "referencia": "2618",
-  "mercado": {
-   "n": 15,
-   "p25": 5289,
-   "mediana": 5852
-  },
-  "ratio_mercado": 0.889,
-  "motivo": "precio normal (89 % del cuartil bajo de 2618)"
- },
- {
-  "fecha": "2026-12-02T00:04:38.791738+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos 39 25407N Titanium - MODIFIED (Replacement Movement) - READ",
-  "total": 1800.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/137979422622",
-  "item_id": "v1|137979422622|0",
-  "referencia": "25407N",
-  "mercado": {
-   "n": 14,
-   "p25": 4699,
-   "mediana": 4750
-  },
-  "ratio_mercado": 0.383,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 1500,
-   "riesgo_autenticidad": "alto",
-   "estado": "Regular, desgaste visible en todo el reloj; movimiento NO original (reemplazado), sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: El vendedor admite que eBay Authenticity Guarantee rechazó el reloj porque el movimiento no es original de la ref. 25407N (calibre MT5400 COSC). Es un reloj Frankenwatch/modificado.; Un movimiento reemplazado destruye la certificación cronómetro (COSC) que figura en la esfera, así que la esfera dice 'Chronometer Officially Certified' pero ya no es cierto. Casi imposible de revender a dealers serios o con garantía de autenticidad."
- },
- {
   "fecha": "2026-12-02T00:34:38.979101+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Coke 16760 Fat Lady ",
@@ -10891,5 +10851,39 @@
   },
   "ratio_mercado": 0.865,
   "motivo": "precio normal (87 % del cuartil bajo de 79950)"
+ },
+ {
+  "fecha": "2026-12-04T17:37:04.836301+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126710BLNR GMT-Master II \"Batgirl\" 40mm Jubilee Bracelet Box & Papers 2023",
+  "total": 20500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801002747288",
+  "item_id": "v1|801002747288|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 18145,
+   "mediana": 18850
+  },
+  "ratio_mercado": 1.13,
+  "motivo": "precio normal (113 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-04T17:37:04.836301+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 New Rolex 36mm Oyster Perpetual Ref 126000 - Jubilee Motif Multicolor Dial.",
+  "total": 15200.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/407411146522",
+  "item_id": "v1|407411146522|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 41,
+   "p25": 11250,
+   "mediana": 12400
+  },
+  "ratio_mercado": 1.351,
+  "motivo": "precio normal (135 % del cuartil bajo de 126000)"
  }
 ]
