@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-02T00:34:38.979101+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Coke 16760 Fat Lady ",
-  "total": 14500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336925312546",
-  "item_id": "v1|336925312546|0",
-  "referencia": "16760",
-  "mercado": {
-   "n": 10,
-   "p25": 13084,
-   "mediana": 14069
-  },
-  "ratio_mercado": 1.108,
-  "motivo": "precio normal (111 % del cuartil bajo de 16760)"
- },
- {
-  "fecha": "2026-12-02T00:34:38.979101+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Air-King - 40mm - 116900 - Oyster Bracelet",
   "total": 7325.0,
   "condicion": "Pre-owned - Good",
@@ -10885,5 +10868,22 @@
   },
   "ratio_mercado": 1.351,
   "motivo": "precio normal (135 % del cuartil bajo de 126000)"
+ },
+ {
+  "fecha": "2026-12-04T17:52:05.221966+00:00",
+  "marca": "Rolex",
+  "titulo": "18Kt Rolex PearlMaster Black Mother Of Pearl White Gold Diamond Watch #80299",
+  "total": 25875.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327492572472",
+  "item_id": "v1|327492572472|0",
+  "triage": {
+   "modelo": "Rolex Pearlmaster (oro blanco 18k, esfera de nácar, bisel y pulsera con diamantes)",
+   "referencia": "80299",
+   "precio_justo_usd": 31000,
+   "interesante": false,
+   "nota": "Precio por debajo del justo estimado (~17 %), pero la foto no permite confirmar la referencia, los diamantes ni la autenticidad; verificar número de serie, papeles y estado antes de comprar."
+  },
+  "motivo": "triage: Precio por debajo del justo estimado (~17 %), pero la foto no permite confirmar la referencia, los diamantes ni la autenticidad; verificar número de serie, papeles y estado antes de comprar. (justo 31000)"
  }
 ]
