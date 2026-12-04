@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T03:19:38.696019+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster 3312 Stainless Steel 41mm auto watch",
-  "total": 6286.68,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198838946301",
-  "item_id": "v1|198838946301|0",
-  "referencia": "3312",
-  "mercado": {
-   "n": 3,
-   "p25": 3340,
-   "mediana": 3545
-  },
-  "triage": {
-   "modelo": "Cartier Roadster automático, acero, 41 mm (caja tonneau, numerales romanos)",
-   "referencia": "2510 / W62025V3 (el título dice 3312, pero el diseño visible corresponde a la línea Roadster 2510; no confirmable solo con la foto)",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Con 6287 USD queda muy por encima del precio de venta cerrada estimado para este Roadster de acero usado en buen estado, y la referencia del título no coincide con lo visible."
-  },
-  "motivo": "triage: Con 6287 USD queda muy por encima del precio de venta cerrada estimado para este Roadster de acero usado en buen estado, y la referencia del título no coincide con lo visible. (justo 4800)"
- },
- {
-  "fecha": "2026-12-02T03:19:38.696019+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier Lady Santos Octagonal 0906 18K YG Roman Auto 24mm Read Descript.",
-  "total": 14467.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117553215505",
-  "item_id": "v1|117553215505|0",
-  "triage": {
-   "modelo": "Cartier Santos Octagon (Santos Octagonale) de mujer, oro amarillo 18K, esfera blanca con numerales romanos, cuarzo",
-   "referencia": "0906 (según título, sin verificar)",
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado de reventa para este modelo de cuarzo en oro 18K; el valor en oro es una parte pequeña del total."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado de reventa para este modelo de cuarzo en oro 18K; el valor en oro es una parte pequeña del total. (justo 7500)"
- },
- {
   "fecha": "2026-12-02T04:04:39.186993+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos de Cartier WSSA0018 39.8mm Steel Bracelet Box Papers NEW 2026",
@@ -10863,5 +10823,39 @@
   },
   "ratio_mercado": 0.901,
   "motivo": "precio normal (90 % del cuartil bajo de 79030N-0001)"
+ },
+ {
+  "fecha": "2026-12-04T20:37:14.394772+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Steel 3001",
+  "total": 4807.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128233678317",
+  "item_id": "v1|128233678317|0",
+  "referencia": "3001",
+  "mercado": {
+   "n": 24,
+   "p25": 5005,
+   "mediana": 6495
+  },
+  "ratio_mercado": 0.961,
+  "motivo": "precio normal (96 % del cuartil bajo de 3001)"
+ },
+ {
+  "fecha": "2026-12-04T20:37:14.394772+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Royal 40mm Stainless Steel M2840D1A0-0001",
+  "total": 3495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880178557628",
+  "item_id": "v1|880178557628|0",
+  "triage": {
+   "modelo": "Tudor Royal (esfera azul, brazalete de acero, ventana de fecha)",
+   "referencia": "M2840D1A0-0001 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Tudor Royal nuevo en acero se vende cerca de retail en el mercado gris, y el precio pedido de US$3495 está por encima de ese rango; la referencia exacta no se puede confirmar en la imagen."
+  },
+  "motivo": "triage: Tudor Royal nuevo en acero se vende cerca de retail en el mercado gris, y el precio pedido de US$3495 está por encima de ese rango; la referencia exacta no se puede confirmar en la imagen. (justo 3200)"
  }
 ]
