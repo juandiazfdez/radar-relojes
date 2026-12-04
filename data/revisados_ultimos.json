@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-02T15:50:14.319268+00:00",
   "marca": "Rolex",
-  "titulo": "2026 NEW Rolex GMT-Master II Sprite Green Black Jubilee Steel 126720VTNR UNWORN",
-  "total": 17999.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168900674775",
-  "item_id": "v1|168900674775|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 63,
-   "p25": 18495,
-   "mediana": 19250
-  },
-  "ratio_mercado": 0.973,
-  "motivo": "precio normal (97 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-02T15:50:14.319268+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 44mm Stainless Steel Black 126660 Watch BOX + PAPERS",
-  "total": 11595.11,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287774514723",
-  "item_id": "v1|287774514723|0",
-  "referencia": "126660",
-  "mercado": {
-   "n": 69,
-   "p25": 13000,
-   "mediana": 14200
-  },
-  "ratio_mercado": 0.892,
-  "motivo": "precio normal (89 % del cuartil bajo de 126660)"
- },
- {
-  "fecha": "2026-12-02T15:50:14.319268+00:00",
-  "marca": "Rolex",
   "titulo": "2023 Rolex GMT-Master II Sprite Green LEFTY Steel Jubilee Watch 126720 VTNR",
   "total": 18484.81,
   "condicion": "Pre-owned - Good",
@@ -10902,5 +10868,39 @@
    "nota": "El título dice 1505 (OP Date, bisel liso) pero la foto muestra bisel acanalado y jubilee, y 34 mm no encaja con un 1603. Precio pedido por encima del valor estimado; falta verificar referencia y autenticidad."
   },
   "motivo": "triage: El título dice 1505 (OP Date, bisel liso) pero la foto muestra bisel acanalado y jubilee, y 34 mm no encaja con un 1603. Precio pedido por encima del valor estimado; falta verificar referencia y autenticidad. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-04T23:37:13.796196+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1950s–1960s Rolex Ladies' Cocktail Watch – 14K Solid Yellow Gold",
+  "total": 4519.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840192816053",
+  "item_id": "v1|840192816053|0",
+  "triage": {
+   "modelo": "Rolex reloj de cóctel para dama, esfera plateada con marcadores aplicados, pulsera de malla de oro amarillo (años 1950-60)",
+   "referencia": null,
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "El precio pedido (US$4520) no está al menos 15 % por debajo del valor estimado; la malla de oro 14K aporta valor de metal, pero no se distingue la referencia exacta en la foto."
+  },
+  "motivo": "triage: El precio pedido (US$4520) no está al menos 15 % por debajo del valor estimado; la malla de oro 14K aporta valor de metal, pero no se distingue la referencia exacta en la foto. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-04T23:37:13.796196+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 GMT (Coke) Ref. M7939G1A0NRU-0001 Case #806",
+  "total": 4395.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128233888871",
+  "item_id": "v1|128233888871|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 'Coke' (acero, bisel rojo/negro)",
+   "referencia": "M7939G1A0NRU-0001",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "La imagen es el logo de Baker Street Timepieces, no el reloj; la estimación se basa solo en el título. El precio pedido está cerca del retail y no muestra descuento suficiente frente a ventas usadas."
+  },
+  "motivo": "triage: La imagen es el logo de Baker Street Timepieces, no el reloj; la estimación se basa solo en el título. El precio pedido está cerca del retail y no muestra descuento suficiente frente a ventas usadas. (justo 3900)"
  }
 ]
