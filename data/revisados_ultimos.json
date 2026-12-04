@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-01T23:19:38.752073+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier - Tank Solo XL - W5200027 - Automatic - Mens Watch w/ Box ~#0526",
-  "total": 3224.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860195076991",
-  "item_id": "v1|860195076991|0",
-  "referencia": "W5200027",
-  "mercado": {
-   "n": 8,
-   "p25": 3650,
-   "mediana": 3819
-  },
-  "ratio_mercado": 0.884,
-  "motivo": "precio normal (88 % del cuartil bajo de W5200027)"
- },
- {
-  "fecha": "2026-12-01T23:19:38.752073+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Tank Must Small Quartz Unisex Watch Stainless Steel Case",
   "total": 3999.0,
   "condicion": "Pre-owned - Excellent",
@@ -10879,5 +10862,22 @@
   },
   "ratio_mercado": 1.001,
   "motivo": "precio normal (100 % del cuartil bajo de 1320)"
+ },
+ {
+  "fecha": "2026-12-04T16:52:05.610778+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex Sky-Dweller 326935 Rhodium 18K Rose Gold Slate Oyster 42mm Box Papers",
+  "total": 46088.31,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940145090808",
+  "item_id": "v1|940145090808|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller Everose (oro rosa 18k) con esfera pizarra, bisel acanalado y brazalete Oyster",
+   "referencia": "326935",
+   "precio_justo_usd": 41000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado de venta cerrada para esta referencia con caja y papeles; no hay descuento suficiente para ser oportunidad."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para esta referencia con caja y papeles; no hay descuento suficiente para ser oportunidad. (justo 41000)"
  }
 ]
