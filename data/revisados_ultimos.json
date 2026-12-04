@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T21:49:28.539976+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Heritage Black Bay 36 Smiley with Box and Papers (Ref. 79500)",
-  "total": 2699.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377693985253",
-  "item_id": "v1|377693985253|0",
-  "referencia": "79500",
-  "mercado": {
-   "n": 2,
-   "p25": 3000,
-   "mediana": 4325
-  },
-  "triage": {
-   "modelo": "Tudor Heritage Black Bay 36 (versión Smiley)",
-   "referencia": "79500",
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "Acero, esfera negra, pulsera; la foto no muestra claramente el detalle Smiley. Precio pedido algo por encima del mercado secundario para estado Good."
-  },
-  "motivo": "triage: Acero, esfera negra, pulsera; la foto no muestra claramente el detalle Smiley. Precio pedido algo por encima del mercado secundario para estado Good. (justo 2500)"
- },
- {
   "fecha": "2026-12-01T22:04:28.272835+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Yacht-Master 42 Full Set Black 2026 226627",
@@ -10902,5 +10879,22 @@
   },
   "ratio_mercado": 0.993,
   "motivo": "precio normal (99 % del cuartil bajo de W6920071)"
+ },
+ {
+  "fecha": "2026-12-04T07:36:43.896688+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 CARD ROLEX SUBMARINER 114060 BLACK NO DATE STEEL CERAMIC 40MM OYSTER WATCH",
+  "total": 11990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801000875832",
+  "item_id": "v1|801000875832|0",
+  "referencia": "114060",
+  "mercado": {
+   "n": 48,
+   "p25": 11612,
+   "mediana": 12492
+  },
+  "ratio_mercado": 1.033,
+  "motivo": "precio normal (103 % del cuartil bajo de 114060)"
  }
 ]
