@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T20:04:28.057113+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise w51028Q3 Mother Of Pearl Stainless Steel on Steel",
-  "total": 3900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267860176497",
-  "item_id": "v1|267860176497|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (cuarzo, acero, esfera de nácar rosa con numerales romanos)",
-   "referencia": "W51028Q3",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$3,900 queda por encima de lo que se vende este modelo de cuarzo en acero usado; no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$3,900 queda por encima de lo que se vende este modelo de cuarzo en acero usado; no es oportunidad. (justo 3200)"
- },
- {
   "fecha": "2026-12-01T20:19:28.129834+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 126613",
@@ -10908,5 +10891,22 @@
    "nota": "Precio pedido de US$5195 por encima del mercado gris para un Royal bicolor nuevo; la referencia del título no se puede verificar en la imagen."
   },
   "motivo": "triage: Precio pedido de US$5195 por encima del mercado gris para un Royal bicolor nuevo; la referencia del título no se puede verificar en la imagen. (justo 4400)"
+ },
+ {
+  "fecha": "2026-12-04T00:51:29.887425+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36MM 16233 18k Yellow Gold, Two-Tone and Jubilee 2003",
+  "total": 7495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960270856847",
+  "item_id": "v1|960270856847|0",
+  "referencia": "16233",
+  "mercado": {
+   "n": 23,
+   "p25": 5599,
+   "mediana": 6135
+  },
+  "ratio_mercado": 1.339,
+  "motivo": "precio normal (134 % del cuartil bajo de 16233)"
  }
 ]
