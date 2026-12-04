@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-01T20:19:28.129834+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710GRNR “Bruce Wayne”",
-  "total": 22499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117552753207",
-  "item_id": "v1|117552753207|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 93,
-   "p25": 22350,
-   "mediana": 23495
-  },
-  "ratio_mercado": 1.007,
-  "motivo": "precio normal (101 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-01T20:19:28.129834+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner 5513 40mm Unpolished Vintage Creamy Patina 2026 RSC 1986",
   "total": 13450.0,
   "condicion": "Pre-owned - Excellent",
@@ -10908,5 +10891,28 @@
   },
   "ratio_mercado": 0.869,
   "motivo": "precio normal (87 % del cuartil bajo de W5330003)"
+ },
+ {
+  "fecha": "2026-12-04T01:21:30.026240+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Date – Reference 2465 – Stainless Steel",
+  "total": 3025.71,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/800999721508",
+  "item_id": "v1|800999721508|0",
+  "referencia": "2465",
+  "mercado": {
+   "n": 27,
+   "p25": 3625,
+   "mediana": 4275
+  },
+  "ratio_mercado": 0.835,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 2400,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno, con rayones visibles en caja y brazalete, acabado satinado desgastado, sin caja ni papeles"
+  },
+  "motivo": "Claude descarto: US$3,026 es alto para un 2465 sin caja ni papeles. Las ventas cerradas de este modelo en estado bueno suelen estar entre US$2,200 y US$2,900. Los US$3,625 o más de los comparables son precios pedidos inflados, no ventas reales.; Las fotos muestran rayones en caja, lugs y brazalete, y el acabado cepillado está desgastado. El vendedor admite que necesita pulido, y pulir un Tank con acabados satinados y pulidos mixtos le quita valor si se hace mal."
  }
 ]
