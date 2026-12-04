@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-01T22:04:28.272835+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller Full Set Black 2025 336934",
-  "total": 22400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147708039239",
-  "item_id": "v1|147708039239|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller, acero Oystersteel con bisel de oro blanco estriado, esfera negra y brazalete Jubilee",
-   "referencia": "336934",
-   "precio_justo_usd": 23500,
-   "interesante": false,
-   "nota": "Precio pedido algo por debajo del valor secundario estimado, pero no alcanza el 15 % de descuento necesario; Rolex de acero actual suele venderse por encima de retail."
-  },
-  "motivo": "triage: Precio pedido algo por debajo del valor secundario estimado, pero no alcanza el 15 % de descuento necesario; Rolex de acero actual suele venderse por encima de retail. (justo 23500)"
- },
- {
-  "fecha": "2026-12-01T22:04:28.272835+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex N/A Full Set Black 2026 136660",
-  "total": 14490.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147708039233",
-  "item_id": "v1|147708039233|0",
-  "referencia": "136660",
-  "mercado": {
-   "n": 55,
-   "p25": 15000,
-   "mediana": 15999
-  },
-  "ratio_mercado": 0.966,
-  "motivo": "precio normal (97 % del cuartil bajo de 136660)"
- },
- {
-  "fecha": "2026-12-01T22:04:28.272835+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Daytona Full Set Meteorite 2026 126518ln",
   "total": 83500.0,
   "condicion": "New with box and papers",
@@ -10896,5 +10862,39 @@
   },
   "ratio_mercado": 0.991,
   "motivo": "precio normal (99 % del cuartil bajo de 126519LN)"
+ },
+ {
+  "fecha": "2026-12-04T09:21:55.137731+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Authentic Men's Cartier Tank Watch Red Presentation Box Cartier Gift Bag",
+  "total": 2850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801001183130",
+  "item_id": "v1|801001183130|0",
+  "triage": {
+   "modelo": "Cartier Tank Must (Must de Cartier), esfera blanca con números romanos, caja chapada en oro, cuarzo, cabujón azul en la corona",
+   "referencia": null,
+   "precio_justo_usd": 550,
+   "interesante": false,
+   "nota": "Modelo de gama de entrada chapado en oro; el precio pedido de US$2850 está muy por encima de lo que se vende, y el título menciona solo caja y bolsa de regalo, sin confirmar referencia, año ni papeles."
+  },
+  "motivo": "triage: Modelo de gama de entrada chapado en oro; el precio pedido de US$2850 está muy por encima de lo que se vende, y el título menciona solo caja y bolsa de regalo, sin confirmar referencia, año ni papeles. (justo 550)"
+ },
+ {
+  "fecha": "2026-12-04T09:21:55.137731+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Bronze 43mm – Ref. 79250BA – Box & Papers",
+  "total": 3300.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407410234178",
+  "item_id": "v1|407410234178|0",
+  "referencia": "79250BA",
+  "mercado": {
+   "n": 8,
+   "p25": 2985,
+   "mediana": 3872
+  },
+  "ratio_mercado": 1.106,
+  "motivo": "precio normal (111 % del cuartil bajo de 79250BA)"
  }
 ]
