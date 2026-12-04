@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-01T21:49:28.539976+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36, 116200, White Arabic Dial, Super Jubilee Bracelet FULL SET ",
-  "total": 7200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820423188871",
-  "item_id": "v1|820423188871|0",
-  "referencia": "116200",
-  "mercado": {
-   "n": 56,
-   "p25": 8145,
-   "mediana": 8779
-  },
-  "ratio_mercado": 0.884,
-  "motivo": "precio normal (88 % del cuartil bajo de 116200)"
- },
- {
-  "fecha": "2026-12-01T21:49:28.539976+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise 2465 25mm Medium 18K Gold Steel Quartz Watch W51012Q4",
-  "total": 4412.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287772699361",
-  "item_id": "v1|287772699361|0",
-  "referencia": "2465",
-  "mercado": {
-   "n": 27,
-   "p25": 3600,
-   "mediana": 3950
-  },
-  "ratio_mercado": 1.226,
-  "motivo": "precio normal (123 % del cuartil bajo de 2465)"
- },
- {
-  "fecha": "2026-12-01T21:49:28.539976+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Heritage Black Bay 36 Smiley with Box and Papers (Ref. 79500)",
   "total": 2699.0,
@@ -10902,5 +10868,39 @@
    "nota": "Precio pedido de US$2995 supera el valor de venta cerrada de esta edición de acero usada; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido de US$2995 supera el valor de venta cerrada de esta edición de acero usada; no hay descuento claro. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-04T06:06:43.671451+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Precision 18K Yellow Gold Ref 2648 Cal 1400 Ladies Watch 2024 Serv",
+  "total": 1975.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900144630839",
+  "item_id": "v1|900144630839|0",
+  "triage": {
+   "modelo": "Rolex Precision (dama, cuerda manual, oro amarillo 18K)",
+   "referencia": "2648",
+   "precio_justo_usd": 1500,
+   "interesante": false,
+   "nota": "Ref. 2648 de dama en oro 18K, usada; la foto no permite confirmar la referencia con certeza. Precio pedido (US$1975 con envío) está por encima del rango de venta cerrada estimado."
+  },
+  "motivo": "triage: Ref. 2648 de dama en oro 18K, usada; la foto no permite confirmar la referencia con certeza. Precio pedido (US$1975 con envío) está por encima del rango de venta cerrada estimado. (justo 1500)"
+ },
+ {
+  "fecha": "2026-12-04T06:06:43.671451+00:00",
+  "marca": "Cartier",
+  "titulo": "2018 Cartier Ballon Bleu 33mm W6920071 | Papers",
+  "total": 4375.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940143792748",
+  "item_id": "v1|940143792748|0",
+  "referencia": "W6920071",
+  "mercado": {
+   "n": 5,
+   "p25": 4405,
+   "mediana": 4525
+  },
+  "ratio_mercado": 0.993,
+  "motivo": "precio normal (99 % del cuartil bajo de W6920071)"
  }
 ]
