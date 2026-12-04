@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-01T22:04:28.272835+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 TUDOR Black Bay GMT 79630RB 41mm Automatic Chronometer Date w/ Box & Papers",
-  "total": 5300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307313022915",
-  "item_id": "v1|307313022915|0",
-  "referencia": "79630RB",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay GMT (bisel Pepsi rojo/azul, esfera blanca, brazalete de acero)",
-   "referencia": "79630RB (según listado; verificar en el reverso/caja, el dial blanco no coincide con mi referencia habitual)",
-   "precio_justo_usd": 4700,
-   "interesante": false,
-   "nota": "Modelo actual de Tudor que se vende cerca del retail en el mercado secundario; el precio pedido de US$5300 está por encima del valor de venta real."
-  },
-  "motivo": "triage: Modelo actual de Tudor que se vende cerca del retail en el mercado secundario; el precio pedido de US$5300 está por encima del valor de venta real. (justo 4700)"
- },
- {
   "fecha": "2026-12-01T22:19:28.560651+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Explorer II 216570-0002 Pre-owned Box & Papers 2018",
@@ -10890,5 +10867,22 @@
    "nota": "Precio pedido por encima del valor estimado de venta cerrada; el título 'Rolex 2025' y 'rolex warranty' no es un dato verificable y la foto es de baja calidad."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada; el título 'Rolex 2025' y 'rolex warranty' no es un dato verificable y la foto es de baja calidad. (justo 38000)"
+ },
+ {
+  "fecha": "2026-12-04T12:36:55.401999+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo XL Automatic Stainless Steel  Ref. 3515",
+  "total": 3550.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820435401133",
+  "item_id": "v1|820435401133|0",
+  "referencia": "3515",
+  "mercado": {
+   "n": 8,
+   "p25": 3550,
+   "mediana": 3600
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 3515)"
  }
 ]
