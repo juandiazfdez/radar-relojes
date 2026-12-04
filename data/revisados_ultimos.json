@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T13:20:14.470343+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master 16753 Steel & Gold Jubilee Bracelet ",
-  "total": 10900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960261179885",
-  "item_id": "v1|960261179885|0",
-  "referencia": "16753",
-  "mercado": {
-   "n": 21,
-   "p25": 11900,
-   "mediana": 12630
-  },
-  "ratio_mercado": 0.916,
-  "motivo": "precio normal (92 % del cuartil bajo de 16753)"
- },
- {
-  "fecha": "2026-12-02T13:35:14.534346+00:00",
-  "marca": "Rolex",
-  "titulo": "FAKE Rolex Gold With Blue Face Has The Date Not The Day",
-  "total": 500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128227315229",
-  "item_id": "v1|128227315229|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust (oro amarillo, bisel acanalado, pulsera President, esfera azul con marcadores de diamante)",
-   "referencia": "69178 (probable; no se ve la referencia con claridad)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "El título dice 'FAKE' y US$500 es muy bajo para un Lady President de oro macizo. Parece réplica o oro chapado; no comprar sin verificación oficial."
-  },
-  "motivo": "triage: El título dice 'FAKE' y US$500 es muy bajo para un Lady President de oro macizo. Parece réplica o oro chapado; no comprar sin verificación oficial. (justo 4000)"
- },
- {
   "fecha": "2026-12-02T13:35:14.534346+00:00",
   "marca": "Rolex",
   "titulo": "Renewed Rolex Datejust 36, 116243, Steel & Yellow Gold, Mother of Pearl Diamo...",
@@ -10908,5 +10874,45 @@
   },
   "ratio_mercado": 1.106,
   "motivo": "precio normal (111 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-04T21:52:13.591333+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 34mm Two Tone Blue Turquoise Diamond Watch 5500 Year 1969",
+  "total": 4590.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147714330127",
+  "item_id": "v1|147714330127|0",
+  "referencia": "5500",
+  "mercado": {
+   "n": 22,
+   "p25": 4000,
+   "mediana": 4275
+  },
+  "ratio_mercado": 1.147,
+  "motivo": "precio normal (115 % del cuartil bajo de 5500)"
+ },
+ {
+  "fecha": "2026-12-04T21:52:13.591333+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Steel 35mm Automatic Green Bracelet Watch WSSA0061",
+  "total": 7450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900146311665",
+  "item_id": "v1|900146311665|0",
+  "referencia": "WSSA0061",
+  "mercado": {
+   "n": 3,
+   "p25": 7995,
+   "mediana": 8334
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (35,1 mm) automático, esfera verde con números romanos, brazalete de acero",
+   "referencia": "WSSA0061",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Producción actual; el precio pedido de US$7450 supera el rango de venta secundaria de un usado excelente (aprox. US$5500-6200)."
+  },
+  "motivo": "triage: Producción actual; el precio pedido de US$7450 supera el rango de venta secundaria de un usado excelente (aprox. US$5500-6200). (justo 5800)"
  }
 ]
