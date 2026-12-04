@@ -1,136 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Sky-Dweller 336934 Blue Jubilee Steel 42 mm BOX PAPERS MINT BEST HERE",
-  "total": 24585.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307313268137",
-  "item_id": "v1|307313268137|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller (acero, brazalete Jubilee, esfera azul según el título)",
-   "referencia": "336934",
-   "precio_justo_usd": 23500,
-   "interesante": false,
-   "nota": "Precio pedido cercano al mercado secundario; el título dice '2026' y la esfera de la foto parece más oscura que azul, conviene verificar."
-  },
-  "motivo": "triage: Precio pedido cercano al mercado secundario; el título dice '2026' y la esfera de la foto parece más oscura que azul, conviene verificar. (justo 23500)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo Large",
-  "total": 3200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147708377297",
-  "item_id": "v1|147708377297|0",
-  "triage": {
-   "modelo": "Cartier Tank Solo Large (acero, cuarzo, esfera blanca con numerales romanos)",
-   "referencia": "W5200014 (probable; confirmar en el reverso de la caja)",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de 3200 USD por encima del valor de venta cerrada de un Tank Solo de acero en estado Good; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de 3200 USD por encima del valor de venta cerrada de un Tank Solo de acero en estado Good; no cumple el umbral del 15 %. (justo 2600)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 42mm Silver Roman Steel Bracelet W69012Z4",
-  "total": 4395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198838786349",
-  "item_id": "v1|198838786349|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 42 mm, acero, esfera plateada con numerales romanos, brazalete de acero",
-   "referencia": "W69012Z4",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio cercano al mercado de reventa para esta referencia en acero; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio cercano al mercado de reventa para esta referencia en acero; no hay descuento de al menos 15 %. (justo 4300)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36mm Silver Roman Steel Bracelet W6920046",
-  "total": 4395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198838785959",
-  "item_id": "v1|198838785959|0",
-  "referencia": "W6920046",
-  "mercado": {
-   "n": 23,
-   "p25": 4285,
-   "mediana": 4873
-  },
-  "ratio_mercado": 1.026,
-  "motivo": "precio normal (103 % del cuartil bajo de W6920046)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Anglaise Small Silver Roman Steel & Rose Gold Bracelet W5310036",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198838785740",
-  "item_id": "v1|198838785740|0",
-  "referencia": "W5310036",
-  "mercado": {
-   "n": 1,
-   "p25": 4637,
-   "mediana": 4637
-  },
-  "triage": {
-   "modelo": "Cartier Tank Anglaise Small acero y oro rosa, esfera plateada con numerales romanos",
-   "referencia": "W5310036",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para este modelo de dos tonos en estado excelente."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este modelo de dos tonos en estado excelente. (justo 3800)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo Large Silver Roman Steel Bracelet W5200014",
-  "total": 4195.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198838785772",
-  "item_id": "v1|198838785772|0",
-  "referencia": "W5200014",
-  "mercado": {
-   "n": 2,
-   "p25": 3360,
-   "mediana": 3417
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo Large, esfera plateada con numerales romanos, brazalete de acero",
-   "referencia": "W5200014",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$4195 supera el valor de reventa de esta referencia de segunda mano (aprox. US$3000-3400); no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$4195 supera el valor de reventa de esta referencia de segunda mano (aprox. US$3000-3400); no hay descuento. (justo 3200)"
- },
- {
-  "fecha": "2026-12-02T01:49:39.722996+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Dark 79230DK 41mm Black PVD Full Set Card 10/2019",
-  "total": 3500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257881324416",
-  "item_id": "v1|257881324416|0",
-  "referencia": "79230DK",
-  "mercado": {
-   "n": 9,
-   "p25": 3395,
-   "mediana": 3685
-  },
-  "ratio_mercado": 1.031,
-  "motivo": "precio normal (103 % del cuartil bajo de 79230DK)"
- },
- {
   "fecha": "2026-12-02T02:04:39.126563+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 278275 18k Rose Gold Watch with Diamond Markers",
@@ -10887,5 +10756,131 @@
   },
   "ratio_mercado": 0.977,
   "motivo": "precio normal (98 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master II 44mm Automatic Mens Ref. 116680 Stainless",
+  "total": 18950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117557017749",
+  "item_id": "v1|117557017749|0",
+  "referencia": "116680",
+  "mercado": {
+   "n": 28,
+   "p25": 17950,
+   "mediana": 18988
+  },
+  "ratio_mercado": 1.056,
+  "motivo": "precio normal (106 % del cuartil bajo de 116680)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX GMT MASTER II 18K EVEROSE GOLD 126715CHNR ROOTBEER 126715 LNIB",
+  "total": 38225.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940145348094",
+  "item_id": "v1|940145348094|0",
+  "referencia": "126715CHNR",
+  "mercado": {
+   "n": 37,
+   "p25": 43000,
+   "mediana": 45000
+  },
+  "ratio_mercado": 0.889,
+  "motivo": "precio normal (89 % del cuartil bajo de 126715CHNR)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master II 44mm UNWORN 2026- White Blue Oyster Wood 126680",
+  "total": 25000.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/880178383410",
+  "item_id": "v1|880178383410|0",
+  "referencia": "126680",
+  "mercado": {
+   "n": 6,
+   "p25": 25220,
+   "mediana": 28425
+  },
+  "ratio_mercado": 0.991,
+  "motivo": "precio normal (99 % del cuartil bajo de 126680)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "2014 Rolex Submariner \"Hulk\" Green 40mm Steel Watch 116610LV Box/Papers",
+  "total": 20500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336929317062",
+  "item_id": "v1|336929317062|0",
+  "referencia": "116610LV",
+  "mercado": {
+   "n": 28,
+   "p25": 19999,
+   "mediana": 20642
+  },
+  "ratio_mercado": 1.025,
+  "motivo": "precio normal (103 % del cuartil bajo de 116610LV)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 126303 2026 Champagne Diamond Two-Tone Oyster Box & Papers",
+  "total": 19350.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/960273789008",
+  "item_id": "v1|960273789008|0",
+  "referencia": "126303",
+  "mercado": {
+   "n": 20,
+   "p25": 16217,
+   "mediana": 17549
+  },
+  "ratio_mercado": 1.193,
+  "motivo": "precio normal (119 % del cuartil bajo de 126303)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Rolex",
+  "titulo": "Unique Vintage Ladies' Rolex Geneve Cellini watch in 18K White Gold  50.7 GM",
+  "total": 7900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327492637726",
+  "item_id": "v1|327492637726|0",
+  "triage": {
+   "modelo": "Rolex Cellini (dama, oro blanco 18K, brazalete de malla, cuerda manual, esfera plateada)",
+   "referencia": null,
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Referencia no confirmable en la foto (posible Cellini vintage de dama). Precio pedido de US$7,900 está muy por encima del valor de venta cerrada, aunque el peso en oro blanco 18K da soporte al precio."
+  },
+  "motivo": "triage: Referencia no confirmable en la foto (posible Cellini vintage de dama). Precio pedido de US$7,900 está muy por encima del valor de venta cerrada, aunque el peso en oro blanco 18K da soporte al precio. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-04T19:07:04.906681+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos 42mm Watch Black Dial, Titanium Bracelet, 2026 Model, 25600TN",
+  "total": 3600.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287779867165",
+  "item_id": "v1|287779867165|0",
+  "referencia": "M25600TN",
+  "mercado": {
+   "n": 7,
+   "p25": 4344,
+   "mediana": 4595
+  },
+  "ratio_mercado": 0.829,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3650,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Excelente, poco uso, rayones leves en brazalete y cierre; set completo con caja y papeles"
+  },
+  "ratio_justo": 0.986,
+  "motivo": "precio normal segun revision (99 % del justo 3650)"
  }
 ]
