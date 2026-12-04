@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T02:04:39.126563+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 278275 18k Rose Gold Watch with Diamond Markers",
-  "total": 33500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257881336123",
-  "item_id": "v1|257881336123|0",
-  "referencia": "278275",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 (Everose/oro rosa 18k, bisel acanalado, brazalete President, esfera marrón con marcadores de diamante)",
-   "referencia": "278275",
-   "precio_justo_usd": 29000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta estimado para esta referencia en estado usado; no cumple el umbral de 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta estimado para esta referencia en estado usado; no cumple el umbral de 15 % por debajo. (justo 29000)"
- },
- {
-  "fecha": "2026-12-02T02:04:39.126563+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph Daytona 126503 18k Gold & Steel 40mm Watch",
-  "total": 28500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257881336117",
-  "item_id": "v1|257881336117|0",
-  "referencia": "126503",
-  "mercado": {
-   "n": 19,
-   "p25": 26000,
-   "mediana": 28137
-  },
-  "ratio_mercado": 1.096,
-  "motivo": "precio normal (110 % del cuartil bajo de 126503)"
- },
- {
-  "fecha": "2026-12-02T02:04:39.126563+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Clé de Cartier Automatic Stainless Steel Watch 35mm",
-  "total": 3499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117553136902",
-  "item_id": "v1|117553136902|0",
-  "triage": {
-   "modelo": "Cartier Clé de Cartier Automatic, acero, esfera crema con números romanos",
-   "referencia": null,
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles."
-  },
-  "motivo": "triage: Precio pedido un ~10 % por debajo de un estimado conservador de venta cerrada; la referencia exacta no se distingue en la foto y conviene verificar autenticidad, caja y papeles. (justo 3900)"
- },
- {
   "fecha": "2026-12-02T02:19:39.387827+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Yacht-Master 42 18k Yellow Gold Oysterflex Bracelet 226658 - 100% Complete",
@@ -10882,5 +10825,62 @@
   },
   "ratio_justo": 0.986,
   "motivo": "precio normal segun revision (99 % del justo 3650)"
+ },
+ {
+  "fecha": "2026-12-04T19:22:05.486314+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 18K Yellow Gold Oyster Perpetual Date Watch",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801003102783",
+  "item_id": "v1|801003102783|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 en oro amarillo 18K, bisel acanalado, esfera champán, brazalete President (el título dice Oyster Perpetual Date, pero el bisel acanalado indica Datejust)",
+   "referencia": "18238 o 16238 (probable, sin confirmar en la foto)",
+   "precio_justo_usd": 18000,
+   "interesante": false,
+   "nota": "Precio pedido about 11 % por debajo de la estimación conservadora; no alcanza el umbral del 15 %. Verificar referencia, número de serie, autenticidad y estado del brazalete antes de cualquier decisión."
+  },
+  "motivo": "triage: Precio pedido about 11 % por debajo de la estimación conservadora; no alcanza el umbral del 15 %. Verificar referencia, número de serie, autenticidad y estado del brazalete antes de cualquier decisión. (justo 18000)"
+ },
+ {
+  "fecha": "2026-12-04T19:22:05.486314+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 26 69173 Vintage White Steel Yellow Gold Ladies Watch",
+  "total": 5925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257885585978",
+  "item_id": "v1|257885585978|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 23,
+   "p25": 4259,
+   "mediana": 4496
+  },
+  "ratio_mercado": 1.391,
+  "motivo": "precio normal (139 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-12-04T19:22:05.486314+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster SPEEDKING PRECISION Mechanical Watch Stainless Steel 30MM Ref.6430",
+  "total": 3250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327492662550",
+  "item_id": "v1|327492662550|0",
+  "referencia": "6430",
+  "mercado": {
+   "n": 4,
+   "p25": 3500,
+   "mediana": 3750
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Speedking Precision (vintage, cuerda manual)",
+   "referencia": "6430",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$3,250 con envío, por encima del rango de venta cerrada para esta referencia en condición Good; la esfera muestra patina y la foto no permite verificar autenticidad ni estado interno."
+  },
+  "motivo": "triage: Precio pedido de US$3,250 con envío, por encima del rango de venta cerrada para esta referencia en condición Good; la esfera muestra patina y la foto no permite verificar autenticidad ni estado interno. (justo 2600)"
  }
 ]
