@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-02T23:05:37.623195+00:00",
-  "marca": "Rolex",
-  "titulo": "2000 Rolex Oyster Perpetual Date 79240 26MM Salmon Steel Fluted Jubilee B/p",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137982366182",
-  "item_id": "v1|137982366182|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (lady 26 mm), caja de acero con brazalete Jubilee y esfera salmón",
-   "referencia": "79240",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Con caja y papeles, la 79240 de ~2000 se vende en torno a US$3.800-4.600 según estado y esfera; el precio pedido de US$5.500 está por encima del mercado."
-  },
-  "motivo": "triage: Con caja y papeles, la 79240 de ~2000 se vende en torno a US$3.800-4.600 según estado y esfera; el precio pedido de US$5.500 está por encima del mercado. (justo 4200)"
- },
- {
-  "fecha": "2026-12-02T23:05:37.623195+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady Datejust 179175 18K Everose Rose Gold Diamond Anniversary 26mm",
-  "total": 21548.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960266446502",
-  "item_id": "v1|960266446502|0",
-  "referencia": "179175",
-  "mercado": {
-   "n": 4,
-   "p25": 20650,
-   "mediana": 20799
-  },
-  "triage": {
-   "modelo": "Rolex Lady Datejust 26 mm Everose (oro rosa 18K), bisel acanalado, esfera rosa con marcadores de diamante, brazalete President",
-   "referencia": "179175",
-   "precio_justo_usd": 15500,
-   "interesante": false,
-   "nota": "Precio pedido bastante por encima del mercado para esta referencia en oro rosa con esfera de diamantes; \"Diamond Anniversary\" no es un nombre oficial de Rolex y no añade valor real."
-  },
-  "motivo": "triage: Precio pedido bastante por encima del mercado para esta referencia en oro rosa con esfera de diamantes; \"Diamond Anniversary\" no es un nombre oficial de Rolex y no añade valor real. (justo 15500)"
- },
- {
-  "fecha": "2026-12-02T23:05:37.623195+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Galbée LM Moonphase W20007C4 Ivory Roman Steel & YG on Two Tone",
   "total": 7800.0,
@@ -10851,5 +10811,39 @@
   },
   "ratio_mercado": 1.04,
   "motivo": "precio normal (104 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-05T20:52:56.757154+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 126233 Two-Tone Black Diamond Jubilee 2021 Box Papers",
+  "total": 16054.95,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880181467190",
+  "item_id": "v1|880181467190|0",
+  "referencia": "126233",
+  "mercado": {
+   "n": 39,
+   "p25": 14869,
+   "mediana": 16000
+  },
+  "ratio_mercado": 1.08,
+  "motivo": "precio normal (108 % del cuartil bajo de 126233)"
+ },
+ {
+  "fecha": "2026-12-05T20:52:56.757154+00:00",
+  "marca": "Cartier",
+  "titulo": "Tank Must de Cartier Extra-Large Model",
+  "total": 680.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860204461692",
+  "item_id": "v1|860204461692|0",
+  "triage": {
+   "modelo": "Cartier Tank Must Extra-Large (la foto parece mostrar una Tank Française por el brazalete integrado)",
+   "referencia": null,
+   "precio_justo_usd": 950,
+   "interesante": false,
+   "nota": "Precio pedido ~28% bajo el estimado, pero la foto no coincide claramente con una Tank Must; verificar modelo, referencia y papeles antes de comprar."
+  },
+  "motivo": "triage: Precio pedido ~28% bajo el estimado, pero la foto no coincide claramente con una Tank Must; verificar modelo, referencia y papeles antes de comprar. (justo 950)"
  }
 ]
