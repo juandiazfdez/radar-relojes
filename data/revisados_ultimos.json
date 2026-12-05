@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T17:50:26.503245+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 GMT (Pepsi) Ref. m79830rb-0001 Case #800",
-  "total": 3495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128229672052",
-  "item_id": "v1|128229672052|0",
-  "referencia": "M79830RB-0001",
-  "mercado": {
-   "n": 18,
-   "p25": 4000,
-   "mediana": 4348
-  },
-  "ratio_mercado": 0.874,
-  "motivo": "precio normal (87 % del cuartil bajo de M79830RB-0001)"
- },
- {
   "fecha": "2026-12-02T18:05:26.217068+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Louis W1529856 18K Yellow Gold Ladies Watch Box Papers",
@@ -10913,5 +10896,28 @@
    "nota": "Must 21 de cuarzo con chapa de oro, no oro macizo; se vende en torno a US$600-1,000 según estado y papeles. El precio pedido de US$3,000 está muy por encima del mercado."
   },
   "motivo": "triage: Must 21 de cuarzo con chapa de oro, no oro macizo; se vende en torno a US$600-1,000 según estado y papeles. El precio pedido de US$3,000 está muy por encima del mercado. (justo 800)"
+ },
+ {
+  "fecha": "2026-12-05T02:07:30.791427+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 126334 Wimbledon Jubilee Bracelet Box & Papers 41 mm 2026",
+  "total": 17750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137987002615",
+  "item_id": "v1|137987002615|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 1,
+   "p25": 10389,
+   "mediana": 10389
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 acero y oro blanco, bisel acanalado, esfera pizarra con numerales romanos, brazalete Jubilee",
+   "referencia": "126334",
+   "precio_justo_usd": 16500,
+   "interesante": false,
+   "nota": "Precio por encima del mercado gris actual para esta referencia; el título 'Wimbledon' no coincide con la esfera pizarra, pero no afecta mucho la valoración."
+  },
+  "motivo": "triage: Precio por encima del mercado gris actual para esta referencia; el título 'Wimbledon' no coincide con la esfera pizarra, pero no afecta mucho la valoración. (justo 16500)"
  }
 ]
