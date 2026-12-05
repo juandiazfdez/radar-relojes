@@ -1,52 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T00:20:36.809509+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Grantour 41mm Automatic 20050N Full Set",
-  "total": 2134.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147710857969",
-  "item_id": "v1|147710857969|0",
-  "referencia": "20050N",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "TUDOR Grantour 41mm (automático, esfera negra, brazalete de acero)",
-   "referencia": "20050N",
-   "precio_justo_usd": 2600,
-   "interesante": true,
-   "nota": "Precio ~18% bajo una estimación conservadora de venta cerrada; verificar autenticidad, fecha y que el juego completo esté incluido."
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado visual, con rayones leves en brazalete y caja; faltan fotos de fondo de caja, caja y papeles"
-  },
-  "ratio_justo": 1.067,
-  "motivo": "precio normal segun revision (107 % del justo 2000)"
- },
- {
-  "fecha": "2026-12-03T00:35:37.341328+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph Daytona Special Edition, Safari Leopard Diamond Dial, Yellow...",
-  "total": 134416.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206742809777",
-  "item_id": "v1|206742809777|0",
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona en oro amarillo, esfera leopardo (Safari) con diamantes, bisel de zafiros baguette (posible personalización)",
-   "referencia": "116598 (probable; el bisel de piedras parece una modificación de terceros)",
-   "precio_justo_usd": 85000,
-   "interesante": false,
-   "nota": "El precio pedido supera el valor estimado. El bisel de zafiros y los diamantes parecen personalizados, lo que añade incertidumbre sobre la autenticidad y la originalidad de las piezas."
-  },
-  "motivo": "triage: El precio pedido supera el valor estimado. El bisel de zafiros y los diamantes parecen personalizados, lo que añade incertidumbre sobre la autenticidad y la originalidad de las piezas. (justo 85000)"
- },
- {
   "fecha": "2026-12-03T00:35:37.341328+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 126718GRNR | 18k Yellow Gold | Jubilee | 2023 Full Set",
@@ -10874,5 +10827,45 @@
    "nota": "Nuevo con caja y papeles, se vende cerca del precio de tienda en el mercado gris; el listado de US$4.917 está muy por encima de ese valor."
   },
   "motivo": "triage: Nuevo con caja y papeles, se vende cerca del precio de tienda en el mercado gris; el listado de US$4.917 está muy por encima de ese valor. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-05T22:52:57.695551+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex President Day-Date 228206 Platinum 40MM 2017 Gents Luxury Watch. Wow. B/P ",
+  "total": 58740.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287782281049",
+  "item_id": "v1|287782281049|0",
+  "referencia": "228206",
+  "mercado": {
+   "n": 24,
+   "p25": 64532,
+   "mediana": 66235
+  },
+  "ratio_mercado": 0.91,
+  "motivo": "precio normal (91 % del cuartil bajo de 228206)"
+ },
+ {
+  "fecha": "2026-12-05T22:52:57.695551+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 36 Blue Smiley 79500 Box & Papers Excellent Condition ",
+  "total": 2950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267864608073",
+  "item_id": "v1|267864608073|0",
+  "referencia": "79500",
+  "mercado": {
+   "n": 2,
+   "p25": 3000,
+   "mediana": 4325
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 36 (esfera azul, acero)",
+   "referencia": "79500",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para esta referencia con caja y papeles; no alcanza el 15 % de descuento. La identificación se basa en una foto pequeña, así que conviene verificar referencia y generación."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para esta referencia con caja y papeles; no alcanza el 15 % de descuento. La identificación se basa en una foto pequeña, así que conviene verificar referencia y generación. (justo 3100)"
  }
 ]
