@@ -1,46 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 28mm tank française W51004Q4/ 2303 18K Solid Yellow Gold & Steel Quartz",
-  "total": 5700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257882703110",
-  "item_id": "v1|257882703110|0",
-  "referencia": "2303",
-  "mercado": {
-   "n": 29,
-   "p25": 3950,
-   "mediana": 4195
-  },
-  "ratio_mercado": 1.443,
-  "motivo": "precio normal (144 % del cuartil bajo de 2303)"
- },
- {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Heritage Steel Red 41mm Automatic Men’s Watch 79220R",
-  "total": 2995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257882689335",
-  "item_id": "v1|257882689335|0",
-  "referencia": "79220r",
-  "mercado": {
-   "n": 5,
-   "p25": 3750,
-   "mediana": 3800
-  },
-  "ratio_mercado": 0.799,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2750,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado bueno, marcas leves en la caja, solo el reloj, correa de cuero no original"
-  },
-  "ratio_justo": 1.089,
-  "motivo": "precio normal segun revision (109 % del justo 2750)"
- },
- {
   "fecha": "2026-12-02T20:50:26.715770+00:00",
   "marca": "Rolex",
   "titulo": "2024 Rolex Explorer 40mm 224270 Full Set – Original Owner",
@@ -10907,5 +10866,39 @@
    "nota": "Referencia 7996 con cal. 2462 en estado Good; el precio con envío está en línea con el mercado y no supera el umbral del 15 %. La foto es pequeña, así que la esfera y la referencia deben verificarse."
   },
   "motivo": "triage: Referencia 7996 con cal. 2462 en estado Good; el precio con envío está en línea con el mercado y no supera el umbral del 15 %. La foto es pequeña, así que la esfera y la referencia deben verificarse. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-05T16:37:47.344718+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 16710 Black Error-Stick Stainless Steel Oyster 40mm Watch",
+  "total": 14978.28,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267864343239",
+  "item_id": "v1|267864343239|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 74,
+   "p25": 13499,
+   "mediana": 14440
+  },
+  "ratio_mercado": 1.11,
+  "motivo": "precio normal (111 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-05T16:37:47.344718+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Victory WWII Military Watch. 24hr Dial, Deep Patina, Serviced, Rare!",
+  "total": 2079.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206748681818",
+  "item_id": "v1|206748681818|0",
+  "triage": {
+   "modelo": "Rolex Victory militar WWII (esfera negra con indicador de 24 horas, 'Shockproof')",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Modelo vintage raro y muy copiado; el precio es bajo para uno genuino, pero el estado 'refurbished' y la esfera restaurada impiden confirmar autenticidad sin verlo en persona."
+  },
+  "motivo": "triage: Modelo vintage raro y muy copiado; el precio es bajo para uno genuino, pero el estado 'refurbished' y la esfera restaurada impiden confirmar autenticidad sin verlo en persona. (justo 3500)"
  }
 ]
