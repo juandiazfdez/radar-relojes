@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T21:05:26.667403+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 39 79660-0002 Blue Mens 39mm Steel Automatic Watch Box & Card",
-  "total": 3499.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/800994712382",
-  "item_id": "v1|800994712382|0",
-  "referencia": "79660-0002",
-  "mercado": {
-   "n": 2,
-   "p25": 3999,
-   "mediana": 4100
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 39 (esfera azul, brazalete Jubilee de acero)",
-   "referencia": "79660-0002 (según el listado; no verificable en la imagen)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Modelo de producción actual; con caja y tarjeta en usado, el precio de venta real ronda US$3.100-3.400, así que US$3.500 con envío no está por debajo del mercado."
-  },
-  "motivo": "triage: Modelo de producción actual; con caja y tarjeta en usado, el precio de venta real ronda US$3.100-3.400, así que US$3.500 con envío no está por debajo del mercado. (justo 3300)"
- },
- {
-  "fecha": "2026-12-02T21:20:25.839357+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht Master Baguette Diamond 226668TBR 18kt Yellow Gold 42mm Oysterflex",
-  "total": 6000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366855108085",
-  "item_id": "v1|366855108085|0",
-  "referencia": "226668TBR",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Yacht-Master 42 con bisel de diamantes (baguette), oro amarillo 18k, esfera negra, correa Oysterflex",
-   "referencia": "226668TBR (según título, no verificable en la foto)",
-   "precio_justo_usd": 35000,
-   "interesante": false,
-   "nota": "US$6.000 está muy por debajo del valor de mercado de este modelo en oro con diamantes; el precio sugiere réplica o listado engañoso. Verificar autenticidad antes de cualquier cosa."
-  },
-  "motivo": "triage: US$6.000 está muy por debajo del valor de mercado de este modelo en oro con diamantes; el precio sugiere réplica o listado engañoso. Verificar autenticidad antes de cualquier cosa. (justo 35000)"
- },
- {
   "fecha": "2026-12-02T21:20:25.839357+00:00",
   "marca": "Rolex",
   "titulo": "2025 Rolex 126334 Datejust 41mm Stainless Steel Silver Wristwatch (126334-0003)",
@@ -10888,5 +10842,39 @@
   },
   "ratio_mercado": 1.549,
   "motivo": "precio normal (155 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-05T18:37:47.215583+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1953 Rolex Stainless Big Bubble Back Oyster Perpetual Chronometer 6085",
+  "total": 4038.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860206936687",
+  "item_id": "v1|860206936687|0",
+  "referencia": "6085",
+  "mercado": {
+   "n": 14,
+   "p25": 3938,
+   "mediana": 4246
+  },
+  "ratio_mercado": 1.025,
+  "motivo": "precio normal (103 % del cuartil bajo de 6085)"
+ },
+ {
+  "fecha": "2026-12-05T18:37:47.215583+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 Rolex DateJust 126303 Black Diamond 18K Gold Steel Jubilee 41mm Box Papers",
+  "total": 17528.48,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960277522306",
+  "item_id": "v1|960277522306|0",
+  "referencia": "126303",
+  "mercado": {
+   "n": 21,
+   "p25": 14990,
+   "mediana": 15365
+  },
+  "ratio_mercado": 1.169,
+  "motivo": "precio normal (117 % del cuartil bajo de 126303)"
  }
 ]
