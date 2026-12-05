@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-03T00:35:37.341328+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126718GRNR | 18k Yellow Gold | Jubilee | 2023 Full Set",
-  "total": 48500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377697704828",
-  "item_id": "v1|377697704828|0",
-  "referencia": "126718GRNR",
-  "mercado": {
-   "n": 16,
-   "p25": 47995,
-   "mediana": 49248
-  },
-  "ratio_mercado": 1.011,
-  "motivo": "precio normal (101 % del cuartil bajo de 126718GRNR)"
- },
- {
-  "fecha": "2026-12-03T00:35:37.341328+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere Ruban White Mother of Pearl 106355/2420 Stainless Steel Box",
-  "total": 2000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/800995236559",
-  "item_id": "v1|800995236559|0",
-  "referencia": "2420",
-  "mercado": {
-   "n": 4,
-   "p25": 3700,
-   "mediana": 3798
-  },
-  "triage": {
-   "modelo": "Cartier Panthère Ruban (acero, esfera de madre perla), según el título; la imagen muestra un reloj rectangular con brazalete de acero y caja Cartier",
-   "referencia": "106355/2420 (no verificable en la imagen; la referencia del listado podría no corresponder al modelo)",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido unos 9 % por debajo de una estimación conservadora; no supera el umbral del 15 % y la referencia no se puede confirmar con las fotos."
-  },
-  "motivo": "triage: Precio pedido unos 9 % por debajo de una estimación conservadora; no supera el umbral del 15 % y la referencia no se puede confirmar con las fotos. (justo 2200)"
- },
- {
-  "fecha": "2026-12-03T00:35:37.341328+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chrono 79360N Panda – Full Set",
   "total": 5395.0,
@@ -10867,5 +10827,46 @@
    "nota": "Precio pedido cerca del valor de mercado para esta referencia con caja y papeles; no alcanza el 15 % de descuento. La identificación se basa en una foto pequeña, así que conviene verificar referencia y generación."
   },
   "motivo": "triage: Precio pedido cerca del valor de mercado para esta referencia con caja y papeles; no alcanza el 15 % de descuento. La identificación se basa en una foto pequeña, así que conviene verificar referencia y generación. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-05T23:07:56.965313+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterdate Precision ref. 6694 Handwind Vintage",
+  "total": 2380.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801007971941",
+  "item_id": "v1|801007971941|0",
+  "referencia": "6694",
+  "mercado": {
+   "n": 15,
+   "p25": 3499,
+   "mediana": 3950
+  },
+  "ratio_mercado": 0.68,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno, con rayones en caja y cristal acrílico; esfera original con algo de patina; correa genérica sin caja ni papeles"
+  },
+  "ratio_justo": 0.952,
+  "motivo": "precio normal segun revision (95 % del justo 2500)"
+ },
+ {
+  "fecha": "2026-12-05T23:07:56.965313+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 GMT 39mm Black Burgundy M7939G1A0NRU-0001 New",
+  "total": 5073.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/307320396145",
+  "item_id": "v1|307320396145|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 39mm (bisel Black Burgundy, brazalete de acero)",
+   "referencia": "M7939G1A0NRU-0001",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles; el precio pedido de US$5.073 supera el mercado gris actual, que ronda los US$4.000-4.500. No hay descuento suficiente."
+  },
+  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$5.073 supera el mercado gris actual, que ronda los US$4.000-4.500. No hay descuento suficiente. (justo 4300)"
  }
 ]
