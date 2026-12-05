@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T23:52:13.885075+00:00",
+ "actualizado": "2026-12-05T00:07:13.981752+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,86 +7,15 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 11,
+  "nuevos_vistos": 7,
   "descartes": {
-   "titulo": 9,
-   "triage": 2
+   "precio_normal": 2,
+   "titulo": 4,
+   "triage": 1
   },
   "alertas_nuevas": 0,
-  "llamadas_ebay": 4,
+  "llamadas_ebay": 5,
   "cuota_agotada": false
  },
- "alertas_hoy": [
-  {
-   "fecha": "2026-12-04T18:37:06.058224+00:00",
-   "marca": "Rolex",
-   "titulo": "Rolex Sea-Dweller 116660-0001 Pre-owned Watch Only",
-   "precio": 8550.0,
-   "envio": 0.0,
-   "total": 8550.0,
-   "mercado": {
-    "fecha": "2026-12-04",
-    "consulta": "Rolex 116660",
-    "n": 47,
-    "mediana": 11999,
-    "p25": 10185,
-    "p75": 12813,
-    "min": 8850,
-    "max": 13770
-   },
-   "triage": null,
-   "vendedor": "luxurydna",
-   "valoraciones": 93,
-   "pct_positivo": "100.0",
-   "url": "https://www.ebay.com/itm/137986366313",
-   "item_id": "v1|137986366313|0",
-   "info": {
-    "departamento": "Men",
-    "referencia": "116660-0001",
-    "modelo_esp": "Sea-Dweller",
-    "caja_mm": null,
-    "material": null,
-    "ano": null,
-    "movimiento": "Automatic",
-    "caja_original": "No",
-    "papeles": "No",
-    "condicion": "Pre-owned - Good",
-    "condicion_id": "3000",
-    "condicion_desc": "",
-    "garantia_autenticidad": false,
-    "devoluciones": false,
-    "amarillas": [
-     "scratch",
-     "scratches"
-    ],
-    "imagenes": [
-     "https://i.ebayimg.com/images/g/OcMAAeSwiydrEwVl/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/MgwAAeSwFDxrEwVl/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/NOgAAeSwvY9rEwVl/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/OX0AAeSwWM1rEwVl/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/PiAAAeSwCBBrEwVl/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/F7UAAeSw98prEwVl/s-l1600.jpg"
-    ]
-   },
-   "claude": {
-    "veredicto": "alerta",
-    "modelo": "Rolex Sea-Dweller Deepsea 116660-0001 (acero, esfera negra, 44 mm, brazalete Oyster, sin cyclops)",
-    "estado": "Bueno: micro rayas en el cristal y marcas leves en las asas pulidas, solo reloj",
-    "riesgo_autenticidad": "medio",
-    "completo": false,
-    "razones": [
-     "La esfera coincide con un 116660 real: sin cyclops, fecha en el 3, texto 'SEA-DWELLER 12800ft = 3900m / SUPERLATIVE CHRONOMETER' bien impreso y plots con lume uniforme.",
-     "Las inscripciones 'RING LOCK SYSTEM' y 'ORIGINAL GAS ESCAPE VALVE' están en su sitio. El bisel cerámico, la corona Triplock con corona grabada y los flancos de caja grabados 'OYSTER/DEEPSEA' parecen correctos.",
-     "Las fotos parecen propias del vendedor (macro, mano con tela marrón), no de catálogo ni robadas. No veo señales claras de réplica ni de esfera repintada.",
-     "Faltan fotos del fondo de caja, del cierre/clasp del brazalete y del movimiento. No se puede verificar el número de serie ni el grabado del fondo, y tampoco la elongación del brazalete.",
-     "Sin caja ni papeles. La publicación no ofrece garantía de autenticidad ni devoluciones, aunque dice '100% authentic'. Eso resta valor y deja el riesgo sin cubrir.",
-     "Con US$8,550 queda un ~16% por debajo de mi precio justo y por debajo del cuartil bajo de los pedidos (10,185). Está claramente barato para un watch-only en buen estado, pero un precio tan bajo exige verificar bien antes de pagar.",
-     "Antes de comprar, pedir foto del fondo de caja, del cierre y de los números de serie/modelo entre las asas, y confirmar que se pueda devolver o autenticar."
-    ],
-    "precio_justo_usd": 10200,
-    "precio_reventa_rd_usd": 11300
-   },
-   "ratio_justo": 0.838
-  }
- ]
+ "alertas_hoy": []
 }

@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T16:05:14.459238+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster W62031Y4 Large  Yellow Gold Stainless Steel Two-Tone Automatic ",
-  "total": 7999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920210165959",
-  "item_id": "v1|920210165959|0",
-  "triage": {
-   "modelo": "Cartier Roadster XL automático, acero y oro amarillo (dos tonos)",
-   "referencia": "W62031Y4",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido US$7999 queda por encima del valor de venta cerrada estimado para este estado Good, sin confirmar caja ni papeles."
-  },
-  "motivo": "triage: Precio pedido US$7999 queda por encima del valor de venta cerrada estimado para este estado Good, sin confirmar caja ni papeles. (justo 5800)"
- },
- {
-  "fecha": "2026-12-02T16:05:14.459238+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing Edition (Ref. 25807KN / M25807",
-  "total": 4850.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880171780976",
-  "item_id": "v1|880171780976|0",
-  "referencia": "25807KN",
-  "mercado": {
-   "n": 5,
-   "p25": 4155,
-   "mediana": 4270
-  },
-  "ratio_mercado": 1.167,
-  "motivo": "precio normal (117 % del cuartil bajo de 25807KN)"
- },
- {
-  "fecha": "2026-12-02T16:20:13.967314+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 RSC Rolex Submariner Date Starbucks 126610LV Black 41mm Green Ceramic Watch",
-  "total": 14783.28,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307314553801",
-  "item_id": "v1|307314553801|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 79,
-   "p25": 15488,
-   "mediana": 15999
-  },
-  "ratio_mercado": 0.954,
-  "motivo": "precio normal (95 % del cuartil bajo de 126610LV)"
- },
- {
   "fecha": "2026-12-02T16:20:13.967314+00:00",
   "marca": "Rolex",
   "titulo": "New Rolex GMT-Master II 126710BLNR Batman Oyster 2026 Full Set",
@@ -10908,5 +10857,56 @@
    "nota": "Precio pedido por encima del valor estimado de venta cerrada para estado Good; la referencia está cerca del precio de tienda, así que no hay descuento real."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para estado Good; la referencia está cerca del precio de tienda, así que no hay descuento real. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-05T00:07:13.981752+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 134300 - 41mm -Beige - Unworn - Full Set - Oct 2026 Card",
+  "total": 10399.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940145796375",
+  "item_id": "v1|940145796375|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 43,
+   "p25": 11299,
+   "mediana": 11895
+  },
+  "ratio_mercado": 0.92,
+  "motivo": "precio normal (92 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-05T00:07:13.981752+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 16013 QUICKSET! FACTORY DIAMOND DIAL! BOX! LOW STRETCH!",
+  "total": 5200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327492948180",
+  "item_id": "v1|327492948180|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 20,
+   "p25": 1815,
+   "mediana": 4370
+  },
+  "ratio_mercado": 2.865,
+  "motivo": "precio normal (287 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-05T00:07:13.981752+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Two-Tone Auto Chronometer Date Box Papers",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920219447044",
+  "item_id": "v1|920219447044|0",
+  "triage": {
+   "modelo": "Rolex Datejust bicolor (acero y oro amarillo), con brazalete Jubilee y esfera plateada, en caja Rolex original",
+   "referencia": null,
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "El precio de US$6000 queda muy por debajo del valor de mercado de un Datejust bicolor con caja y papeles. La foto solo muestra la caja y el reloj de forma parcial, así que hay que verificar autenticidad, referencia y número de serie antes de considerarlo."
+  },
+  "motivo": "triage: El precio de US$6000 queda muy por debajo del valor de mercado de un Datejust bicolor con caja y papeles. La foto solo muestra la caja y el reloj de forma parcial, así que hay que verificar autenticidad, referencia y número de serie antes de considerarlo. (justo 10000)"
  }
 ]
