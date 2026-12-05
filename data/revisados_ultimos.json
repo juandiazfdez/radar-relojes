@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T00:35:37.341328+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono 79360N Panda – Full Set",
-  "total": 5395.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227643924405",
-  "item_id": "v1|227643924405|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 60,
-   "p25": 4500,
-   "mediana": 4682
-  },
-  "ratio_mercado": 1.199,
-  "motivo": "precio normal (120 % del cuartil bajo de 79360N)"
- },
- {
   "fecha": "2026-12-03T00:50:37.555406+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady Datejust 26 mm 18K Yellow Gold Oyster Automatic Watch 6916 Circa 1979",
@@ -10868,5 +10851,28 @@
    "nota": "Nuevo con caja y papeles; el precio pedido de US$5.073 supera el mercado gris actual, que ronda los US$4.000-4.500. No hay descuento suficiente."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$5.073 supera el mercado gris actual, que ronda los US$4.000-4.500. No hay descuento suficiente. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-05T23:22:56.834515+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo de Cartier 42mm W6701010 2016 Full Set",
+  "total": 2950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128235613744",
+  "item_id": "v1|128235613744|0",
+  "referencia": "W6701010",
+  "mercado": {
+   "n": 2,
+   "p25": 3170,
+   "mediana": 3218
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Solo de Cartier 42 mm, cuarzo, acero, esfera plateada con números romanos",
+   "referencia": "W6701010",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio pedido de US$2950 por encima de lo que suele cerrar este modelo usado con caja y papeles; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$2950 por encima de lo que suele cerrar este modelo usado con caja y papeles; no hay descuento claro. (justo 2400)"
  }
 ]
