@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 68273 Oyster Perpetual Two Tone Jubilee Black 31mm Women's Watch",
-  "total": 7299.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147710254757",
-  "item_id": "v1|147710254757|0",
-  "referencia": "68273",
-  "mercado": {
-   "n": 32,
-   "p25": 7995,
-   "mediana": 8620
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 68273)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 PAPERS Rolex Sky-Dweller WHITE 18K Rose Gold OYSTER Fluted 42mm 326935 BOX",
-  "total": 43028.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267861452428",
-  "item_id": "v1|267861452428|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm en oro Everose 18k, esfera blanca, bisel acanalado, brazalete Oyster",
-   "referencia": "326935",
-   "precio_justo_usd": 39000,
-   "interesante": false,
-   "nota": "Con caja y papeles de 2021, el precio pedido de US$43.028 con envío queda por encima del valor de venta cerrada estimado, así que no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Con caja y papeles de 2021, el precio pedido de US$43.028 con envío queda por encima del valor de venta cerrada estimado, así que no cumple el umbral del 15 %. (justo 39000)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1980’s Tudor Rolex Oyster Princess Miniture  Ladies Automatic Watch",
-  "total": 700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840186054479",
-  "item_id": "v1|840186054479|0",
-  "triage": {
-   "modelo": "Tudor Oyster Princess (automático, dama, años 80), listado como 'Rolex'",
-   "referencia": null,
-   "precio_justo_usd": 350,
-   "interesante": false,
-   "nota": "Es un Tudor, no un Rolex, aunque el título diga Rolex. Modelo femenino de los 80 con correa de piel, sin referencia visible y en estado Good; US$700 está muy por encima del precio de venta real."
-  },
-  "motivo": "triage: Es un Tudor, no un Rolex, aunque el título diga Rolex. Modelo femenino de los 80 con correa de piel, sin referencia visible y en estado Good; US$700 está muy por encima del precio de venta real. (justo 350)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos de Cartier Skeleton WHSA0042",
   "total": 48410.0,
@@ -10926,5 +10875,56 @@
   },
   "ratio_justo": 1.16,
   "motivo": "precio normal segun revision (116 % del justo 2500)"
+ },
+ {
+  "fecha": "2026-12-05T03:37:28.921890+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II in stainless steel and 18k yellow gold",
+  "total": 13548.88,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206747550060",
+  "item_id": "v1|206747550060|0",
+  "triage": {
+   "modelo": "Rolex GMT-Master II bicolor (acero y oro amarillo de 18k, bisel negro)",
+   "referencia": "16713 (probable, pendiente de confirmar en el caso y el número de serie)",
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para esta referencia en estado Good; el descuento es de apenas ~3 %, por debajo del umbral del 15 %."
+  },
+  "motivo": "triage: Precio cercano al mercado para esta referencia en estado Good; el descuento es de apenas ~3 %, por debajo del umbral del 15 %. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-05T03:37:28.921890+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde de Cartier W6701005",
+  "total": 2850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860201994184",
+  "item_id": "v1|860201994184|0",
+  "referencia": "W6701005",
+  "mercado": {
+   "n": 6,
+   "p25": 2650,
+   "mediana": 3270
+  },
+  "ratio_mercado": 1.075,
+  "motivo": "precio normal (108 % del cuartil bajo de W6701005)"
+ },
+ {
+  "fecha": "2026-12-05T03:37:28.921890+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Oysterdate in stainless steel",
+  "total": 3022.5,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227647630425",
+  "item_id": "v1|227647630425|0",
+  "triage": {
+   "modelo": "Tudor Oysterdate vintage (posible Prince Date), acero, esfera negra, correa de cuero en la foto",
+   "referencia": null,
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "La foto muestra correa de cuero, no brazalete Oyster, y no permite confirmar la referencia ni la generación. Con esa incertidumbre, US$3022 queda por encima del valor de venta cerrada estimado para un Oysterdate vintage en estado Good."
+  },
+  "motivo": "triage: La foto muestra correa de cuero, no brazalete Oyster, y no permite confirmar la referencia ni la generación. Con esa incertidumbre, US$3022 queda por encima del valor de venta cerrada estimado para un Oysterdate vintage en estado Good. (justo 2000)"
  }
 ]
