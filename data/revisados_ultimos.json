@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-02T19:35:26.613298+00:00",
-  "marca": "Rolex",
-  "titulo": "2006-07 Rolex Datejust 26MM, Stainless Steel, Original Salmon Dial, Ladies Watch",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840186139488",
-  "item_id": "v1|840186139488|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, acero, esfera salmón (2006-07)",
-   "referencia": "179174 (probable; confirmar en la pulsera y el fondo de la caja)",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Precio pedido de US$5200 está por encima de un estimado de ~US$4800 para esta referencia y estado; no hay descuento de al menos 15%."
-  },
-  "motivo": "triage: Precio pedido de US$5200 está por encima de un estimado de ~US$4800 para esta referencia y estado; no hay descuento de al menos 15%. (justo 4800)"
- },
- {
-  "fecha": "2026-12-02T19:35:26.613298+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Louis Cartier 18K Gold Large WGTA0357 New Unisex Watch",
   "total": 17000.0,
@@ -10920,5 +10903,22 @@
   },
   "ratio_mercado": 1.038,
   "motivo": "precio normal (104 % del cuartil bajo de W1529756)"
+ },
+ {
+  "fecha": "2026-12-05T10:22:37.651473+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise W51007Q4 Two-Tone Ladies Watch Box Papers",
+  "total": 6666.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237229012296",
+  "item_id": "v1|237229012296|0",
+  "triage": {
+   "modelo": "Cartier Tank Française bicolor (acero y oro amarillo), cuarzo, esfera plateada con números romanos",
+   "referencia": "W51007Q4",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$6666 es casi 3 veces el valor de mercado estimado para este modelo de cuarzo usado con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$6666 es casi 3 veces el valor de mercado estimado para este modelo de cuarzo usado con caja y papeles; no es una oportunidad. (justo 2300)"
  }
 ]
