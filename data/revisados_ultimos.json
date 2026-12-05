@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-03T00:50:37.555406+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady Datejust 26 mm 18K Yellow Gold Oyster Automatic Watch 6916 Circa 1979",
-  "total": 9450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407406376258",
-  "item_id": "v1|407406376258|0",
-  "referencia": "6916",
-  "mercado": {
-   "n": 36,
-   "p25": 3500,
-   "mediana": 3774
-  },
-  "ratio_mercado": 2.7,
-  "motivo": "precio normal (270 % del cuartil bajo de 6916)"
- },
- {
-  "fecha": "2026-12-03T00:50:37.555406+00:00",
-  "marca": "Rolex",
   "titulo": "2026 31mm Rolex Oyster Perpetual Tiffany Dial. ",
   "total": 16500.0,
   "condicion": "New with box and papers",
@@ -10874,5 +10857,22 @@
    "nota": "Precio pedido de US$2950 por encima de lo que suele cerrar este modelo usado con caja y papeles; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido de US$2950 por encima de lo que suele cerrar este modelo usado con caja y papeles; no hay descuento claro. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-05T23:37:57.154866+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Medium Two Tone",
+  "total": 4000.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/840195541859",
+  "item_id": "v1|840195541859|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Medium, acero y oro amarillo (bicolor), esfera plateada con números romanos",
+   "referencia": "W2SA0006 (probable, a confirmar por el número de serie y el movimiento)",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido ~17% bajo el estimado, pero es un Cartier 'nuevo' sin caja ni papeles a este precio, lo que es una señal de alerta de réplica o de listado engañoso. Verificar antes de comprar."
+  },
+  "motivo": "triage: Precio pedido ~17% bajo el estimado, pero es un Cartier 'nuevo' sin caja ni papeles a este precio, lo que es una señal de alerta de réplica o de listado engañoso. Verificar antes de comprar. (justo 4800)"
  }
 ]
