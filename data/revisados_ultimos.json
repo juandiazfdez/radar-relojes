@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T21:50:26.415524+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 36mm Stainless Steel M2836C1S0-0001",
-  "total": 3995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880172444258",
-  "item_id": "v1|880172444258|0",
-  "triage": {
-   "modelo": "Tudor Royal (bisel de diamantes, acero, esfera plateada con índices romanos)",
-   "referencia": null,
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "La referencia del título (M2836C1S0-0001) no coincide con el formato habitual de Tudor Royal, así que conviene verificarla. Con bisel de diamantes y caja y papeles, US$3,995 queda por encima de un precio justo estimado, sin descuento suficiente."
-  },
-  "motivo": "triage: La referencia del título (M2836C1S0-0001) no coincide con el formato habitual de Tudor Royal, así que conviene verificarla. Con bisel de diamantes y caja y papeles, US$3,995 queda por encima de un precio justo estimado, sin descuento suficiente. (justo 3300)"
- },
- {
   "fecha": "2026-12-02T22:05:25.674320+00:00",
   "marca": "Cartier",
   "titulo": "2026 Cartier Santos De Cartier, 39.8MM, Green Dial, Stainless, W/Box & Paper",
@@ -10857,5 +10840,22 @@
    "nota": "Precio pedido muy por encima del mercado de venta cerrada para esta referencia bicolor de cuarzo; estimo unos US$2.500-3.200 según estado, caja y papeles."
   },
   "motivo": "triage: Precio pedido muy por encima del mercado de venta cerrada para esta referencia bicolor de cuarzo; estimo unos US$2.500-3.200 según estado, caja y papeles. (justo 2900)"
+ },
+ {
+  "fecha": "2026-12-05T19:52:57.092190+00:00",
+  "marca": "Tudor",
+  "titulo": "2021 Tudor Black Bay Heritage Steel 79230R Watch 41mm With Box and Papers",
+  "total": 3099.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267864469810",
+  "item_id": "v1|267864469810|0",
+  "referencia": "79230R",
+  "mercado": {
+   "n": 9,
+   "p25": 3295,
+   "mediana": 3400
+  },
+  "ratio_mercado": 0.941,
+  "motivo": "precio normal (94 % del cuartil bajo de 79230R)"
  }
 ]
