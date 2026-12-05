@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-02T23:35:37.130051+00:00",
   "marca": "Tudor",
-  "titulo": "11/2025 Tudor Black Bay 41 Monochrome 7941A1A0NU",
-  "total": 4850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920211365798",
-  "item_id": "v1|920211365798|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Monochrome (brazalete Jubilee, esfera negra)",
-   "referencia": "M7941A1A0NU (el listado indica 7941A1A0NU; verificar prefijo M)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del retail (~US$4,075) para un modelo actual con caja y papeles, que en el mercado gris suele rondar 15-35 % bajo retail. Sin margen de oportunidad."
-  },
-  "motivo": "triage: Precio pedido por encima del retail (~US$4,075) para un modelo actual con caja y papeles, que en el mercado gris suele rondar 15-35 % bajo retail. Sin margen de oportunidad. (justo 3300)"
- },
- {
-  "fecha": "2026-12-02T23:35:37.130051+00:00",
-  "marca": "Tudor",
   "titulo": "2023 Tudor Black Bay Chronograph 79360N",
   "total": 4600.0,
   "condicion": "Pre-owned - Good",
@@ -10869,5 +10852,28 @@
    "nota": "Pedido de US$4420 con envío supera el retail aproximado y el valor de reventa de un 2024 con set completo; no hay descuento."
   },
   "motivo": "triage: Pedido de US$4420 con envío supera el retail aproximado y el valor de reventa de un 2024 con set completo; no hay descuento. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-05T21:37:57.306823+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha 1020 18K 38MM Auto Rare Silver Track Roman Dial. Mint.",
+  "total": 9560.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287782206864",
+  "item_id": "v1|287782206864|0",
+  "referencia": "1020",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier 38 mm automático en oro amarillo 18K, esfera plateada con números romanos",
+   "referencia": "1020 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido de US$9,560 supera el valor de venta cerrada estimado para este modelo en oro con correa de piel, sin caja ni papeles confirmados."
+  },
+  "motivo": "triage: Precio pedido de US$9,560 supera el valor de venta cerrada estimado para este modelo en oro con correa de piel, sin caja ni papeles confirmados. (justo 7000)"
  }
 ]
