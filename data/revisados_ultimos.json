@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T16:35:26.819972+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Mens 18K Yellow Gold Stainless Steel 16233 Watch Jubilee Black",
-  "total": 7999.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366854637414",
-  "item_id": "v1|366854637414|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 25,
-   "p25": 5899,
-   "mediana": 6245
-  },
-  "ratio_mercado": 1.356,
-  "motivo": "precio normal (136 % del cuartil bajo de 16233)"
- },
- {
   "fecha": "2026-12-02T16:50:25.782618+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Day-Date 36mm President Turquoise With Diamonds 128238 Box & Papers",
@@ -10907,5 +10890,22 @@
    "nota": "Precio cercano al mercado de segunda mano para esta referencia con caja y papeles, pero el estado 'Fair' justifica un precio menor al normal. El descuento es menor al 15 %, así que no es una oportunidad clara."
   },
   "motivo": "triage: Precio cercano al mercado de segunda mano para esta referencia con caja y papeles, pero el estado 'Fair' justifica un precio menor al normal. El descuento es menor al 15 %, así que no es una oportunidad clara. (justo 5200)"
+ },
+ {
+  "fecha": "2026-12-05T00:52:13.742414+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier.  40mm. Blue Dial. 3ct Natural Diamonds. Box & Papers",
+  "total": 7500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/860204905207",
+  "item_id": "v1|860204905207|0",
+  "triage": {
+   "modelo": "Cartier de caja rectangular con bisel de diamantes y esfera azul; la caja de la foto parece de estilo Tank, no Santos de Cartier",
+   "referencia": null,
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "El título dice Santos de 40 mm, pero la caja de la foto no coincide con la Santos (cuadrada con tornillos). El precio no es claramente bajo y la descripción no es fiable; hace falta verificar modelo, referencia y papeles antes de considerarlo."
+  },
+  "motivo": "triage: El título dice Santos de 40 mm, pero la caja de la foto no coincide con la Santos (cuadrada con tornillos). El precio no es claramente bajo y la descripción no es fiable; hace falta verificar modelo, referencia y papeles antes de considerarlo. (justo 8000)"
  }
 ]
