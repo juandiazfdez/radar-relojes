@@ -1,90 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T20:20:25.654949+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 54 Full Kit ",
-  "total": 3200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128229856739",
-  "item_id": "v1|128229856739|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 54 (según título; la foto muestra un reloj de estilo Submariner, no un BB54)",
-   "referencia": "79000N",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "La foto parece un Rolex Submariner de estilo vintage, no un Tudor BB54: posible listado engañoso o foto errónea. Pedir fotos del caso, movimiento y papeles antes de comprar."
-  },
-  "motivo": "triage: La foto parece un Rolex Submariner de estilo vintage, no un Tudor BB54: posible listado engañoso o foto errónea. Pedir fotos del caso, movimiento y papeles antes de comprar. (justo 2800)"
- },
- {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II Bruce Wayne 40mm Black Grey Jubilee Steel 126710GRNR Watch",
-  "total": 24500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377697146036",
-  "item_id": "v1|377697146036|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 94,
-   "p25": 22149,
-   "mediana": 22996
-  },
-  "ratio_mercado": 1.106,
-  "motivo": "precio normal (111 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Slate Jubilee Diamond  Gold/Steel 31mm Jubilee 68273 Box/Apr",
-  "total": 8810.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257882689464",
-  "item_id": "v1|257882689464|0",
-  "referencia": "68273",
-  "mercado": {
-   "n": 32,
-   "p25": 7995,
-   "mediana": 8620
-  },
-  "ratio_mercado": 1.102,
-  "motivo": "precio normal (110 % del cuartil bajo de 68273)"
- },
- {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 126610LN | 2026 | Brand New - Unworn | Full Set",
-  "total": 15750.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168901031885",
-  "item_id": "v1|168901031885|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 31,
-   "p25": 15999,
-   "mediana": 16330
-  },
-  "ratio_mercado": 0.984,
-  "motivo": "precio normal (98 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-12-02T20:35:26.119769+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 16610 SuperLuminova Pre-owned Box & Papers 2010",
-  "total": 10480.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137982104435",
-  "item_id": "v1|137982104435|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 80,
-   "p25": 9900,
-   "mediana": 10370
-  },
-  "ratio_mercado": 1.059,
-  "motivo": "precio normal (106 % del cuartil bajo de 16610)"
- },
- {
   "fecha": "2026-12-02T20:35:26.119769+00:00",
   "marca": "Cartier",
   "titulo": "Cartier 28mm tank française W51004Q4/ 2303 18K Solid Yellow Gold & Steel Quartz",
@@ -10901,5 +10816,96 @@
    "nota": "Precio pedido por encima del valor de reventa estimado para un Santos de acero de cuarzo en estado Good; la referencia y el tamaño no se pueden confirmar solo con la foto."
   },
   "motivo": "triage: Precio pedido por encima del valor de reventa estimado para un Santos de acero de cuarzo en estado Good; la referencia y el tamaño no se pueden confirmar solo con la foto. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-05T16:22:46.585455+00:00",
+  "marca": "Rolex",
+  "titulo": "2014 Rolex Day-Date II 218238 Champagne Roman President 18K Gold 41mm Box Papers",
+  "total": 39458.71,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940147326785",
+  "item_id": "v1|940147326785|0",
+  "referencia": "218238",
+  "mercado": {
+   "n": 16,
+   "p25": 43000,
+   "mediana": 43920
+  },
+  "ratio_mercado": 0.918,
+  "motivo": "precio normal (92 % del cuartil bajo de 218238)"
+ },
+ {
+  "fecha": "2026-12-05T16:22:46.585455+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 Stainless Steel Watch 278240",
+  "total": 9973.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/327493945815",
+  "item_id": "v1|327493945815|0",
+  "referencia": "278240",
+  "mercado": {
+   "n": 3,
+   "p25": 10185,
+   "mediana": 13000
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero, bisel liso, esfera turquesa/verde (Oyster)",
+   "referencia": "278240",
+   "precio_justo_usd": 10300,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario para acero actual con caja; no hay descuento claro. Verificar referencia, papeles y autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario para acero actual con caja; no hay descuento claro. Verificar referencia, papeles y autenticidad antes de comprar. (justo 10300)"
+ },
+ {
+  "fecha": "2026-12-05T16:22:46.585455+00:00",
+  "marca": "Rolex",
+  "titulo": "Pristine 10/2025 Silver Rolex Datejust 126300 41mm",
+  "total": 9499.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840194798276",
+  "item_id": "v1|840194798276|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 16,
+   "p25": 9992,
+   "mediana": 10474
+  },
+  "ratio_mercado": 0.951,
+  "motivo": "precio normal (95 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-05T16:22:46.585455+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 16710 Coke Red Black Tritium Steel RSC Oyster 40mm Watch",
+  "total": 12427.97,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940147321217",
+  "item_id": "v1|940147321217|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 74,
+   "p25": 13499,
+   "mediana": 14440
+  },
+  "ratio_mercado": 0.921,
+  "motivo": "precio normal (92 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-05T16:22:46.585455+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage 1966 TUDOR Prince OysterDate Small Rose 7996 Automatic Cal.2462 Watch",
+  "total": 2533.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920221949163",
+  "item_id": "v1|920221949163|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate (vintage, 1966)",
+   "referencia": "7996",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Referencia 7996 con cal. 2462 en estado Good; el precio con envío está en línea con el mercado y no supera el umbral del 15 %. La foto es pequeña, así que la esfera y la referencia deben verificarse."
+  },
+  "motivo": "triage: Referencia 7996 con cal. 2462 en estado Good; el precio con envío está en línea con el mercado y no supera el umbral del 15 %. La foto es pequeña, así que la esfera y la referencia deben verificarse. (justo 2400)"
  }
 ]
