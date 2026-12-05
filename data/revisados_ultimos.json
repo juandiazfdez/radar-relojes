@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T19:20:26.418833+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos-Dumont Large WSSA0085 Stainless Steel NEW UNWORN Full Set 2026",
-  "total": 4999.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/900140509843",
-  "item_id": "v1|900140509843|0",
-  "referencia": "WSSA0085",
-  "mercado": {
-   "n": 2,
-   "p25": 5150,
-   "mediana": 6025
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont Large, acero (no verificable en la foto, que muestra caja, papeles y tarjeta de garantía)",
-   "referencia": "WSSA0085 (según título; no confirmada en las imágenes)",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles en mercado gris, este modelo suele venderse en torno a 5.500 USD. El precio de 4.999 USD es un descuento normal, no una oportunidad clara, y la referencia no se puede confirmar en la foto."
-  },
-  "motivo": "triage: Nuevo con caja y papeles en mercado gris, este modelo suele venderse en torno a 5.500 USD. El precio de 4.999 USD es un descuento normal, no una oportunidad clara, y la referencia no se puede confirmar en la foto. (justo 5500)"
- },
- {
   "fecha": "2026-12-02T19:35:26.613298+00:00",
   "marca": "Rolex",
   "titulo": "2006-07 Rolex Datejust 26MM, Stainless Steel, Original Salmon Dial, Ladies Watch",
@@ -10926,5 +10903,22 @@
    "nota": "Brazalete de oro 14k con eslabones ornamentados; el precio pedido supera con creces el valor del oro y lo que se paga por un Orchid auténtico. La marca Rolex no es visible en la foto y debe verificarse."
   },
   "motivo": "triage: Brazalete de oro 14k con eslabones ornamentados; el precio pedido supera con creces el valor del oro y lo que se paga por un Orchid auténtico. La marca Rolex no es visible en la foto y debe verificarse. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-05T10:07:38.256671+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis W1529756 18K Yellow Gold Mens Watch Box Papers",
+  "total": 10199.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366861164557",
+  "item_id": "v1|366861164557|0",
+  "referencia": "W1529756",
+  "mercado": {
+   "n": 8,
+   "p25": 9828,
+   "mediana": 10136
+  },
+  "ratio_mercado": 1.038,
+  "motivo": "precio normal (104 % del cuartil bajo de W1529756)"
  }
 ]
