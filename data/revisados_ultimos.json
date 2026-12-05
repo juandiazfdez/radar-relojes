@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-02T18:50:26.396982+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 126600 Seadweller",
-  "total": 14425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920210605590",
-  "item_id": "v1|920210605590|0",
-  "referencia": "126600",
-  "mercado": {
-   "n": 53,
-   "p25": 12550,
-   "mediana": 13925
-  },
-  "ratio_mercado": 1.149,
-  "motivo": "precio normal (115 % del cuartil bajo de 126600)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126715CHNR GMT Master II 18K Rose Gold",
-  "total": 38625.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920210603356",
-  "item_id": "v1|920210603356|0",
-  "referencia": "126715CHNR",
-  "mercado": {
-   "n": 33,
-   "p25": 43720,
-   "mediana": 45950
-  },
-  "ratio_mercado": 0.883,
-  "motivo": "precio normal (88 % del cuartil bajo de 126715CHNR)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 16220 Oyster Perpetual 36mm Stainless Steel Watch Oyster Bracelet",
   "total": 5799.95,
   "condicion": "Pre-owned - Good",
@@ -10913,5 +10879,45 @@
   },
   "ratio_mercado": 2.088,
   "motivo": "precio normal (209 % del cuartil bajo de 79360N-0019)"
+ },
+ {
+  "fecha": "2026-12-05T03:07:28.534514+00:00",
+  "marca": "Rolex",
+  "titulo": "*READY 2 SHIP* Rolex GMT-Master II, 2014,  COMPLETE SET, 116710LN",
+  "total": 13895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117557489866",
+  "item_id": "v1|117557489866|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 45,
+   "p25": 13500,
+   "mediana": 14539
+  },
+  "ratio_mercado": 1.029,
+  "motivo": "precio normal (103 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-05T03:07:28.534514+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 126334 DATE- JUST 41 \"JUBILEE\"",
+  "total": 13500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117557493794",
+  "item_id": "v1|117557493794|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 1,
+   "p25": 10389,
+   "mediana": 10389
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 con brazalete Jubilee (acero y oro blanco, bisel liso/estriado según variante)",
+   "referencia": "126334",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Precio pedido US$13.500 supera la venta real estimada (~US$11.500-12.500 con caja y papeles); no hay descuento."
+  },
+  "motivo": "triage: Precio pedido US$13.500 supera la venta real estimada (~US$11.500-12.500 con caja y papeles); no hay descuento. (justo 12000)"
  }
 ]
