@@ -1,68 +1,5 @@
 [
  {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Skeleton WHSA0042",
-  "total": 48410.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147710267580",
-  "item_id": "v1|147710267580|0",
-  "referencia": "WHSA0042",
-  "mercado": {
-   "n": 2,
-   "p25": 46900,
-   "mediana": 50950
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Skeleton (oro amarillo, esfera esqueleto)",
-   "referencia": "WHSA0042 (no verificable solo con la foto)",
-   "precio_justo_usd": 41000,
-   "interesante": false,
-   "nota": "Precio pedido un ~18 % por encima de la estimación de venta real; las Skeleton de Santos son muy falsificadas, así que hay que verificar autenticidad, referencia y papeles antes de considerarlo."
-  },
-  "motivo": "triage: Precio pedido un ~18 % por encima de la estimación de venta real; las Skeleton de Santos son muy falsificadas, así que hay que verificar autenticidad, referencia y papeles antes de considerarlo. (justo 41000)"
- },
- {
-  "fecha": "2026-12-02T18:50:26.396982+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay One S&G 36mm Stainless Steel/Yellow Gold M79643-0001",
-  "total": 5295.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880172087591",
-  "item_id": "v1|880172087591|0",
-  "referencia": "M79643-0001",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay S&G (acero y oro amarillo), esfera negra, brazalete Jubilee",
-   "referencia": "M79643-0001 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 4700,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles; el precio pedido de US$5295 está por encima del mercado secundario estimado. El título menciona 'Black Bay One', que no coincide con la referencia indicada; conviene verificar."
-  },
-  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$5295 está por encima del mercado secundario estimado. El título menciona 'Black Bay One', que no coincide con la referencia indicada; conviene verificar. (justo 4700)"
- },
- {
-  "fecha": "2026-12-02T19:05:26.015371+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 28 Steel Yellow Gold Diamond Ladies Watch 279383 Box Card",
-  "total": 22930.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257882608383",
-  "item_id": "v1|257882608383|0",
-  "referencia": "279383",
-  "mercado": {
-   "n": 7,
-   "p25": 21990,
-   "mediana": 22930
-  },
-  "ratio_mercado": 1.043,
-  "motivo": "precio normal (104 % del cuartil bajo de 279383)"
- },
- {
   "fecha": "2026-12-02T19:05:26.015371+00:00",
   "marca": "Rolex",
   "titulo": "2015 Rolex Datejust 116334 41MM Silver Stick Fluted Oyster Steel B/p",
@@ -10926,5 +10863,62 @@
    "nota": "La foto muestra correa de cuero, no brazalete Oyster, y no permite confirmar la referencia ni la generación. Con esa incertidumbre, US$3022 queda por encima del valor de venta cerrada estimado para un Oysterdate vintage en estado Good."
   },
   "motivo": "triage: La foto muestra correa de cuero, no brazalete Oyster, y no permite confirmar la referencia ni la generación. Con esa incertidumbre, US$3022 queda por encima del valor de venta cerrada estimado para un Oysterdate vintage en estado Good. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-05T03:52:29.078518+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 40mm 18k Yellow Gold White Roman 228238 Complete Set 2025",
+  "total": 52998.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820438750592",
+  "item_id": "v1|820438750592|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 33,
+   "p25": 47900,
+   "mediana": 48990
+  },
+  "ratio_mercado": 1.106,
+  "motivo": "precio normal (111 % del cuartil bajo de 228238)"
+ },
+ {
+  "fecha": "2026-12-05T03:52:29.078518+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Skeleton Large WHSA0019 39.7mm Steel and 18k Yellow Gold Full Set",
+  "total": 28870.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801004664243",
+  "item_id": "v1|801004664243|0",
+  "referencia": "WHSA0019",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Skeleton Large, acero y oro amarillo 18k",
+   "referencia": "WHSA0019",
+   "precio_justo_usd": 17000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del retail de un modelo de producción actual; el mercado secundario de Cartier queda bajo retail, no sobre él."
+  },
+  "motivo": "triage: Precio pedido muy por encima del retail de un modelo de producción actual; el mercado secundario de Cartier queda bajo retail, no sobre él. (justo 17000)"
+ },
+ {
+  "fecha": "2026-12-05T03:52:29.078518+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster W62016V3",
+  "total": 3900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860202034819",
+  "item_id": "v1|860202034819|0",
+  "triage": {
+   "modelo": "Cartier Roadster de acero, cuarzo, esfera plateada con números romanos y ventana de fecha a las 3",
+   "referencia": "W62016V3",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$3,900 supera el valor de venta cerrada estimado (~US$3,000) para estado Good; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$3,900 supera el valor de venta cerrada estimado (~US$3,000) para estado Good; no es una oportunidad. (justo 3000)"
  }
 ]
