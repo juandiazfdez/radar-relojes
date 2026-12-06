@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 26",
-  "total": 9010.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231298153",
-  "item_id": "v1|128231298153|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 26 mm, acero, esfera burdeos/roja",
-   "referencia": "176200 o 276200 (no verificable en la foto)",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Precio pedido de US$9010 está muy por encima del valor de venta cerrada estimado para este modelo de acero usado, aunque sea de mercado secundario."
-  },
-  "motivo": "triage: Precio pedido de US$9010 está muy por encima del valor de venta cerrada estimado para este modelo de acero usado, aunque sea de mercado secundario. (justo 6500)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and White Gold",
-  "total": 22580.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117555385538",
-  "item_id": "v1|117555385538|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Datejust 41 (acero y oro blanco, bisel acanalado, esfera blanca con índices de barra)",
-   "referencia": "126334",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de venta real de esta referencia, aunque sea Datejust 41 de acero y oro blanco en buen estado."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de venta real de esta referencia, aunque sea Datejust 41 de acero y oro blanco en buen estado. (justo 13000)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Pasha C GMT Automatic Watch Stainless Steel 35",
   "total": 4125.0,
@@ -10909,5 +10875,46 @@
    "nota": "Referencia exacta no verificable en la foto; el precio con envío queda solo ~10% bajo una estimación conservadora para estado Fair, y el descuento no alcanza el 15%."
   },
   "motivo": "triage: Referencia exacta no verificable en la foto; el precio con envío queda solo ~10% bajo una estimación conservadora para estado Fair, y el descuento no alcanza el 15%. (justo 1150)"
+ },
+ {
+  "fecha": "2026-12-06T17:38:26.736911+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Women's Oyster Perpetual 67193 Gold & Stainless Jubilee circa 1987",
+  "total": 3000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880184175771",
+  "item_id": "v1|880184175771|0",
+  "referencia": "67193",
+  "mercado": {
+   "n": 18,
+   "p25": 4900,
+   "mediana": 5175
+  },
+  "ratio_mercado": 0.612,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado con uso visible: golpe en el bisel y mota en la esfera. Sin caja ni papeles originales."
+  },
+  "ratio_justo": 0.909,
+  "motivo": "precio normal segun revision (91 % del justo 3300)"
+ },
+ {
+  "fecha": "2026-12-06T17:38:26.736911+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 41mm Automatit, Full Kit, 79230n",
+  "total": 3999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801011362068",
+  "item_id": "v1|801011362068|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 20,
+   "p25": 3265,
+   "mediana": 3447
+  },
+  "ratio_mercado": 1.225,
+  "motivo": "precio normal (122 % del cuartil bajo de 79230N)"
  }
 ]
