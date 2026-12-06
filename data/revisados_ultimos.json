@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T13:50:59.646964+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Marconi Special Hand-Wound Vintage Mens Watch Working from Japan Used Rare",
-  "total": 1540.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960269073031",
-  "item_id": "v1|960269073031|0",
-  "triage": {
-   "modelo": "Reloj vintage de cuerda manual, caja rectangular dorada, correa de cuero negra (no identificable como Rolex; el título menciona 'Marconi', que no es un modelo Rolex)",
-   "referencia": null,
-   "precio_justo_usd": 150,
-   "interesante": false,
-   "nota": "El título 'Rolex Marconi' es engañoso: Rolex no tiene un modelo Marconi y la foto no muestra marcas Rolex. Es probablemente un reloj genérico o de otra marca, valorado muy por debajo de US$1540."
-  },
-  "motivo": "triage: El título 'Rolex Marconi' es engañoso: Rolex no tiene un modelo Marconi y la foto no muestra marcas Rolex. Es probablemente un reloj genérico o de otra marca, valorado muy por debajo de US$1540. (justo 150)"
- },
- {
   "fecha": "2026-12-03T14:21:00.084146+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Chocolate Brown Automatic Watch Stainless Steel",
@@ -10885,5 +10868,22 @@
    "nota": "Edicion limitada de acero con esfera especial; el precio pedido de US$15,875 supera con creces lo que se vende realmente. Estimacion conservadora, sin verificar caja ni papeles."
   },
   "motivo": "triage: Edicion limitada de acero con esfera especial; el precio pedido de US$15,875 supera con creces lo que se vende realmente. Estimacion conservadora, sin verificar caja ni papeles. (justo 8500)"
+ },
+ {
+  "fecha": "2026-12-06T16:23:26.643481+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1946 Rolex Bubbleback 14k Pink Gold Perpetual Chronometer Watch Ref.3131",
+  "total": 9033.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920225054383",
+  "item_id": "v1|920225054383|0",
+  "triage": {
+   "modelo": "Rolex Bubbleback (estilo Oyster 'bubbleback' de oro 14k con cuerda manual)",
+   "referencia": "3131 (según título; no verificable en la foto)",
+   "precio_justo_usd": 7500,
+   "interesante": false,
+   "nota": "Con la foto no se puede confirmar la referencia ni la autenticidad. El precio pedido queda por encima de la estimación conservadora para una Bubbleback 3131 en oro usada, y la correa no es original."
+  },
+  "motivo": "triage: Con la foto no se puede confirmar la referencia ni la autenticidad. El precio pedido queda por encima de la estimación conservadora para una Bubbleback 3131 en oro usada, y la correa no es original. (justo 7500)"
  }
 ]
