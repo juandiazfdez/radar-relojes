@@ -1,80 +1,6 @@
 [
  {
   "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26 179383, Steel & Yellow Gold, Mother of Pearl E...",
-  "total": 17963.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/800998114406",
-  "item_id": "v1|800998114406|0",
-  "referencia": "179383",
-  "mercado": {
-   "n": 22,
-   "p25": 13970,
-   "mediana": 14569
-  },
-  "ratio_mercado": 1.286,
-  "motivo": "precio normal (129 % del cuartil bajo de 179383)"
- },
- {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date President 1803 18k Champagne 36mm Pie Pan Minute Track Watch",
-  "total": 16313.38,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307316578834",
-  "item_id": "v1|307316578834|0",
-  "triage": {
-   "modelo": "Rolex Day-Date President 1803 en oro amarillo 18k, esfera champán tipo pie pan, bisel acanalado de 36 mm",
-   "referencia": "1803",
-   "precio_justo_usd": 20000,
-   "interesante": false,
-   "nota": "Precio pedido bajo para un 1803 pie pan en oro amarillo; podría ser descuento real, pero el listado requiere autenticación antes de considerarlo."
-  },
-  "motivo": "triage: Precio pedido bajo para un 1803 pie pan en oro amarillo; podría ser descuento real, pero el listado requiere autenticación antes de considerarlo. (justo 20000)"
- },
- {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Quartz Watch Stainless Steel and Yellow Gold 20",
-  "total": 6110.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231435244",
-  "item_id": "v1|128231435244|0",
-  "triage": {
-   "modelo": "Cartier Tank Française, cuarzo, acero y oro amarillo (tamaño pequeño, aprox. 20 mm)",
-   "referencia": null,
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de US$6.110 muy por encima del valor de venta cerrada en EE. UU. para este modelo de dos tonos en estado Good; sin caja ni papeles visibles."
-  },
-  "motivo": "triage: Precio pedido de US$6.110 muy por encima del valor de venta cerrada en EE. UU. para este modelo de dos tonos en estado Good; sin caja ni papeles visibles. (justo 2600)"
- },
- {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier La Dona  2835 W660022I Large Stainless Steel Watch",
-  "total": 5850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147712470568",
-  "item_id": "v1|147712470568|0",
-  "referencia": "2835",
-  "mercado": {
-   "n": 1,
-   "p25": 5289,
-   "mediana": 5289
-  },
-  "triage": {
-   "modelo": "Cartier La Dona (large, acero, brazalete de eslabones)",
-   "referencia": "W660022I",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido muy superior al valor de mercado de un La Dona grande de acero usado; el título menciona '2835', que no encaja con este modelo de cuarzo, así que conviene verificar el listado."
-  },
-  "motivo": "triage: Precio pedido muy superior al valor de mercado de un La Dona grande de acero usado; el título menciona '2835', que no encaja con este modelo de cuarzo, así que conviene verificar el listado. (justo 2200)"
- },
- {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ronde Solo de Cartier Automatic Watch Stainless Steel 42",
   "total": 3370.0,
@@ -10928,5 +10854,79 @@
   },
   "ratio_mercado": 0.988,
   "motivo": "precio normal (99 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-06T22:23:36.792844+00:00",
+  "marca": "Rolex",
+  "titulo": "1997 Ladies Rolex Oyster Perpetual Steel Warranty 24mm 6.75\" 67180 W1431",
+  "total": 3829.41,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327495552333",
+  "item_id": "v1|327495552333|0",
+  "referencia": "67180",
+  "mercado": {
+   "n": 15,
+   "p25": 4065,
+   "mediana": 4850
+  },
+  "ratio_mercado": 0.942,
+  "motivo": "precio normal (94 % del cuartil bajo de 67180)"
+ },
+ {
+  "fecha": "2026-12-06T22:23:36.792844+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Must de Vendôme Ladies Watch, Quartz, Ref. 59000 Sterling Silver",
+  "total": 1850.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/137990447153",
+  "item_id": "v1|137990447153|0",
+  "triage": {
+   "modelo": "Cartier Must de Vendôme (cuarzo, señora, caja dorada con correa de cuero)",
+   "referencia": "59000 (según título; la caja aparenta vermeil/chapado en oro, no plata sterling)",
+   "precio_justo_usd": 500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado para este modelo de cuarzo; además, el título dice plata sterling pero la caja parece vermeil, y el estado 'New' no encaja con un vintage."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado para este modelo de cuarzo; además, el título dice plata sterling pero la caja parece vermeil, y el estado 'New' no encaja con un vintage. (justo 500)"
+ },
+ {
+  "fecha": "2026-12-06T22:23:36.792844+00:00",
+  "marca": "Tudor",
+  "titulo": "36mm Tudor Prince Oysterdate Submariner ref 75090 ~ Automatic ETA 2824 - 2",
+  "total": 4800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257888280915",
+  "item_id": "v1|257888280915|0",
+  "referencia": "75090",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Submariner (homologado en el título)",
+   "referencia": "75090",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "El título usa '~' con el movimiento y la foto no permite confirmar originalidad; el precio pedido no está claramente por debajo del valor de mercado."
+  },
+  "motivo": "triage: El título usa '~' con el movimiento y la foto no permite confirmar originalidad; el precio pedido no está claramente por debajo del valor de mercado. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-06T22:23:36.792844+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Stainless BLUE 37mm Automatic comes on Fostner jubilee ",
+  "total": 3049.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307321692423",
+  "item_id": "v1|307321692423|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 acero, esfera y bisel azules, brazalete Jubilee, 37 mm",
+   "referencia": "M79030B (probable)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado gris para un modelo actual con caja; el descuento es menor al 15 %."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado gris para un modelo actual con caja; el descuento es menor al 15 %. (justo 3200)"
  }
 ]
