@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-03T01:20:37.262078+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 116660 44mm Automatic Fresh Service Gift Box",
-  "total": 9600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147710983937",
-  "item_id": "v1|147710983937|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 45,
-   "p25": 10185,
-   "mediana": 11999
-  },
-  "ratio_mercado": 0.943,
-  "motivo": "precio normal (94 % del cuartil bajo de 116660)"
- },
- {
-  "fecha": "2026-12-03T01:20:37.262078+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm Silver Roman Steel Bracelet W6920084",
-  "total": 4695.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198841249368",
-  "item_id": "v1|198841249368|0",
-  "referencia": "W6920084",
-  "mercado": {
-   "n": 4,
-   "p25": 5512,
-   "mediana": 5618
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33mm acero, esfera plateada con numeros romanos, pulsera de acero (cuarzo)",
-   "referencia": "W6920084",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "El precio pedido de US$4695 supera la venta cerrada estimada para un Ballon Bleu 33mm de acero en estado excelente; no es una oportunidad."
-  },
-  "motivo": "triage: El precio pedido de US$4695 supera la venta cerrada estimada para un Ballon Bleu 33mm de acero en estado excelente; no es una oportunidad. (justo 3800)"
- },
- {
-  "fecha": "2026-12-03T01:20:37.262078+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 33mm Automatic Silver Roman Steel Bracelet W6920071",
   "total": 4995.0,
@@ -10868,5 +10828,45 @@
    "nota": "US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica."
   },
   "motivo": "triage: US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica. (justo 6900)"
+ },
+ {
+  "fecha": "2026-12-06T00:22:57.551301+00:00",
+  "marca": "Rolex",
+  "titulo": "1999 Rolex Submariner Date 16613LN Swiss Only Black Two-Tone Oyster 40mm",
+  "total": 10249.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206749418419",
+  "item_id": "v1|206749418419|0",
+  "referencia": "16613LN",
+  "mercado": {
+   "n": 6,
+   "p25": 11770,
+   "mediana": 12325
+  },
+  "ratio_mercado": 0.871,
+  "motivo": "precio normal (87 % del cuartil bajo de 16613LN)"
+ },
+ {
+  "fecha": "2026-12-06T00:22:57.551301+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère De Cartier Small Stainless Steel Ladies Diamond Watch W4PN0016",
+  "total": 6300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407413831914",
+  "item_id": "v1|407413831914|0",
+  "referencia": "W4PN0016",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, talla pequeña, acero, cuarzo, esfera plateada",
+   "referencia": "W4PN0016 (según título; no verificable en la foto)",
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta estimado para una Panthère pequeña de acero usada; la versión con diamantes no se aprecia claramente en la foto."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta estimado para una Panthère pequeña de acero usada; la versión con diamantes no se aprecia claramente en la foto. (justo 5500)"
  }
 ]
