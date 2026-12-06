@@ -3,40 +3,6 @@
   "fecha": "2026-12-03T14:21:00.084146+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
-  "total": 11710.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117555387533",
-  "item_id": "v1|117555387533|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm, acero y oro amarillo de 18k, bisel acanalado, esfera blanca con índices dorados, brazalete Jubilee",
-   "referencia": "16233 (aproximada, según la imagen)",
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "Precio pedido bien por encima de lo que se vende este modelo en EE. UU.; la referencia y el año no se confirman con certeza en la foto."
-  },
-  "motivo": "triage: Precio pedido bien por encima de lo que se vende este modelo en EE. UU.; la referencia y el año no se confirman con certeza en la foto. (justo 7500)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and White Gold",
-  "total": 20775.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117555385677",
-  "item_id": "v1|117555385677|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 (acero Oystersteel con bisel estriado de oro blanco, esfera blanca con índices de barra, brazalete Oyster)",
-   "referencia": "126334 (probable)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "El precio pedido de US$20,775 supera con holgura el valor de venta cerrada de esta referencia, por lo que no es una oportunidad. Identificación basada solo en la foto."
-  },
-  "motivo": "triage: El precio pedido de US$20,775 supera con holgura el valor de venta cerrada de esta referencia, por lo que no es una oportunidad. Identificación basada solo en la foto. (justo 12000)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
   "total": 18200.0,
   "condicion": "Pre-owned - Good",
   "url": "https://www.ebay.com/itm/128231298181",
@@ -10903,5 +10869,45 @@
    "estado": "Buen estado general, con rayones visibles en los eslabones centrales del brazalete y desgaste normal de uso"
   },
   "motivo": "Claude descarto: El precio de US$2,285 está por encima de lo que realmente se cierra. Los 20500N usados con caja y papeles suelen venderse entre US$1,700 y 2,100. El triage de US$2,700 y el comparable de US$2,595 son precios pedidos, inflados. No hay margen de reventa a este precio.; Fotos coherentes con un Grantour auténtico. El texto 'GRANTOUR ROTOR SELF-WINDING', el escudo, el bisel negro con números en relieve, la corona y el brazalete encajan con la referencia. No veo señales claras de réplica ni de esfera repintada, y la caja Tudor es genuina."
+ },
+ {
+  "fecha": "2026-12-06T17:08:27.380597+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Datejust 126233 Wimbledon Roman TT Oyster With Papers 36mm",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168909349670",
+  "item_id": "v1|168909349670|0",
+  "referencia": "126233",
+  "mercado": {
+   "n": 40,
+   "p25": 14988,
+   "mediana": 16027
+  },
+  "ratio_mercado": 1.068,
+  "motivo": "precio normal (107 % del cuartil bajo de 126233)"
+ },
+ {
+  "fecha": "2026-12-06T17:08:27.380597+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos FXD M25717N-0001",
+  "total": 4150.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147716917633",
+  "item_id": "v1|147716917633|0",
+  "referencia": "M25717N-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 4420,
+   "mediana": 4460
+  },
+  "triage": {
+   "modelo": "TUDOR Pelagos FXD (titanio, 42 mm, correa textil)",
+   "referencia": "M25717N-0001",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido US$4150 con envío, por encima del rango de venta real de un Pelagos FXD usado en buen estado (aprox. US$3200-3800); no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido US$4150 con envío, por encima del rango de venta real de un Pelagos FXD usado en buen estado (aprox. US$3200-3800); no hay descuento claro. (justo 3500)"
  }
 ]
