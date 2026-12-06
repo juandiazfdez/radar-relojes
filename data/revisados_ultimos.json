@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T15:06:00.092911+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 116000 Red Grape 36 full set",
-  "total": 8000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/800997892215",
-  "item_id": "v1|800997892215|0",
-  "referencia": "116000",
-  "mercado": {
-   "n": 12,
-   "p25": 7195,
-   "mediana": 7694
-  },
-  "ratio_mercado": 1.112,
-  "motivo": "precio normal (111 % del cuartil bajo de 116000)"
- },
- {
   "fecha": "2026-12-03T15:21:00.054136+00:00",
   "marca": "Rolex",
   "titulo": "Rolex President 31mm 18K Yellow Gold",
@@ -10928,5 +10911,22 @@
    "nota": "Precio pedido de US$8,900 no está al menos 15 % por debajo del mercado secundario para oro 18k en estado Good; la referencia no se confirma en la imagen."
   },
   "motivo": "triage: Precio pedido de US$8,900 no está al menos 15 % por debajo del mercado secundario para oro 18k en estado Good; la referencia no se confirma en la imagen. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-06T20:23:37.208528+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 36mm Day-Date Presidential 1803 18K Solid YellowGold Spanish Calendar Auto",
+  "total": 9800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257888160028",
+  "item_id": "v1|257888160028|0",
+  "triage": {
+   "modelo": "Rolex Day-Date (Presidential) 36 mm, oro amarillo 18k, bisel acanalado, esfera champán",
+   "referencia": "1803",
+   "precio_justo_usd": 12500,
+   "interesante": false,
+   "nota": "Referencia 1803 genuina en apariencia, pero el precio de US$9800 está ~22% bajo un valor conservador y el título tiene señales de alerta (\"Solid\", \"Spanish\"). Verificar autenticidad, peso en oro y movimiento antes de considerarlo."
+  },
+  "motivo": "triage: Referencia 1803 genuina en apariencia, pero el precio de US$9800 está ~22% bajo un valor conservador y el título tiene señales de alerta (\"Solid\", \"Spanish\"). Verificar autenticidad, peso en oro y movimiento antes de considerarlo. (justo 12500)"
  }
 ]
