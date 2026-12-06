@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T10:36:00.503941+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Datejust 36 mm Two Tone Jubilee Automatic Watch 1600 Circa 1968",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407407617627",
-  "item_id": "v1|407407617627|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm bicolor (acero y oro amarillo), brazalete Jubilee, esfera champán",
-   "referencia": "1600",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Por la foto parece una 1600 con bisel liso y esfera champán, pero el precio pedido queda por encima del valor de venta cerrada de esta referencia en EE. UU., y no se pueden verificar autenticidad ni estado interno desde la imagen."
-  },
-  "motivo": "triage: Por la foto parece una 1600 con bisel liso y esfera champán, pero el precio pedido queda por encima del valor de venta cerrada de esta referencia en EE. UU., y no se pueden verificar autenticidad ni estado interno desde la imagen. (justo 4200)"
- },
- {
-  "fecha": "2026-12-03T10:36:00.503941+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona - 116503 Black Dial, Two-Tone FULL SET",
-  "total": 19799.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336927422190",
-  "item_id": "v1|336927422190|0",
-  "referencia": "116503",
-  "mercado": {
-   "n": 19,
-   "p25": 20990,
-   "mediana": 22900
-  },
-  "ratio_mercado": 0.943,
-  "motivo": "precio normal (94 % del cuartil bajo de 116503)"
- },
- {
   "fecha": "2026-12-03T11:06:00.499748+00:00",
   "marca": "Rolex",
   "titulo": "Rolex geneve Cellini Women",
@@ -10880,5 +10846,39 @@
   },
   "ratio_mercado": 0.969,
   "motivo": "precio normal (97 % del cuartil bajo de WSSA0037)"
+ },
+ {
+  "fecha": "2026-12-06T11:38:17.273628+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Two-Tone Auto Chronometer Date Box Papers",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920224462817",
+  "item_id": "v1|920224462817|0",
+  "triage": {
+   "modelo": "Rolex Datejust bicolor (acero y oro amarillo) con brazalete Jubilee, según el título; la foto solo muestra caja verde Rolex y el reloj",
+   "referencia": null,
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Referencia, tamaño y año no verificables con la foto; el precio está ~12% por debajo de la estimación conservadora, sin llegar al umbral del 15%. Pedir fotos de caja, esfera, bisel y número de serie."
+  },
+  "motivo": "triage: Referencia, tamaño y año no verificables con la foto; el precio está ~12% por debajo de la estimación conservadora, sin llegar al umbral del 15%. Pedir fotos de caja, esfera, bisel y número de serie. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-06T11:38:17.273628+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos Blue 25600TB-0001 42mm Titanium Automatic Box & Papers",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198848742191",
+  "item_id": "v1|198848742191|0",
+  "referencia": "25600TB-0001",
+  "mercado": {
+   "n": 6,
+   "p25": 4500,
+   "mediana": 4700
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 25600TB-0001)"
  }
 ]
