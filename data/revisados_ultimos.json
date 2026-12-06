@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle Quartz Watch Stainless Steel 20",
-  "total": 4225.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231428067",
-  "item_id": "v1|128231428067|0",
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle (cuarzo, acero, 20 mm, esfera plateada con numerales romanos)",
-   "referencia": "W25064Z5",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4225 está por encima del valor de reventa de uso (aprox. US$2800-3300 con caja y papeles); no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4225 está por encima del valor de reventa de uso (aprox. US$2800-3300 con caja y papeles); no es una oportunidad. (justo 3000)"
- },
- {
-  "fecha": "2026-12-03T16:21:20.310585+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex DateJust CHAMPAGNE Stainless Steel Gold Fluted 31mm 6827 Watch",
-  "total": 5084.61,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960269558737",
-  "item_id": "v1|960269558737|0",
-  "referencia": "6827",
-  "mercado": {
-   "n": 17,
-   "p25": 6216,
-   "mediana": 12938
-  },
-  "ratio_mercado": 0.818,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 3300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, aparenta buen estado, pero las fotos no son coherentes entre sí y no hay fotos del fondo ni del movimiento"
-  },
-  "motivo": "Claude descarto: Precio pedido de US$5,085 muy por encima del mercado real. Los 6827 de acero y oro de los años 80 se venden cerrados en torno a US$2,800-3,800. La mediana de los comparables (12,938) está inflada y no sirve de referencia.; Las fotos no coinciden. En la foto 1 la corona es de acero y en las fotos 3 y 4 es dorada con logo. Las agujas también se ven distintas: oscurecidas en la foto 1 y más limpias en las otras. Puede haber piezas cambiadas o fotos de dos relojes diferentes."
- },
- {
   "fecha": "2026-12-03T16:21:20.310585+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
@@ -10934,5 +10894,45 @@
    "nota": "Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio."
   },
   "motivo": "triage: Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-06T22:53:36.882003+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Vintage 18k Tonneau Collection Prive Paris Large Size 2434  box & papers",
+  "total": 18800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327495825315",
+  "item_id": "v1|327495825315|0",
+  "referencia": "2434",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tonneau Collection Privée Paris (oro amarillo 18k, cuerda manual)",
+   "referencia": "2434",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Precio pedido de US$18.800 muy por encima del valor de venta cerrada de esta referencia en oro 18k con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$18.800 muy por encima del valor de venta cerrada de esta referencia en oro 18k con caja y papeles; no es una oportunidad. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-06T22:53:36.882003+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 TUDOR Black Bay 41mm Red METAS  M7941A1A0RU",
+  "total": 3999.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940150177095",
+  "item_id": "v1|940150177095|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Red METAS (esfera roja, caja de acero)",
+   "referencia": "M7941A1A0RU",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido por encima de lo que se vende este modelo de segunda mano con caja y papeles; el descuento respecto al retail no alcanza el 15 %."
+  },
+  "motivo": "triage: Precio pedido por encima de lo que se vende este modelo de segunda mano con caja y papeles; el descuento respecto al retail no alcanza el 15 %. (justo 3300)"
  }
 ]
