@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-03T02:35:36.980537+00:00",
   "marca": "Rolex",
-  "titulo": "2005 PAPER ROLEX LADIES DATEJUST 179173 JUBILEE CHAMPAGNE 18K GOLD STEEL WATCH",
-  "total": 8290.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880173066716",
-  "item_id": "v1|880173066716|0",
-  "referencia": "179173",
-  "mercado": {
-   "n": 86,
-   "p25": 9877,
-   "mediana": 10276
-  },
-  "ratio_mercado": 0.839,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 6200,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Buen estado aparente, pulido y revisado según el vendedor; sin fotos del fondo de caja ni del movimiento"
-  },
-  "motivo": "Claude descarto: Las fotos son de estudio propias del vendedor, no de catálogo ni robadas. Muestran bisel acanalado, corona, cyclops, brazalete Jubilee y esfera con impresión y texto coherentes con una 179173 real. No veo señales de réplica ni de esfera repintada.; Faltan fotos del fondo de caja, del movimiento, de la hebilla y de los flancos o asas sin reflejo. Por eso no puedo verificar el desgaste ni cuánto se pulió la caja. El vendedor dice que la pulió, lo que puede haber suavizado las aristas y los biseles."
- },
- {
-  "fecha": "2026-12-03T02:35:36.980537+00:00",
-  "marca": "Rolex",
   "titulo": "New 2026 Rolex GMT-Master II Bruce Wayne 126710GRNR 40MM Black Steel Oyster B/p",
   "total": 20500.0,
   "condicion": "New with box and papers",
@@ -10856,5 +10833,22 @@
    "nota": "Precio ~10 % bajo el valor estimado de un 1603 en buen estado, sin margen suficiente. La foto muestra correa de piel, no brazalete, y no permite confirmar referencia, esfera, manecillas ni autenticidad. Hay que verificar antes de comprar."
   },
   "motivo": "triage: Precio ~10 % bajo el valor estimado de un 1603 en buen estado, sin margen suficiente. La foto muestra correa de piel, no brazalete, y no permite confirmar referencia, esfera, manecillas ni autenticidad. Hay que verificar antes de comprar. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-06T03:08:06.440423+00:00",
+  "marca": "Rolex",
+  "titulo": "2016 Rolex Submariner Date 116613LB 40mm \"Bluesy\"",
+  "total": 14799.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168908210104",
+  "item_id": "v1|168908210104|0",
+  "referencia": "116613LB",
+  "mercado": {
+   "n": 62,
+   "p25": 15200,
+   "mediana": 15992
+  },
+  "ratio_mercado": 0.974,
+  "motivo": "precio normal (97 % del cuartil bajo de 116613LB)"
  }
 ]
