@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T03:05:37.207412+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 M7939G1A0NRU-0003 New Box & Papers 2026",
-  "total": 5240.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/137982743100",
-  "item_id": "v1|137982743100|0",
-  "triage": {
-   "modelo": "Tudor Black Bay GMT (bisel rojo/negro, brazalete Jubilee de acero)",
-   "referencia": "M7939G1A0NRU-0003 según el título; verificar, porque la imagen muestra un bisel GMT y el título dice Black Bay 58",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta."
-  },
-  "motivo": "triage: US$5,240 está por encima del retail y del mercado gris de un Black Bay GMT nuevo; además, el título y la imagen no coinciden, así que hay que verificar la referencia exacta. (justo 4000)"
- },
- {
-  "fecha": "2026-12-03T03:20:37.376063+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II 116710LN Stainless Steel 40mm auto watch",
-  "total": 16204.45,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198841414206",
-  "item_id": "v1|198841414206|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 45,
-   "p25": 13500,
-   "mediana": 14539
-  },
-  "ratio_mercado": 1.2,
-  "motivo": "precio normal (120 % del cuartil bajo de 116710LN)"
- },
- {
-  "fecha": "2026-12-03T03:20:37.376063+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Date 69240 Stainless Steel 26mm auto watch",
-  "total": 6449.26,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227644085201",
-  "item_id": "v1|227644085201|0",
-  "referencia": "69240",
-  "mercado": {
-   "n": 8,
-   "p25": 4950,
-   "mediana": 5108
-  },
-  "ratio_mercado": 1.303,
-  "motivo": "precio normal (130 % del cuartil bajo de 69240)"
- },
- {
   "fecha": "2026-12-03T04:20:47.802579+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 40mm Blue Dial/Bezel Steel Bracelet Auto Date 300m",
@@ -10868,5 +10817,62 @@
    "nota": "Precio pedido por encima de la estimación de venta real para esta referencia en oro 18k con caja y papeles; no hay descuento suficiente."
   },
   "motivo": "triage: Precio pedido por encima de la estimación de venta real para esta referencia en oro 18k con caja y papeles; no hay descuento suficiente. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-06T05:08:05.875961+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 43 126600 Single Red 2022 Full Set Box Papers Excellent",
+  "total": 13995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198848162013",
+  "item_id": "v1|198848162013|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 52,
+   "p25": 12550,
+   "mediana": 14017
+  },
+  "ratio_mercado": 1.115,
+  "motivo": "precio normal (112 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-06T05:08:05.875961+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier WSSA0039 BNIB FULL SET!",
+  "total": 9500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206749844709",
+  "item_id": "v1|206749844709|0",
+  "referencia": "WSSA0039",
+  "mercado": {
+   "n": 2,
+   "p25": 9094,
+   "mediana": 10432
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier, modelo grande (LM), esfera azul con numerales romanos, correa de caucho",
+   "referencia": "WSSA0039",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles se vende en mercado secundario por debajo de retail (aprox. US$8.000+), no por encima. El pedido de US$9.500 está muy por encima del precio real."
+  },
+  "motivo": "triage: Nuevo con caja y papeles se vende en mercado secundario por debajo de retail (aprox. US$8.000+), no por encima. El pedido de US$9.500 está muy por encima del precio real. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-06T05:08:05.875961+00:00",
+  "marca": "Cartier",
+  "titulo": "VINTAGE 23MM MUST DE CARTIER TANK .925 VERMEIL WATCH W/ BOX & PAPERS, SERVICED!",
+  "total": 3499.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860208182890",
+  "item_id": "v1|860208182890|0",
+  "triage": {
+   "modelo": "Cartier Must de Cartier Tank (vermeil dorado, cuarzo, correa de piel negra)",
+   "referencia": null,
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "Must de Cartier vermeil de cuarzo, con caja y estuche exterior visibles; el precio pedido de US$3500 supera con creces lo que se vende esta pieza, incluso con papeles."
+  },
+  "motivo": "triage: Must de Cartier vermeil de cuarzo, con caja y estuche exterior visibles; el precio pedido de US$3500 supera con creces lo que se vende esta pieza, incluso con papeles. (justo 1200)"
  }
 ]

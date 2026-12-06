@@ -6930,10 +6930,10 @@
   "max": 12400
  },
  "Rolex 126600|usado": {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-06",
   "consulta": "Rolex 126600",
-  "n": 51,
-  "mediana": 13995,
+  "n": 52,
+  "mediana": 14017,
   "p25": 12550,
   "p75": 14699,
   "min": 11204,
@@ -24218,5 +24218,15 @@
   "fecha": "2026-12-06",
   "consulta": "Cartier 1340",
   "n": 0
+ },
+ "Cartier WSSA0039|nuevo": {
+  "fecha": "2026-12-06",
+  "consulta": "Cartier WSSA0039",
+  "n": 2,
+  "mediana": 10432,
+  "p25": 9094,
+  "p75": 11770,
+  "min": 9094,
+  "max": 11770
  }
 }
