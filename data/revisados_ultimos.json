@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-03T03:05:37.207412+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Day-Date 40mm \"Money Green\" Roman 228238 18k Yellow Gold Full Set",
-  "total": 68250.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820428821601",
-  "item_id": "v1|820428821601|0",
-  "referencia": "228238",
-  "mercado": {
-   "n": 33,
-   "p25": 48500,
-   "mediana": 48995
-  },
-  "ratio_mercado": 1.407,
-  "motivo": "precio normal (141 % del cuartil bajo de 228238)"
- },
- {
-  "fecha": "2026-12-03T03:05:37.207412+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 M7939G1A0NRU-0003 New Box & Papers 2026",
   "total": 5240.0,
@@ -10862,5 +10845,28 @@
   },
   "ratio_mercado": 0.945,
   "motivo": "precio normal (94 % del cuartil bajo de M79000)"
+ },
+ {
+  "fecha": "2026-12-06T04:53:06.027696+00:00",
+  "marca": "Cartier",
+  "titulo": "25mm x 31mm Cartier 18k Yellow Gold Divan Rectangle 2601 Watch w/ Box & Papers",
+  "total": 5799.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860208182900",
+  "item_id": "v1|860208182900|0",
+  "referencia": "2601",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Divan Rectangle (Divan 2601), oro amarillo 18k, con caja y papeles",
+   "referencia": "2601",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación de venta real para esta referencia en oro 18k con caja y papeles; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación de venta real para esta referencia en oro 18k con caja y papeles; no hay descuento suficiente. (justo 4800)"
  }
 ]
