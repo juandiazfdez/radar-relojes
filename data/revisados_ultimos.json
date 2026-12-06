@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T15:21:00.054136+00:00",
-  "marca": "Rolex",
-  "titulo": "Pre-Owned Rolex Submariner 116610LN, 40mm, Circa 2016",
-  "total": 14900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940142282748",
-  "item_id": "v1|940142282748|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 62,
-   "p25": 12750,
-   "mediana": 13494
-  },
-  "ratio_mercado": 1.169,
-  "motivo": "precio normal (117 % del cuartil bajo de 116610LN)"
- },
- {
-  "fecha": "2026-12-03T15:21:00.054136+00:00",
-  "marca": "Rolex",
-  "titulo": "PAPERS Rolex Sky-Dweller BLACK 42mm 18K Gold Stainless Steel 326934 OYSTER BOX",
-  "total": 16313.38,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960269362682",
-  "item_id": "v1|960269362682|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm, acero y oro blanco, esfera negra, brazalete Oyster",
-   "referencia": "326934",
-   "precio_justo_usd": 20000,
-   "interesante": false,
-   "nota": "Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar."
-  },
-  "motivo": "triage: Referencia 326934 (acero y oro blanco) con precio de mercado aprox. US$19.000-23.000; el precio es ~18% inferior, pero un descuento tan grande en un Rolex de alto valor exige verificar autenticidad antes de comprar. (justo 20000)"
- },
- {
   "fecha": "2026-12-03T15:36:20.223840+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 36 18k Rose Gold/Steel Wimbledon Watch +Card '23 126231",
@@ -10928,5 +10894,39 @@
    "nota": "Precio pedido 3889 USD, solo ~3 % por debajo de un estimado conservador. No se ve caja ni papeles en la foto, y la referencia exacta no se puede confirmar solo con la imagen."
   },
   "motivo": "triage: Precio pedido 3889 USD, solo ~3 % por debajo de un estimado conservador. No se ve caja ni papeles en la foto, y la referencia exacta no se puede confirmar solo con la imagen. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-06T21:23:37.524528+00:00",
+  "marca": "Rolex",
+  "titulo": "vintage Original Rolex men's 34mm 1501 circa 1960 St.Steel case,in great shape",
+  "total": 587.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940150031522",
+  "item_id": "v1|940150031522|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (caja de acero 34 mm, vintage ~1960)",
+   "referencia": "1501",
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "La foto muestra solo una caja vacía (sin movimiento ni manecillas visibles) junto a una tarjeta de garantía; si es pieza incompleta, vale mucho menos. Completa y funcional, rondaría US$1,200; no es oportunidad sin confirmar que el reloj esté completo."
+  },
+  "motivo": "triage: La foto muestra solo una caja vacía (sin movimiento ni manecillas visibles) junto a una tarjeta de garantía; si es pieza incompleta, vale mucho menos. Completa y funcional, rondaría US$1,200; no es oportunidad sin confirmar que el reloj esté completo. (justo 1200)"
+ },
+ {
+  "fecha": "2026-12-06T21:23:37.524528+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 34mm OP 2023 Black Face",
+  "total": 6240.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168909677250",
+  "item_id": "v1|168909677250|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm, esfera negra, brazalete Oyster",
+   "referencia": "124200 (probable, no verificable con certeza en la foto)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado para un OP 34 de acero con esfera negra en estado Good; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado para un OP 34 de acero con esfera negra en estado Good; no hay descuento de al menos 15 %. (justo 6000)"
  }
 ]
