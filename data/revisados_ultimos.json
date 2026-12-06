@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-03T01:50:37.382305+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer I 36mm Stainless Steel Ref. 114270 (F Serial)",
-  "total": 6750.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920211867824",
-  "item_id": "v1|920211867824|0",
-  "referencia": "114270",
-  "mercado": {
-   "n": 11,
-   "p25": 7025,
-   "mediana": 7463
-  },
-  "ratio_mercado": 0.961,
-  "motivo": "precio normal (96 % del cuartil bajo de 114270)"
- },
- {
-  "fecha": "2026-12-03T01:50:37.382305+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Octagon Small",
   "total": 3700.0,
@@ -10850,5 +10833,22 @@
   },
   "ratio_mercado": 1.429,
   "motivo": "precio normal (143 % del cuartil bajo de 16233)"
+ },
+ {
+  "fecha": "2026-12-06T01:23:06.197157+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate $25,000 ROLEX DATEJUST PRESIDENT Champagne 18k Yellow Gold Ladies Watch",
+  "total": 7959.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237230345779",
+  "item_id": "v1|237230345779|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust President 26 mm, oro amarillo 18k, esfera champán",
+   "referencia": "69178 (probable; no se distingue con claridad en la foto)",
+   "precio_justo_usd": 7500,
+   "interesante": false,
+   "nota": "Precio pedido de US$7,959 con envío, algo por encima del rango de venta cerrada. El título de 'US$25,000' es un precio de tienda que no refleja el valor real."
+  },
+  "motivo": "triage: Precio pedido de US$7,959 con envío, algo por encima del rango de venta cerrada. El título de 'US$25,000' es un precio de tienda que no refleja el valor real. (justo 7500)"
  }
 ]
