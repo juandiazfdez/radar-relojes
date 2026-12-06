@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-03T16:06:20.551928+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo de Cartier Automatic Watch Stainless Steel 42",
-  "total": 3370.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231430820",
-  "item_id": "v1|128231430820|0",
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier Automatic 42 mm, acero, esfera plateada con numerales romanos",
-   "referencia": "WSRN0019 (probable, no confirmada desde la imagen)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado para un modelo de acero usado en estado Good; el descuento no llega al 15 % y no se ven caja ni papeles."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado para un modelo de acero usado en estado Good; el descuento no llega al 15 % y no se ven caja ni papeles. (justo 3400)"
- },
- {
-  "fecha": "2026-12-03T16:06:20.551928+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos Demoiselle Quartz Watch Stainless Steel 20",
   "total": 4225.0,
   "condicion": "Pre-owned - Good",
@@ -10928,5 +10911,28 @@
    "nota": "Precio pedido cerca del valor de mercado gris para un modelo actual con caja; el descuento es menor al 15 %."
   },
   "motivo": "triage: Precio pedido cerca del valor de mercado gris para un modelo actual con caja; el descuento es menor al 15 %. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-06T22:38:36.695947+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cellini Dual Time 39mm. 50529. Black Guilloche Index Dial. 18K White Gold.",
+  "total": 14330.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206751366193",
+  "item_id": "v1|206751366193|0",
+  "referencia": "50529",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Cellini Dual Time 39mm, esfera negra guilloché, oro blanco 18K",
+   "referencia": "50529",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio."
+  },
+  "motivo": "triage: Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio. (justo 16000)"
  }
 ]
