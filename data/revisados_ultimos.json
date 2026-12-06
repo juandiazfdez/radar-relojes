@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T01:50:37.382305+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Octagon Small",
-  "total": 3700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147708377292",
-  "item_id": "v1|147708377292|0",
-  "triage": {
-   "modelo": "Cartier Santos Octagon (pequeño, cuarzo, acero)",
-   "referencia": "null",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Modelo identificado por la caja octagonal y la esfera blanca con números romanos; la referencia exacta no se distingue en la foto. Con condición Good, el precio pedido de US$3700 está por encima del valor de venta cerrada."
-  },
-  "motivo": "triage: Modelo identificado por la caja octagonal y la esfera blanca con números romanos; la referencia exacta no se distingue en la foto. Con condición Good, el precio pedido de US$3700 está por encima del valor de venta cerrada. (justo 2600)"
- },
- {
-  "fecha": "2026-12-03T02:05:37.126674+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Men's Date  Steel Bracelet Watch Only",
-  "total": 3950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920207774424",
-  "item_id": "v1|920207774424|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (aparente vintage, esfera champán con índices, brazalete Oyster de acero)",
-   "referencia": "1501 (probable, no verificable con certeza en la foto)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle."
-  },
-  "motivo": "triage: Precio pedido de US$3950 por encima del valor estimado para esta referencia vintage en estado Good; la identificación exacta requiere ver número de serie, esfera y brazalete en detalle. (justo 3300)"
- },
- {
-  "fecha": "2026-12-03T02:20:36.793846+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 126619LB",
-  "total": 38850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267861858259",
-  "item_id": "v1|267861858259|0",
-  "referencia": "126619LB",
-  "mercado": {
-   "n": 15,
-   "p25": 39900,
-   "mediana": 39990
-  },
-  "ratio_mercado": 0.974,
-  "motivo": "precio normal (97 % del cuartil bajo de 126619LB)"
- },
- {
   "fecha": "2026-12-03T02:20:36.793846+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos LM Watch Santos de Large Green WSSA0062 - Inventory 9534",
@@ -10850,5 +10799,62 @@
    "nota": "Precio pedido de US$7,959 con envío, algo por encima del rango de venta cerrada. El título de 'US$25,000' es un precio de tienda que no refleja el valor real."
   },
   "motivo": "triage: Precio pedido de US$7,959 con envío, algo por encima del rango de venta cerrada. El título de 'US$25,000' es un precio de tienda que no refleja el valor real. (justo 7500)"
+ },
+ {
+  "fecha": "2026-12-06T01:38:06.070559+00:00",
+  "marca": "Rolex",
+  "titulo": "New Rolex Datejust 41 126331 Gray Roman Sunburst Fluted Two-Tone  Wimbledon gold",
+  "total": 24999.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267864709818",
+  "item_id": "v1|267864709818|0",
+  "referencia": "126331",
+  "mercado": {
+   "n": 53,
+   "p25": 20395,
+   "mediana": 21900
+  },
+  "ratio_mercado": 1.226,
+  "motivo": "precio normal (123 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-12-06T01:38:06.070559+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank TwoTone SS/18K Quartz Chronograph Chronoflex Watch PLEASE READ ",
+  "total": 2699.99,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/227648813361",
+  "item_id": "v1|227648813361|0",
+  "triage": {
+   "modelo": "Cartier Tank Française Chronograph bimetal (acero y oro 18K, cuarzo), con brazalete integrado",
+   "referencia": "Probablemente W51004Q4 (no confirmada en la foto)",
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "Para piezas o no funcional, el precio de venta cerrada suele ser muy inferior al de un ejemplar funcional (aprox. US$2.500-3.000). Con US$2.700 pedidos, no hay descuento."
+  },
+  "motivo": "triage: Para piezas o no funcional, el precio de venta cerrada suele ser muy inferior al de un ejemplar funcional (aprox. US$2.500-3.000). Con US$2.700 pedidos, no hay descuento. (justo 1200)"
+ },
+ {
+  "fecha": "2026-12-06T01:38:06.070559+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Stainless Steel Blue 37mm Men's Watch 79000B",
+  "total": 4494.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/860207782199",
+  "item_id": "v1|860207782199|0",
+  "referencia": "79000B",
+  "mercado": {
+   "n": 4,
+   "p25": 3790,
+   "mediana": 3894
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54 Stainless Steel Blue (según título)",
+   "referencia": "79000B",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Pedido por encima del precio de mercado gris para BB54 nuevo; la foto parece más un Black Bay 58 Navy Blue, así que hay que verificar la referencia."
+  },
+  "motivo": "triage: Pedido por encima del precio de mercado gris para BB54 nuevo; la foto parece más un Black Bay 58 Navy Blue, así que hay que verificar la referencia. (justo 3700)"
  }
 ]
