@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-03T14:21:00.084146+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 36",
-  "total": 9225.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117555387880",
-  "item_id": "v1|117555387880|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Datejust 36 (acero, bisel liso, esfera blanca con numerales romanos, brazalete Jubilee)",
-   "referencia": "116200 (probable; verificar en el cierre del reloj y el número de serie)",
-   "precio_justo_usd": 7300,
-   "interesante": false,
-   "nota": "Precio pedido US$9.225 está bastante por encima de la venta real estimada para este modelo en estado bueno; no cumple el umbral de 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido US$9.225 está bastante por encima de la venta real estimada para este modelo en estado bueno; no cumple el umbral de 15 % por debajo. (justo 7300)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Automatic Watch Stainless Steel 26",
-  "total": 6840.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231301122",
-  "item_id": "v1|128231301122|0",
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual Date 26 mm, acero, esfera rosa",
-   "referencia": "76200 (aprox., no verificable en la foto)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "El precio pedido de US$6840 está muy por encima del valor de venta real de este modelo usado en buen estado; no hay descuento."
-  },
-  "motivo": "triage: El precio pedido de US$6840 está muy por encima del valor de venta real de este modelo usado en buen estado; no hay descuento. (justo 4300)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Green Automatic Watch Stainless Steel 31",
-  "total": 10530.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128231300985",
-  "item_id": "v1|128231300985|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 mm, esfera verde, acero (generación actual)",
-   "referencia": "277200",
-   "precio_justo_usd": 9500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado de venta cerrada para esta referencia en estado bueno; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para esta referencia en estado bueno; no hay descuento de al menos 15 %. (justo 9500)"
- },
- {
-  "fecha": "2026-12-03T14:21:00.084146+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
   "total": 11710.0,
   "condicion": "Pre-owned - Good",
@@ -10891,5 +10840,68 @@
    "nota": "Con caja y papeles, el precio pedido está en línea con el mercado gris actual; no hay descuento de al menos 15 %. La referencia de 36 mm no pude verificarla con certeza."
   },
   "motivo": "triage: Con caja y papeles, el precio pedido está en línea con el mercado gris actual; no hay descuento de al menos 15 %. La referencia de 36 mm no pude verificarla con certeza. (justo 2900)"
+ },
+ {
+  "fecha": "2026-12-06T16:53:26.772481+00:00",
+  "marca": "Rolex",
+  "titulo": "rolex daytona two tone OYSTER PERPETUAL SUPERLATIVE CHRONOMETER",
+  "total": 23409.39,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327495440574",
+  "item_id": "v1|327495440574|0",
+  "triage": {
+   "modelo": "Rolex Daytona bicolor (acero y oro amarillo) con esfera de nácar blanco",
+   "referencia": "116523 (probable; verificar número de serie y año)",
+   "precio_justo_usd": 25500,
+   "interesante": false,
+   "nota": "Precio pedido ~8% por debajo del estimado; no cumple el umbral del 15%. Confirmar referencia exacta, año y papeles antes de decidir."
+  },
+  "motivo": "triage: Precio pedido ~8% por debajo del estimado; no cumple el umbral del 15%. Confirmar referencia exacta, año y papeles antes de decidir. (justo 25500)"
+ },
+ {
+  "fecha": "2026-12-06T16:53:26.772481+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1958 Rolex Oyster Ref 6634 With 14k Rivet 585 Expandable Bracelet",
+  "total": 9900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267865215136",
+  "item_id": "v1|267865215136|0",
+  "referencia": "6634",
+  "mercado": {
+   "n": 6,
+   "p25": 3549,
+   "mediana": 3904
+  },
+  "ratio_mercado": 2.79,
+  "motivo": "precio normal (279 % del cuartil bajo de 6634)"
+ },
+ {
+  "fecha": "2026-12-06T16:53:26.772481+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Grantour Silver Date Automatic 20500N Papers Excellent Shape Discontinued!",
+  "total": 2285.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307321404200",
+  "item_id": "v1|307321404200|0",
+  "referencia": "20500N",
+  "mercado": {
+   "n": 1,
+   "p25": 2595,
+   "mediana": 2595
+  },
+  "triage": {
+   "modelo": "Tudor Grantour Date (esfera plateada, acero, automático)",
+   "referencia": "20500N",
+   "precio_justo_usd": 2700,
+   "interesante": true,
+   "nota": "Referencia 20500N con caja y papeles en estado excelente; precio ~15% bajo el mercado usado. Verificar autenticidad, numeración de caja y papeles antes de comprar."
+  },
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 1850,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado general, con rayones visibles en los eslabones centrales del brazalete y desgaste normal de uso"
+  },
+  "motivo": "Claude descarto: El precio de US$2,285 está por encima de lo que realmente se cierra. Los 20500N usados con caja y papeles suelen venderse entre US$1,700 y 2,100. El triage de US$2,700 y el comparable de US$2,595 son precios pedidos, inflados. No hay margen de reventa a este precio.; Fotos coherentes con un Grantour auténtico. El texto 'GRANTOUR ROTOR SELF-WINDING', el escudo, el bisel negro con números en relieve, la corona y el brazalete encajan con la referencia. No veo señales claras de réplica ni de esfera repintada, y la caja Tudor es genuina."
  }
 ]
