@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-03T01:20:37.262078+00:00",
-  "marca": "Cartier",
-  "titulo": "Must de Cartier Colisée - Reference 2411 - Qtz. Cal. 157 - Excellent Condition",
-  "total": 2300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960266772388",
-  "item_id": "v1|960266772388|0",
-  "referencia": "2411",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Must de Cartier Colisée (vermeil bicolor, cuarzo, correa de piel negra)",
-   "referencia": "2411 (según título, no verificable en la foto)",
-   "precio_justo_usd": 550,
-   "interesante": false,
-   "nota": "Es un Must Colisée de cuarzo en vermeil, no oro macizo, y su valor de reventa es bajo. US$2,300 está muy por encima de lo que se vende realmente."
-  },
-  "motivo": "triage: Es un Must Colisée de cuarzo en vermeil, no oro macizo, y su valor de reventa es bajo. US$2,300 está muy por encima de lo que se vende realmente. (justo 550)"
- },
- {
-  "fecha": "2026-12-03T01:20:37.262078+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono, Reverse Panda “75th Miami 2025 1 of 3” 79360N Box/Papers",
-  "total": 8100.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257882352071",
-  "item_id": "v1|257882352071|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 60,
-   "p25": 4500,
-   "mediana": 4682
-  },
-  "ratio_mercado": 1.8,
-  "motivo": "precio normal (180 % del cuartil bajo de 79360N)"
- },
- {
-  "fecha": "2026-12-03T01:20:37.262078+00:00",
   "marca": "Tudor",
   "titulo": "2026 TUDOR Panda Black Bay Chrono 41mm",
   "total": 5495.0,
@@ -10862,5 +10822,39 @@
   },
   "ratio_mercado": 1.174,
   "motivo": "precio normal (117 % del cuartil bajo de 70330N)"
+ },
+ {
+  "fecha": "2026-12-06T00:52:57.469038+00:00",
+  "marca": "Rolex",
+  "titulo": "1970 Rolex Ref. 1018 Oyster Perpetual 36mm Automatic Stainless Steel Wristwatch",
+  "total": 5799.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137988800503",
+  "item_id": "v1|137988800503|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 36 mm (acero, sin fecha)",
+   "referencia": "1018",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Ref. 1018 de 1970 en acero con brazalete tipo Jubilee; vende cerca de US$3.500-4.500 en buen estado sin caja. El precio pedido de US$5.799 está por encima del mercado."
+  },
+  "motivo": "triage: Ref. 1018 de 1970 en acero con brazalete tipo Jubilee; vende cerca de US$3.500-4.500 en buen estado sin caja. El precio pedido de US$5.799 está por encima del mercado. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-06T00:52:57.469038+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Must 21 Two Tone Gold Stainless Steel Roman Numeral Quartz Watch 35mm",
+  "total": 1613.94,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128233994578",
+  "item_id": "v1|128233994578|0",
+  "triage": {
+   "modelo": "Cartier Must 21 bicolor (acero y chapa de oro), cuarzo, esfera plateada con números romanos",
+   "referencia": null,
+   "precio_justo_usd": 650,
+   "interesante": false,
+   "nota": "El Must 21 bicolor es de chapa de oro, no de oro macizo, y se vende de forma habitual entre unos 450 y 800 USD. El precio pedido de 1614 USD está muy por encima de ese rango."
+  },
+  "motivo": "triage: El Must 21 bicolor es de chapa de oro, no de oro macizo, y se vende de forma habitual entre unos 450 y 800 USD. El precio pedido de 1614 USD está muy por encima de ese rango. (justo 650)"
  }
 ]
