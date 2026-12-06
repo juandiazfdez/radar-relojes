@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-03T02:35:36.980537+00:00",
   "marca": "Rolex",
-  "titulo": "2007 Rolex Submariner Bluesy 116613 40MM Matte Blue Two-Tone 18K Yg Box Paper",
-  "total": 13500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117554794925",
-  "item_id": "v1|117554794925|0",
-  "referencia": "116613",
-  "mercado": {
-   "n": 67,
-   "p25": 14774,
-   "mediana": 15080
-  },
-  "ratio_mercado": 0.914,
-  "motivo": "precio normal (91 % del cuartil bajo de 116613)"
- },
- {
-  "fecha": "2026-12-03T02:35:36.980537+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Datejust 278274 31MM Mop Fluted Jubilee Steel Box Paper",
-  "total": 17250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880173067351",
-  "item_id": "v1|880173067351|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 45,
-   "p25": 14515,
-   "mediana": 15495
-  },
-  "ratio_mercado": 1.188,
-  "motivo": "precio normal (119 % del cuartil bajo de 278274)"
- },
- {
-  "fecha": "2026-12-03T02:35:36.980537+00:00",
-  "marca": "Rolex",
   "titulo": "2005 PAPER ROLEX LADIES DATEJUST 179173 JUBILEE CHAMPAGNE 18K GOLD STEEL WATCH",
   "total": 8290.0,
   "condicion": "Pre-owned - Excellent",
@@ -10850,5 +10816,45 @@
    "nota": "Precio pedido unos 17% por encima de la venta real estimada para un Black Bay 58 de acero usado con caja, en estado Good; la referencia no se distingue con certeza en la foto."
   },
   "motivo": "triage: Precio pedido unos 17% por encima de la venta real estimada para un Black Bay 58 de acero usado con caja, en estado Good; la referencia no se distingue con certeza en la foto. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-06T02:38:06.228180+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Land-Dweller 36 127234 36mm",
+  "total": 18499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168908167771",
+  "item_id": "v1|168908167771|0",
+  "referencia": "127234",
+  "mercado": {
+   "n": 4,
+   "p25": 21882,
+   "mediana": 22790
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 36 (esfera blanca, bisel estriado de oro blanco, brazalete Jubilee; el listado dice Land-Dweller)",
+   "referencia": "16234 (probable, según fotos; el título indica 127234)",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "La foto muestra un Datejust con bisel estriado y brazalete Jubilee, no un Land-Dweller de 2025, así que el título parece engañoso. Aun con la referencia del título, US$18,499 supera ampliamente lo que se vende este modelo."
+  },
+  "motivo": "triage: La foto muestra un Datejust con bisel estriado y brazalete Jubilee, no un Land-Dweller de 2025, así que el título parece engañoso. Aun con la referencia del título, US$18,499 supera ampliamente lo que se vende este modelo. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-06T02:38:06.228180+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Stainless Steel 36mm Datejust Ref. 1603 Vintage 1978",
+  "total": 3800.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/820442583090",
+  "item_id": "v1|820442583090|0",
+  "triage": {
+   "modelo": "Rolex Datejust de acero 36 mm (fluted bezel, esfera champán/plateada, ventana de fecha a las 3)",
+   "referencia": "1603 (no verificable solo con la foto)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio ~10 % bajo el valor estimado de un 1603 en buen estado, sin margen suficiente. La foto muestra correa de piel, no brazalete, y no permite confirmar referencia, esfera, manecillas ni autenticidad. Hay que verificar antes de comprar."
+  },
+  "motivo": "triage: Precio ~10 % bajo el valor estimado de un 1603 en buen estado, sin margen suficiente. La foto muestra correa de piel, no brazalete, y no permite confirmar referencia, esfera, manecillas ni autenticidad. Hay que verificar antes de comprar. (justo 4200)"
  }
 ]
