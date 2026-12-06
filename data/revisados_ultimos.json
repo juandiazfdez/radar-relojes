@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T04:50:48.147501+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Airking Precision 14010M Black K Serial 2000/01 3130 Cal",
-  "total": 2950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960267407856",
-  "item_id": "v1|960267407856|0",
-  "referencia": "14010M",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Air-King Precision (esfera negra, acero)",
-   "referencia": "14010M",
-   "precio_justo_usd": 2700,
-   "interesante": false,
-   "nota": "El precio pedido está por encima del valor estimado para un 14010M de 2000/01 en estado Good. La foto no permite confirmar el calibre 3130 ni la autenticidad, y la caja de Service Division no garantiza el origen del reloj."
-  },
-  "motivo": "triage: El precio pedido está por encima del valor estimado para un 14010M de 2000/01 en estado Good. La foto no permite confirmar el calibre 3130 ni la autenticidad, y la caja de Service Division no garantiza el origen del reloj. (justo 2700)"
- },
- {
-  "fecha": "2026-12-03T06:35:47.800081+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 - W20072X7 - two tone 18K gold with extra Cartier bracelet",
-  "total": 6499.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147708832751",
-  "item_id": "v1|147708832751|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 XL bicolor (acero y oro amarillo 18k), esfera blanca con números romanos",
-   "referencia": "W20072X7",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido de 6499 está cerca del valor de mercado para este modelo bicolor usado; el brazalete extra suma algo, pero no hay descuento de al menos 15%."
-  },
-  "motivo": "triage: Precio pedido de 6499 está cerca del valor de mercado para este modelo bicolor usado; el brazalete extra suma algo, pero no hay descuento de al menos 15%. (justo 5800)"
- },
- {
   "fecha": "2026-12-03T08:50:47.745874+00:00",
   "marca": "Cartier",
   "titulo": "Vintage Must de Cartier Vendôme Vermeil Quartz Women’s Watch",
@@ -10880,5 +10840,39 @@
    "nota": "Vintage bicolor en estado Fair que necesita servicio; el precio pedido de US$3500 está por encima de lo que se vende realmente."
   },
   "motivo": "triage: Vintage bicolor en estado Fair que necesita servicio; el precio pedido de US$3500 está por encima de lo que se vende realmente. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-06T06:23:07.368839+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex/Blaken Sea-Dweller",
+  "total": 27999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257887456616",
+  "item_id": "v1|257887456616|0",
+  "triage": {
+   "modelo": "Rolex Submariner (estilo) modificado con PVD negro, marca Blaken; el título dice Sea-Dweller",
+   "referencia": null,
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Es una modificación estética de PVD negro sobre un Rolex, no una pieza original; el título es engañoso y el precio pedido está muy por encima del valor real."
+  },
+  "motivo": "triage: Es una modificación estética de PVD negro sobre un Rolex, no una pieza original; el título es engañoso y el precio pedido está muy por encima del valor real. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-06T06:23:07.368839+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Medium Pave Natural Diamond s Watch FULL SET and DIamond App.",
+  "total": 5099.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287782829087",
+  "item_id": "v1|287782829087|0",
+  "triage": {
+   "modelo": "Cartier Panthère Medium con bisel y brazalete pavé de diamantes",
+   "referencia": null,
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "Precio muy por debajo de una Panthère pavé genuina nueva con papeles; la combinación de pavé completo y precio tan bajo sugiere pieza modificada, replica o listado engañoso. Precio justo estimado solo si fuera auténtica y en estado impecable."
+  },
+  "motivo": "triage: Precio muy por debajo de una Panthère pavé genuina nueva con papeles; la combinación de pavé completo y precio tan bajo sugiere pieza modificada, replica o listado engañoso. Precio justo estimado solo si fuera auténtica y en estado impecable. (justo 15000)"
  }
 ]
