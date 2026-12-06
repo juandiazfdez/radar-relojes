@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T11:06:00.499748+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex geneve Cellini Women",
-  "total": 1505.47,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/227642893091",
-  "item_id": "v1|227642893091|0",
-  "triage": {
-   "modelo": "Reloj de pulsera femenino con brazalete dorado texturizado; posible modelo tipo Cellini, pero el título 'Geneve' sugiere una marca genérica o de fantasía, no Rolex",
-   "referencia": null,
-   "precio_justo_usd": 600,
-   "interesante": false,
-   "nota": "Vendido 'para piezas o no funciona' y con título que mezcla Rolex con 'Geneve'; sin número de referencia ni pruebas de autenticidad, el precio de US$1505 no es atractivo y el listado parece engañoso."
-  },
-  "motivo": "triage: Vendido 'para piezas o no funciona' y con título que mezcla Rolex con 'Geneve'; sin número de referencia ni pruebas de autenticidad, el precio de US$1505 no es atractivo y el listado parece engañoso. (justo 600)"
- },
- {
   "fecha": "2026-12-03T12:05:59.785700+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Pasha Seatimer Automatic Stainless Steel And Rubber Watch",
@@ -10880,5 +10863,22 @@
   },
   "ratio_mercado": 1.0,
   "motivo": "precio normal (100 % del cuartil bajo de 25600TB-0001)"
+ },
+ {
+  "fecha": "2026-12-06T13:08:27.490532+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Burgundy 39mm M7939A1A0RU-0001 2026 Full Set 5-Link",
+  "total": 4250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840196990140",
+  "item_id": "v1|840196990140|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Burgundy 39mm (bisel burgundy, brazalete tipo Jubilee)",
+   "referencia": "M7939A1A0RU-0001",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4250 con envío está por encima del valor de mercado secundario estimado para un modelo nuevo/reciente con caja y papeles; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$4250 con envío está por encima del valor de mercado secundario estimado para un modelo nuevo/reciente con caja y papeles; no hay descuento suficiente. (justo 4000)"
  }
 ]
