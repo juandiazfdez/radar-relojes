@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T00:50:37.555406+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 31mm Rolex Oyster Perpetual Tiffany Dial. ",
-  "total": 16500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/336926864084",
-  "item_id": "v1|336926864084|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 mm, esfera Tiffany (acero, caja y papeles)",
-   "referencia": "277200 (no verificable en la imagen)",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "El precio pedido de US$16,500 supera con creces el valor de venta cerrada estimado para esta edición, y la referencia y el año del listado no se pueden confirmar en las fotos."
-  },
-  "motivo": "triage: El precio pedido de US$16,500 supera con creces el valor de venta cerrada estimado para esta edición, y la referencia y el año del listado no se pueden confirmar en las fotos. (justo 11000)"
- },
- {
-  "fecha": "2026-12-03T01:05:37.133503+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Anglaise Small Silver Roman Steel & Rose Gold Bracelet W5310019",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198841247286",
-  "item_id": "v1|198841247286|0",
-  "referencia": "W5310019",
-  "mercado": {
-   "n": 1,
-   "p25": 4269,
-   "mediana": 4269
-  },
-  "triage": {
-   "modelo": "Cartier Tank Anglaise Small, acero y oro rosa, esfera plateada con numerales romanos",
-   "referencia": "W5310019",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido unos 30 % por encima del valor estimado de venta cerrada en EE. UU. para este modelo de dos tonos, sin caja ni papeles visibles en la foto."
-  },
-  "motivo": "triage: Precio pedido unos 30 % por encima del valor estimado de venta cerrada en EE. UU. para este modelo de dos tonos, sin caja ni papeles visibles en la foto. (justo 3800)"
- },
- {
   "fecha": "2026-12-03T01:20:37.262078+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Sea-Dweller Deepsea 116660 44mm Automatic Fresh Service Gift Box",
@@ -10874,5 +10834,39 @@
    "nota": "Precio pedido ~17% bajo el estimado, pero es un Cartier 'nuevo' sin caja ni papeles a este precio, lo que es una señal de alerta de réplica o de listado engañoso. Verificar antes de comprar."
   },
   "motivo": "triage: Precio pedido ~17% bajo el estimado, pero es un Cartier 'nuevo' sin caja ni papeles a este precio, lo que es una señal de alerta de réplica o de listado engañoso. Verificar antes de comprar. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-06T00:07:56.822690+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 31mm Datejust 68274 midsize Polished Cleaned Great Gift Warranty ",
+  "total": 5314.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840192875700",
+  "item_id": "v1|840192875700|0",
+  "referencia": "68274",
+  "mercado": {
+   "n": 34,
+   "p25": 7810,
+   "mediana": 9378
+  },
+  "ratio_mercado": 0.68,
+  "motivo": "descripcion: aftermarket bezel"
+ },
+ {
+  "fecha": "2026-12-06T00:07:56.822690+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos automatic",
+  "total": 3140.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407411685351",
+  "item_id": "v1|407411685351|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier (automático, tamaño grande, acero, esfera blanca con números romanos)",
+   "referencia": "WSSA0029 (probable, a confirmar por número de serie y reverso de la caja)",
+   "precio_justo_usd": 6900,
+   "interesante": false,
+   "nota": "US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica."
+  },
+  "motivo": "triage: US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica. (justo 6900)"
  }
 ]
