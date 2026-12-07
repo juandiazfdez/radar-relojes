@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T19:21:20.750464+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu XL Chronograph Automatic 18k Rose Gold Men's Watch W6920009",
-  "total": 15000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128231657369",
-  "item_id": "v1|128231657369|0",
-  "referencia": "W6920009",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu XL Chronograph Automatic, oro rosa 18k, esfera plateada, correa de piel negra",
-   "referencia": "W6920009 (según el título; no verificable solo con la foto)",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Precio pedido de US$15.000 solo ~6% bajo la estimación conservadora de venta cerrada; sin confirmar caja, papeles ni estado real, no cumple el umbral del 15%."
-  },
-  "motivo": "triage: Precio pedido de US$15.000 solo ~6% bajo la estimación conservadora de venta cerrada; sin confirmar caja, papeles ni estado real, no cumple el umbral del 15%. (justo 16000)"
- },
- {
   "fecha": "2026-12-03T19:36:20.918600+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Day-Date 18038 36mm 18K Yellow Gold, Champagne Dial, Automatic President",
@@ -10967,5 +10944,22 @@
    "nota": "Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto."
   },
   "motivo": "triage: Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-07T14:39:08.521996+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos, 25407N, 39 mm, Box & Papers, Pre-owned, Titanium",
+  "total": 4490.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960284094352",
+  "item_id": "v1|960284094352|0",
+  "referencia": "25407N",
+  "mercado": {
+   "n": 14,
+   "p25": 4630,
+   "mediana": 4748
+  },
+  "ratio_mercado": 0.97,
+  "motivo": "precio normal (97 % del cuartil bajo de 25407N)"
  }
 ]
