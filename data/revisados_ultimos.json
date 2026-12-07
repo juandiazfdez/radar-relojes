@@ -1,97 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T18:36:20.220451+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Pepsi 116719BLRO 18K White Gold 2019 Excellent Watch & Card",
-  "total": 31680.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147710237794",
-  "item_id": "v1|147710237794|0",
-  "referencia": "116719BLRO-0001",
-  "mercado": {
-   "n": 11,
-   "p25": 39850,
-   "mediana": 40989
-  },
-  "ratio_mercado": 0.795,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 36000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado, con rayones visibles en brazalete y cierre; sin caja, solo tarjeta"
-  },
-  "ratio_justo": 0.88,
-  "motivo": "precio normal segun revision (88 % del justo 36000)"
- },
- {
-  "fecha": "2026-12-03T18:36:20.220451+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier  Silver Stainless Steel White Analog Luxury Watch w/ Box",
-  "total": 3500.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/880172076503",
-  "item_id": "v1|880172076503|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier, talla grande, acero, esfera blanca (identificación visual aproximada)",
-   "referencia": null,
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "El precio de US$3500 está muy por debajo del valor de mercado, y el listado es contradictorio: el título dice 'w/ Box' pero la condición dice 'sin caja ni papeles', aunque la foto muestra caja. Riesgo alto de réplica o listado engañoso; verificar antes de cualquier oferta."
-  },
-  "motivo": "triage: El precio de US$3500 está muy por debajo del valor de mercado, y el listado es contradictorio: el título dice 'w/ Box' pero la condición dice 'sin caja ni papeles', aunque la foto muestra caja. Riesgo alto de réplica o listado engañoso; verificar antes de cualquier oferta. (justo 6000)"
- },
- {
-  "fecha": "2026-12-03T18:36:20.220451+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph Steel Auto 41mm Flamingo Blue Bracelet Watch 79360N",
-  "total": 12450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287777202571",
-  "item_id": "v1|287777202571|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 60,
-   "p25": 4500,
-   "mediana": 4682
-  },
-  "ratio_mercado": 2.767,
-  "motivo": "precio normal (277 % del cuartil bajo de 79360N)"
- },
- {
-  "fecha": "2026-12-03T18:51:20.654802+00:00",
-  "marca": "Rolex",
-  "titulo": "💥1993 Ladies ROLEX DATEJUST Automatic Watch REF 69173 Stainless 18K DIAMONDS💥",
-  "total": 4530.95,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840189278822",
-  "item_id": "v1|840189278822|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 23,
-   "p25": 4259,
-   "mediana": 4496
-  },
-  "ratio_mercado": 1.064,
-  "motivo": "precio normal (106 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-03T18:51:20.654802+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 126519LN-0006 Ghost 2024 18k White Gold Oysterflex Box & Papers",
-  "total": 56225.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960269939296",
-  "item_id": "v1|960269939296|0",
-  "referencia": "126519LN",
-  "mercado": {
-   "n": 8,
-   "p25": 49950,
-   "mediana": 57750
-  },
-  "ratio_mercado": 1.126,
-  "motivo": "precio normal (113 % del cuartil bajo de 126519LN)"
- },
- {
   "fecha": "2026-12-03T18:51:20.654802+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona - 116503 Black Dial, Two-Tone FULL SET",
@@ -10968,5 +10876,96 @@
   },
   "ratio_mercado": 0.854,
   "motivo": "precio normal (85 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-12-07T11:39:08.784768+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date Two-tone Stainless Steel Automatic Women's Watch",
+  "total": 3506.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117560463870",
+  "item_id": "v1|117560463870|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, bisel acanalado de oro amarillo, dos tonos (acero y oro), brazalete Oyster",
+   "referencia": "69173 (probable; confirmar en el interior de la caja)",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "El título dice Oyster Perpetual Date, pero la foto muestra un Datejust con bisel acanalado. El precio pedido de US$3507 está bien por encima del valor de cierre estimado para esta referencia en estado bueno."
+  },
+  "motivo": "triage: El título dice Oyster Perpetual Date, pero la foto muestra un Datejust con bisel acanalado. El precio pedido de US$3507 está bien por encima del valor de cierre estimado para esta referencia en estado bueno. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-07T11:39:08.784768+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex 18k Yellow Gold Cellini Women's Watch",
+  "total": 6010.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117560454112",
+  "item_id": "v1|117560454112|0",
+  "triage": {
+   "modelo": "Rolex Cellini de oro amarillo 18k (esfera dorada, correa de cocodrilo marrón)",
+   "referencia": null,
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "La referencia no es legible en la foto; el precio pedido de US$6.011 supera de forma clara lo que se paga por un Cellini vintage de 18k en condición Good."
+  },
+  "motivo": "triage: La referencia no es legible en la foto; el precio pedido de US$6.011 supera de forma clara lo que se paga por un Cellini vintage de 18k en condición Good. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-07T11:39:08.784768+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo XL w5200026 Automatic Pink Gold ",
+  "total": 5499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147718127707",
+  "item_id": "v1|147718127707|0",
+  "referencia": "W5200026",
+  "mercado": {
+   "n": 9,
+   "p25": 7905,
+   "mediana": 8399
+  },
+  "ratio_mercado": 0.696,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 4300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Muy buen estado, casi sin marcas visibles; solo reloj, sin caja ni papeles y con el número de serie tapado en la foto"
+  },
+  "motivo": "Claude descarto: El precio de US$5,499 está por encima del valor real de cierre de esta referencia sin caja ni papeles. Estimo US$4,000-4,600 entre particulares y dealers. La mediana de US$8,399 de los comparables son precios pedidos inflados y no sirven de referencia.; Las fotos coinciden con una Tank Solo XL auténtica: esfera plateada con números romanos y firma secreta cerca del VII, minutero tipo carril, ventana de fecha en el 6, corona con cabujón de zafiro y fondo de acero con tornillos y '3514'. También se ve el punzón Au750 en el oro."
+ },
+ {
+  "fecha": "2026-12-07T11:39:08.784768+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Stainless Steel Gold Clad Must 21 31mm Quartz Watch",
+  "total": 2006.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117560454801",
+  "item_id": "v1|117560454801|0",
+  "triage": {
+   "modelo": "Cartier Must de Cartier 21 (acero y chapado en oro, cuarzo, esfera plateada con numerales romanos dorados)",
+   "referencia": null,
+   "precio_justo_usd": 650,
+   "interesante": false,
+   "nota": "Must 21 de acero con chapa de oro se vende de forma habitual entre unos 450 y 800 USD según estado y papeles. El precio pedido de 2007 USD está muy por encima del mercado."
+  },
+  "motivo": "triage: Must 21 de acero con chapa de oro se vende de forma habitual entre unos 450 y 800 USD según estado y papeles. El precio pedido de 2007 USD está muy por encima del mercado. (justo 650)"
+ },
+ {
+  "fecha": "2026-12-07T11:39:08.784768+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier 18k Yellow Gold & Stainless Steel Panthère Cougar Quartz Watch",
+  "total": 4006.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117560454414",
+  "item_id": "v1|117560454414|0",
+  "triage": {
+   "modelo": "Cartier Panthère Cougar de cuarzo, acero y oro amarillo 18k (bicolor, esfera crema con números romanos)",
+   "referencia": null,
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4007 muy por encima del valor de cierre estimado para un Cougar bicolor de cuarzo usado. La referencia exacta no es visible en las fotos y el oro podría ser solo en el bisel; sin verificar, no es una compra interesante."
+  },
+  "motivo": "triage: Precio pedido de US$4007 muy por encima del valor de cierre estimado para un Cougar bicolor de cuarzo usado. La referencia exacta no es visible en las fotos y el oro podría ser solo en el bisel; sin verificar, no es una compra interesante. (justo 2300)"
  }
 ]
