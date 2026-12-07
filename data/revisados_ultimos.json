@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T17:22:04.686776+00:00",
-  "marca": "Tudor",
-  "titulo": "2024 Tudor Ranger Black 1/24 Ref# 79950 39mm",
-  "total": 2898.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257885465328",
-  "item_id": "v1|257885465328|0",
-  "referencia": "79950",
-  "mercado": {
-   "n": 11,
-   "p25": 3350,
-   "mediana": 3600
-  },
-  "ratio_mercado": 0.865,
-  "motivo": "precio normal (87 % del cuartil bajo de 79950)"
- },
- {
-  "fecha": "2026-12-04T17:37:04.836301+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126710BLNR GMT-Master II \"Batgirl\" 40mm Jubilee Bracelet Box & Papers 2023",
-  "total": 20500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801002747288",
-  "item_id": "v1|801002747288|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 68,
-   "p25": 18145,
-   "mediana": 18850
-  },
-  "ratio_mercado": 1.13,
-  "motivo": "precio normal (113 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-04T17:37:04.836301+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 New Rolex 36mm Oyster Perpetual Ref 126000 - Jubilee Motif Multicolor Dial.",
-  "total": 15200.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/407411146522",
-  "item_id": "v1|407411146522|0",
-  "referencia": "126000",
-  "mercado": {
-   "n": 41,
-   "p25": 11250,
-   "mediana": 12400
-  },
-  "ratio_mercado": 1.351,
-  "motivo": "precio normal (135 % del cuartil bajo de 126000)"
- },
- {
-  "fecha": "2026-12-04T17:52:05.221966+00:00",
-  "marca": "Rolex",
-  "titulo": "18Kt Rolex PearlMaster Black Mother Of Pearl White Gold Diamond Watch #80299",
-  "total": 25875.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327492572472",
-  "item_id": "v1|327492572472|0",
-  "triage": {
-   "modelo": "Rolex Pearlmaster (oro blanco 18k, esfera de nácar, bisel y pulsera con diamantes)",
-   "referencia": "80299",
-   "precio_justo_usd": 31000,
-   "interesante": false,
-   "nota": "Precio por debajo del justo estimado (~17 %), pero la foto no permite confirmar la referencia, los diamantes ni la autenticidad; verificar número de serie, papeles y estado antes de comprar."
-  },
-  "motivo": "triage: Precio por debajo del justo estimado (~17 %), pero la foto no permite confirmar la referencia, los diamantes ni la autenticidad; verificar número de serie, papeles y estado antes de comprar. (justo 31000)"
- },
- {
   "fecha": "2026-12-04T18:07:04.693140+00:00",
   "marca": "Rolex",
   "titulo": "1998 Rolex GMT-Master, 16700, 40mm, Black Dial, Oyster Bracelet, Box & Papers",
@@ -10887,5 +10819,79 @@
   },
   "ratio_mercado": 2.385,
   "motivo": "precio normal (239 % del cuartil bajo de 69178)"
+ },
+ {
+  "fecha": "2026-12-07T22:54:30.442145+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 14270 Explorer 36mm Stainless Steel Watch W-Series",
+  "total": 7400.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960285272811",
+  "item_id": "v1|960285272811|0",
+  "referencia": "14270",
+  "mercado": {
+   "n": 1,
+   "p25": 6500,
+   "mediana": 6500
+  },
+  "triage": {
+   "modelo": "Rolex Explorer 36 mm (acero, esfera negra)",
+   "referencia": "14270",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Referencia 14270 de producción tardía (serie W), con precio de venta cerrada típico de unos US$6.000-7.500 según estado, caja y papeles; el pedido de US$7.400 con envío está por encima de ese rango."
+  },
+  "motivo": "triage: Referencia 14270 de producción tardía (serie W), con precio de venta cerrada típico de unos US$6.000-7.500 según estado, caja y papeles; el pedido de US$7.400 con envío está por encima de ese rango. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-07T22:54:30.442145+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sky-Dweller 336934 Stainless Steel Green 42mm Oyster",
+  "total": 23995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940152584413",
+  "item_id": "v1|940152584413|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, Oystersteel y oro blanco, esfera verde menta, bisel acanalado",
+   "referencia": "336934",
+   "precio_justo_usd": 25500,
+   "interesante": false,
+   "nota": "Precio pedido unos 6% bajo el valor estimado de venta real; el título dice acero inoxidable, pero la referencia 336934 es acero con oro blanco. No puedo verificar autenticidad desde la foto."
+  },
+  "motivo": "triage: Precio pedido unos 6% bajo el valor estimado de venta real; el título dice acero inoxidable, pero la referencia 336934 es acero con oro blanco. No puedo verificar autenticidad desde la foto. (justo 25500)"
+ },
+ {
+  "fecha": "2026-12-07T22:54:30.442145+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Women’s Gold-Tone Analog Dress Watch, Roman Dial, Metal Bracelet",
+  "total": 3120.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880184933636",
+  "item_id": "v1|880184933636|0",
+  "triage": {
+   "modelo": "Reloj de dama de tono dorado con brazalete de malla tejida; no se aprecian marcas de Rolex (posible reloj de moda sin marca identificable)",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "Rolex no fabrica modelos 'gold-tone' con esfera romana y brazalete de malla sin referencia visible; el listado parece engañoso y el precio de US$3120 está muy por encima del valor de un reloj de moda chapado."
+  },
+  "motivo": "triage: Rolex no fabrica modelos 'gold-tone' con esfera romana y brazalete de malla sin referencia visible; el listado parece engañoso y el precio de US$3120 está muy por encima del valor de un reloj de moda chapado. (justo 150)"
+ },
+ {
+  "fecha": "2026-12-07T22:54:30.442145+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Two Tone 18k & Stainless Santos Demoiselle 20mm Quartz Watch Ref. 2698",
+  "total": 5506.75,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117561091652",
+  "item_id": "v1|117561091652|0",
+  "referencia": "2698",
+  "mercado": {
+   "n": 5,
+   "p25": 3720,
+   "mediana": 4495
+  },
+  "ratio_mercado": 1.48,
+  "motivo": "precio normal (148 % del cuartil bajo de 2698)"
  }
 ]
