@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-03T17:06:20.469031+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Rotonde Chronograph Rose Gold Mens Watch W1556238 Box Papers",
-  "total": 15790.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940142490176",
-  "item_id": "v1|940142490176|0",
-  "referencia": "W1556238",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Rotonde de Cartier Chronographe 42 mm, oro rosa, esfera plateada",
-   "referencia": "W1556238",
-   "precio_justo_usd": 17000,
-   "interesante": false,
-   "nota": "Cronógrafo de oro rosa con caja y papeles; el precio pedido está unos 7 % por debajo de la estimación, sin llegar al umbral del 15 %. Conviene verificar estado y autenticidad."
-  },
-  "motivo": "triage: Cronógrafo de oro rosa con caja y papeles; el precio pedido está unos 7 % por debajo de la estimación, sin llegar al umbral del 15 %. Conviene verificar estado y autenticidad. (justo 17000)"
- },
- {
-  "fecha": "2026-12-03T17:06:20.469031+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier 18K White Gold Pasha de Cartier Diamond Grill Watch 303618MG Box",
   "total": 15000.0,
   "condicion": "Pre-owned - Good",
@@ -10960,5 +10937,22 @@
   },
   "ratio_justo": 0.938,
   "motivo": "precio normal segun revision (94 % del justo 3200)"
+ },
+ {
+  "fecha": "2026-12-07T01:53:48.511587+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT 41mm \"Pepsi\"  79830RB-0001 | 2020 Complete Set",
+  "total": 3599.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336931887863",
+  "item_id": "v1|336931887863|0",
+  "referencia": "79830RB-0001",
+  "mercado": {
+   "n": 50,
+   "p25": 3750,
+   "mediana": 3980
+  },
+  "ratio_mercado": 0.96,
+  "motivo": "precio normal (96 % del cuartil bajo de 79830RB-0001)"
  }
 ]
