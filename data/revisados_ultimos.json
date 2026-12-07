@@ -1,63 +1,6 @@
 [
  {
   "fecha": "2026-12-03T16:36:19.873193+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 214270 39mm MK1",
-  "total": 7995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860200699462",
-  "item_id": "v1|860200699462|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 22,
-   "p25": 8300,
-   "mediana": 9374
-  },
-  "ratio_mercado": 0.963,
-  "motivo": "precio normal (96 % del cuartil bajo de 214270)"
- },
- {
-  "fecha": "2026-12-03T16:36:19.873193+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126711CHNR Root Beer Mens Watch Box Paper",
-  "total": 22199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227645098266",
-  "item_id": "v1|227645098266|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 96,
-   "p25": 20499,
-   "mediana": 21589
-  },
-  "ratio_mercado": 1.083,
-  "motivo": "precio normal (108 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-12-03T16:36:19.873193+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate Rolex 18K Yellow Gold Women's Automatic Datejust Ref#69178",
-  "total": 12499.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198842684917",
-  "item_id": "v1|198842684917|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 4,
-   "p25": 5450,
-   "mediana": 5725
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, oro amarillo 18K, bisel de diamantes, esfera champán con marcadores de diamantes, brazalete President",
-   "referencia": "69178 (probable; verificar número en la pieza)",
-   "precio_justo_usd": 9000,
-   "interesante": false,
-   "nota": "Precio pedido por encima de lo que se vende este modelo de oro 18K con diamantes en EE. UU. Sin caja ni papeles y con estado 'Good', el precio es alto; el bisel y la esfera de diamantes pueden añadir valor, pero no lo suficiente."
-  },
-  "motivo": "triage: Precio pedido por encima de lo que se vende este modelo de oro 18K con diamantes en EE. UU. Sin caja ni papeles y con estado 'Good', el precio es alto; el bisel y la esfera de diamantes pueden añadir valor, pero no lo suficiente. (justo 9000)"
- },
- {
-  "fecha": "2026-12-03T16:36:19.873193+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Skeleton WHSA0026 39.8mm Steel Box and Card",
   "total": 23288.0,
@@ -10952,5 +10895,63 @@
   },
   "ratio_mercado": 0.926,
   "motivo": "precio normal (93 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-07T00:23:48.439346+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Oyster Perpetual Air King 5500 Automatic Men's Watch",
+  "total": 3065.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128237349953",
+  "item_id": "v1|128237349953|0",
+  "referencia": "5500",
+  "mercado": {
+   "n": 22,
+   "p25": 4000,
+   "mediana": 4350
+  },
+  "ratio_mercado": 0.766,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2900,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible; brazalete rayado y probablemente estirado; solo reloj, sin servicio documentado"
+  },
+  "ratio_justo": 1.057,
+  "motivo": "precio normal segun revision (106 % del justo 2900)"
+ },
+ {
+  "fecha": "2026-12-07T00:23:48.439346+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Date 34mm Silver On Silver Stainless Steel W/ Papers",
+  "total": 5200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147717380901",
+  "item_id": "v1|147717380901|0",
+  "triage": {
+   "modelo": "Rolex Date 34 mm, acero, esfera plateada, brazalete Jubilee",
+   "referencia": null,
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "La referencia no es legible en la foto; por el estilo parece un Date 34 (15000 o 15200). Precio justo estimado a la baja; el pedido de US$5,200 no supera el umbral del 15 %."
+  },
+  "motivo": "triage: La referencia no es legible en la foto; por el estilo parece un Date 34 (15000 o 15200). Precio justo estimado a la baja; el pedido de US$5,200 no supera el umbral del 15 %. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-07T00:23:48.439346+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Ladies Watch 10k Gold Filled",
+  "total": 445.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960281859044",
+  "item_id": "v1|960281859044|0",
+  "triage": {
+   "modelo": "Tudor vintage de dama, caja rectangular chapada en oro 10k, esfera plateada con numeración arábiga (c. años 1950, según el estilo)",
+   "referencia": null,
+   "precio_justo_usd": 400,
+   "interesante": false,
+   "nota": "Reloj vintage de dama con caja chapada en oro; sin referencia visible y con precio cercano al valor de mercado, no está claramente por debajo."
+  },
+  "motivo": "triage: Reloj vintage de dama con caja chapada en oro; sin referencia visible y con precio cercano al valor de mercado, no está claramente por debajo. (justo 400)"
  }
 ]
