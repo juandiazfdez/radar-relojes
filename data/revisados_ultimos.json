@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-12-03T18:21:20.352239+00:00",
-  "marca": "Cartier",
-  "titulo": "Authentic  Cartier Santos Demoiselle 2701 Stainless Steel 26mm  Watch Excellent ",
-  "total": 5969.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900143314664",
-  "item_id": "v1|900143314664|0",
-  "referencia": "2701",
-  "mercado": {
-   "n": 3,
-   "p25": 4030,
-   "mediana": 4888
-  },
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle (acero, cuarzo, esfera crema con números romanos)",
-   "referencia": "2701",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado usado de la 2701 en acero; el listado de US$5969 no parece justificado."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado usado de la 2701 en acero; el listado de US$5969 no parece justificado. (justo 2600)"
- },
- {
-  "fecha": "2026-12-03T18:21:20.352239+00:00",
   "marca": "Tudor",
   "titulo": "2026 New Tudor Ranger Black 11/26 Stickered Ref# 79930 36mm",
   "total": 3448.0,
@@ -10962,5 +10939,28 @@
   },
   "ratio_mercado": 1.017,
   "motivo": "precio normal (102 % del cuartil bajo de 79230R-0003)"
+ },
+ {
+  "fecha": "2026-12-07T05:38:47.688520+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Must Tank Large W1013754 2413 18K Gold Vermeil Roman Cartier Serviced",
+  "total": 5000.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801009047450",
+  "item_id": "v1|801009047450|0",
+  "referencia": "W1013754",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Must de Cartier Tank Large (vermeil, cuarzo, esfera blanca con números romanos)",
+   "referencia": "2413 (W1013754 según el título, no verificable)",
+   "precio_justo_usd": 750,
+   "interesante": false,
+   "nota": "Precio pedido de US$5001 muy por encima del valor de mercado de este Must Tank vermeil usado (aprox. US$600-900). Verificar si el precio es un error de listado."
+  },
+  "motivo": "triage: Precio pedido de US$5001 muy por encima del valor de mercado de este Must Tank vermeil usado (aprox. US$600-900). Verificar si el precio es un error de listado. (justo 750)"
  }
 ]
