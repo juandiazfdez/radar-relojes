@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-03T17:06:20.469031+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 18K White Gold Pasha de Cartier Diamond Grill Watch 303618MG Box",
-  "total": 15000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287777068629",
-  "item_id": "v1|287777068629|0",
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier (aparenta caja de acero, esfera gris texturizada, correa de piel negra)",
-   "referencia": "303618MG según título (no verificable en la foto)",
-   "precio_justo_usd": 9000,
-   "interesante": false,
-   "nota": "La foto muestra una caja que parece de acero, sin diamantes visibles, mientras el título dice oro blanco 18K con diamantes. Hay posible discrepancia; aun aceptando el título, el precio pedido supera el valor estimado de venta cerrada."
-  },
-  "motivo": "triage: La foto muestra una caja que parece de acero, sin diamantes visibles, mientras el título dice oro blanco 18K con diamantes. Hay posible discrepancia; aun aceptando el título, el precio pedido supera el valor estimado de venta cerrada. (justo 9000)"
- },
- {
-  "fecha": "2026-12-03T17:06:20.469031+00:00",
   "marca": "Tudor",
   "titulo": "New 2026 Tudor Pelagos FXD GMT 11/26 Ref. 2542G267NU (M2542G267NU)",
   "total": 5398.0,
@@ -10954,5 +10937,28 @@
   },
   "ratio_mercado": 0.96,
   "motivo": "precio normal (96 % del cuartil bajo de 79830RB-0001)"
+ },
+ {
+  "fecha": "2026-12-07T02:08:48.070059+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER Tank MC WSTA0010 3589 Automatic Men's Watch",
+  "total": 3120.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128235832710",
+  "item_id": "v1|128235832710|0",
+  "referencia": "WSTA0010",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tank MC (esfera azul, automático, acero)",
+   "referencia": "WSTA0010",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido unos 35 % por debajo del mercado secundario para este modelo; un descuento tan grande en Cartier exige verificar autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 35 % por debajo del mercado secundario para este modelo; un descuento tan grande en Cartier exige verificar autenticidad antes de comprar. (justo 4800)"
  }
 ]
