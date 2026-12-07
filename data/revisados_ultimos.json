@@ -1,64 +1,6 @@
 [
  {
   "fecha": "2026-12-03T22:51:29.952766+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 41 2026 NOVEMBER UNWORN 134300 Multicolour Jubilee Motif",
-  "total": 19900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/137984313993",
-  "item_id": "v1|137984313993|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 42,
-   "p25": 11299,
-   "mediana": 11822
-  },
-  "ratio_mercado": 1.761,
-  "motivo": "precio normal (176 % del cuartil bajo de 134300)"
- },
- {
-  "fecha": "2026-12-03T22:51:29.952766+00:00",
-  "marca": "Rolex",
-  "titulo": "1962 Vintage Ladies Rolex Oyster Perpetual Ref. 6618 – Stainless Steel | 24mm",
-  "total": 2900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880175865316",
-  "item_id": "v1|880175865316|0",
-  "referencia": "6618",
-  "mercado": {
-   "n": 13,
-   "p25": 2635,
-   "mediana": 3500
-  },
-  "ratio_mercado": 1.101,
-  "motivo": "precio normal (110 % del cuartil bajo de 6618)"
- },
- {
-  "fecha": "2026-12-03T22:51:29.952766+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Mens Tank Francaise Chronoflex Chrono 28mm Watch 2303. Box & Monogram",
-  "total": 2515.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/128231911365",
-  "item_id": "v1|128231911365|0",
-  "referencia": "2303",
-  "mercado": {
-   "n": 29,
-   "p25": 4065,
-   "mediana": 4200
-  },
-  "ratio_mercado": 0.619,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado con desgaste visible en caja y brazalete, sin fotos del fondo ni de la caja y papeles"
-  },
-  "ratio_justo": 1.093,
-  "motivo": "precio normal segun revision (109 % del justo 2300)"
- },
- {
-  "fecha": "2026-12-03T22:51:29.952766+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay 58 M79030N Box And Papers Excellent Condition 79030N",
   "total": 3600.0,
@@ -10943,5 +10885,56 @@
    "nota": "Precio pedido por encima del rango de venta real para oro amarillo con diamantes en estado Good; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido por encima del rango de venta real para oro amarillo con diamantes en estado Good; no hay descuento claro. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-07T17:54:30.391668+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 68273 Vintage Champagne Steel Yellow Gold Ladies Watch Papers",
+  "total": 9025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267866207123",
+  "item_id": "v1|267866207123|0",
+  "referencia": "68273",
+  "mercado": {
+   "n": 31,
+   "p25": 7995,
+   "mediana": 8400
+  },
+  "ratio_mercado": 1.129,
+  "motivo": "precio normal (113 % del cuartil bajo de 68273)"
+ },
+ {
+  "fecha": "2026-12-07T17:54:30.391668+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 36 116000 Black Pink Arabic Steel Mens Watch",
+  "total": 7425.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267866206977",
+  "item_id": "v1|267866206977|0",
+  "referencia": "116000",
+  "mercado": {
+   "n": 13,
+   "p25": 7195,
+   "mediana": 7700
+  },
+  "ratio_mercado": 1.032,
+  "motivo": "precio normal (103 % del cuartil bajo de 116000)"
+ },
+ {
+  "fecha": "2026-12-07T17:54:30.391668+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 41mm Steel Watch 79230N Full Set",
+  "total": 3800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287785530588",
+  "item_id": "v1|287785530588|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 21,
+   "p25": 3265,
+   "mediana": 3499
+  },
+  "ratio_mercado": 1.164,
+  "motivo": "precio normal (116 % del cuartil bajo de 79230N)"
  }
 ]
