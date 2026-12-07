@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-03T18:06:20.228096+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 28mm UNWORN 2026- MOP Pearl Diamond Fluted Jubilee Wood 279171",
-  "total": 19895.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198842831136",
-  "item_id": "v1|198842831136|0",
-  "referencia": "279171",
-  "mercado": {
-   "n": 17,
-   "p25": 16573,
-   "mediana": 18154
-  },
-  "ratio_mercado": 1.2,
-  "motivo": "precio normal (120 % del cuartil bajo de 279171)"
- },
- {
-  "fecha": "2026-12-03T18:06:20.228096+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 28mm UNWORN 2026 MOP Pearl Diamond Fluted Jubilee 279171",
   "total": 19795.0,
   "condicion": "New with box and papers",
@@ -10956,5 +10939,28 @@
    "nota": "Precio pedido de US$3649 muy por encima del valor de mercado usado para este modelo de cuarzo; no hay descuento."
   },
   "motivo": "triage: Precio pedido de US$3649 muy por encima del valor de mercado usado para este modelo de cuarzo; no hay descuento. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-07T03:53:48.276480+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must WSTA0041 Large",
+  "total": 3164.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801013249856",
+  "item_id": "v1|801013249856|0",
+  "referencia": "WSTA0041",
+  "mercado": {
+   "n": 3,
+   "p25": 3599,
+   "mediana": 3600
+  },
+  "triage": {
+   "modelo": "Cartier Tank Must LM (Large), cuarzo, acero, esfera plateada con numerales romanos, correa de piel negra",
+   "referencia": "WSTA0041",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$3165 está por encima del valor de reventa usado habitual para esta referencia en EE. UU., incluso sin verificar caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$3165 está por encima del valor de reventa usado habitual para esta referencia en EE. UU., incluso sin verificar caja y papeles. (justo 2300)"
  }
 ]
