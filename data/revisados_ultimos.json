@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T16:36:19.873193+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Skeleton WHSA0026 39.8mm Steel Box and Card",
-  "total": 23288.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257883959206",
-  "item_id": "v1|257883959206|0",
-  "referencia": "WHSA0026",
-  "mercado": {
-   "n": 1,
-   "p25": 24000,
-   "mediana": 24000
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Skeleton (bisel y detalles azules, brazalete de acero)",
-   "referencia": "WHSA0026",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido de US$23.288 muy por encima del valor de mercado de este modelo de acero, incluso con caja y papeles. Descartado."
-  },
-  "motivo": "triage: Precio pedido de US$23.288 muy por encima del valor de mercado de este modelo de acero, incluso con caja y papeles. Descartado. (justo 10500)"
- },
- {
   "fecha": "2026-12-03T16:51:20.389480+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX SUBMARINER 40MM NO DATE 114060 BLACK CERAMIC STAINLESS STEEL",
@@ -10953,5 +10930,22 @@
    "nota": "Reloj vintage de dama con caja chapada en oro; sin referencia visible y con precio cercano al valor de mercado, no está claramente por debajo."
   },
   "motivo": "triage: Reloj vintage de dama con caja chapada en oro; sin referencia visible y con precio cercano al valor de mercado, no está claramente por debajo. (justo 400)"
+ },
+ {
+  "fecha": "2026-12-07T00:53:47.832327+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex bubbleback parts and other.",
+  "total": 199.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860207655354",
+  "item_id": "v1|860207655354|0",
+  "triage": {
+   "modelo": "Lote de piezas y componentes de movimiento, posiblemente de Rolex bubbleback (no es un reloj completo)",
+   "referencia": null,
+   "precio_justo_usd": 80,
+   "interesante": false,
+   "nota": "Son piezas sueltas (engranajes, puentes y un rotor con texto), no un reloj completo. El precio de US$199 está por encima del valor razonable de un lote de repuestos."
+  },
+  "motivo": "triage: Son piezas sueltas (engranajes, puentes y un rotor con texto), no un reloj completo. El precio de US$199 está por encima del valor razonable de un lote de repuestos. (justo 80)"
  }
 ]
