@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T19:06:20.444119+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Ceramic 7941A1ACNU Full Kit 2026",
-  "total": 7670.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940142691194",
-  "item_id": "v1|940142691194|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Ceramic (caja y bisel en cerámica negra, esfera oscura)",
-   "referencia": "7941A1ACNU (según título; no verificable en la foto)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para una Black Bay Ceramic actual, incluso con kit completo; no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para una Black Bay Ceramic actual, incluso con kit completo; no es oportunidad. (justo 4300)"
- },
- {
-  "fecha": "2026-12-03T19:21:20.750464+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Daytona 40mm White Gold 126519LN-0008",
-  "total": 86995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880175477599",
-  "item_id": "v1|880175477599|0",
-  "referencia": "126519LN",
-  "mercado": {
-   "n": 8,
-   "p25": 56275,
-   "mediana": 60222
-  },
-  "ratio_mercado": 1.546,
-  "motivo": "precio normal (155 % del cuartil bajo de 126519LN)"
- },
- {
   "fecha": "2026-12-03T19:21:20.750464+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu XL Chronograph Automatic 18k Rose Gold Men's Watch W6920009",
@@ -10967,5 +10933,39 @@
   },
   "ratio_mercado": 0.951,
   "motivo": "precio normal (95 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-07T14:24:07.502011+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Two Tone Black And Gold",
+  "total": 11700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960284051535",
+  "item_id": "v1|960284051535|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date bicolor (acero y oro amarillo), esfera negra, bisel negro",
+   "referencia": "16613 (probable; verificar en la caja o el caso)",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado pero sin margen de compra. Sin referencia ni papeles visibles; verificar autenticidad, bisel y esfera originales."
+  },
+  "motivo": "triage: Precio cercano al mercado pero sin margen de compra. Sin referencia ni papeles visibles; verificar autenticidad, bisel y esfera originales. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-07T14:24:07.502011+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 41 Monochrome | Both OEM Bracelets | Complete Full Set  Offered",
+  "total": 5424.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840200097681",
+  "item_id": "v1|840200097681|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 (esfera monocroma, acero)",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto."
+  },
+  "motivo": "triage: Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto. (justo 3500)"
  }
 ]
