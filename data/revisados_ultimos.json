@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T17:07:04.758931+00:00",
-  "marca": "Tudor",
-  "titulo": "New 2026 Tudor Pelagos FXD Black Titanium Stickered 11/26 Ref. 25717N",
-  "total": 4734.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257885454901",
-  "item_id": "v1|257885454901|0",
-  "referencia": "25717N",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD (titanio negro)",
-   "referencia": "M25717N (25717N)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Pelagos FXD de titanio nuevo con caja y papeles; se vende cerca o por debajo de retail (~US$4.400), así que US$4.734 con envío está por encima del mercado. La correa de la foto (textil rojo/gris) no parece la original del FXD; confirmar el accesorio incluido."
-  },
-  "motivo": "triage: Pelagos FXD de titanio nuevo con caja y papeles; se vende cerca o por debajo de retail (~US$4.400), así que US$4.734 con envío está por encima del mercado. La correa de la foto (textil rojo/gris) no parece la original del FXD; confirmar el accesorio incluido. (justo 4000)"
- },
- {
-  "fecha": "2026-12-04T17:22:04.686776+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Stainless Steel & Yellow Gold 40mm Daytona Cosmograph 116523 Warranty Box",
-  "total": 25500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287779761098",
-  "item_id": "v1|287779761098|0",
-  "referencia": "116523",
-  "mercado": {
-   "n": 49,
-   "p25": 19590,
-   "mediana": 20990
-  },
-  "ratio_mercado": 1.302,
-  "motivo": "precio normal (130 % del cuartil bajo de 116523)"
- },
- {
   "fecha": "2026-12-04T17:22:04.686776+00:00",
   "marca": "Tudor",
   "titulo": "2024 Tudor Ranger Black 1/24 Ref# 79950 39mm",
@@ -10893,5 +10853,39 @@
    "nota": "Referencia discontinuada en oro rosa; el precio pedido de US$12,900 está por encima del rango de venta cerrada estimado para estado Good, sin confirmar caja ni papeles."
   },
   "motivo": "triage: Referencia discontinuada en oro rosa; el precio pedido de US$12,900 está por encima del rango de venta cerrada estimado para estado Good, sin confirmar caja ni papeles. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-07T22:39:30.012304+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126331 Datejust Wimbledon Rose Two-Tone Fluted 2023 w/Box Papers and tags",
+  "total": 17040.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940152571384",
+  "item_id": "v1|940152571384|0",
+  "referencia": "126331",
+  "mercado": {
+   "n": 44,
+   "p25": 15950,
+   "mediana": 16500
+  },
+  "ratio_mercado": 1.068,
+  "motivo": "precio normal (107 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-12-07T22:39:30.012304+00:00",
+  "marca": "Rolex",
+  "titulo": "1994 Rolex Lady Oyster Perpetual President 69178",
+  "total": 12999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880187840608",
+  "item_id": "v1|880187840608|0",
+  "referencia": "69178",
+  "mercado": {
+   "n": 5,
+   "p25": 5450,
+   "mediana": 6000
+  },
+  "ratio_mercado": 2.385,
+  "motivo": "precio normal (239 % del cuartil bajo de 69178)"
  }
 ]
