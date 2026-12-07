@@ -1,119 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T22:21:29.807046+00:00",
-  "marca": "Rolex",
-  "titulo": "2023 PAPERS Rolex GMT-Master II 126710BLNR Batgirl Jubilee 40mm Watch BOX",
-  "total": 18499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168903180322",
-  "item_id": "v1|168903180322|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 68,
-   "p25": 18149,
-   "mediana": 18900
-  },
-  "ratio_mercado": 1.019,
-  "motivo": "precio normal (102 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-03T22:21:29.807046+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Automatic 28mm Yellow Gold/Steel Silver Diamond Dial/Bezel 279383",
-  "total": 16500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407408919389",
-  "item_id": "v1|407408919389|0",
-  "referencia": "279383RBR",
-  "mercado": {
-   "n": 8,
-   "p25": 22930,
-   "mediana": 22930
-  },
-  "ratio_mercado": 0.72,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 13800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, buen estado general, con arañazos visibles en el cierre y el brazalete. No es 'Excellent' como dice el listado."
-  },
-  "motivo": "Claude descarto: Sin caja ni papeles. Esta referencia con diamantes tiene un riesgo real de piezas posventa, y sin documentos no hay forma de verificar el origen de la esfera y el bisel.; El bisel parece tener muchas piedras pequeñas y uniformes. Un bisel posventa es común en estos relojes y no puedo confirmar que sea de fábrica. Si es posventa, el valor baja entre US$2,000 y 3,500."
- },
- {
-  "fecha": "2026-12-03T22:21:29.807046+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Medium WSTA0105 New - Box and Papers",
-  "total": 4800.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/336928057336",
-  "item_id": "v1|336928057336|0",
-  "referencia": "WSTA0105",
-  "mercado": {
-   "n": 1,
-   "p25": 6790,
-   "mediana": 6790
-  },
-  "triage": {
-   "modelo": "Cartier Tank Française Medium (acero, cuarzo, esfera plateada, brazalete integrado)",
-   "referencia": "WSTA0105",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia."
-  },
-  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$4800 supera el retail actual y el mercado gris normal para esta referencia. (justo 3400)"
- },
- {
-  "fecha": "2026-12-03T22:36:30.473913+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II Bruce Wayne 40mm 126710GRNR Jubilee (STICKERED)",
-  "total": 24250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147712926407",
-  "item_id": "v1|147712926407|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 72,
-   "p25": 21325,
-   "mediana": 22532
-  },
-  "ratio_mercado": 1.137,
-  "motivo": "precio normal (114 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-03T22:36:30.473913+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT 2 Tone Gold & Stainless Steel Men's Watch 79733 Box & Card",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940143036434",
-  "item_id": "v1|940143036434|0",
-  "referencia": "79733",
-  "mercado": {
-   "n": 7,
-   "p25": 4000,
-   "mediana": 4250
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 79733)"
- },
- {
-  "fecha": "2026-12-03T22:36:30.473913+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920215388737",
-  "item_id": "v1|920215388737|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra, numerales arábigos)",
-   "referencia": "9050",
-   "precio_justo_usd": 1700,
-   "interesante": false,
-   "nota": "Referencia no verificable en la foto; el precio está solo ~12 % por debajo de una estimación conservadora, sin caja ni papeles y con estado 'Good'."
-  },
-  "motivo": "triage: Referencia no verificable en la foto; el precio está solo ~12 % por debajo de una estimación conservadora, sin caja ni papeles y con estado 'Good'. (justo 1700)"
- },
- {
   "fecha": "2026-12-03T22:51:29.952766+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 41 2026 NOVEMBER UNWORN 134300 Multicolour Jubilee Motif",
@@ -10942,5 +10828,120 @@
    "nota": "Precio pedido de US$3595 está por encima del rango de venta cerrada (aprox. US$2,800-3,400 según estado, caja y papeles); no hay descuento suficiente."
   },
   "motivo": "triage: Precio pedido de US$3595 está por encima del rango de venta cerrada (aprox. US$2,800-3,400 según estado, caja y papeles); no hay descuento suficiente. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Rolex",
+  "titulo": "WOOD CARD Rolex GMT-Master II 40mm 126713GRNR Zombie On  Jubilee 2026 ",
+  "total": 23499.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147718519488",
+  "item_id": "v1|147718519488|0",
+  "referencia": "126713GRNR",
+  "mercado": {
+   "n": 24,
+   "p25": 23675,
+   "mediana": 24942
+  },
+  "ratio_mercado": 0.993,
+  "motivo": "precio normal (99 % del cuartil bajo de 126713GRNR)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Datejust 41mm, Black Dial, Reference 126300",
+  "total": 9854.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168911615312",
+  "item_id": "v1|168911615312|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 17,
+   "p25": 9878,
+   "mediana": 10450
+  },
+  "ratio_mercado": 0.998,
+  "motivo": "precio normal (100 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Rolex",
+  "titulo": "2008's ROLEX GMT-MASTER II 116710LN Stainless Steel Automatic Men's Watch",
+  "total": 11250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206753523647",
+  "item_id": "v1|206753523647|0",
+  "referencia": "116710",
+  "mercado": {
+   "n": 45,
+   "p25": 13599,
+   "mediana": 14539
+  },
+  "ratio_mercado": 0.827,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 11800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno, caja pulida, sin caja ni papeles"
+  },
+  "ratio_justo": 0.953,
+  "motivo": "precio normal segun revision (95 % del justo 11800)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 Rolex Submariner 116610LN BOX + PAPERS",
+  "total": 11960.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267866198540",
+  "item_id": "v1|267866198540|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 63,
+   "p25": 12699,
+   "mediana": 13500
+  },
+  "ratio_mercado": 0.942,
+  "motivo": "precio normal (94 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Trinity - Ref. 81045 - 27mm Yellow Gold",
+  "total": 6095.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/287785523019",
+  "item_id": "v1|287785523019|0",
+  "triage": {
+   "modelo": "Cartier Trinity octogonal de cuarzo, oro de 18k (vintage)",
+   "referencia": "81045 (no verificada; la foto muestra bicolor/tricolor y el título dice amarillo)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Pieza vintage de oro de 18k en estado Fair; el precio pedido de US$6095 está muy por encima del valor de venta real y la foto no coincide del todo con el título."
+  },
+  "motivo": "triage: Pieza vintage de oro de 18k en estado Fair; el precio pedido de US$6095 está muy por encima del valor de venta real y la foto no coincide del todo con el título. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-07T17:39:30.443661+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Yellow Gold Diamond Ladies Watch WE500160",
+  "total": 13590.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257889335379",
+  "item_id": "v1|257889335379|0",
+  "referencia": "WE500160",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Roadster para dama, oro amarillo, bisel de diamantes, esfera plateada con números romanos, fecha y correa de cocodrilo verde",
+   "referencia": "WE500160",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta real para oro amarillo con diamantes en estado Good; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta real para oro amarillo con diamantes en estado Good; no hay descuento claro. (justo 10500)"
  }
 ]
