@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-03T17:36:19.757086+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky Dweller. Black. 2024.336934",
-  "total": 20999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820431318320",
-  "item_id": "v1|820431318320|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller (acero y oro blanco, esfera negra, brazalete Oyster)",
-   "referencia": "336934",
-   "precio_justo_usd": 23000,
-   "interesante": false,
-   "nota": "Precio pedido unos 9 % bajo una estimación conservadora de venta real; no llega al umbral del 15 %. Verificar caja, papeles y autenticidad."
-  },
-  "motivo": "triage: Precio pedido unos 9 % bajo una estimación conservadora de venta real; no llega al umbral del 15 %. Verificar caja, papeles y autenticidad. (justo 23000)"
- },
- {
   "fecha": "2026-12-03T17:51:20.511674+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 278274 2022 Aubergine Purple Diamond VI Fluted Jubilee B&P",
@@ -10956,5 +10939,22 @@
    "nota": "Precio pedido de US$5200 está muy por encima del valor de venta real (~US$3,300-3,800) para esta referencia en estado excelente con caja y papeles."
   },
   "motivo": "triage: Precio pedido de US$5200 está muy por encima del valor de venta real (~US$3,300-3,800) para esta referencia en estado excelente con caja y papeles. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-07T03:08:48.416382+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT Root Beer S&G 41mm 79833MN 2025 Full Set",
+  "total": 5056.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920226456702",
+  "item_id": "v1|920226456702|0",
+  "referencia": "79833MN",
+  "mercado": {
+   "n": 11,
+   "p25": 4560,
+   "mediana": 4950
+  },
+  "ratio_mercado": 1.109,
+  "motivo": "precio normal (111 % del cuartil bajo de 79833MN)"
  }
 ]
