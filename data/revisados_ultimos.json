@@ -1,148 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T00:06:30.826787+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise W50002N2 Yellow Gold Ladies Watch",
-  "total": 19699.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366857847256",
-  "item_id": "v1|366857847256|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (mediano, oro amarillo, cuarzo, brazalete integrado)",
-   "referencia": "W50002N2",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido de US$19,699 muy por encima del valor de venta real de esta referencia en oro amarillo (aprox. US$7,000-9,000 según estado y papeles). No es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$19,699 muy por encima del valor de venta real de esta referencia en oro amarillo (aprox. US$7,000-9,000 según estado y papeles). No es una oportunidad. (justo 8000)"
- },
- {
-  "fecha": "2026-12-04T00:21:29.754988+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 White Roman Two Tone Scattered Diamond ZOyster",
-  "total": 25995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/800999463763",
-  "item_id": "v1|800999463763|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo, esfera blanca con numerales romanos (el título menciona diamantes, pero la foto no los muestra)",
-   "referencia": "278273 (probable; confirmar con número de serie y tarjeta de garantía)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "El precio pedido está muy por encima del valor de mercado de esta referencia, y el título (pavé de diamantes, 'NEW 2026', 'ZOyster') no coincide con lo que muestra la foto, por lo que el listado es confuso o engañoso."
-  },
-  "motivo": "triage: El precio pedido está muy por encima del valor de mercado de esta referencia, y el título (pavé de diamantes, 'NEW 2026', 'ZOyster') no coincide con lo que muestra la foto, por lo que el listado es confuso o engañoso. (justo 12000)"
- },
- {
-  "fecha": "2026-12-04T00:21:29.754988+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 Navy Blue 39mm COSC Certified Swiss Automatic M79030B-0001",
-  "total": 3972.5,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307317330976",
-  "item_id": "v1|307317330976|0",
-  "referencia": "M79030B-0001",
-  "mercado": {
-   "n": 1,
-   "p25": 3700,
-   "mediana": 3700
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Navy Blue 39mm (acero, bisel azul, brazalete de acero)",
-   "referencia": "M79030B-0001",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido US$3972 por encima del retail (~US$3825) y del mercado de segunda mano para este modelo; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido US$3972 por encima del retail (~US$3825) y del mercado de segunda mano para este modelo; no hay descuento. (justo 3300)"
- },
- {
-  "fecha": "2026-12-04T00:21:29.754988+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay One S&G 41mm Stainless Steel/Yellow Gold M79683-0001",
-  "total": 5595.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880176027689",
-  "item_id": "v1|880176027689|0",
-  "referencia": "M79683-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 5315,
-   "mediana": 5315
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay S&G (acero y oro amarillo, esfera negra, brazalete Jubilee bicolor)",
-   "referencia": "M79683-0001 (según el título del listado, no verificable en la foto)",
-   "precio_justo_usd": 4600,
-   "interesante": false,
-   "nota": "Reloj nuevo de producción actual; el precio pedido de US$5.595 está por encima del valor estimado en mercado secundario (~US$4.600). La foto no permite confirmar la referencia exacta."
-  },
-  "motivo": "triage: Reloj nuevo de producción actual; el precio pedido de US$5.595 está por encima del valor estimado en mercado secundario (~US$4.600). La foto no permite confirmar la referencia exacta. (justo 4600)"
- },
- {
-  "fecha": "2026-12-04T00:21:29.754988+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono 41mm Stainless Steel M79360N-0013",
-  "total": 5295.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880176020488",
-  "item_id": "v1|880176020488|0",
-  "referencia": "M79360N-0013",
-  "mercado": {
-   "n": 24,
-   "p25": 6249,
-   "mediana": 9324
-  },
-  "ratio_mercado": 0.847,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 4600,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Nuevo/sin usar según el vendedor, con caja y papeles declarados; las fotos muestran una pieza impecable"
-  },
-  "motivo": "Claude descarto: Las fotos parecen propias del dealer (guante marrón, fondo neutro) y no de catálogo. Muestran frente, perfil, cierre y fondo de caja.; Los detalles son coherentes con un Tudor auténtico: esfera 'TUDOR GENEVE', '200 m/660 ft', 'Chronometer Officially Certified', fondo sólido con 'Calibre Manufacture Tudor Geneve', pulsadores con rosa Tudor en la corona, brazalete estilo jubilee y cierre correcto. No se ven señales de réplica ni de esfera repintada."
- },
- {
-  "fecha": "2026-12-04T00:36:30.399923+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 116515LN Chocolate Arabic Rose Gold on Oysterflex",
-  "total": 36000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267862800618",
-  "item_id": "v1|267862800618|0",
-  "referencia": "116515LN",
-  "mercado": {
-   "n": 14,
-   "p25": 41000,
-   "mediana": 43569
-  },
-  "ratio_mercado": 0.878,
-  "motivo": "precio normal (88 % del cuartil bajo de 116515LN)"
- },
- {
-  "fecha": "2026-12-04T00:36:30.399923+00:00",
-  "marca": "Cartier",
-  "titulo": "2026 Cartier Panthere de Cartier Small 23 x 30mm Stainless Steel WSPN0013",
-  "total": 4995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880176059470",
-  "item_id": "v1|880176059470|0",
-  "referencia": "WSPN0013",
-  "mercado": {
-   "n": 3,
-   "p25": 5034,
-   "mediana": 5750
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier Small, acero, cuarzo",
-   "referencia": "WSPN0013",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles se vende normalmente 15-35% bajo retail; US$4995 está cerca de retail y no ofrece descuento suficiente."
-  },
-  "motivo": "triage: Nuevo con caja y papeles se vende normalmente 15-35% bajo retail; US$4995 está cerca de retail y no ofrece descuento suficiente. (justo 4200)"
- },
- {
   "fecha": "2026-12-04T00:36:30.399923+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos 2319 very cool beautiful watch.would be a great present for u",
@@ -10919,5 +10776,144 @@
    "nota": "Must de Cartier vermeil vintage con caja se vende normalmente entre US$700 y 1.200; el precio pedido de US$3.450 está muy por encima del mercado."
   },
   "motivo": "triage: Must de Cartier vermeil vintage con caja se vende normalmente entre US$700 y 1.200; el precio pedido de US$3.450 está muy por encima del mercado. (justo 1000)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 36mm UNWORN 2026 MOP Baguette Diamond President Wood 128238",
+  "total": 62895.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198852079016",
+  "item_id": "v1|198852079016|0",
+  "referencia": "128238",
+  "mercado": {
+   "n": 9,
+   "p25": 57197,
+   "mediana": 59493
+  },
+  "ratio_mercado": 1.1,
+  "motivo": "precio normal (110 % del cuartil bajo de 128238)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Rolex",
+  "titulo": "1966's ROLEX Oyster Perpetual Date 6516 Stainless Steel Automatic Ladies Watch",
+  "total": 2699.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206753753827",
+  "item_id": "v1|206753753827|0",
+  "referencia": "6516",
+  "mercado": {
+   "n": 17,
+   "p25": 3459,
+   "mediana": 3550
+  },
+  "ratio_mercado": 0.78,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Pulida, esfera con lume envejecido y manchado, adelanta 30 s/día, sin caja ni papeles"
+  },
+  "ratio_justo": 1.227,
+  "motivo": "precio normal segun revision (123 % del justo 2200)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cellini Danaos - Ref. 6229 - 24mm Yellow Gold",
+  "total": 5795.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287785641616",
+  "item_id": "v1|287785641616|0",
+  "referencia": "6229",
+  "mercado": {
+   "n": 3,
+   "p25": 5289,
+   "mediana": 5945
+  },
+  "triage": {
+   "modelo": "Rolex Cellini Danaos (caja cojín, oro amarillo 18k, esfera blanca)",
+   "referencia": "6229",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado para Danaos 6229 en oro amarillo usado, sin descuento de al menos 15 %. Verificar referencia, autenticidad y si incluye caja y papeles."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado para Danaos 6229 en oro amarillo usado, sin descuento de al menos 15 %. Verificar referencia, autenticidad y si incluye caja y papeles. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31mm UNWORN 2026- MOP Pearl Diamond Fluted Jubilee 278271",
+  "total": 22495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198852060522",
+  "item_id": "v1|198852060522|0",
+  "referencia": "278271",
+  "mercado": {
+   "n": 22,
+   "p25": 19895,
+   "mediana": 21550
+  },
+  "ratio_mercado": 1.131,
+  "motivo": "precio normal (113 % del cuartil bajo de 278271)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41mm UNWORN 2026- Starbucks Black Oyster 126610LV",
+  "total": 16500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198852056177",
+  "item_id": "v1|198852056177|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 38,
+   "p25": 16150,
+   "mediana": 16545
+  },
+  "ratio_mercado": 1.022,
+  "motivo": "precio normal (102 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère de Cartier Medium WSPN0007(Moderate-heavily wore)",
+  "total": 1985.5,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960284861450",
+  "item_id": "v1|960284861450|0",
+  "referencia": "WSPN0007",
+  "mercado": {
+   "n": 9,
+   "p25": 5000,
+   "mediana": 5822
+  },
+  "ratio_mercado": 0.397,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Uso moderado a fuerte, brazalete rayado, 3 tornillos del fondo dañados, solo reloj"
+  },
+  "ratio_justo": 0.863,
+  "motivo": "precio normal segun revision (86 % del justo 2300)"
+ },
+ {
+  "fecha": "2026-12-07T19:39:30.225826+00:00",
+  "marca": "Tudor",
+  "titulo": "2023 Tudor Black Bay GMT \"Pepsi Opaline\" Complete Set",
+  "total": 4100.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840200763937",
+  "item_id": "v1|840200763937|0",
+  "triage": {
+   "modelo": "Tudor Black Bay GMT 'Pepsi' esfera opalina blanca, acero con brazalete Oyster (2023)",
+   "referencia": "M79830RB (probable, verificar el sufijo exacto en la caja o el papel)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio ~5% por debajo de la estimacion conservadora de venta cerrada con caja y papeles; no cumple el umbral del 15%."
+  },
+  "motivo": "triage: Precio ~5% por debajo de la estimacion conservadora de venta cerrada con caja y papeles; no cumple el umbral del 15%. (justo 4300)"
  }
 ]
