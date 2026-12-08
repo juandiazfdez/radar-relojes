@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T22:22:14.001626+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT Coke 39mm Steel Date  Watch 7939G1AONRU Full Set",
-  "total": 4900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287780175660",
-  "item_id": "v1|287780175660|0",
-  "triage": {
-   "modelo": "Tudor Black Bay GMT 'Coke' 39 mm, acero, bisel bicolor negro/rojo, brazalete de acero",
-   "referencia": "7939G1A0NRU (según el título; no verificable en la foto)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4,900 por encima del valor de mercado secundario estimado para un Black Bay GMT Coke de acero en excelente estado con caja y papeles. Verificar la referencia exacta y el año."
-  },
-  "motivo": "triage: Precio pedido de US$4,900 por encima del valor de mercado secundario estimado para un Black Bay GMT Coke de acero en excelente estado con caja y papeles. Verificar la referencia exacta y el año. (justo 4000)"
- },
- {
   "fecha": "2026-12-04T22:37:14.501282+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona 126515LN-0007 Meteorite 40mm Everose Gold Oysterflex 2026 tags",
@@ -10882,5 +10865,22 @@
    "nota": "El precio de US$1285 está unos 14% por debajo de un valor estimado conservador; no alcanza el 15% necesario, y el estado 'Good' sin detalles de caja o papeles limita la oferta."
   },
   "motivo": "triage: El precio de US$1285 está unos 14% por debajo de un valor estimado conservador; no alcanza el 15% necesario, y el estado 'Good' sin detalles de caja o papeles limita la oferta. (justo 1500)"
+ },
+ {
+  "fecha": "2026-12-08T12:40:02.400218+00:00",
+  "marca": "Rolex",
+  "titulo": "$30,000 REF 69178 ROLEX DATEJUST Diamond 18k Yellow Gold LADIES PRESIDENT WATCH",
+  "total": 10859.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237235187347",
+  "item_id": "v1|237235187347|0",
+  "referencia": "69178",
+  "mercado": {
+   "n": 5,
+   "p25": 5450,
+   "mediana": 6000
+  },
+  "ratio_mercado": 1.992,
+  "motivo": "precio normal (199 % del cuartil bajo de 69178)"
  }
 ]
