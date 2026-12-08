@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-04T21:37:14.423881+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo de Cartier Steel Watch WSRN0022",
-  "total": 2840.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257885747478",
-  "item_id": "v1|257885747478|0",
-  "referencia": "WSRN0022",
-  "mercado": {
-   "n": 1,
-   "p25": 3900,
-   "mediana": 3900
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier (acero, esfera plateada, numerales romanos, ventana de fecha, correa de piel negra)",
-   "referencia": "WSRN0022 (según el título; no verifico la referencia en la imagen)",
-   "precio_justo_usd": 2900,
-   "interesante": false,
-   "nota": "Precio dentro del mercado de segunda mano para acero, sin descuento claro de 15% o más. La referencia y la caja/papeles deben verificarse antes de comprar."
-  },
-  "motivo": "triage: Precio dentro del mercado de segunda mano para acero, sin descuento claro de 15% o más. La referencia y la caja/papeles deben verificarse antes de comprar. (justo 2900)"
- },
- {
-  "fecha": "2026-12-04T21:37:14.423881+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos 100 W2020010 2656 Black PVD Steel Titanium 38MM Men's Automatic",
   "total": 5235.0,
   "condicion": "Pre-owned - Excellent",
@@ -10882,5 +10859,22 @@
   },
   "ratio_mercado": 1.567,
   "motivo": "precio normal (157 % del cuartil bajo de M79000-0001)"
+ },
+ {
+  "fecha": "2026-12-08T08:24:53.193347+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chronograph | Ref. 79360N | 2023",
+  "total": 4350.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920231162984",
+  "item_id": "v1|920231162984|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 64,
+   "p25": 4550,
+   "mediana": 4750
+  },
+  "ratio_mercado": 0.956,
+  "motivo": "precio normal (96 % del cuartil bajo de 79360N)"
  }
 ]
