@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-05T20:37:56.968655+00:00",
-  "marca": "Tudor",
-  "titulo": "2023 Tudor GMT Black Bay \"Pepsi\" Steel White 79830RB Watch 41mm Box and Papers",
-  "total": 3899.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267864503541",
-  "item_id": "v1|267864503541|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 50,
-   "p25": 3750,
-   "mediana": 3986
-  },
-  "ratio_mercado": 1.04,
-  "motivo": "precio normal (104 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-05T20:52:56.757154+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 126233 Two-Tone Black Diamond Jubilee 2021 Box Papers",
-  "total": 16054.95,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880181467190",
-  "item_id": "v1|880181467190|0",
-  "referencia": "126233",
-  "mercado": {
-   "n": 39,
-   "p25": 14869,
-   "mediana": 16000
-  },
-  "ratio_mercado": 1.08,
-  "motivo": "precio normal (108 % del cuartil bajo de 126233)"
- },
- {
-  "fecha": "2026-12-05T20:52:56.757154+00:00",
-  "marca": "Cartier",
-  "titulo": "Tank Must de Cartier Extra-Large Model",
-  "total": 680.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860204461692",
-  "item_id": "v1|860204461692|0",
-  "triage": {
-   "modelo": "Cartier Tank Must Extra-Large (la foto parece mostrar una Tank Française por el brazalete integrado)",
-   "referencia": null,
-   "precio_justo_usd": 950,
-   "interesante": false,
-   "nota": "Precio pedido ~28% bajo el estimado, pero la foto no coincide claramente con una Tank Must; verificar modelo, referencia y papeles antes de comprar."
-  },
-  "motivo": "triage: Precio pedido ~28% bajo el estimado, pero la foto no coincide claramente con una Tank Must; verificar modelo, referencia y papeles antes de comprar. (justo 950)"
- },
- {
   "fecha": "2026-12-05T21:07:57.408153+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex GMT-Master II 126710GRNR Bruce Wayne 40mm Steel Jubilee",
@@ -10954,5 +10903,63 @@
    "nota": "El título menciona ref. 2788, que no coincide con WH100351 ni con el modelo de la foto; el precio pedido está por encima del mercado para esta versión con diamantes."
   },
   "motivo": "triage: El título menciona ref. 2788, que no coincide con WH100351 ni con el modelo de la foto; el precio pedido está por encima del mercado para esta versión con diamantes. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-08T20:40:14.951074+00:00",
+  "marca": "Rolex",
+  "titulo": "rolex datejust 16220",
+  "total": 4999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880190450197",
+  "item_id": "v1|880190450197|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 37,
+   "p25": 6000,
+   "mediana": 6855
+  },
+  "ratio_mercado": 0.833,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible; cristal y cyclops con aspecto dudoso, sin fotos del fondo ni de la caja entre los cuernos"
+  },
+  "ratio_justo": 0.962,
+  "motivo": "precio normal segun revision (96 % del justo 5200)"
+ },
+ {
+  "fecha": "2026-12-08T20:40:14.951074+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 40 Green Ombre 228238-0069 Box and Papers",
+  "total": 63495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227653092929",
+  "item_id": "v1|227653092929|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 34,
+   "p25": 48500,
+   "mediana": 48990
+  },
+  "ratio_mercado": 1.309,
+  "motivo": "precio normal (131 % del cuartil bajo de 228238)"
+ },
+ {
+  "fecha": "2026-12-08T20:40:14.951074+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 36mm W6920046 3284 Silver Roman Steel Automatic Ladies Watch",
+  "total": 4025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257890750838",
+  "item_id": "v1|257890750838|0",
+  "referencia": "W6920046",
+  "mercado": {
+   "n": 26,
+   "p25": 4285,
+   "mediana": 4624
+  },
+  "ratio_mercado": 0.939,
+  "motivo": "precio normal (94 % del cuartil bajo de W6920046)"
  }
 ]
