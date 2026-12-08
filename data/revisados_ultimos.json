@@ -2,36 +2,6 @@
  {
   "fecha": "2026-12-04T21:22:13.725609+00:00",
   "marca": "Tudor",
-  "titulo": "Tudor Pelagos FXD Red Bull Alinghi 43mm Carbon 2023 Full Set M25807KN-0001",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377704290004",
-  "item_id": "v1|377704290004|0",
-  "referencia": "M25807KN-0001",
-  "mercado": {
-   "n": 3,
-   "p25": 4195,
-   "mediana": 4395
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD Chronograph Red Bull Alinghi Team (caja de carbono, 43 mm)",
-   "referencia": "M25807KN-0001",
-   "precio_justo_usd": 4900,
-   "interesante": true,
-   "nota": "Precio ~18% bajo estimado para set completo 2023 excelente; verificar número de serie y papeles, ya que un descuento tan amplio en una edición limitada exige autenticación."
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 4150,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aparenta excelente, sin desgaste visible; acaba de volver de servicio de fábrica de Tudor"
-  },
-  "ratio_justo": 0.964,
-  "motivo": "precio normal segun revision (96 % del justo 4150)"
- },
- {
-  "fecha": "2026-12-04T21:22:13.725609+00:00",
-  "marca": "Tudor",
   "titulo": "Tudor Black Bay 41 79230N Box + Papers 2022",
   "total": 3250.0,
   "condicion": "Pre-owned - Good",
@@ -10895,5 +10865,22 @@
    "nota": "El precio pedido de US$6995 supera con creces el retail de un Monarch de acero nuevo, y la referencia 2639W1A0U no encaja con el formato habitual de Tudor, así que conviene verificar el número y la autenticidad antes de cualquier oferta."
   },
   "motivo": "triage: El precio pedido de US$6995 supera con creces el retail de un Monarch de acero nuevo, y la referencia 2639W1A0U no encaja con el formato habitual de Tudor, así que conviene verificar el número y la autenticidad antes de cualquier oferta. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-08T05:39:52.974015+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster XL W62027Z1 Men's Watch Swiss Automatic 18K Yellow Gold & Steel",
+  "total": 8029.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206754723631",
+  "item_id": "v1|206754723631|0",
+  "triage": {
+   "modelo": "Cartier Roadster XL Chronograph, dos tonos acero y oro amarillo 18K",
+   "referencia": "W62027Z1",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "El precio pedido de US$8,030 con envío supera el valor de venta cerrada estimado para un Roadster XL cronógrafo bicolor usado en estado Good; no hay descuento suficiente."
+  },
+  "motivo": "triage: El precio pedido de US$8,030 con envío supera el valor de venta cerrada estimado para un Roadster XL cronógrafo bicolor usado en estado Good; no hay descuento suficiente. (justo 6800)"
  }
 ]
