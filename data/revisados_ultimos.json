@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T20:37:14.394772+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Steel 3001",
-  "total": 4807.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128233678317",
-  "item_id": "v1|128233678317|0",
-  "referencia": "3001",
-  "mercado": {
-   "n": 24,
-   "p25": 5005,
-   "mediana": 6495
-  },
-  "ratio_mercado": 0.961,
-  "motivo": "precio normal (96 % del cuartil bajo de 3001)"
- },
- {
-  "fecha": "2026-12-04T20:37:14.394772+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 40mm Stainless Steel M2840D1A0-0001",
-  "total": 3495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880178557628",
-  "item_id": "v1|880178557628|0",
-  "triage": {
-   "modelo": "Tudor Royal (esfera azul, brazalete de acero, ventana de fecha)",
-   "referencia": "M2840D1A0-0001 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Tudor Royal nuevo en acero se vende cerca de retail en el mercado gris, y el precio pedido de US$3495 está por encima de ese rango; la referencia exacta no se puede confirmar en la imagen."
-  },
-  "motivo": "triage: Tudor Royal nuevo en acero se vende cerca de retail en el mercado gris, y el precio pedido de US$3495 está por encima de ese rango; la referencia exacta no se puede confirmar en la imagen. (justo 3200)"
- },
- {
-  "fecha": "2026-12-04T20:52:14.211165+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Kermit 16610LV V Serial Engraved RSC + Warranty",
-  "total": 12825.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940145497182",
-  "item_id": "v1|940145497182|0",
-  "referencia": "16610LV",
-  "mercado": {
-   "n": 27,
-   "p25": 14468,
-   "mediana": 16120
-  },
-  "ratio_mercado": 0.886,
-  "motivo": "precio normal (89 % del cuartil bajo de 16610LV)"
- },
- {
-  "fecha": "2026-12-04T20:52:14.211165+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER SANTOS 100 SQUARE PILOT WATCH SILVER GREY BLACK",
-  "total": 7999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407411430040",
-  "item_id": "v1|407411430040|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 (cuadrado, cronógrafo, caja negra con esfera negra; posible versión DLC)",
-   "referencia": null,
-   "precio_justo_usd": 6200,
-   "interesante": false,
-   "nota": "Precio pedido de US$8000 por encima del valor de venta cerrada estimado; el título es confuso y conviene verificar autenticidad y referencia exacta."
-  },
-  "motivo": "triage: Precio pedido de US$8000 por encima del valor de venta cerrada estimado; el título es confuso y conviene verificar autenticidad y referencia exacta. (justo 6200)"
- },
- {
   "fecha": "2026-12-04T20:52:14.211165+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay 36mm Stainless Steel M79640-0002",
@@ -10890,5 +10822,79 @@
   },
   "ratio_mercado": 1.013,
   "motivo": "precio normal (101 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-08T01:39:40.600905+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 116243 “Mother of Pearl Roman” Full Set",
+  "total": 17650.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206754381502",
+  "item_id": "v1|206754381502|0",
+  "referencia": "116243",
+  "mercado": {
+   "n": 35,
+   "p25": 15667,
+   "mediana": 16067
+  },
+  "ratio_mercado": 1.127,
+  "motivo": "precio normal (113 % del cuartil bajo de 116243)"
+ },
+ {
+  "fecha": "2026-12-08T01:39:40.600905+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex GMT-Master II Batman 126710BLNR 40mm Oyster Full Set",
+  "total": 22250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820451098219",
+  "item_id": "v1|820451098219|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 18170,
+   "mediana": 18925
+  },
+  "ratio_mercado": 1.225,
+  "motivo": "precio normal (122 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-08T01:39:40.600905+00:00",
+  "marca": "Tudor",
+  "titulo": "Oct 2026 Flamingo Blue Tudor Black Bay Chronograph 79360N 41mm Box & Papers",
+  "total": 8999.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147718927283",
+  "item_id": "v1|147718927283|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 64,
+   "p25": 4550,
+   "mediana": 4750
+  },
+  "ratio_mercado": 1.978,
+  "motivo": "precio normal (198 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-08T01:39:40.600905+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Harrods on Jubilee 79230G Excellent Full Set 2023",
+  "total": 6450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287786147252",
+  "item_id": "v1|287786147252|0",
+  "referencia": "79230G",
+  "mercado": {
+   "n": 3,
+   "p25": 4850,
+   "mediana": 4950
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Harrods (bisel verde, brazalete Jubilee, edición especial 2023)",
+   "referencia": "79230G (según el título; no verificable en la foto)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido de US$6,450 está muy por encima de lo que se vende este modelo de segunda mano, aunque tenga set completo; no parece replica, pero el precio no es atractivo."
+  },
+  "motivo": "triage: Precio pedido de US$6,450 está muy por encima de lo que se vende este modelo de segunda mano, aunque tenga set completo; no parece replica, pero el precio no es atractivo. (justo 5000)"
  }
 ]
