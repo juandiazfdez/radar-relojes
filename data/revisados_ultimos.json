@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-05T21:07:57.408153+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 Burgundy Jubilee Bracelet Full Set Box and Papers",
-  "total": 4206.03,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307320301441",
-  "item_id": "v1|307320301441|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Burgundy (bisel burdeos, brazalete Jubilee)",
-   "referencia": "M79230R (aprox.; verificar grabado en el reverso)",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido de US$4206 con envío, cercano o por encima del retail; en el mercado secundario de Tudor con caja y papeles suele venderse bastante por debajo, así que no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$4206 con envío, cercano o por encima del retail; en el mercado secundario de Tudor con caja y papeles suele venderse bastante por debajo, así que no hay descuento claro. (justo 3500)"
- },
- {
-  "fecha": "2026-12-05T21:22:56.742206+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Small 18k Yellow Gold Champagne Diamond Ladies Watch 2385",
-  "total": 16550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117558449996",
-  "item_id": "v1|117558449996|0",
-  "referencia": "2385",
-  "mercado": {
-   "n": 6,
-   "p25": 17356,
-   "mediana": 20054
-  },
-  "ratio_mercado": 0.954,
-  "motivo": "precio normal (95 % del cuartil bajo de 2385)"
- },
- {
-  "fecha": "2026-12-05T21:22:56.742206+00:00",
-  "marca": "Tudor",
-  "titulo": "2021 Tudor Black Bay GMT Pepsi Red Blue Steel 41mm Watch 79830RB Box & Papers",
-  "total": 3355.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267864538274",
-  "item_id": "v1|267864538274|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 50,
-   "p25": 3750,
-   "mediana": 3986
-  },
-  "ratio_mercado": 0.895,
-  "motivo": "precio normal (89 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-05T21:22:56.742206+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos FXD M25717N-0001 | 2024 Full Set",
-  "total": 4420.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900148838648",
-  "item_id": "v1|900148838648|0",
-  "referencia": "M25717N-0001",
-  "mercado": {
-   "n": 1,
-   "p25": 4500,
-   "mediana": 4500
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD (titanio, esfera negra, correa de tela gris con franja roja)",
-   "referencia": "M25717N-0001",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Pedido de US$4420 con envío supera el retail aproximado y el valor de reventa de un 2024 con set completo; no hay descuento."
-  },
-  "motivo": "triage: Pedido de US$4420 con envío supera el retail aproximado y el valor de reventa de un 2024 con set completo; no hay descuento. (justo 3700)"
- },
- {
   "fecha": "2026-12-05T21:37:57.306823+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Pasha 1020 18K 38MM Auto Rare Silver Track Roman Dial. Mint.",
@@ -10942,5 +10868,79 @@
   },
   "ratio_mercado": 1.059,
   "motivo": "precio normal (106 % del cuartil bajo de 176200)"
+ },
+ {
+  "fecha": "2026-12-08T21:25:15.435554+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex GMT-Master II Bruce Wayne 126710, 40MM, Men’s Watch W/Box & Paper",
+  "total": 22800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840203911404",
+  "item_id": "v1|840203911404|0",
+  "referencia": "126710",
+  "mercado": {
+   "n": 24,
+   "p25": 17364,
+   "mediana": 17760
+  },
+  "ratio_mercado": 1.313,
+  "motivo": "precio normal (131 % del cuartil bajo de 126710)"
+ },
+ {
+  "fecha": "2026-12-08T21:25:15.435554+00:00",
+  "marca": "Rolex",
+  "titulo": "1984 ROLEX 69160 OYSTER PERPETUAL DATE STAINLESS STEEL 26MM WATCH",
+  "total": 3025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307325152082",
+  "item_id": "v1|307325152082|0",
+  "referencia": "69160",
+  "mercado": {
+   "n": 9,
+   "p25": 4150,
+   "mediana": 4750
+  },
+  "ratio_mercado": 0.729,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 2650,
+   "riesgo_autenticidad": "medio",
+   "estado": "Uso visible: esfera envejecida con marcas, brazalete con desgaste, caja con rayas. Sin caja ni papeles."
+  },
+  "motivo": "Claude descarto: El precio de US$3,025 queda por encima del valor realista de cierre. Una 69160 de acero con desgaste, grabado en el fondo y sin caja ni papeles cierra normalmente en US$2,400-2,900. No deja margen de reventa tras comisiones y envío.; Los comparables (cuartil bajo 4,150 y mediana 4,750) son precios pedidos y están inflados. Sirven poco como referencia de cierre."
+ },
+ {
+  "fecha": "2026-12-08T21:25:15.435554+00:00",
+  "marca": "Rolex",
+  "titulo": "1997 ROLEX 69163 18K/STAINLESS STEEL DATEJUST OYSTER WATCH 26MM",
+  "total": 5275.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307325152086",
+  "item_id": "v1|307325152086|0",
+  "referencia": "69163",
+  "mercado": {
+   "n": 8,
+   "p25": 5445,
+   "mediana": 5770
+  },
+  "ratio_mercado": 0.969,
+  "motivo": "precio normal (97 % del cuartil bajo de 69163)"
+ },
+ {
+  "fecha": "2026-12-08T21:25:15.435554+00:00",
+  "marca": "Rolex",
+  "titulo": "1976 ROLEX DATEJUST 14K/SS WATCH 1601",
+  "total": 4025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307325152083",
+  "item_id": "v1|307325152083|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm bicolor acero/oro 14K, bisel acanalado dorado, esfera champán con índices de barra, Jubilee",
+   "referencia": "1601",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Ref. 1601 de 1976 en bicolor con esfera champán. Su precio de venta real ronda US$3,000-3,800 según estado y papeles; el listado de US$4,025 queda por encima del mercado."
+  },
+  "motivo": "triage: Ref. 1601 de 1976 en bicolor con esfera champán. Su precio de venta real ronda US$3,000-3,800 según estado y papeles; el listado de US$4,025 queda por encima del mercado. (justo 3400)"
  }
 ]
