@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T00:07:56.822690+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos automatic",
-  "total": 3140.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407411685351",
-  "item_id": "v1|407411685351|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier (automático, tamaño grande, acero, esfera blanca con números romanos)",
-   "referencia": "WSSA0029 (probable, a confirmar por número de serie y reverso de la caja)",
-   "precio_justo_usd": 6900,
-   "interesante": false,
-   "nota": "US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica."
-  },
-  "motivo": "triage: US$3140 es menos de la mitad del valor de mercado para este modelo; ese descuento tan grande sugiere réplica o listado engañoso, así que no lo consideraría sin verificación auténtica. (justo 6900)"
- },
- {
   "fecha": "2026-12-06T00:22:57.551301+00:00",
   "marca": "Rolex",
   "titulo": "1999 Rolex Submariner Date 16613LN Swiss Only Black Two-Tone Oyster 40mm",
@@ -10935,5 +10918,22 @@
   },
   "ratio_mercado": 0.97,
   "motivo": "precio normal (97 % del cuartil bajo de 79230DK)"
+ },
+ {
+  "fecha": "2026-12-08T22:10:24.324315+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Oyster Perpetual 41, 134300, Steel, Beige Dial, Oyster Bracelet",
+  "total": 11075.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801020424987",
+  "item_id": "v1|801020424987|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 16,
+   "p25": 12485,
+   "mediana": 12894
+  },
+  "ratio_mercado": 0.887,
+  "motivo": "precio normal (89 % del cuartil bajo de 134300)"
  }
 ]
