@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T00:22:57.551301+00:00",
-  "marca": "Rolex",
-  "titulo": "1999 Rolex Submariner Date 16613LN Swiss Only Black Two-Tone Oyster 40mm",
-  "total": 10249.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206749418419",
-  "item_id": "v1|206749418419|0",
-  "referencia": "16613LN",
-  "mercado": {
-   "n": 6,
-   "p25": 11770,
-   "mediana": 12325
-  },
-  "ratio_mercado": 0.871,
-  "motivo": "precio normal (87 % del cuartil bajo de 16613LN)"
- },
- {
-  "fecha": "2026-12-06T00:22:57.551301+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthère De Cartier Small Stainless Steel Ladies Diamond Watch W4PN0016",
-  "total": 6300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407413831914",
-  "item_id": "v1|407413831914|0",
-  "referencia": "W4PN0016",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, talla pequeña, acero, cuarzo, esfera plateada",
-   "referencia": "W4PN0016 (según título; no verificable en la foto)",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta estimado para una Panthère pequeña de acero usada; la versión con diamantes no se aprecia claramente en la foto."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta estimado para una Panthère pequeña de acero usada; la versión con diamantes no se aprecia claramente en la foto. (justo 5500)"
- },
- {
-  "fecha": "2026-12-06T00:37:56.599871+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex oyster perpetual 36",
-  "total": 9500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198847791920",
-  "item_id": "v1|198847791920|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 36 (esfera azul, acero)",
-   "referencia": "126000 o 116000 (no verificable en la foto)",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Estimación conservadora según la referencia y el año; el precio pedido de US$9500 queda por encima del valor de venta real, y la foto no permite verificar la referencia ni el estado."
-  },
-  "motivo": "triage: Estimación conservadora según la referencia y el año; el precio pedido de US$9500 queda por encima del valor de venta real, y la foto no permite verificar la referencia ni el estado. (justo 8500)"
- },
- {
-  "fecha": "2026-12-06T00:37:56.599871+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu silver 18K Gold 28mm Leather Quartz 3007 W6900256",
-  "total": 6055.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820442196779",
-  "item_id": "v1|820442196779|0",
-  "referencia": "3007",
-  "mercado": {
-   "n": 6,
-   "p25": 6900,
-   "mediana": 16794
-  },
-  "ratio_mercado": 0.878,
-  "motivo": "precio normal (88 % del cuartil bajo de 3007)"
- },
- {
   "fecha": "2026-12-06T00:37:56.599871+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR HERITAGE CHRONOGRAPH STEEL AUTO 42MM REF: 70330N",
@@ -10935,5 +10861,80 @@
   },
   "ratio_mercado": 0.887,
   "motivo": "precio normal (89 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-08T22:25:24.052383+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Steel Yellow Gold Mother of Pearl Diamond Mens Watch 126283",
+  "total": 28290.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940154920359",
+  "item_id": "v1|940154920359|0",
+  "referencia": "126283",
+  "mercado": {
+   "n": 5,
+   "p25": 24590,
+   "mediana": 26005
+  },
+  "ratio_mercado": 1.15,
+  "motivo": "precio normal (115 % del cuartil bajo de 126283)"
+ },
+ {
+  "fecha": "2026-12-08T22:25:24.052383+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 126233 Two-Tone 18K Gold Steel White Roman Oyster Box Papers 36mm",
+  "total": 10995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920233536945",
+  "item_id": "v1|920233536945|0",
+  "referencia": "126233",
+  "mercado": {
+   "n": 37,
+   "p25": 15195,
+   "mediana": 16295
+  },
+  "ratio_mercado": 0.724,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 12000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Excelente, pulido profesional, brazalete completo, set aparentemente completo (compra en boutique, marzo 2019)"
+  },
+  "ratio_justo": 0.916,
+  "motivo": "precio normal segun revision (92 % del justo 12000)"
+ },
+ {
+  "fecha": "2026-12-08T22:25:24.052383+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX -  36MM 2-TONE DATEJUST WITH JUBILEE BRACELET REF 116233",
+  "total": 9450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407420428851",
+  "item_id": "v1|407420428851|0",
+  "referencia": "116233",
+  "mercado": {
+   "n": 59,
+   "p25": 10900,
+   "mediana": 11245
+  },
+  "ratio_mercado": 0.867,
+  "motivo": "precio normal (87 % del cuartil bajo de 116233)"
+ },
+ {
+  "fecha": "2026-12-08T22:25:24.052383+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Land-Dweller 40mm Stainless Steel Bracelet 127334 Unworn 2026 Box & Papers",
+  "total": 23950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237236279620",
+  "item_id": "v1|237236279620|0",
+  "referencia": "127334",
+  "mercado": {
+   "n": 10,
+   "p25": 27195,
+   "mediana": 27848
+  },
+  "ratio_mercado": 0.881,
+  "motivo": "precio normal (88 % del cuartil bajo de 127334)"
  }
 ]
