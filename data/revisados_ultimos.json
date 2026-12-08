@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-04T21:37:14.423881+00:00",
   "marca": "Tudor",
-  "titulo": "TUDOR 1926 Diamond-Set Waffle Dial.",
-  "total": 2000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377704325798",
-  "item_id": "v1|377704325798|0",
-  "triage": {
-   "modelo": "Tudor 1926 acero, esfera waffle plateada con índices arábigos y ventana de fecha",
-   "referencia": "M91650 (probable, no confirmable desde la foto)",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "El título dice diamond-set, pero la foto muestra numerales, sin diamantes; el listado es inconsistente y no se puede verificar. Si fuera acero sin diamantes, 2000 USD estaría algo bajo, pero no se puede confiar en la descripción."
-  },
-  "motivo": "triage: El título dice diamond-set, pero la foto muestra numerales, sin diamantes; el listado es inconsistente y no se puede verificar. Si fuera acero sin diamantes, 2000 USD estaría algo bajo, pero no se puede confiar en la descripción. (justo 2600)"
- },
- {
-  "fecha": "2026-12-04T21:37:14.423881+00:00",
-  "marca": "Tudor",
   "titulo": "TUDOR Black Bay GMT Pepsi 2031 Factory Warranty w/ Stickers ref 79830RB Full Set",
   "total": 4750.0,
   "condicion": "New with imperfections",
@@ -10870,5 +10853,28 @@
   },
   "ratio_mercado": 1.029,
   "motivo": "precio normal (103 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-08T09:09:52.643503+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere De Cartier Small Model Quartz Ladies Watch W2PN0018",
+  "total": 14350.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801018220199",
+  "item_id": "v1|801018220199|0",
+  "referencia": "W2PN0018",
+  "mercado": {
+   "n": 1,
+   "p25": 10600,
+   "mediana": 10600
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, modelo pequeño bicolor (acero y oro amarillo), cuarzo, esfera plateada con números romanos",
+   "referencia": "W2PN0018",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado de este modelo nuevo con caja y papeles; el listado parece sobrevalorado."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado de este modelo nuevo con caja y papeles; el listado parece sobrevalorado. (justo 3600)"
  }
 ]
