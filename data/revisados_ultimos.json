@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-04T21:22:13.725609+00:00",
   "marca": "Rolex",
-  "titulo": "ROLEX 18K Yellow Gold 26mm President 69178 Box Warranty",
-  "total": 13990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287780093833",
-  "item_id": "v1|287780093833|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 6000
-  },
-  "ratio_mercado": 2.567,
-  "motivo": "precio normal (257 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-04T21:22:13.725609+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex SS/18K YG GMT Master II 16713 \"SEL\" Y serial number",
-  "total": 12495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377704311767",
-  "item_id": "v1|377704311767|0",
-  "referencia": "16713",
-  "mercado": {
-   "n": 37,
-   "p25": 12040,
-   "mediana": 12938
-  },
-  "ratio_mercado": 1.038,
-  "motivo": "precio normal (104 % del cuartil bajo de 16713)"
- },
- {
-  "fecha": "2026-12-04T21:22:13.725609+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner 41 TT Black SS/18k 126613LN Mint",
   "total": 16650.0,
   "condicion": "Pre-owned - Excellent",
@@ -10884,5 +10850,39 @@
    "nota": "Precio pedido de US$7.533 está muy por encima de lo que se vende un 276200 usado en EE. UU. (aprox. US$4.500-5.500), por lo que no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$7.533 está muy por encima de lo que se vende un 276200 usado en EE. UU. (aprox. US$4.500-5.500), por lo que no es una oportunidad. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-08T03:39:41.234719+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex GMT-Master II 126710BLNR BATMAN Box & Papers Excellent condition ",
+  "total": 18574.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287786314998",
+  "item_id": "v1|287786314998|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 18170,
+   "mediana": 18925
+  },
+  "ratio_mercado": 1.022,
+  "motivo": "precio normal (102 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-08T03:39:41.234719+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "total": 1500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920230487963",
+  "item_id": "v1|920230487963|0",
+  "triage": {
+   "modelo": "Tudor Oysterdate Ranger (título indica Prince Oysterdate, referencia inconsistente)",
+   "referencia": "9050 (no verificable en la foto)",
+   "precio_justo_usd": 1600,
+   "interesante": false,
+   "nota": "Vintage de acero con esfera negra y fecha; el título mezcla Prince y Ranger, así que hay que confirmar referencia y originalidad de esfera y manecillas. Precio cerca del mercado, sin descuento suficiente."
+  },
+  "motivo": "triage: Vintage de acero con esfera negra y fecha; el título mezcla Prince y Ranger, así que hay que confirmar referencia y originalidad de esfera y manecillas. Precio cerca del mercado, sin descuento suficiente. (justo 1600)"
  }
 ]
