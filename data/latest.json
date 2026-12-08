@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:54:41.146155+00:00",
+ "actualizado": "2026-12-08T00:09:40.876241+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,87 +7,13 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 9,
+  "nuevos_vistos": 10,
   "descartes": {
-   "precio_normal": 1,
-   "titulo": 6,
-   "triage": 2
+   "titulo": 10
   },
   "alertas_nuevas": 0,
-  "llamadas_ebay": 4,
+  "llamadas_ebay": 3,
   "cuota_agotada": false
  },
- "alertas_hoy": [
-  {
-   "fecha": "2026-12-07T19:09:30.140359+00:00",
-   "marca": "Rolex",
-   "titulo": "ROLEX SEA-DWELLER 126603 43MM BLACK 18K GOLD STEEL TWO TONE WATCH",
-   "precio": 13500.0,
-   "envio": 75.0,
-   "total": 13575.0,
-   "mercado": {
-    "fecha": "2026-12-07",
-    "consulta": "Rolex 126603",
-    "n": 35,
-    "mediana": 18100,
-    "p25": 17715,
-    "p75": 19250,
-    "min": 15803,
-    "max": 22895
-   },
-   "triage": null,
-   "vendedor": "superiorairsportsltd",
-   "valoraciones": 2479,
-   "pct_positivo": "100.0",
-   "url": "https://www.ebay.com/itm/860213002361",
-   "item_id": "v1|860213002361|0",
-   "info": {
-    "departamento": "Men",
-    "referencia": "126603",
-    "modelo_esp": "Rolex Sea-Dweller",
-    "caja_mm": "43 mm",
-    "material": "Stainless Steel",
-    "ano": "2020-Now",
-    "movimiento": "Mechanical (Automatic)",
-    "caja_original": null,
-    "papeles": "Yes",
-    "condicion": "Pre-owned - Excellent",
-    "condicion_id": "2990",
-    "condicion_desc": "",
-    "garantia_autenticidad": false,
-    "devoluciones": false,
-    "amarillas": [
-     "wear",
-     "worn"
-    ],
-    "imagenes": [
-     "https://i.ebayimg.com/images/g/cs4AAeSwasFrFv9w/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/LxYAAeSwnBxrFv9w/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/kwcAAeSweQFrFv9w/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/b9QAAeSwWMtrFv9w/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/ZmoAAeSwWM1rFv9x/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/T84AAeSw~6FrFv9x/s-l1600.jpg"
-    ]
-   },
-   "claude": {
-    "veredicto": "dudoso",
-    "modelo": "Rolex Sea-Dweller 126603 43mm acero/oro amarillo 18k (Rolex bicolor), esfera negra",
-    "estado": "Aparenta casi nuevo, con lámina plástica de fábrica aún sobre cristal y bisel; contradice el 'usado una vez'",
-    "riesgo_autenticidad": "medio",
-    "completo": false,
-    "razones": [
-     "Precio de US$13,575 está ~25% por debajo de los comparables pedidos (cuartil bajo 17,715) y ~15-20% bajo lo que realmente se cierra (~16-17k). Una diferencia tan grande en un Sea-Dweller bicolor actual es una señal de alerta, no una oportunidad.",
-     "Sin garantía de autenticidad y sin devoluciones, con un reloj de más de US$13k: el riesgo recae entero en el comprador. La descripción dice 'fue autenticado cuando lo compré', pero eso no lo prueba nadie.",
-     "Se ve la película plástica protectora sobre cristal, bisel y brazalete. Esto es inconsistente con 'usado una vez para cenar' y con 'excelente' en lugar de 'nuevo'. Puede ser un reloj sin usar, o un reloj armado o fotografiado con material de otra fuente.",
-     "El cyclops y la ventana de fecha se ven raros en las fotos de cerca: el cyclops parece muy abultado y con reflejos que sobrepasan la ventana, y la fecha queda baja. Con la película encima es difícil juzgarlo y no se puede descartar una réplica. Hay que verificar el aumento 1.5x, la corona de la ventana y la fuente del '27'.",
-     "No hay foto del fondo de caja, ni del número de serie y modelo entre los cuernos, ni del cierre Glidelock/Fliplock, ni del movimiento. Hace falta esa verificación para comprobar la serie (2020+) y el calibre 3235.",
-     "La caja de la foto 2 está en una mesa de madera, con un entorno distinto a las fotos del reloj. No se puede asegurar que sea la caja de este reloj. Falta además la tarjeta de garantía con serial y fecha: solo se ve el folleto genérico 'Warranty Booklet', el sobre y el hangtag.",
-     "Lo positivo: el vendedor tiene 2,479 valoraciones y 100% de positivos (es solo información), las fotos parecen propias, la esfera, el bisel de cerámica con números dorados, el rehaut grabado y el brazalete Oyster bicolor son coherentes con la referencia, y el envío es asegurado."
-    ],
-    "precio_justo_usd": 16200,
-    "precio_reventa_rd_usd": 17500
-   },
-   "ratio_justo": 0.838
-  }
- ]
+ "alertas_hoy": []
 }
