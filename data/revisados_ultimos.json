@@ -1,46 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T21:07:14.542295+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 S&G 79733N Box + Papers",
-  "total": 3400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137986562832",
-  "item_id": "v1|137986562832|0",
-  "referencia": "79733",
-  "mercado": {
-   "n": 6,
-   "p25": 4097,
-   "mediana": 4375
-  },
-  "ratio_mercado": 0.83,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3500,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, buen estado, con desgaste y rayones en caja, asas y hebilla según el vendedor"
-  },
-  "ratio_justo": 0.971,
-  "motivo": "precio normal segun revision (97 % del justo 3500)"
- },
- {
-  "fecha": "2026-12-04T21:22:13.725609+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Silver Index Yellow Gold/Steel 126303 41mm Jubilee Box/Papers",
-  "total": 16430.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336929439899",
-  "item_id": "v1|336929439899|0",
-  "referencia": "126303",
-  "mercado": {
-   "n": 21,
-   "p25": 14400,
-   "mediana": 15273
-  },
-  "ratio_mercado": 1.141,
-  "motivo": "precio normal (114 % del cuartil bajo de 126303)"
- },
- {
   "fecha": "2026-12-04T21:22:13.725609+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 36mm Stainless 18K Gold Diamond Mens Watch 16233 2001",
@@ -10885,5 +10844,39 @@
   },
   "ratio_mercado": 0.869,
   "motivo": "precio normal (87 % del cuartil bajo de 79363N-0001)"
+ },
+ {
+  "fecha": "2026-12-08T03:09:41.733772+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Precision Lady Cocktail Diamond 14k Yellow Gold Vintage Wind-Up Watch",
+  "total": 3359.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900154375961",
+  "item_id": "v1|900154375961|0",
+  "triage": {
+   "modelo": "Rolex Precision Lady Cocktail con bisel de diamantes, caja oval y pulsera de malla en oro amarillo 14k (cuerda manual)",
+   "referencia": null,
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación; el valor principal es el oro 14k y los diamantes, y la malla de oro pesa en la valoración. Sin referencia visible; conviene verificar la caja y el peso del oro."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación; el valor principal es el oro 14k y los diamantes, y la malla de oro pesa en la valoración. Sin referencia visible; conviene verificar la caja y el peso del oro. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-08T03:09:41.733772+00:00",
+  "marca": "Rolex",
+  "titulo": "FAKE Rolex Oyster Perpetual Day-Date READ!!!",
+  "total": 40.0,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/366864816254",
+  "item_id": "v1|366864816254|0",
+  "triage": {
+   "modelo": "Rolex Day-Date (estilo President, esfera champagne con marcadores), probablemente vintage; solo la caja y esfera, sin movimiento ni brazalete visibles",
+   "referencia": null,
+   "precio_justo_usd": 700,
+   "interesante": false,
+   "nota": "El título dice FAKE y la pieza parece ser solo la cabeza para repuestos, sin movimiento verificado; si fuera auténtica tendría valor de piezas, pero la autenticidad es dudosa y el listado es ambiguo."
+  },
+  "motivo": "triage: El título dice FAKE y la pieza parece ser solo la cabeza para repuestos, sin movimiento verificado; si fuera auténtica tendría valor de piezas, pero la autenticidad es dudosa y el listado es ambiguo. (justo 700)"
  }
 ]
