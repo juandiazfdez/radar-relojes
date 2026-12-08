@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-04T22:37:14.501282+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 126515LN-0007 Meteorite 40mm Everose Gold Oysterflex 2026 tags",
-  "total": 79500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960274281444",
-  "item_id": "v1|960274281444|0",
-  "referencia": "126515LN",
-  "mercado": {
-   "n": 7,
-   "p25": 54775,
-   "mediana": 69500
-  },
-  "ratio_mercado": 1.451,
-  "motivo": "precio normal (145 % del cuartil bajo de 126515LN)"
- },
- {
-  "fecha": "2026-12-04T22:37:14.501282+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Small W51008Q3 Steel Quartz Ladies Watch 5\" Wrist Box",
-  "total": 2670.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287780186994",
-  "item_id": "v1|287780186994|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (acero, cuarzo, esfera plateada con números romanos)",
-   "referencia": "W51008Q3",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "El precio pedido de US$2670 está por encima del valor de mercado de esta referencia en acero de cuarzo usada en buen estado. El título dice 'Small', aunque la W51008Q3 suele ser el tamaño medio; conviene verificar medidas."
-  },
-  "motivo": "triage: El precio pedido de US$2670 está por encima del valor de mercado de esta referencia en acero de cuarzo usada en buen estado. El título dice 'Small', aunque la W51008Q3 suele ser el tamaño medio; conviene verificar medidas. (justo 2300)"
- },
- {
-  "fecha": "2026-12-04T22:37:14.501282+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 925 Silver 79010SG Box + Papers ",
   "total": 4000.0,
@@ -10882,5 +10848,39 @@
   },
   "ratio_mercado": 1.992,
   "motivo": "precio normal (199 % del cuartil bajo de 69178)"
+ },
+ {
+  "fecha": "2026-12-08T13:40:02.007759+00:00",
+  "marca": "Rolex",
+  "titulo": "1944 Rolex Oyster Perpetual 3696 BubbleBack Watch 9K Rose Gold Case Wristwatch",
+  "total": 6845.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336934047122",
+  "item_id": "v1|336934047122|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual BubbleBack (años 40, caja de oro rosa 9K según título)",
+   "referencia": "3696",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "El precio pedido supera la estimación de venta cerrada para este modelo vintage en oro de 9K. La esfera texturizada y la caja no se pueden verificar bien en la foto, así que conviene revisar autenticidad antes de cualquier oferta."
+  },
+  "motivo": "triage: El precio pedido supera la estimación de venta cerrada para este modelo vintage en oro de 9K. La esfera texturizada y la caja no se pueden verificar bien en la foto, así que conviene revisar autenticidad antes de cualquier oferta. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-08T13:40:02.007759+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Midsize 187949 One Row Steel & 18k Gold Quartz Ladies Watch",
+  "total": 5199.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206753097917",
+  "item_id": "v1|206753097917|0",
+  "triage": {
+   "modelo": "Cartier Panthère Midsize (acero y oro amarillo de 18k, bisel dorado, una fila de eslabones, cuarzo)",
+   "referencia": "187949",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta cerrada para este modelo en estado Good, aunque la referencia coincide con lo que se ve en la foto."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta cerrada para este modelo en estado Good, aunque la referencia coincide con lo que se ve en la foto. (justo 3300)"
  }
 ]
