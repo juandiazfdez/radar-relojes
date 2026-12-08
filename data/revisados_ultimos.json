@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-04T22:22:14.001626+00:00",
   "marca": "Rolex",
-  "titulo": "2015 Rolex Datejust II Black Roman Yellow Gold/Steel 41mm 116333 Box/Papers/Tag",
-  "total": 12620.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257885782089",
-  "item_id": "v1|257885782089|0",
-  "referencia": "116333",
-  "mercado": {
-   "n": 60,
-   "p25": 13445,
-   "mediana": 14494
-  },
-  "ratio_mercado": 0.939,
-  "motivo": "precio normal (94 % del cuartil bajo de 116333)"
- },
- {
-  "fecha": "2026-12-04T22:22:14.001626+00:00",
-  "marca": "Rolex",
   "titulo": "$10,000 ROLEX Oyster Perpetual Emerald Diamond Ladies 14k Yellow Gold SS Watch",
   "total": 2959.0,
   "condicion": "Pre-owned - Good",
@@ -10876,5 +10859,22 @@
    "nota": "Modificación con diamantes que reduce la liquidez; sin caja, papeles ni número de serie visibles, y el precio pedido no supera en ≥15 % el valor real de una pieza así."
   },
   "motivo": "triage: Modificación con diamantes que reduce la liquidez; sin caja, papeles ni número de serie visibles, y el precio pedido no supera en ≥15 % el valor real de una pieza así. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-08T11:40:02.099901+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Two Tone Black And Gold",
+  "total": 11700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960287107079",
+  "item_id": "v1|960287107079|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date, acero y oro amarillo de 18k, bisel negro",
+   "referencia": "16613",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para la 16613 bicolor, pero sin ver año, papeles ni caja no se puede verificar la autenticidad ni el estado real."
+  },
+  "motivo": "triage: Precio cercano al mercado para la 16613 bicolor, pero sin ver año, papeles ni caja no se puede verificar la autenticidad ni el estado real. (justo 12000)"
  }
 ]
