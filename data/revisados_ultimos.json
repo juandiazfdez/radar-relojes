@@ -1,96 +1,5 @@
 [
  {
-  "fecha": "2026-12-05T20:22:57.510908+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller Black Oyster 326934 2021 Box and Papers",
-  "total": 19000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287782064858",
-  "item_id": "v1|287782064858|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller, esfera negra, bisel de oro blanco acanalado, brazalete Oyster de acero",
-   "referencia": "326934",
-   "precio_justo_usd": 20000,
-   "interesante": false,
-   "nota": "Precio pedido unos 5% por debajo de la estimacion conservadora; no alcanza el umbral del 15%. La referencia es de produccion reciente y las fotos no permiten verificar la autenticidad."
-  },
-  "motivo": "triage: Precio pedido unos 5% por debajo de la estimacion conservadora; no alcanza el umbral del 15%. La referencia es de produccion reciente y las fotos no permiten verificar la autenticidad. (justo 20000)"
- },
- {
-  "fecha": "2026-12-05T20:22:57.510908+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust Ref. 6917",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900146187864",
-  "item_id": "v1|900146187864|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 46,
-   "p25": 3990,
-   "mediana": 4083
-  },
-  "ratio_mercado": 1.128,
-  "motivo": "precio normal (113 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-05T20:22:57.510908+00:00",
-  "marca": "Cartier",
-  "titulo": "Complete Set 39mm Large Blue Cartier WSSA0030 / 4072",
-  "total": 7950.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960273997205",
-  "item_id": "v1|960273997205|0",
-  "referencia": "WSSA0030",
-  "mercado": {
-   "n": 4,
-   "p25": 7800,
-   "mediana": 7848
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Large (LM) automático, acero, esfera azul con números romanos, correa de cuero azul",
-   "referencia": "WSSA0030",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Referencia de producción actual; el precio pedido (US$7950) equals retail y está por encima del mercado gris, donde se vende de segunda mano con caja y papeles alrededor de US$5.800-6.500."
-  },
-  "motivo": "triage: Referencia de producción actual; el precio pedido (US$7950) equals retail y está por encima del mercado gris, donde se vende de segunda mano con caja y papeles alrededor de US$5.800-6.500. (justo 5800)"
- },
- {
-  "fecha": "2026-12-05T20:37:56.968655+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 2026 NOVEMBER UNWORN 126610LN Black Oyster Steel",
-  "total": 15950.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840195235865",
-  "item_id": "v1|840195235865|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 32,
-   "p25": 15895,
-   "mediana": 16250
-  },
-  "ratio_mercado": 1.003,
-  "motivo": "precio normal (100 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-12-05T20:37:56.968655+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 2026 NOVEMBER UNWORN STICKERS 126610LN Black Oyster Steel",
-  "total": 16150.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840195218645",
-  "item_id": "v1|840195218645|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 32,
-   "p25": 15895,
-   "mediana": 16250
-  },
-  "ratio_mercado": 1.016,
-  "motivo": "precio normal (102 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-05T20:37:56.968655+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Prince Eaton Quarter Century 1940 14K Yellow Gold Rectangular",
@@ -10942,5 +10851,102 @@
    "nota": "El título cita '3939', que no coincide con una referencia conocida de la Ronde Solo actual (p. ej. W6700155); la referencia exacta no está verificada. Con caja, el precio pedido de US$2716 está por encima del valor de venta estimado para un modelo de cuarzo en estado Good."
   },
   "motivo": "triage: El título cita '3939', que no coincide con una referencia conocida de la Ronde Solo actual (p. ej. W6700155); la referencia exacta no está verificada. Con caja, el precio pedido de US$2716 está por encima del valor de venta estimado para un modelo de cuarzo en estado Good. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-08T20:10:15.105713+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II Green Arrow 2017 Blue Lume 116710LN + Warranty",
+  "total": 14150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940154726122",
+  "item_id": "v1|940154726122|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 42,
+   "p25": 13799,
+   "mediana": 14824
+  },
+  "ratio_mercado": 1.025,
+  "motivo": "precio normal (103 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-08T20:10:15.105713+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 36 100 Years Edition 126003 N/A N/A 2026 Watch with",
+  "total": 13375.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960288545113",
+  "item_id": "v1|960288545113|0",
+  "referencia": "126003",
+  "mercado": {
+   "n": 1,
+   "p25": 14495,
+   "mediana": 14495
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 36 bicolor (acero y oro amarillo, bisel liso, esfera gris)",
+   "referencia": "126003",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario para la 126003. El título menciona una supuesta edición '100 Years', que no es una referencia oficial, y el listado parece impreciso."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario para la 126003. El título menciona una supuesta edición '100 Years', que no es una referencia oficial, y el listado parece impreciso. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-08T20:10:15.105713+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 26 176234 Black Diamond Steel White Gold Ladies Watch",
+  "total": 5925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257890720413",
+  "item_id": "v1|257890720413|0",
+  "referencia": "176234",
+  "mercado": {
+   "n": 3,
+   "p25": 4985,
+   "mediana": 6995
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 26 acero con bisel acanalado de oro blanco, esfera negra con marcadores de diamante",
+   "referencia": "176234",
+   "precio_justo_usd": 6300,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para esta referencia con esfera de diamantes; el descuento es menor al 15 % y no se indica caja ni papeles."
+  },
+  "motivo": "triage: Precio cercano al mercado para esta referencia con esfera de diamantes; el descuento es menor al 15 % y no se indica caja ni papeles. (justo 6300)"
+ },
+ {
+  "fecha": "2026-12-08T20:10:15.105713+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 216570-0001 Pre-owned Watch Only",
+  "total": 9480.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137994364590",
+  "item_id": "v1|137994364590|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 12,
+   "p25": 9540,
+   "mediana": 9924
+  },
+  "ratio_mercado": 0.994,
+  "motivo": "precio normal (99 % del cuartil bajo de 216570)"
+ },
+ {
+  "fecha": "2026-12-08T20:10:15.105713+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 26 69173 Vintage Champagne Diamond Steel Yellow Gold Ladies Watch",
+  "total": 6425.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257890711772",
+  "item_id": "v1|257890711772|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 20,
+   "p25": 4259,
+   "mediana": 4629
+  },
+  "ratio_mercado": 1.509,
+  "motivo": "precio normal (151 % del cuartil bajo de 69173)"
  }
 ]
