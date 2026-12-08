@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T20:07:04.739950+00:00",
-  "marca": "Tudor",
-  "titulo": "UNWORN STICKERED Tudor Black Bay 58 GMT 39mm 7939G1A0NRU Coke 2026",
-  "total": 4999.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147714251158",
-  "item_id": "v1|147714251158|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT 39mm 'Coke' (bisel negro/burdeos, acero)",
-   "referencia": "M7939G1A0NRU",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio pedido de US$4999 está muy por encima del mercado gris actual para este modelo nuevo; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$4999 está muy por encima del mercado gris actual para este modelo nuevo; no hay descuento. (justo 3700)"
- },
- {
-  "fecha": "2026-12-04T20:07:04.739950+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Fifty-Eight Steel Automatic Watch 79030N. Retail $4850.",
-  "total": 3600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287779960815",
-  "item_id": "v1|287779960815|0",
-  "referencia": "79030N",
-  "mercado": {
-   "n": 10,
-   "p25": 3995,
-   "mediana": 3998
-  },
-  "ratio_mercado": 0.901,
-  "motivo": "precio normal (90 % del cuartil bajo de 79030N)"
- },
- {
-  "fecha": "2026-12-04T20:22:15.007339+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 126610LN 2026 41mm Black Ceramic Oyster Box & Papers",
-  "total": 15675.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960273973632",
-  "item_id": "v1|960273973632|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 84,
-   "p25": 14264,
-   "mediana": 14952
-  },
-  "ratio_mercado": 1.099,
-  "motivo": "precio normal (110 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-04T20:22:15.007339+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 2020 79030N-0001 with Box and Papers FULL SET",
@@ -10890,5 +10839,56 @@
   },
   "ratio_mercado": 0.928,
   "motivo": "precio normal (93 % del cuartil bajo de 126200)"
+ },
+ {
+  "fecha": "2026-12-08T01:09:41.036616+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay One 39 automatic watch, Blue Dial, Stainless Steel 05/2026",
+  "total": 3905.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327497626815",
+  "item_id": "v1|327497626815|0",
+  "triage": {
+   "modelo": "Tudor Black Bay One 39 automático, esfera azul, acero",
+   "referencia": null,
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "Caja y papeles visibles, con aspecto casi nuevo (fecha 05/2026). Estimo reventa con 15-20 % bajo retail, y el precio pedido de US$3905 con envío no está claramente por debajo de ese valor."
+  },
+  "motivo": "triage: Caja y papeles visibles, con aspecto casi nuevo (fecha 05/2026). Estimo reventa con 15-20 % bajo retail, y el precio pedido de US$3905 con envío no está claramente por debajo de ese valor. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-08T01:09:41.036616+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay GMT “Rootbeer” FULL SET 79833MN",
+  "total": 4950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128239286641",
+  "item_id": "v1|128239286641|0",
+  "referencia": "79833MN",
+  "mercado": {
+   "n": 12,
+   "p25": 4560,
+   "mediana": 4995
+  },
+  "ratio_mercado": 1.086,
+  "motivo": "precio normal (109 % del cuartil bajo de 79833MN)"
+ },
+ {
+  "fecha": "2026-12-08T01:09:41.036616+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Original Oyster Date Stainless Steel 22mm Mechanical Automatic",
+  "total": 1200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840201331837",
+  "item_id": "v1|840201331837|0",
+  "triage": {
+   "modelo": "Tudor Oyster Date (posible vintage femenino, no confirmado en foto)",
+   "referencia": null,
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "La foto muestra una correa marrón de piel y una caja pequeña, no el brazalete del título. Sin referencia ni número de serie visibles, no se puede verificar el modelo ni la autenticidad; el precio pedido queda por encima del estimado."
+  },
+  "motivo": "triage: La foto muestra una correa marrón de piel y una caja pequeña, no el brazalete del título. Sin referencia ni número de serie visibles, no se puede verificar el modelo ni la autenticidad; el precio pedido queda por encima del estimado. (justo 900)"
  }
 ]
