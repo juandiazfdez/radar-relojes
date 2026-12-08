@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-04T20:52:14.211165+00:00",
   "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay One 31mm Stainless Steel M79600-0003",
-  "total": 3795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880178597398",
-  "item_id": "v1|880178597398|0",
-  "referencia": "M79600-0003",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay One 31 mm (acero, esfera champán, brazalete Jubilee)",
-   "referencia": "M79600-0003 (según título, no verificable en la foto)",
-   "precio_justo_usd": 3250,
-   "interesante": false,
-   "nota": "Modelo nuevo de producción actual; el precio pedido está cerca del retail y no ofrece un descuento de al menos 15 % sobre el mercado gris."
-  },
-  "motivo": "triage: Modelo nuevo de producción actual; el precio pedido está cerca del retail y no ofrece un descuento de al menos 15 % sobre el mercado gris. (justo 3250)"
- },
- {
-  "fecha": "2026-12-04T20:52:14.211165+00:00",
-  "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay One 41mm Stainless Steel M79680-0002",
   "total": 4195.0,
   "condicion": "New with box and papers",
@@ -10890,5 +10867,22 @@
    "nota": "El título habla de 'Mossinate' (moissanita) y la esfera, bisel y pulsera cubiertos de piedras no corresponden a un Cartier genuino; es un reloj de estilo aftermarket, no una pieza Cartier auténtica."
   },
   "motivo": "triage: El título habla de 'Mossinate' (moissanita) y la esfera, bisel y pulsera cubiertos de piedras no corresponden a un Cartier genuino; es un reloj de estilo aftermarket, no una pieza Cartier auténtica. (justo 250)"
+ },
+ {
+  "fecha": "2026-12-08T02:09:41.163910+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht Master 40 16622 Pre-owned Box & Papers 2012",
+  "total": 10220.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137992791890",
+  "item_id": "v1|137992791890|0",
+  "referencia": "16622",
+  "mercado": {
+   "n": 27,
+   "p25": 9890,
+   "mediana": 11100
+  },
+  "ratio_mercado": 1.033,
+  "motivo": "precio normal (103 % del cuartil bajo de 16622)"
  }
 ]
