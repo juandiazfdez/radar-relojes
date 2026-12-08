@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-04T21:37:14.423881+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay GMT Pepsi 2031 Factory Warranty w/ Stickers ref 79830RB Full Set",
-  "total": 4750.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/307318895929",
-  "item_id": "v1|307318895929|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 7,
-   "p25": 4295,
-   "mediana": 4475
-  },
-  "ratio_mercado": 1.106,
-  "motivo": "precio normal (111 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-04T21:52:13.591333+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34mm Two Tone Blue Turquoise Diamond Watch 5500 Year 1969",
-  "total": 4590.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147714330127",
-  "item_id": "v1|147714330127|0",
-  "referencia": "5500",
-  "mercado": {
-   "n": 22,
-   "p25": 4000,
-   "mediana": 4275
-  },
-  "ratio_mercado": 1.147,
-  "motivo": "precio normal (115 % del cuartil bajo de 5500)"
- },
- {
   "fecha": "2026-12-04T21:52:13.591333+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos de Cartier Steel 35mm Automatic Green Bracelet Watch WSSA0061",
@@ -10876,5 +10842,45 @@
    "nota": "Precio pedido muy por encima del valor de mercado de este modelo nuevo con caja y papeles; el listado parece sobrevalorado."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de mercado de este modelo nuevo con caja y papeles; el listado parece sobrevalorado. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-08T09:54:52.667044+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona 40mm 116515LN  Rose Gold  Chocolate Arabic  Oysterflex 2014 ",
+  "total": 34499.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147719421710",
+  "item_id": "v1|147719421710|0",
+  "referencia": "116515LN",
+  "mercado": {
+   "n": 4,
+   "p25": 47190,
+   "mediana": 47590
+  },
+  "triage": {
+   "modelo": "Rolex Daytona 40mm Everose (oro rosa) con esfera chocolate y bisel de cerámica negra, correa Oysterflex",
+   "referencia": "116515LN",
+   "precio_justo_usd": 40000,
+   "interesante": false,
+   "nota": "El precio pedido está solo ~14 % por debajo del valor estimado, por debajo del umbral del 15 %. El año 2014 del título no encaja con la referencia 116515LN, así que conviene verificar la fecha y la autenticidad antes de comprar."
+  },
+  "motivo": "triage: El precio pedido está solo ~14 % por debajo del valor estimado, por debajo del umbral del 15 %. El año 2014 del título no encaja con la referencia 116515LN, así que conviene verificar la fecha y la autenticidad antes de comprar. (justo 40000)"
+ },
+ {
+  "fecha": "2026-12-08T09:54:52.667044+00:00",
+  "marca": "Cartier",
+  "titulo": "Must de Cartier Red Calfskin Card Holder Wallet Luxury New In Box Gift",
+  "total": 81.98,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920227521697",
+  "item_id": "v1|920227521697|0",
+  "triage": {
+   "modelo": "Must de Cartier (tarjetero de piel de becerro roja/burdeos, no es reloj)",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "No es un reloj sino un tarjetero de piel con logo Cartier. A US$82 con caja y papeles está muy por debajo del precio de mercado, lo que sugiere posible réplica o listado engañoso."
+  },
+  "motivo": "triage: No es un reloj sino un tarjetero de piel con logo Cartier. A US$82 con caja y papeles está muy por debajo del precio de mercado, lo que sugiere posible réplica o listado engañoso. (justo 150)"
  }
 ]
