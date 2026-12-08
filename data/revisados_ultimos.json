@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-05T11:07:38.165518+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Women’s Gold-Tone Analog Dress Watch, Roman Dial, Metal Bracelet",
-  "total": 3120.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880175917576",
-  "item_id": "v1|880175917576|0",
-  "triage": {
-   "modelo": "Reloj de dama tipo dress, caja y brazalete de tono dorado con malla, esfera champán con índices romanos; no se identifica como Rolex",
-   "referencia": null,
-   "precio_justo_usd": 150,
-   "interesante": false,
-   "nota": "Rolex no fabrica relojes 'gold-tone' (chapados); la terminología y la falta de marcas visibles sugieren una marca distinta, una falsificación o un listado engañoso. Precio pedido de $3120 muy por encima del valor real."
-  },
-  "motivo": "triage: Rolex no fabrica relojes 'gold-tone' (chapados); la terminología y la falta de marcas visibles sugieren una marca distinta, una falsificación o un listado engañoso. Precio pedido de $3120 muy por encima del valor real. (justo 150)"
- },
- {
-  "fecha": "2026-12-05T12:37:38.570443+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date Two-Tone 41mm Blue Dial/Bezel Watch w/ Box & Papers",
-  "total": 19450.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307319776809",
-  "item_id": "v1|307319776809|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date Two-Tone (Rolesor) esfera y bisel azules",
-   "referencia": "126613LB (probable, según la imagen)",
-   "precio_justo_usd": 24000,
-   "interesante": false,
-   "nota": "Precio por encima de retail, sin descuento real; la foto es borrosa y conviene verificar autenticidad, número de serie y papeles antes de comprar."
-  },
-  "motivo": "triage: Precio por encima de retail, sin descuento real; la foto es borrosa y conviene verificar autenticidad, número de serie y papeles antes de comprar. (justo 24000)"
- },
- {
   "fecha": "2026-12-05T13:07:37.972487+00:00",
   "marca": "Rolex",
   "titulo": "2026 new Rolex Oytster Perpetual Tiffany 36mm. Full Set with Authenticity",
@@ -10912,5 +10878,39 @@
   },
   "ratio_justo": 0.877,
   "motivo": "precio normal segun revision (88 % del justo 4400)"
+ },
+ {
+  "fecha": "2026-12-08T18:10:15.402223+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer . Two tone- Ref-124273. Full set",
+  "total": 10860.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198854324432",
+  "item_id": "v1|198854324432|0",
+  "referencia": "124273",
+  "mercado": {
+   "n": 12,
+   "p25": 11337,
+   "mediana": 11717
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 124273)"
+ },
+ {
+  "fecha": "2026-12-08T18:10:15.402223+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 18K Yellow Gold 36mm Day Date President 118238 Box Warranty MINTY",
+  "total": 27990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237235888695",
+  "item_id": "v1|237235888695|0",
+  "referencia": "118238",
+  "mercado": {
+   "n": 56,
+   "p25": 28046,
+   "mediana": 28990
+  },
+  "ratio_mercado": 0.998,
+  "motivo": "precio normal (100 % del cuartil bajo de 118238)"
  }
 ]
