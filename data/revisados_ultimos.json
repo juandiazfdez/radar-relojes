@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-05T10:07:38.256671+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis W1529756 18K Yellow Gold Mens Watch Box Papers",
-  "total": 10199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366861164557",
-  "item_id": "v1|366861164557|0",
-  "referencia": "W1529756",
-  "mercado": {
-   "n": 8,
-   "p25": 9828,
-   "mediana": 10136
-  },
-  "ratio_mercado": 1.038,
-  "motivo": "precio normal (104 % del cuartil bajo de W1529756)"
- },
- {
-  "fecha": "2026-12-05T10:22:37.651473+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise W51007Q4 Two-Tone Ladies Watch Box Papers",
-  "total": 6666.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237229012296",
-  "item_id": "v1|237229012296|0",
-  "triage": {
-   "modelo": "Cartier Tank Française bicolor (acero y oro amarillo), cuarzo, esfera plateada con números romanos",
-   "referencia": "W51007Q4",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$6666 es casi 3 veces el valor de mercado estimado para este modelo de cuarzo usado con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$6666 es casi 3 veces el valor de mercado estimado para este modelo de cuarzo usado con caja y papeles; no es una oportunidad. (justo 2300)"
- },
- {
   "fecha": "2026-12-05T11:07:38.165518+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Women’s Gold-Tone Analog Dress Watch, Roman Dial, Metal Bracelet",
@@ -10905,5 +10871,46 @@
   },
   "ratio_mercado": 1.229,
   "motivo": "precio normal (123 % del cuartil bajo de 2618)"
+ },
+ {
+  "fecha": "2026-12-08T17:55:15.106798+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Demoiselle Rose Gold Diamond Ladies Watch WF9011Z8 Box Papers",
+  "total": 25350.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336934322190",
+  "item_id": "v1|336934322190|0",
+  "triage": {
+   "modelo": "Cartier Santos Demoiselle oro rosa 18k con bisel de diamantes (cuarzo, tamaño pequeño)",
+   "referencia": "WF9011Z8",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "El precio pedido de US$25,350 supera con holgura lo que este modelo se vende realmente en el mercado secundario; no hay descuento."
+  },
+  "motivo": "triage: El precio pedido de US$25,350 supera con holgura lo que este modelo se vende realmente en el mercado secundario; no hay descuento. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-08T17:55:15.106798+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT. Ref -79833MN. Full Set",
+  "total": 3860.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198854304719",
+  "item_id": "v1|198854304719|0",
+  "referencia": "79833MN",
+  "mercado": {
+   "n": 12,
+   "p25": 4560,
+   "mediana": 4995
+  },
+  "ratio_mercado": 0.846,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 4400,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno, desgaste leve en caja, bisel y correa. Cristal, esfera y corona se ven correctos."
+  },
+  "ratio_justo": 0.877,
+  "motivo": "precio normal segun revision (88 % del justo 4400)"
  }
 ]
