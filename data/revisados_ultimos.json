@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-07T11:39:08.784768+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Solo XL w5200026 Automatic Pink Gold ",
-  "total": 5499.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147718127707",
-  "item_id": "v1|147718127707|0",
-  "referencia": "W5200026",
-  "mercado": {
-   "n": 9,
-   "p25": 7905,
-   "mediana": 8399
-  },
-  "ratio_mercado": 0.696,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 4300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Muy buen estado, casi sin marcas visibles; solo reloj, sin caja ni papeles y con el número de serie tapado en la foto"
-  },
-  "motivo": "Claude descarto: El precio de US$5,499 está por encima del valor real de cierre de esta referencia sin caja ni papeles. Estimo US$4,000-4,600 entre particulares y dealers. La mediana de US$8,399 de los comparables son precios pedidos inflados y no sirven de referencia.; Las fotos coinciden con una Tank Solo XL auténtica: esfera plateada con números romanos y firma secreta cerca del VII, minutero tipo carril, ventana de fecha en el 6, corona con cabujón de zafiro y fondo de acero con tornillos y '3514'. También se ve el punzón Au750 en el oro."
- },
- {
-  "fecha": "2026-12-07T11:39:08.784768+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Stainless Steel Gold Clad Must 21 31mm Quartz Watch",
   "total": 2006.75,
   "condicion": "Pre-owned - Good",
@@ -10887,5 +10864,22 @@
    "nota": "Precio pedido muy por encima del valor estimado; la referencia exacta, el oro (18k vs. vermeil) y la autenticidad no se pueden verificar en la foto."
   },
   "motivo": "triage: Precio pedido muy por encima del valor estimado; la referencia exacta, el oro (18k vs. vermeil) y la autenticidad no se pueden verificar en la foto. (justo 2500)"
+ },
+ {
+  "fecha": "2026-12-09T10:25:44.186626+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Stainless Blue  37mm Automatic ",
+  "total": 2900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307326029363",
+  "item_id": "v1|307326029363|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 Stainless Blue (esfera y bisel azules, brazalete jubileo)",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido en línea con el mercado de segunda mano; no hay descuento de al menos 15 % y la referencia exacta no es verificable en la imagen."
+  },
+  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano; no hay descuento de al menos 15 % y la referencia exacta no es verificable en la imagen. (justo 3000)"
  }
 ]
