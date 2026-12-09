@@ -1,85 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T22:38:36.695947+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini Dual Time 39mm. 50529. Black Guilloche Index Dial. 18K White Gold.",
-  "total": 14330.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206751366193",
-  "item_id": "v1|206751366193|0",
-  "referencia": "50529",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Cellini Dual Time 39mm, esfera negra guilloché, oro blanco 18K",
-   "referencia": "50529",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio."
-  },
-  "motivo": "triage: Referencia coherente con lo visible; el precio pedido está unos 10% por debajo de la estimación de venta real, sin llegar al umbral del 15%. Falta confirmar caja, papeles y servicio. (justo 16000)"
- },
- {
-  "fecha": "2026-12-06T22:53:36.882003+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Vintage 18k Tonneau Collection Prive Paris Large Size 2434  box & papers",
-  "total": 18800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327495825315",
-  "item_id": "v1|327495825315|0",
-  "referencia": "2434",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tonneau Collection Privée Paris (oro amarillo 18k, cuerda manual)",
-   "referencia": "2434",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido de US$18.800 muy por encima del valor de venta cerrada de esta referencia en oro 18k con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$18.800 muy por encima del valor de venta cerrada de esta referencia en oro 18k con caja y papeles; no es una oportunidad. (justo 10500)"
- },
- {
-  "fecha": "2026-12-06T22:53:36.882003+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 TUDOR Black Bay 41mm Red METAS  M7941A1A0RU",
-  "total": 3999.98,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940150177095",
-  "item_id": "v1|940150177095|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Red METAS (esfera roja, caja de acero)",
-   "referencia": "M7941A1A0RU",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima de lo que se vende este modelo de segunda mano con caja y papeles; el descuento respecto al retail no alcanza el 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima de lo que se vende este modelo de segunda mano con caja y papeles; el descuento respecto al retail no alcanza el 15 %. (justo 3300)"
- },
- {
-  "fecha": "2026-12-06T23:38:37.131027+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Medium Silver WSSA0029 Full Set",
-  "total": 7500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307321759207",
-  "item_id": "v1|307321759207|0",
-  "referencia": "WSSA0029",
-  "mercado": {
-   "n": 7,
-   "p25": 7450,
-   "mediana": 7495
-  },
-  "ratio_mercado": 1.007,
-  "motivo": "precio normal (101 % del cuartil bajo de WSSA0029)"
- },
- {
   "fecha": "2026-12-06T23:38:37.131027+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Pelagos M25600TN-0001 2020 Full Set Titanium 42mm",
@@ -10918,5 +10838,80 @@
    "nota": "Título y foto coherentes con un 1603 vintage, pero 'New' sin caja ni papeles es contradictorio para un reloj de 1978. Precio solo ~9 % bajo estimación; requiere verificar autenticidad, esfera, bisel y servicio."
   },
   "motivo": "triage: Título y foto coherentes con un 1603 vintage, pero 'New' sin caja ni papeles es contradictorio para un reloj de 1978. Precio solo ~9 % bajo estimación; requiere verificar autenticidad, esfera, bisel y servicio. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-09T02:40:23.921747+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Tudor by Rolex WWII Cushion Military 31mm Men's 1930's Stainless Watch",
+  "total": 1500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287788280466",
+  "item_id": "v1|287788280466|0",
+  "triage": {
+   "modelo": "Tudor by Rolex vintage cushion militar (posible WWII, años 1930-40)",
+   "referencia": null,
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "Caja cojín de acero y esfera crema con números arábigos, pero la atribución y la fecha de 1930 no se pueden verificar en la foto. Sin escudo Tudor ni movimiento visibles, no hay margen claro de 15 % bajo el mercado."
+  },
+  "motivo": "triage: Caja cojín de acero y esfera crema con números arábigos, pero la atribución y la fecha de 1930 no se pueden verificar en la foto. Sin escudo Tudor ni movimiento visibles, no hay margen claro de 15 % bajo el mercado. (justo 1200)"
+ },
+ {
+  "fecha": "2026-12-09T02:40:23.921747+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Deepsea James Cameron 126660 44MM Blue Oyster Steel  Card  And Tag",
+  "total": 12500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960289456433",
+  "item_id": "v1|960289456433|0",
+  "referencia": "126660",
+  "mercado": {
+   "n": 70,
+   "p25": 12995,
+   "mediana": 13994
+  },
+  "ratio_mercado": 0.962,
+  "motivo": "precio normal (96 % del cuartil bajo de 126660)"
+ },
+ {
+  "fecha": "2026-12-09T02:40:23.921747+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master Ref. 16750",
+  "total": 10050.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336934852041",
+  "item_id": "v1|336934852041|0",
+  "referencia": "16750",
+  "mercado": {
+   "n": 13,
+   "p25": 12743,
+   "mediana": 14273
+  },
+  "ratio_mercado": 0.789,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 9300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado general, caja algo pulida, esfera de servicio (no original de fábrica), sin caja ni papeles"
+  },
+  "ratio_justo": 1.081,
+  "motivo": "precio normal segun revision (108 % del justo 9300)"
+ },
+ {
+  "fecha": "2026-12-09T02:40:23.921747+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier ballon bleu",
+  "total": 5300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257891068451",
+  "item_id": "v1|257891068451|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier (acero, esfera rosa, correa rosa de piel)",
+   "referencia": null,
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Referencia no legible en la foto; tamaño y tipo de movimiento inciertos. Precio estimado a la baja para acero, esfera rosa y correa de piel. El precio pedido no está 15% o más por debajo del mercado."
+  },
+  "motivo": "triage: Referencia no legible en la foto; tamaño y tipo de movimiento inciertos. Precio estimado a la baja para acero, esfera rosa y correa de piel. El precio pedido no está 15% o más por debajo del mercado. (justo 5000)"
  }
 ]
