@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T06:53:58.215037+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79230N Box & Papers",
-  "total": 3300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137991121632",
-  "item_id": "v1|137991121632|0",
-  "referencia": "79230N",
-  "mercado": {
-   "n": 21,
-   "p25": 3265,
-   "mediana": 3499
-  },
-  "ratio_mercado": 1.011,
-  "motivo": "precio normal (101 % del cuartil bajo de 79230N)"
- },
- {
   "fecha": "2026-12-07T07:08:58.214538+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Must Large 4323 Stainless Steel Quartz Watch Full Set Box & Papers",
@@ -10887,5 +10870,22 @@
    "nota": "Precio pedido ~30% por encima del valor de mercado estimado para la referencia 278243 de 2022 con esfera de diamantes; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido ~30% por encima del valor de mercado estimado para la referencia 278243 de 2022 con esfera de diamantes; no es una oportunidad. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-09T08:25:33.466328+00:00",
+  "marca": "Cartier",
+  "titulo": "Must de Cartier Red Calfskin Card Holder Wallet Luxury New In Box Gift",
+  "total": 78.54,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801018096644",
+  "item_id": "v1|801018096644|0",
+  "triage": {
+   "modelo": "Porta tarjetas Must de Cartier en piel de becerro burdeos (no es reloj)",
+   "referencia": null,
+   "precio_justo_usd": 180,
+   "interesante": false,
+   "nota": "No es un reloj y está fuera del alcance de compra. US$79 es muy bajo para un Must de Cartier auténtico, así que el listado tiene alto riesgo de réplica o de fraude."
+  },
+  "motivo": "triage: No es un reloj y está fuera del alcance de compra. US$79 es muy bajo para un Must de Cartier auténtico, así que el listado tiene alto riesgo de réplica o de fraude. (justo 180)"
  }
 ]
