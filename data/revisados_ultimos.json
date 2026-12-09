@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T13:54:07.660907+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex GMT-Master II 126710BLRO 40mm \"Pepsi\"",
-  "total": 22499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168911263692",
-  "item_id": "v1|168911263692|0",
-  "referencia": "126710BLRO",
-  "mercado": {
-   "n": 16,
-   "p25": 23655,
-   "mediana": 24150
-  },
-  "ratio_mercado": 0.951,
-  "motivo": "precio normal (95 % del cuartil bajo de 126710BLRO)"
- },
- {
-  "fecha": "2026-12-07T14:24:07.502011+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Two Tone Black And Gold",
-  "total": 11700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960284051535",
-  "item_id": "v1|960284051535|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date bicolor (acero y oro amarillo), esfera negra, bisel negro",
-   "referencia": "16613 (probable; verificar en la caja o el caso)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado pero sin margen de compra. Sin referencia ni papeles visibles; verificar autenticidad, bisel y esfera originales."
-  },
-  "motivo": "triage: Precio cercano al mercado pero sin margen de compra. Sin referencia ni papeles visibles; verificar autenticidad, bisel y esfera originales. (justo 12000)"
- },
- {
-  "fecha": "2026-12-07T14:24:07.502011+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 Monochrome | Both OEM Bracelets | Complete Full Set  Offered",
-  "total": 5424.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840200097681",
-  "item_id": "v1|840200097681|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (esfera monocroma, acero)",
-   "referencia": null,
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto."
-  },
-  "motivo": "triage: Precio pedido US$5,425 muy por encima del mercado de reventa (aprox. US$3,000-3,800 con caja, papeles y dos brazaletes). Referencia no legible en la foto. (justo 3500)"
- },
- {
   "fecha": "2026-12-07T14:39:08.521996+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Pelagos, 25407N, 39 mm, Box & Papers, Pre-owned, Titanium",
@@ -10881,5 +10830,56 @@
    "nota": "Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro."
   },
   "motivo": "triage: Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-09T14:40:43.841683+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date HULK 116610LV. 2014.",
+  "total": 18999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820457915366",
+  "item_id": "v1|820457915366|0",
+  "referencia": "116610LV",
+  "mercado": {
+   "n": 27,
+   "p25": 19569,
+   "mediana": 20589
+  },
+  "ratio_mercado": 0.971,
+  "motivo": "precio normal (97 % del cuartil bajo de 116610LV)"
+ },
+ {
+  "fecha": "2026-12-09T14:40:43.841683+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Men's Automatic 41mm Watch",
+  "total": 7335.8,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940156484789",
+  "item_id": "v1|940156484789|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Dark 41mm (caja PVD negra, esfera negra, correa negra con costuras beige)",
+   "referencia": "M79230DK (identificación probable por la imagen; no confirmada)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$7.336 muy por encima del mercado para un Black Bay Dark nuevo con caja y papeles (aprox. US$3.000-3.600)."
+  },
+  "motivo": "triage: Precio pedido de US$7.336 muy por encima del mercado para un Black Bay Dark nuevo con caja y papeles (aprox. US$3.000-3.600). (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-09T14:40:43.841683+00:00",
+  "marca": "Tudor",
+  "titulo": "Omega Speedmaster Professional and Tudor Black Bay One S&G",
+  "total": 9750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880192426332",
+  "item_id": "v1|880192426332|0",
+  "triage": {
+   "modelo": "Omega Speedmaster Professional (caja y papeles visibles) / Tudor Black Bay One S&G, listado ambiguo",
+   "referencia": null,
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "El título mezcla dos marcas y modelos y la foto muestra caja Omega; el precio pedido supera con holgura el valor de mercado de cualquiera de los dos."
+  },
+  "motivo": "triage: El título mezcla dos marcas y modelos y la foto muestra caja Omega; el precio pedido supera con holgura el valor de mercado de cualquiera de los dos. (justo 5000)"
  }
 ]
