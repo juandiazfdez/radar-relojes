@@ -1365,14 +1365,14 @@
   "max": 11890
  },
  "Rolex 16233|usado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "consulta": "Rolex 16233",
   "n": 20,
   "mediana": 5978,
   "p25": 5599,
-  "p75": 6245,
+  "p75": 6294,
   "min": 214,
-  "max": 6500
+  "max": 6512
  },
  "Rolex 1601|usado": {
   "fecha": "2026-10-20",
@@ -11250,10 +11250,10 @@
   "max": 45276
  },
  "Rolex 126655|usado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "consulta": "Rolex 126655",
-  "n": 21,
-  "mediana": 33370,
+  "n": 22,
+  "mediana": 33778,
   "p25": 32000,
   "p75": 36575,
   "min": 29282,
@@ -24718,5 +24718,20 @@
   "fecha": "2026-12-09",
   "consulta": "Rolex 178158",
   "n": 0
+ },
+ "Cartier W1018255|usado": {
+  "fecha": "2026-12-09",
+  "consulta": "Cartier W1018255",
+  "n": 0
+ },
+ "Tudor M79377KN|nuevo": {
+  "fecha": "2026-12-09",
+  "consulta": "Tudor M79377KN",
+  "n": 6,
+  "mediana": 8746,
+  "p25": 7949,
+  "p75": 8995,
+  "min": 7100,
+  "max": 10295
  }
 }
