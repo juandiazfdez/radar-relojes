@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T12:09:08.113534+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Automatic Stainless Steel Watch",
-  "total": 2585.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820448522338",
-  "item_id": "v1|820448522338|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (tamaño damas, esfera plateada, bisel liso, brazalete Oyster)",
-   "referencia": "posiblemente 6916 u otra Oyster Perpetual Date de damas de los años 60-70; no verificable en la foto",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Vintage sin referencia confirmada y en estado 'Good'. El precio pedido de US$2,585 está por encima de lo que suele cerrar este modelo, así que no es una oportunidad."
-  },
-  "motivo": "triage: Vintage sin referencia confirmada y en estado 'Good'. El precio pedido de US$2,585 está por encima de lo que suele cerrar este modelo, así que no es una oportunidad. (justo 2000)"
- },
- {
-  "fecha": "2026-12-07T12:09:08.113534+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 Steel Watch",
-  "total": 4981.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267865930080",
-  "item_id": "v1|267865930080|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 vintage (bisel acanalado, esfera plateada con índices de barra, brazalete Jubilee)",
-   "referencia": "1601/1603 (probable, no confirmable con la foto)",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Precio ~9 % bajo el estimado, no llega al umbral del 15 %. Verificar referencia, año, autenticidad y si la esfera está restaurada."
-  },
-  "motivo": "triage: Precio ~9 % bajo el estimado, no llega al umbral del 15 %. Verificar referencia, año, autenticidad y si la esfera está restaurada. (justo 5500)"
- },
- {
-  "fecha": "2026-12-07T12:09:08.113534+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Montre Vintage Cartier Must 21 Bracelet En Cuir Watch",
-  "total": 1034.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267865930035",
-  "item_id": "v1|267865930035|0",
-  "triage": {
-   "modelo": "Cartier Must 21 (cuarzo, acero y chapa de oro, esfera blanca con numerales romanos dorados, correa de piel amarilla)",
-   "referencia": null,
-   "precio_justo_usd": 650,
-   "interesante": false,
-   "nota": "Must 21 de cuarzo bicolor usado; el precio pedido de US$1034 supera con claridad lo que se vende este modelo, y la correa amarilla reduce la demanda."
-  },
-  "motivo": "triage: Must 21 de cuarzo bicolor usado; el precio pedido de US$1034 supera con claridad lo que se vende este modelo, y la correa amarilla reduce la demanda. (justo 650)"
- },
- {
-  "fecha": "2026-12-07T12:09:08.113534+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos De Cartier Galbee Automatic Stainless Steel Watch",
-  "total": 4688.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820448521849",
-  "item_id": "v1|820448521849|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Galbée (acero, esfera plateada con números romanos)",
-   "referencia": "Posiblemente W20055D4 (tamaño pequeño, cuarzo); no verificable en la imagen",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "El título dice automático, pero el tamaño y el esfera parecen de un modelo de cuarzo; el precio pedido está por encima del rango de venta real para esa referencia."
-  },
-  "motivo": "triage: El título dice automático, pero el tamaño y el esfera parecen de un modelo de cuarzo; el precio pedido está por encima del rango de venta real para esa referencia. (justo 3200)"
- },
- {
   "fecha": "2026-12-07T12:54:08.461535+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Flex 350501 Genuine Product Size G Lug, 20mm",
@@ -10881,5 +10813,79 @@
   },
   "ratio_mercado": 0.01,
   "motivo": "demasiado barato (1 % del cuartil bajo): sospechoso"
+ },
+ {
+  "fecha": "2026-12-09T12:40:44.204946+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Starbucks 126610LV",
+  "total": 16500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/820457447288",
+  "item_id": "v1|820457447288|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 39,
+   "p25": 16150,
+   "mediana": 16595
+  },
+  "ratio_mercado": 1.022,
+  "motivo": "precio normal (102 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-09T12:40:44.204946+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT II Rootbeer 126711CHNR",
+  "total": 22000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820457426971",
+  "item_id": "v1|820457426971|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 96,
+   "p25": 20499,
+   "mediana": 21589
+  },
+  "ratio_mercado": 1.073,
+  "motivo": "precio normal (107 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-09T12:40:44.204946+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 39 / Stainless steel / Black 214270-0001",
+  "total": 8300.03,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820457380601",
+  "item_id": "v1|820457380601|0",
+  "referencia": "214270",
+  "mercado": {
+   "n": 22,
+   "p25": 8290,
+   "mediana": 9212
+  },
+  "ratio_mercado": 1.001,
+  "motivo": "precio normal (100 % del cuartil bajo de 214270)"
+ },
+ {
+  "fecha": "2026-12-09T12:40:44.204946+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chronograph #M79363N-0002",
+  "total": 5600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820457401881",
+  "item_id": "v1|820457401881|0",
+  "referencia": "M79363N-0002",
+  "mercado": {
+   "n": 3,
+   "p25": 5095,
+   "mediana": 6995
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono, acero y oro amarillo, esfera negra con subesferas doradas",
+   "referencia": "M79363N-0002",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido de US$5600 con envío está por encima del valor de venta estimado para esta referencia en estado bueno; la caja y los papeles visibles no compensan la diferencia."
+  },
+  "motivo": "triage: Precio pedido de US$5600 con envío está por encima del valor de venta estimado para esta referencia en estado bueno; la caja y los papeles visibles no compensan la diferencia. (justo 5000)"
  }
 ]
