@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "42229: Rolex 18k Yellow Gold President, Ref. 18038, Circa 1987. Rolex Box.",
-  "total": 21000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237233897765",
-  "item_id": "v1|237233897765|0",
-  "referencia": "18038",
-  "mercado": {
-   "n": 19,
-   "p25": 9165,
-   "mediana": 10459
-  },
-  "ratio_mercado": 2.291,
-  "motivo": "precio normal (229 % del cuartil bajo de 18038)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 Rolex Sea-Dweller 126603 Black Two-Tone Yellow Gold 43mm Watch Box Papers",
-  "total": 16303.86,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940152459348",
-  "item_id": "v1|940152459348|0",
-  "referencia": "126603",
-  "mercado": {
-   "n": 35,
-   "p25": 17715,
-   "mediana": 18100
-  },
-  "ratio_mercado": 0.92,
-  "motivo": "precio normal (92 % del cuartil bajo de 126603)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Oyster Perpetual Air-King",
-  "total": 3695.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920229626907",
-  "item_id": "v1|920229626907|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Air-King (vintage), identificación dudosa según la foto",
-   "referencia": null,
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "La foto no confirma un Air-King: se ve bisel dorado, correa de piel y esfera plateada, no el perfil típico del modelo. Pedir fotos de la caja, la corona, el movimiento y el número de serie antes de valorar."
-  },
-  "motivo": "triage: La foto no confirma un Air-King: se ve bisel dorado, correa de piel y esfera plateada, no el perfil típico del modelo. Pedir fotos de la caja, la corona, el movimiento y el número de serie antes de valorar. (justo 3400)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Americaine Large White Gold Mens Watch W2603256",
   "total": 10330.0,
@@ -10936,5 +10885,56 @@
    "nota": "Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good."
   },
   "motivo": "triage: Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-09T23:26:08.113341+00:00",
+  "marca": "Rolex",
+  "titulo": "Box & Card Z Blue Rolex Milgauss 116400GV",
+  "total": 13999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960292632430",
+  "item_id": "v1|960292632430|0",
+  "referencia": "116400GV",
+  "mercado": {
+   "n": 19,
+   "p25": 11918,
+   "mediana": 12250
+  },
+  "ratio_mercado": 1.175,
+  "motivo": "precio normal (117 % del cuartil bajo de 116400GV)"
+ },
+ {
+  "fecha": "2026-12-09T23:26:08.113341+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex | GMT-Master II \"Sprite\" | 40mm | 126720VTNR | 2022 | Full Set",
+  "total": 16895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880193389303",
+  "item_id": "v1|880193389303|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 88,
+   "p25": 17990,
+   "mediana": 18548
+  },
+  "ratio_mercado": 0.939,
+  "motivo": "precio normal (94 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-09T23:26:08.113341+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 40mm “Darth Vadar” Oyster Perpetual ",
+  "total": 650.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940157364430",
+  "item_id": "v1|940157364430|0",
+  "triage": {
+   "modelo": "Rolex Daytona de acero con bisel de cerámica negra y esfera negra (cronógrafo, no Oyster Perpetual)",
+   "referencia": "116500LN (probable)",
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Precio al 3% del valor de mercado y título erróneo (Daytona cronógrafo anunciado como Oyster Perpetual): muy probable réplica o listado engañoso."
+  },
+  "motivo": "triage: Precio al 3% del valor de mercado y título erróneo (Daytona cronógrafo anunciado como Oyster Perpetual): muy probable réplica o listado engañoso. (justo 20000)"
  }
 ]
