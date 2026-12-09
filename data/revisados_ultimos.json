@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T07:08:58.214538+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must Large 4323 Stainless Steel Quartz Watch Full Set Box & Papers",
-  "total": 3520.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327496312250",
-  "item_id": "v1|327496312250|0",
-  "triage": {
-   "modelo": "Cartier Tank (Must/Française, caja de acero con pulsera integrada, esfera plateada)",
-   "referencia": null,
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "El 4323 del título no corresponde a una referencia Cartier conocida; hay que verificar la referencia real en los papeles. Con caja y papeles, el precio pedido de US$3,520 supera el rango de venta cerrada (~US$2,000-2,800)."
-  },
-  "motivo": "triage: El 4323 del título no corresponde a una referencia Cartier conocida; hay que verificar la referencia real en los papeles. Con caja y papeles, el precio pedido de US$3,520 supera el rango de venta cerrada (~US$2,000-2,800). (justo 2400)"
- },
- {
   "fecha": "2026-12-07T09:53:58.198949+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Land-Dweller 40mm 127335 Rose Gold 2026 ",
@@ -10887,5 +10870,22 @@
    "nota": "No es un reloj y está fuera del alcance de compra. US$79 es muy bajo para un Must de Cartier auténtico, así que el listado tiene alto riesgo de réplica o de fraude."
   },
   "motivo": "triage: No es un reloj y está fuera del alcance de compra. US$79 es muy bajo para un Must de Cartier auténtico, así que el listado tiene alto riesgo de réplica o de fraude. (justo 180)"
+ },
+ {
+  "fecha": "2026-12-09T09:40:44.526329+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II 40mm 116710 Green Arrow 2019",
+  "total": 14499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147720907931",
+  "item_id": "v1|147720907931|0",
+  "referencia": "116710",
+  "mercado": {
+   "n": 42,
+   "p25": 12990,
+   "mediana": 13950
+  },
+  "ratio_mercado": 1.116,
+  "motivo": "precio normal (112 % del cuartil bajo de 116710)"
  }
 ]
