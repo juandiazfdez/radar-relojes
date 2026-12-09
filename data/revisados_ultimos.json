@@ -1,154 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T17:38:26.736911+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Women's Oyster Perpetual 67193 Gold & Stainless Jubilee circa 1987",
-  "total": 3000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880184175771",
-  "item_id": "v1|880184175771|0",
-  "referencia": "67193",
-  "mercado": {
-   "n": 18,
-   "p25": 4900,
-   "mediana": 5175
-  },
-  "ratio_mercado": 0.612,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado con uso visible: golpe en el bisel y mota en la esfera. Sin caja ni papeles originales."
-  },
-  "ratio_justo": 0.909,
-  "motivo": "precio normal segun revision (91 % del justo 3300)"
- },
- {
-  "fecha": "2026-12-06T17:38:26.736911+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 41mm Automatit, Full Kit, 79230n",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801011362068",
-  "item_id": "v1|801011362068|0",
-  "referencia": "79230N",
-  "mercado": {
-   "n": 20,
-   "p25": 3265,
-   "mediana": 3447
-  },
-  "ratio_mercado": 1.225,
-  "motivo": "precio normal (122 % del cuartil bajo de 79230N)"
- },
- {
-  "fecha": "2026-12-06T18:08:27.252823+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster S Automatic Stainless Steel Men's Luxury Wristwatch (No Box )",
-  "total": 4599.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168907420606",
-  "item_id": "v1|168907420606|0",
-  "triage": {
-   "modelo": "Cartier Roadster XL Automatic (acero, correa de caucho)",
-   "referencia": "W62025V3 (familia 2510)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4,600 con envío supera el valor de venta cerrada estimado para este modelo en estado Good y sin caja, por lo que no resulta atractivo."
-  },
-  "motivo": "triage: Precio pedido de US$4,600 con envío supera el valor de venta cerrada estimado para este modelo en estado Good y sin caja, por lo que no resulta atractivo. (justo 4000)"
- },
- {
-  "fecha": "2026-12-06T18:23:37.684752+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex oyster perpetual 34mm in 18k yellow gold auto silver ref #1007",
-  "total": 9395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940149787839",
-  "item_id": "v1|940149787839|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 mm en oro amarillo 18k, esfera plateada (era pre-Datejust, años 1950-60)",
-   "referencia": "1007",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Ref. 1007 en oro macizo 18k con esfera plateada, estado excelente. El precio pedido de US$9,395 supera lo que se cierra normalmente en el mercado de EE. UU. para esta referencia; no parece ser una oportunidad."
-  },
-  "motivo": "triage: Ref. 1007 en oro macizo 18k con esfera plateada, estado excelente. El precio pedido de US$9,395 supera lo que se cierra normalmente en el mercado de EE. UU. para esta referencia; no parece ser una oportunidad. (justo 6500)"
- },
- {
-  "fecha": "2026-12-06T18:23:37.684752+00:00",
-  "marca": "Tudor",
-  "titulo": "40.5mm 2024 Tudor Black Bay Monochrome Automatic Wristwatch Steel M7941A1A0NU",
-  "total": 4971.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137990057099",
-  "item_id": "v1|137990057099|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Monochrome (acero, automático)",
-   "referencia": "M7941A1A0NU",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4972 muy por encima del valor de mercado de esta referencia usada (aprox. US$3000-3500); no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$4972 muy por encima del valor de mercado de esta referencia usada (aprox. US$3000-3500); no hay descuento. (justo 3300)"
- },
- {
-  "fecha": "2026-12-06T18:53:37.689532+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Date 6517 Lady 2Tone 14K Yellow Gold Steel Watch White 6517 70’s",
-  "total": 3545.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137990105430",
-  "item_id": "v1|137990105430|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 20,
-   "p25": 3990,
-   "mediana": 4722
-  },
-  "ratio_mercado": 0.888,
-  "motivo": "precio normal (89 % del cuartil bajo de 6517)"
- },
- {
-  "fecha": "2026-12-06T18:53:37.689532+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Princess Oysterdate 7637/4 Stainless Steel Runs Very Good!!",
-  "total": 1285.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137990102429",
-  "item_id": "v1|137990102429|0",
-  "triage": {
-   "modelo": "Tudor Princess Oysterdate (acero, bisel acanalado, fechador)",
-   "referencia": "7637/4",
-   "precio_justo_usd": 1200,
-   "interesante": false,
-   "nota": "Modelo vintage de dama en acero con fechador; el precio pedido está en línea con el mercado para su estado, sin descuento claro. La foto es de baja resolución, así que la referencia exacta no se puede confirmar solo con la imagen."
-  },
-  "motivo": "triage: Modelo vintage de dama en acero con fechador; el precio pedido está en línea con el mercado para su estado, sin descuento claro. La foto es de baja resolución, así que la referencia exacta no se puede confirmar solo con la imagen. (justo 1200)"
- },
- {
-  "fecha": "2026-12-06T18:53:37.689532+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR PRINCESS OYSTERDATE 92413 BOX! 1985 Runs Great !!",
-  "total": 1535.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137990112775",
-  "item_id": "v1|137990112775|0",
-  "referencia": "92413",
-  "mercado": {
-   "n": 3,
-   "p25": 1299,
-   "mediana": 1500
-  },
-  "triage": {
-   "modelo": "Tudor Princess Oysterdate (acero y oro amarillo, esfera champán)",
-   "referencia": "92413",
-   "precio_justo_usd": 950,
-   "interesante": false,
-   "nota": "Precio pedido de US$1,535 supera claramente lo que se vende realmente este modelo bicolor de 1985 en estado Good, aunque tenga caja."
-  },
-  "motivo": "triage: Precio pedido de US$1,535 supera claramente lo que se vende realmente este modelo bicolor de 1985 en estado Good, aunque tenga caja. (justo 950)"
- },
- {
   "fecha": "2026-12-06T19:08:37.177188+00:00",
   "marca": "Rolex",
   "titulo": "1980 Rolex GMT-Master 1675 Pepsi Red Blue Stainless Steel 40mm Oyster Watch Box",
@@ -10888,5 +10739,165 @@
    "nota": "Precio pedido solo ~9% por debajo de la estimación; el estado 'Good' y la falta de confirmación de referencia y bisel limitan el margen."
   },
   "motivo": "triage: Precio pedido solo ~9% por debajo de la estimación; el estado 'Good' y la falta de confirmación de referencia y bisel limitan el margen. (justo 1700)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II Oyster Bracelet 226570 Polar Box Papers 2026",
+  "total": 13500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/237236413854",
+  "item_id": "v1|237236413854|0",
+  "referencia": "226570",
+  "mercado": {
+   "n": 22,
+   "p25": 13390,
+   "mediana": 13902
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 226570)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sky-Dweller Men's 42mm 326934 18K WG & SS Complete 2020 W/ FACTORY STICKER",
+  "total": 24200.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880190812081",
+  "item_id": "v1|880190812081|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller 42 mm, oro blanco y acero (Oystersteel), esfera azul",
+   "referencia": "326934",
+   "precio_justo_usd": 25000,
+   "interesante": false,
+   "nota": "Precio pedido de US$24.200 apenas 3 % por debajo de un estimado conservador de venta cerrada para 326934 nuevo o casi nuevo con caja y papeles; no cumple el umbral del 15 %. La autenticidad no se puede verificar solo con la foto."
+  },
+  "motivo": "triage: Precio pedido de US$24.200 apenas 3 % por debajo de un estimado conservador de venta cerrada para 326934 nuevo o casi nuevo con caja y papeles; no cumple el umbral del 15 %. La autenticidad no se puede verificar solo con la foto. (justo 25000)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 New Rolex Oyster Perpetual 31mm \"100 Years Anniversary\"  277203 - Full Set",
+  "total": 11985.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/237236412111",
+  "item_id": "v1|237236412111|0",
+  "referencia": "277203",
+  "mercado": {
+   "n": 2,
+   "p25": 12599,
+   "mediana": 13549
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 31 mm, acero, esfera negra (la foto muestra un modelo de este tipo)",
+   "referencia": "277203",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "El precio pedido supera con creces el valor de mercado. El título '100 Years Anniversary' no corresponde a una edición Rolex conocida, así que el listado es sospechoso y hay que verificarlo antes de comprar."
+  },
+  "motivo": "triage: El precio pedido supera con creces el valor de mercado. El título '100 Years Anniversary' no corresponde a una edición Rolex conocida, así que el listado es sospechoso y hay que verificarlo antes de comprar. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Zombie Yellow Gold Bracelet 126718GRNR B&P 2024 - 49429",
+  "total": 55315.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128241035368",
+  "item_id": "v1|128241035368|0",
+  "referencia": "126718GRNR",
+  "mercado": {
+   "n": 17,
+   "p25": 47995,
+   "mediana": 49995
+  },
+  "ratio_mercado": 1.153,
+  "motivo": "precio normal (115 % del cuartil bajo de 126718GRNR)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster automatic 18K gold eggshell 34mm Quickset 15505 Serviced Box /Books",
+  "total": 4248.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900156460148",
+  "item_id": "v1|900156460148|0",
+  "referencia": "15505",
+  "mercado": {
+   "n": 1,
+   "p25": 11490,
+   "mediana": 11490
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 34 mm en oro amarillo de 18 k con esfera eggshell (Quickset), según el título; la foto solo muestra la pulsera dorada",
+   "referencia": "15505",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido muy por debajo del mercado para un 15505 de oro 18 k con esfera eggshell; la foto no permite verificar el oro macizo ni la autenticidad, así que el riesgo de pieza chapada o replica es alto."
+  },
+  "motivo": "triage: Precio pedido muy por debajo del mercado para un 15505 de oro 18 k con esfera eggshell; la foto no permite verificar el oro macizo ni la autenticidad, así que el riesgo de pieza chapada o replica es alto. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Steel & 18k Gold 20mm Quartz Watch 2384",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336934286412",
+  "item_id": "v1|336934286412|0",
+  "referencia": "2384",
+  "mercado": {
+   "n": 33,
+   "p25": 3700,
+   "mediana": 4095
+  },
+  "ratio_mercado": 1.081,
+  "motivo": "precio normal (108 % del cuartil bajo de 2384)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 Bronze 79012M Boutique Exclusive 39mm Complete Set",
+  "total": 4630.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801020805378",
+  "item_id": "v1|801020805378|0",
+  "referencia": "79012M",
+  "mercado": {
+   "n": 1,
+   "p25": 4990,
+   "mediana": 4990
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Bronze (bronce, esfera marrón, 39 mm)",
+   "referencia": "79012M",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "El precio pedido (US$4630 con envío) supera el valor de mercado secundario de esta referencia; el título menciona 'Boutique Exclusive' y año 2026, datos que no encajan con el listado de una pieza usada."
+  },
+  "motivo": "triage: El precio pedido (US$4630 con envío) supera el valor de mercado secundario de esta referencia; el título menciona 'Boutique Exclusive' y año 2026, datos que no encajan con el listado de una pieza usada. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-09T00:10:23.742605+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT S&G “Rootbeer” 2024 Papers $8K MSRP Yellow Gold Steel 79833M",
+  "total": 5435.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880190841136",
+  "item_id": "v1|880190841136|0",
+  "referencia": "79833M",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay GMT S&G (acero y oro amarillo, bisel Rootbeer, esfera negra)",
+   "referencia": "79833MN",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido por debajo del valor de mercado, pero el descuento (~9 %) no alcanza el 15 % requerido; la referencia del listado (79833M) debería confirmarse como 79833MN."
+  },
+  "motivo": "triage: Precio pedido por debajo del valor de mercado, pero el descuento (~9 %) no alcanza el 15 % requerido; la referencia del listado (79833M) debería confirmarse como 79833MN. (justo 6000)"
  }
 ]
