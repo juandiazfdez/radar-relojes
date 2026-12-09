@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T21:23:37.524528+00:00",
-  "marca": "Rolex",
-  "titulo": "vintage Original Rolex men's 34mm 1501 circa 1960 St.Steel case,in great shape",
-  "total": 587.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940150031522",
-  "item_id": "v1|940150031522|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (caja de acero 34 mm, vintage ~1960)",
-   "referencia": "1501",
-   "precio_justo_usd": 1200,
-   "interesante": false,
-   "nota": "La foto muestra solo una caja vacía (sin movimiento ni manecillas visibles) junto a una tarjeta de garantía; si es pieza incompleta, vale mucho menos. Completa y funcional, rondaría US$1,200; no es oportunidad sin confirmar que el reloj esté completo."
-  },
-  "motivo": "triage: La foto muestra solo una caja vacía (sin movimiento ni manecillas visibles) junto a una tarjeta de garantía; si es pieza incompleta, vale mucho menos. Completa y funcional, rondaría US$1,200; no es oportunidad sin confirmar que el reloj esté completo. (justo 1200)"
- },
- {
-  "fecha": "2026-12-06T21:23:37.524528+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 34mm OP 2023 Black Face",
-  "total": 6240.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168909677250",
-  "item_id": "v1|168909677250|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 mm, esfera negra, brazalete Oyster",
-   "referencia": "124200 (probable, no verificable con certeza en la foto)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado para un OP 34 de acero con esfera negra en estado Good; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado para un OP 34 de acero con esfera negra en estado Good; no hay descuento de al menos 15 %. (justo 6000)"
- },
- {
   "fecha": "2026-12-06T21:38:36.730301+00:00",
   "marca": "Rolex",
   "titulo": "2025 Rolex Sea-Dweller 43mm | Ref. 126600 | 50th Anniversary Red Letter ",
@@ -10918,5 +10884,39 @@
    "nota": "Precio pedido un ~5% por debajo de la estimación; no cumple el umbral del 15%. Con foto de baja resolución, la referencia y la generación son aproximadas."
   },
   "motivo": "triage: Precio pedido un ~5% por debajo de la estimación; no cumple el umbral del 15%. Con foto de baja resolución, la referencia y la generación son aproximadas. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-09T00:55:24.306038+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 16710 GMT-Master II 'Coke' unpolished recent Rolex service card",
+  "total": 13900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227653351466",
+  "item_id": "v1|227653351466|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 79,
+   "p25": 13448,
+   "mediana": 14455
+  },
+  "ratio_mercado": 1.034,
+  "motivo": "precio normal (103 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-09T00:55:24.306038+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Day-Date 36, 18038, Yellow Gold, Champagne Dial, President Brac...",
+  "total": 25950.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206756529772",
+  "item_id": "v1|206756529772|0",
+  "referencia": "18038",
+  "mercado": {
+   "n": 19,
+   "p25": 9165,
+   "mediana": 10459
+  },
+  "ratio_mercado": 2.831,
+  "motivo": "precio normal (283 % del cuartil bajo de 18038)"
  }
 ]
