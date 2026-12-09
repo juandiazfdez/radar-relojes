@@ -1,80 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Americaine Large White Gold Mens Watch W2603256",
-  "total": 10330.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336933089357",
-  "item_id": "v1|336933089357|0",
-  "referencia": "W2603256",
-  "mercado": {
-   "n": 5,
-   "p25": 9035,
-   "mediana": 9488
-  },
-  "ratio_mercado": 1.143,
-  "motivo": "precio normal (114 % del cuartil bajo de W2603256)"
- },
- {
-  "fecha": "2026-12-07T22:09:29.855079+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 126300 41mm with papers",
-  "total": 9600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418101424",
-  "item_id": "v1|407418101424|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 17,
-   "p25": 9878,
-   "mediana": 10450
-  },
-  "ratio_mercado": 0.972,
-  "motivo": "precio normal (97 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-07T22:09:29.855079+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34 mm Two Tone Champagne Automatic Watch 1005 Circa 1968",
-  "total": 4990.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418089682",
-  "item_id": "v1|407418089682|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 mm bicolor, esfera champán (años 60)",
-   "referencia": "1005",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Ref. 1005 de acero y oro con bisel acanalado, esfera champán, brazalete Oyster, c. 1968. Precio pedido US$4990 por encima del rango de venta real; no se puede verificar autenticidad solo con la foto."
-  },
-  "motivo": "triage: Ref. 1005 de acero y oro con bisel acanalado, esfera champán, brazalete Oyster, c. 1968. Precio pedido US$4990 por encima del rango de venta real; no se puede verificar autenticidad solo con la foto. (justo 3500)"
- },
- {
-  "fecha": "2026-12-07T22:09:29.855079+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Vintage 1984 Datejust 18K Ref #16018 (Watch Only)",
-  "total": 10890.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418089558",
-  "item_id": "v1|407418089558|0",
-  "referencia": "16018",
-  "mercado": {
-   "n": 6,
-   "p25": 17590,
-   "mediana": 18375
-  },
-  "ratio_mercado": 0.619,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 7800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Caja de oro con desgaste moderado, esfera brillante; sin brazalete, caja ni papeles, y con esfera y fecha por verificar"
-  },
-  "ratio_justo": 1.396,
-  "motivo": "precio normal segun revision (140 % del justo 7800)"
- },
- {
   "fecha": "2026-12-07T22:09:29.855079+00:00",
   "marca": "Rolex",
   "titulo": "Original Rolex 1530 / 1570 8106 BALANCE COMPLETE with Blue Hairspring Swiss Made",
@@ -10936,5 +10861,73 @@
    "nota": "Precio al 3% del valor de mercado y título erróneo (Daytona cronógrafo anunciado como Oyster Perpetual): muy probable réplica o listado engañoso."
   },
   "motivo": "triage: Precio al 3% del valor de mercado y título erróneo (Daytona cronógrafo anunciado como Oyster Perpetual): muy probable réplica o listado engañoso. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-09T23:41:07.527156+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm (White Dial)",
+  "total": 13006.03,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563555243",
+  "item_id": "v1|117563555243|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 (esfera blanca, acero Oyster)",
+   "referencia": "126300 (probable, no verificable con la foto)",
+   "precio_justo_usd": 9000,
+   "interesante": false,
+   "nota": "Precio pedido de US$13.006 está muy por encima del valor de venta real de un 126300 de uso en EE. UU.; la foto no permite confirmar referencia ni autenticidad."
+  },
+  "motivo": "triage: Precio pedido de US$13.006 está muy por encima del valor de venta real de un 126300 de uso en EE. UU.; la foto no permite confirmar referencia ni autenticidad. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-09T23:41:07.527156+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex GMT-Master II Batgirl 40mm 126710BLNR Jubilee-NEW CARD/STICKERED",
+  "total": 21920.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147721861859",
+  "item_id": "v1|147721861859|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 67,
+   "p25": 19660,
+   "mediana": 20506
+  },
+  "ratio_mercado": 1.115,
+  "motivo": "precio normal (111 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-09T23:41:07.527156+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Royal 40mm Stainless Steel/Yellow Gold M2840D1A3-0002",
+  "total": 5595.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880193426700",
+  "item_id": "v1|880193426700|0",
+  "triage": {
+   "modelo": "Tudor Royal, acero y oro amarillo, esfera champagne, brazalete integrado",
+   "referencia": "M2840D1A3-0002 (según el título, no verificable en la foto)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado gris para un Tudor Royal bimetal nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportuno."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado gris para un Tudor Royal bimetal nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportuno. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-09T23:41:07.527156+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 41mm Stainless Steel M7941A1A0RU-0002",
+  "total": 4095.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880193411599",
+  "item_id": "v1|880193411599|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 (bisel rojo, correa de caucho)",
+   "referencia": "M7941A1A0RU-0002",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Reloj nuevo de producción actual; el precio pedido de US$4095 está por encima del mercado gris típico (aprox. US$3000-3600), por lo que no ofrece descuento."
+  },
+  "motivo": "triage: Reloj nuevo de producción actual; el precio pedido de US$4095 está por encima del mercado gris típico (aprox. US$3000-3600), por lo que no ofrece descuento. (justo 3300)"
  }
 ]
