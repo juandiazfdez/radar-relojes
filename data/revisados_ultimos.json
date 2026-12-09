@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-07T21:54:30.177903+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Ladies Datejust 26 mm Steel 18K Yellow Gold No Holes Watch 69173 1993",
-  "total": 6550.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418067762",
-  "item_id": "v1|407418067762|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 22,
-   "p25": 4259,
-   "mediana": 4515
-  },
-  "ratio_mercado": 1.538,
-  "motivo": "precio normal (154 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
   "titulo": "42229: Rolex 18k Yellow Gold President, Ref. 18038, Circa 1987. Rolex Box.",
   "total": 21000.0,
   "condicion": "Pre-owned - Excellent",
@@ -10936,5 +10919,22 @@
    "nota": "Precio pedido de US$2.827 queda unos 12 % bajo un valor estimado de ~US$3.200 para este estado; no supera el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido de US$2.827 queda unos 12 % bajo un valor estimado de ~US$3.200 para este estado; no supera el umbral del 15 %. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-09T23:11:08.005493+00:00",
+  "marca": "Tudor",
+  "titulo": "tudor oyster 1950s \"Bumper\" ref. 951~ 34mm vintage ",
+  "total": 2765.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336936080077",
+  "item_id": "v1|336936080077|0",
+  "triage": {
+   "modelo": "Tudor Oyster vintage 'Bumper' (años 1950, caja de acero, esfera crema con índices aplicados)",
+   "referencia": null,
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good."
+  },
+  "motivo": "triage: Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good. (justo 2300)"
  }
 ]
