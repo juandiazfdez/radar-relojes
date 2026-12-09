@@ -2,91 +2,6 @@
  {
   "fecha": "2026-12-07T16:24:09.417300+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Black Stainless Steel Submariner Date 16610 40mm - WGACA",
-  "total": 14762.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324582",
-  "item_id": "v1|820449324582|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 78,
-   "p25": 9995,
-   "mediana": 10489
-  },
-  "ratio_mercado": 1.477,
-  "motivo": "precio normal (148 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Black Stainless Steel Submariner Date 114060 40mm - WGACA",
-  "total": 15362.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324583",
-  "item_id": "v1|820449324583|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 49,
-   "p25": 11612,
-   "mediana": 12500
-  },
-  "ratio_mercado": 1.323,
-  "motivo": "precio normal (132 % del cuartil bajo de 114060)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Gold Cellini Braided Bracelet Watch 4378 26mm - WGACA",
-  "total": 13512.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324586",
-  "item_id": "v1|820449324586|0",
-  "triage": {
-   "modelo": "Rolex Cellini (oro amarillo 18k, brazalete de malla trenzada)",
-   "referencia": "4378",
-   "precio_justo_usd": 9500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado de venta para oro 18k y brazalete de malla; la certificación WGACA no compensa la diferencia."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado de venta para oro 18k y brazalete de malla; la certificación WGACA no compensa la diferencia. (justo 9500)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Rose Gold & Stainless Steel Datejust 116231 36mm - WGACA",
-  "total": 17512.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324589",
-  "item_id": "v1|820449324589|0",
-  "referencia": "116231",
-  "mercado": {
-   "n": 42,
-   "p25": 11612,
-   "mediana": 12948
-  },
-  "ratio_mercado": 1.508,
-  "motivo": "precio normal (151 % del cuartil bajo de 116231)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Yellow Gold Datejust President 6917 26mm - WGACA",
-  "total": 12962.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324590",
-  "item_id": "v1|820449324590|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 45,
-   "p25": 3990,
-   "mediana": 4066
-  },
-  "ratio_mercado": 3.249,
-  "motivo": "precio normal (325 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Black Stainless Steel Submariner Date 114060 40mm - WGACA",
   "total": 15362.99,
   "condicion": "Pre-owned - Good",
@@ -10869,5 +10784,96 @@
   },
   "ratio_mercado": 1.52,
   "motivo": "precio normal (152 % del cuartil bajo de 79360)"
+ },
+ {
+  "fecha": "2026-12-09T18:10:56.858770+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady Datejust MOP Diamond Steel and 18K Everose Gold Jubilee Watch",
+  "total": 19897.5,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840206526820",
+  "item_id": "v1|840206526820|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 mm, acero y Everose 18K, bisel acanalado, esfera de madreperla blanca con diamantes, brazalete Jubilee",
+   "referencia": "279171",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado secundario para este modelo nuevo con caja y papeles, por lo que no hay oportunidad."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado secundario para este modelo nuevo con caja y papeles, por lo que no hay oportunidad. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-09T18:10:56.858770+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Watch Pasha Seatimer W31077M7 - Inventory 9553 Stainless Steel 40mm",
+  "total": 2699.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287789574078",
+  "item_id": "v1|287789574078|0",
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier Seatimer, acero, esfera negra con numerales arábigos",
+   "referencia": "W31077M7 (el título indica 40 mm; verificar, ya que esta referencia suele asociarse al tamaño de 35 mm)",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido ~10 % bajo una estimación conservadora; la referencia y el tamaño no coinciden claramente, así que hay que confirmar el calibre y el diámetro antes de valorar la oferta."
+  },
+  "motivo": "triage: Precio pedido ~10 % bajo una estimación conservadora; la referencia y el tamaño no coinciden claramente, así que hay que confirmar el calibre y el diámetro antes de valorar la oferta. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-09T18:10:56.858770+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Santos Galbée, Medium Stainless & Gold Quartz Watch",
+  "total": 5900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336935759301",
+  "item_id": "v1|336935759301|0",
+  "triage": {
+   "modelo": "Cartier Santos Galbée, acero y oro amarillo, mediano, cuarzo",
+   "referencia": "Probablemente 1566 (no confirmable solo con la foto)",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Modelo de cuarzo de acero y oro con caja y esfera galbée; el precio pedido de US$5,900 está muy por encima de lo que se vende realmente en el mercado de usados."
+  },
+  "motivo": "triage: Modelo de cuarzo de acero y oro con caja y esfera galbée; el precio pedido de US$5,900 está muy por encima de lo que se vende realmente en el mercado de usados. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-09T18:10:56.858770+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier - Ref. WSSA0010 - 35mm Stainless Steel",
+  "total": 9395.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287789567003",
+  "item_id": "v1|287789567003|0",
+  "referencia": "WSSA0010",
+  "mercado": {
+   "n": 2,
+   "p25": 7795,
+   "mediana": 8008
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Medium (35 mm), acero, esfera blanca, automático",
+   "referencia": "WSSA0010",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario para esta referencia usada; el listado no parece engañoso, pero no ofrece descuento."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario para esta referencia usada; el listado no parece engañoso, pero no ofrece descuento. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-09T18:10:56.858770+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Watch Black Bay 79230 - Inventory 9552 Stainless Steel 41mm",
+  "total": 2999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287789574074",
+  "item_id": "v1|287789574074|0",
+  "referencia": "79230",
+  "mercado": {
+   "n": 59,
+   "p25": 3300,
+   "mediana": 3499
+  },
+  "ratio_mercado": 0.909,
+  "motivo": "precio normal (91 % del cuartil bajo de 79230)"
  }
 ]
