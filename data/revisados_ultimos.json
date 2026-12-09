@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T14:39:08.521996+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos, 25407N, 39 mm, Box & Papers, Pre-owned, Titanium",
-  "total": 4490.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960284094352",
-  "item_id": "v1|960284094352|0",
-  "referencia": "25407N",
-  "mercado": {
-   "n": 14,
-   "p25": 4630,
-   "mediana": 4748
-  },
-  "ratio_mercado": 0.97,
-  "motivo": "precio normal (97 % del cuartil bajo de 25407N)"
- },
- {
-  "fecha": "2026-12-07T15:09:09.370260+00:00",
-  "marca": "Rolex",
-  "titulo": "2009 Rolex Datejust White Roman Rose Gold/Steel Jubilee 36mm 116231 Box Papers",
-  "total": 12470.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257889187680",
-  "item_id": "v1|257889187680|0",
-  "referencia": "116231",
-  "mercado": {
-   "n": 42,
-   "p25": 11612,
-   "mediana": 12948
-  },
-  "ratio_mercado": 1.074,
-  "motivo": "precio normal (107 % del cuartil bajo de 116231)"
- },
- {
-  "fecha": "2026-12-07T15:24:09.557524+00:00",
-  "marca": "Rolex",
-  "titulo": "2018 PAPERS MINT Rolex 116710BLNR Batman GMT Master II Steel Ceramic Blue Watch",
-  "total": 16657.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307322981822",
-  "item_id": "v1|307322981822|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 45,
-   "p25": 15990,
-   "mediana": 16850
-  },
-  "ratio_mercado": 1.042,
-  "motivo": "precio normal (104 % del cuartil bajo de 116710BLNR)"
- },
- {
   "fecha": "2026-12-07T15:24:09.557524+00:00",
   "marca": "Rolex",
   "titulo": "MINT Rolex Daytona 40mm Cosmograph Rose Gold Black 116505 Chrono Watch Box",
@@ -10881,5 +10830,62 @@
    "nota": "El título mezcla dos marcas y modelos y la foto muestra caja Omega; el precio pedido supera con holgura el valor de mercado de cualquiera de los dos."
   },
   "motivo": "triage: El título mezcla dos marcas y modelos y la foto muestra caja Omega; el precio pedido supera con holgura el valor de mercado de cualquiera de los dos. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-09T15:10:43.775772+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master GMT-Master II Rolesor / LN 116713ln-0001",
+  "total": 15110.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820458085841",
+  "item_id": "v1|820458085841|0",
+  "referencia": "116713LN",
+  "mercado": {
+   "n": 37,
+   "p25": 14250,
+   "mediana": 14990
+  },
+  "ratio_mercado": 1.06,
+  "motivo": "precio normal (106 % del cuartil bajo de 116713LN)"
+ },
+ {
+  "fecha": "2026-12-09T15:10:43.775772+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date Stainless Steel 36mm Silver Automatic Watch 1530",
+  "total": 21589.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900158082187",
+  "item_id": "v1|900158082187|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (acero, 36 mm, esfera champán/dorada)",
+   "referencia": "1530",
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado; la esfera dorada es poco habitual en el 1530 y podría ser reemplazo o restauración, así que habría que verificar autenticidad y originalidad."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado; la esfera dorada es poco habitual en el 1530 y podría ser reemplazo o restauración, así que habría que verificar autenticidad y originalidad. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-09T15:10:43.775772+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tortue Privee White Gold 8 Day Power Reserve Mens Watch W1545951",
+  "total": 26290.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257891733503",
+  "item_id": "v1|257891733503|0",
+  "referencia": "W1545951",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tortue Privée 8 Day Power Reserve (oro blanco, cuerda manual)",
+   "referencia": "W1545951",
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Precio pedido US$26,290 está muy por encima del mercado secundario estimado para oro blanco con reserva de marcha, aunque el estado sea excelente. No cumple el margen del 15 %."
+  },
+  "motivo": "triage: Precio pedido US$26,290 está muy por encima del mercado secundario estimado para oro blanco con reserva de marcha, aunque el estado sea excelente. No cumple el margen del 15 %. (justo 20000)"
  }
 ]
