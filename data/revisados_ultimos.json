@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T04:08:48.730606+00:00",
-  "marca": "Cartier",
-  "titulo": "OEM Cartier Tank Stainless Steel Bracelet 23mm",
-  "total": 1400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801008846905",
-  "item_id": "v1|801008846905|0",
-  "triage": {
-   "modelo": "Correa de acero inoxidable tipo Cartier Tank (solo pulsera, sin reloj)",
-   "referencia": null,
-   "precio_justo_usd": 450,
-   "interesante": false,
-   "nota": "Es solo la correa, no un reloj; US$1400 está muy por encima de lo que se vende una correa OEM Cartier usada (aprox. 350-600). Verificar sellos y autenticidad."
-  },
-  "motivo": "triage: Es solo la correa, no un reloj; US$1400 está muy por encima de lo que se vende una correa OEM Cartier usada (aprox. 350-600). Verificar sellos y autenticidad. (justo 450)"
- },
- {
   "fecha": "2026-12-07T04:23:48.536782+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 40mm 116610LN Black Ceramic Stainless Steel Automatic",
@@ -10899,5 +10882,22 @@
   },
   "ratio_mercado": 1.166,
   "motivo": "precio normal (117 % del cuartil bajo de 2878)"
+ },
+ {
+  "fecha": "2026-12-09T05:55:34.111606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II  Ref. 126710GRNR  \"Bruce Wayne\" Jubilee Bracelet",
+  "total": 20000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237236914531",
+  "item_id": "v1|237236914531|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 94,
+   "p25": 22149,
+   "mediana": 23228
+  },
+  "ratio_mercado": 0.903,
+  "motivo": "precio normal (90 % del cuartil bajo de 126710GRNR)"
  }
 ]
