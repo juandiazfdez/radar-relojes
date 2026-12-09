@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T16:09:08.676700+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha de Cartier Chronograph Quartz 38mm",
-  "total": 2200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287785372729",
-  "item_id": "v1|287785372729|0",
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier Chronograph 38mm (acero, cuarzo)",
-   "referencia": null,
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Reloj de acero con cronógrafo y caja Cartier, pero la referencia exacta y la generación no se distinguen en la foto. Precio pedido cercano al valor de mercado, sin descuento claro."
-  },
-  "motivo": "triage: Reloj de acero con cronógrafo y caja Cartier, pero la referencia exacta y la generación no se distinguen en la foto. Precio pedido cercano al valor de mercado, sin descuento claro. (justo 2400)"
- },
- {
-  "fecha": "2026-12-07T16:09:08.676700+00:00",
-  "marca": "Tudor",
-  "titulo": "2022 TUDOR Black Bay 79830 Pepsi GMT 41mm",
-  "total": 3847.57,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920228756284",
-  "item_id": "v1|920228756284|0",
-  "referencia": "79830",
-  "mercado": {
-   "n": 54,
-   "p25": 3750,
-   "mediana": 3999
-  },
-  "ratio_mercado": 1.026,
-  "motivo": "precio normal (103 % del cuartil bajo de 79830)"
- },
- {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Black Stainless Steel Submariner Date 114060 40mm - WGACA",
-  "total": 15362.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324580",
-  "item_id": "v1|820449324580|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 49,
-   "p25": 11612,
-   "mediana": 12500
-  },
-  "ratio_mercado": 1.323,
-  "motivo": "precio normal (132 % del cuartil bajo de 114060)"
- },
- {
   "fecha": "2026-12-07T16:24:09.417300+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Black Stainless Steel Submariner Date 16610 40mm - WGACA",
@@ -10869,5 +10818,56 @@
   },
   "ratio_mercado": 1.211,
   "motivo": "precio normal (121 % del cuartil bajo de 69278)"
+ },
+ {
+  "fecha": "2026-12-09T17:55:57.023391+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 ROLEX OYSTER PERPETUAL 41MM 134300 100TH ANNIVERSARY GRAFFITI WARRANTY B&P",
+  "total": 18997.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940156829062",
+  "item_id": "v1|940156829062|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 17,
+   "p25": 12073,
+   "mediana": 12780
+  },
+  "ratio_mercado": 1.574,
+  "motivo": "precio normal (157 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-09T17:55:57.023391+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Chrono - Ref. WSSA0017 - 43.3mm * 51.3mm Stainless Steel",
+  "total": 8695.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287789529763",
+  "item_id": "v1|287789529763|0",
+  "referencia": "WSSA0017",
+  "mercado": {
+   "n": 13,
+   "p25": 8000,
+   "mediana": 9249
+  },
+  "ratio_mercado": 1.087,
+  "motivo": "precio normal (109 % del cuartil bajo de WSSA0017)"
+ },
+ {
+  "fecha": "2026-12-09T17:55:57.023391+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay Chrono 41mm FLAMINGO BLUE 79360 Stickered Complete Beckham",
+  "total": 9875.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/860219115214",
+  "item_id": "v1|860219115214|0",
+  "referencia": "79360",
+  "mercado": {
+   "n": 50,
+   "p25": 6495,
+   "mediana": 9372
+  },
+  "ratio_mercado": 1.52,
+  "motivo": "precio normal (152 % del cuartil bajo de 79360)"
  }
 ]
