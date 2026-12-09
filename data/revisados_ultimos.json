@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T16:24:09.417300+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Rose Gold Diamond Pearl Master 80315 29mm - WGACA",
-  "total": 36262.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820449324594",
-  "item_id": "v1|820449324594|0",
-  "triage": {
-   "modelo": "Rolex Pearlmaster 29 mm en oro Everose con bisel de diamantes",
-   "referencia": "80315",
-   "precio_justo_usd": 31000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del rango de venta cerrada para este modelo en estado usado; el sello WGACA no justifica la prima."
-  },
-  "motivo": "triage: Precio pedido por encima del rango de venta cerrada para este modelo en estado usado; el sello WGACA no justifica la prima. (justo 31000)"
- },
- {
-  "fecha": "2026-12-07T16:39:09.435376+00:00",
-  "marca": "Rolex",
-  "titulo": "UNWORN 2025 PAPERS Rolex Datejust 41 SILVER Steel 18K OYSTER 41mm 126303 BOX",
-  "total": 14468.18,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960284443791",
-  "item_id": "v1|960284443791|0",
-  "referencia": "126303",
-  "mercado": {
-   "n": 21,
-   "p25": 16217,
-   "mediana": 17798
-  },
-  "ratio_mercado": 0.892,
-  "motivo": "precio normal (89 % del cuartil bajo de 126303)"
- },
- {
-  "fecha": "2026-12-07T16:39:09.435376+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 Monochrome 41mm M7941A1A0NU-0001-04/2025 Full Set-Very Good",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407417590766",
-  "item_id": "v1|407417590766|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Monochrome",
-   "referencia": "M7941A1A0NU-0001",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Reloj casi nuevo con caja, papeles y tarjeta de 04/2025; el precio de US$4,000 está en el rango del mercado gris, sin descuento de 15 % o más."
-  },
-  "motivo": "triage: Reloj casi nuevo con caja, papeles y tarjeta de 04/2025; el precio de US$4,000 está en el rango del mercado gris, sin descuento de 15 % o más. (justo 3900)"
- },
- {
   "fecha": "2026-12-07T16:54:08.945128+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Starbucks 126610LV 2025 Full Set",
@@ -10875,5 +10824,56 @@
   },
   "ratio_mercado": 1.325,
   "motivo": "precio normal (132 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-09T18:40:57.034686+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex White Gold Yacht-Master Oysterflex 40mm Watch 226659 Box/Papers",
+  "total": 29820.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257891912515",
+  "item_id": "v1|257891912515|0",
+  "referencia": "226659",
+  "mercado": {
+   "n": 27,
+   "p25": 30000,
+   "mediana": 31886
+  },
+  "ratio_mercado": 0.994,
+  "motivo": "precio normal (99 % del cuartil bajo de 226659)"
+ },
+ {
+  "fecha": "2026-12-09T18:40:57.034686+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Datejust 126300 Mint Green Index Steel Oyster 41mm Watch Box/Papers",
+  "total": 11590.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257891910454",
+  "item_id": "v1|257891910454|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 19,
+   "p25": 9854,
+   "mediana": 10240
+  },
+  "ratio_mercado": 1.176,
+  "motivo": "precio normal (118 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-09T18:40:57.034686+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster - Ref. W62019X6 - 43mm * 49mm Stainless Steel",
+  "total": 6095.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287789592464",
+  "item_id": "v1|287789592464|0",
+  "triage": {
+   "modelo": "Cartier Roadster Chronograph (XL), acero, esfera plateada con números romanos",
+   "referencia": "W62019X6",
+   "precio_justo_usd": 6500,
+   "interesante": false,
+   "nota": "Referencia y estilo coinciden con la foto. Precio pedido algo por debajo del valor de mercado, pero sin el ahorro del 15 %; falta confirmar caja y papeles y el estado 'Good'."
+  },
+  "motivo": "triage: Referencia y estilo coinciden con la foto. Precio pedido algo por debajo del valor de mercado, pero sin el ahorro del 15 %; falta confirmar caja y papeles y el estado 'Good'. (justo 6500)"
  }
 ]
