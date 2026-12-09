@@ -2536,5 +2536,80 @@
    "precio_reventa_rd_usd": 17500
   },
   "ratio_justo": 0.838
+ },
+ {
+  "fecha": "2026-12-09T00:25:23.587003+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "precio": 1500.0,
+  "envio": 0.0,
+  "total": 1500.0,
+  "mercado": {
+   "fecha": "2026-12-09",
+   "consulta": "Tudor 9050",
+   "n": 5,
+   "mediana": 2925,
+   "p25": 2918,
+   "p75": 3153,
+   "min": 2507,
+   "max": 9710
+  },
+  "triage": {
+   "modelo": "Tudor Oyster Prince Oysterdate Ranger (vintage, esfera negra con indices aplicados y manecillas luminosas naranjas)",
+   "referencia": "9050",
+   "precio_justo_usd": 2800,
+   "interesante": true,
+   "nota": "Precio ~46% bajo estimado de venta cerrada para ref. 9050 vintage en buen estado; verificar esfera, manecillas, fecha y autenticidad antes de comprar."
+  },
+  "vendedor": "wristwatch26",
+  "valoraciones": 13,
+  "pct_positivo": "100.0",
+  "url": "https://www.ebay.com/itm/920233792233",
+  "item_id": "v1|920233792233|0",
+  "info": {
+   "departamento": "Men",
+   "referencia": "9050",
+   "modelo_esp": "TUDOR Prince",
+   "caja_mm": "34 mm",
+   "material": "Stainless Steel",
+   "ano": null,
+   "movimiento": "Mechanical (Automatic)",
+   "caja_original": "No",
+   "papeles": "No",
+   "condicion": "Pre-owned - Good",
+   "condicion_id": "3000",
+   "condicion_desc": "",
+   "garantia_autenticidad": false,
+   "devoluciones": false,
+   "amarillas": [],
+   "imagenes": [
+    "https://i.ebayimg.com/images/g/8vMAAeSw1~Fqxude/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tqoAAeSwgA5qxudt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/pBMAAeSwpvhqxuf3/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IcUAAeSwPNhqxugB/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/mbkAAeSwlxpqxukY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ApAAAeSwOoxqxumM/s-l1600.jpg"
+   ]
+  },
+  "claude": {
+   "veredicto": "alerta",
+   "modelo": "Tudor Prince Oysterdate Ranger ref. 9050 (vintage, acero, 34 mm, cal. 2834-2 automático)",
+   "estado": "Bueno, con desgaste normal de reloj vintage; el cristal y la caja parecen limpios y la lume muestra pátina homogénea",
+   "riesgo_autenticidad": "medio",
+   "completo": false,
+   "razones": [
+    "El precio de US$1,500 está muy por debajo del valor de venta cerrada de un 9050 Ranger en buen estado, que ronda US$2,800-3,200. Los comparables pedidos (~2,900) están algo inflados, pero la brecha sigue siendo grande.",
+    "Las fotos coinciden con un Ranger 9050 correcto: esfera negra con 6-9-12 arábigos, 'RANGER' en rojo, logo de la rosa, 'T SWISS T' a las 6, fecha a las 3 y segundero con punto luminoso. Los índices, los números y las manecillas tienen una pátina de lume del mismo tono, lo que sugiere que son originales.",
+    "El fondo es el Rolex 'Original Oyster Case by Rolex Geneva' y la corona está firmada Rolex, ambos correctos para la época. Las fotos del fondo y de la corona son buenas.",
+    "No hay foto del movimiento, así que no se puede confirmar el cal. 2834-2 ni el rotor Auto-Prince. Hay que pedirla.",
+    "El vendedor declara que el servicio es desconocido, que no hay revisión reciente y que la originalidad de los componentes no está garantizada. Tampoco garantiza la hermeticidad. Hay que reservar entre US$300 y 400 para una revisión.",
+    "No incluye garantía de autenticidad ni devoluciones, y el vendedor solo tiene 13 valoraciones (dato informativo). El riesgo de que la esfera o las manecillas hayan sido repintadas o relumeadas, o de que sean piezas de reemplazo, se asume por completo.",
+    "Es solo el reloj, con correa de cuero y sin caja ni papeles. Los lugs parecen tener algo de pulido. Aun así, el margen es amplio incluso descontando la revisión, si el reloj resulta auténtico y con esfera original.",
+    "Antes de comprar, pedir fotos del movimiento y de la esfera con luz UV, una foto de la fecha y la hora, y confirmar si hay posibilidad de devolución."
+   ],
+   "precio_justo_usd": 2800,
+   "precio_reventa_rd_usd": 3300
+  },
+  "ratio_justo": 0.536
  }
 ]
