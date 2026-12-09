@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T05:38:47.688520+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must Tank Large W1013754 2413 18K Gold Vermeil Roman Cartier Serviced",
-  "total": 5000.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801009047450",
-  "item_id": "v1|801009047450|0",
-  "referencia": "W1013754",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Must de Cartier Tank Large (vermeil, cuarzo, esfera blanca con números romanos)",
-   "referencia": "2413 (W1013754 según el título, no verificable)",
-   "precio_justo_usd": 750,
-   "interesante": false,
-   "nota": "Precio pedido de US$5001 muy por encima del valor de mercado de este Must Tank vermeil usado (aprox. US$600-900). Verificar si el precio es un error de listado."
-  },
-  "motivo": "triage: Precio pedido de US$5001 muy por encima del valor de mercado de este Must Tank vermeil usado (aprox. US$600-900). Verificar si el precio es un error de listado. (justo 750)"
- },
- {
-  "fecha": "2026-12-07T06:08:58.568840+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos FXD - 25717N - Box / Warranty 2025 / OEM nato only",
-  "total": 4650.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860211234372",
-  "item_id": "v1|860211234372|0",
-  "referencia": "25717N",
-  "mercado": {
-   "n": 1,
-   "p25": 4734,
-   "mediana": 4734
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD (titanio, esfera negra, correa NATO)",
-   "referencia": "25717N",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido de US$4650 está muy por encima del mercado secundario para una Pelagos FXD nueva con caja y papeles, aunque la referencia es auténtica por lo visible."
-  },
-  "motivo": "triage: Precio pedido de US$4650 está muy por encima del mercado secundario para una Pelagos FXD nueva con caja y papeles, aunque la referencia es auténtica por lo visible. (justo 3500)"
- },
- {
   "fecha": "2026-12-07T06:38:58.051440+00:00",
   "marca": "Cartier",
   "titulo": "Crashio Watch Open Bar Funeral Digital Quartz Cartier Crash Casio mashup",
@@ -10893,5 +10847,39 @@
    "nota": "Precio pedido ~14% bajo estimación; sin caja y papeles visibles en el listado, conviene verificar set completo y autenticidad antes de comprar."
   },
   "motivo": "triage: Precio pedido ~14% bajo estimación; sin caja y papeles visibles en el listado, conviene verificar set completo y autenticidad antes de comprar. (justo 36000)"
+ },
+ {
+  "fecha": "2026-12-09T06:40:34.176758+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 116713LN 40mm Two-Tone 18k Gold Steel 2013 Full Set Good Con",
+  "total": 14250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920234802378",
+  "item_id": "v1|920234802378|0",
+  "referencia": "116713LN",
+  "mercado": {
+   "n": 37,
+   "p25": 14250,
+   "mediana": 14990
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 116713LN)"
+ },
+ {
+  "fecha": "2026-12-09T06:40:34.176758+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79230B",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137995353137",
+  "item_id": "v1|137995353137|0",
+  "referencia": "79230B",
+  "mercado": {
+   "n": 6,
+   "p25": 3450,
+   "mediana": 3545
+  },
+  "ratio_mercado": 0.986,
+  "motivo": "precio normal (99 % del cuartil bajo de 79230B)"
  }
 ]
