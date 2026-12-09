@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T23:41:07.527156+00:00",
+ "actualizado": "2026-12-09T23:56:08.567468+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,13 +7,12 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 11,
+  "nuevos_vistos": 10,
   "descartes": {
-   "titulo": 7,
-   "triage": 3,
-   "precio_normal": 1
+   "triage": 2,
+   "titulo": 7
   },
-  "alertas_nuevas": 0,
+  "alertas_nuevas": 1,
   "llamadas_ebay": 4,
   "cuota_agotada": false
  },
@@ -92,6 +91,80 @@
     "precio_reventa_rd_usd": 3300
    },
    "ratio_justo": 0.536
+  },
+  {
+   "fecha": "2026-12-09T23:56:08.567468+00:00",
+   "marca": "Tudor",
+   "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+   "precio": 1500.0,
+   "envio": 0.0,
+   "total": 1500.0,
+   "mercado": {
+    "fecha": "2026-12-09",
+    "consulta": "Tudor 9050",
+    "n": 5,
+    "mediana": 2925,
+    "p25": 2918,
+    "p75": 3153,
+    "min": 2507,
+    "max": 9710
+   },
+   "triage": {
+    "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra, acero)",
+    "referencia": "9050",
+    "precio_justo_usd": 1800,
+    "interesante": true,
+    "nota": "Precio ~17% bajo estimación conservadora para vintage en buen estado; verificar autenticidad, esfera original, movimiento y estado de la caja antes de comprar."
+   },
+   "vendedor": "wristwatch26",
+   "valoraciones": 13,
+   "pct_positivo": "100.0",
+   "url": "https://www.ebay.com/itm/920237715268",
+   "item_id": "v1|920237715268|0",
+   "info": {
+    "departamento": "Men",
+    "referencia": "9050",
+    "modelo_esp": "TUDOR Prince",
+    "caja_mm": "34 mm",
+    "material": "Stainless Steel",
+    "ano": null,
+    "movimiento": "Mechanical (Automatic)",
+    "caja_original": "No",
+    "papeles": "No",
+    "condicion": "Pre-owned - Good",
+    "condicion_id": "3000",
+    "condicion_desc": "",
+    "garantia_autenticidad": false,
+    "devoluciones": false,
+    "amarillas": [],
+    "imagenes": [
+     "https://i.ebayimg.com/images/g/8vMAAeSw1~Fqxude/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/tqoAAeSwgA5qxudt/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/pBMAAeSwpvhqxuf3/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/IcUAAeSwPNhqxugB/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/mbkAAeSwlxpqxukY/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/ApAAAeSwOoxqxumM/s-l1600.jpg"
+    ]
+   },
+   "claude": {
+    "veredicto": "alerta",
+    "modelo": "Tudor Prince Oysterdate Ranger 9050/0 (vintage, esfera negra, acero, 34 mm, cal. 2834-2)",
+    "estado": "Buen estado cosmético con pátina natural; caja con desgaste leve, solo reloj, sin servicio reciente",
+    "riesgo_autenticidad": "medio",
+    "completo": false,
+    "razones": [
+     "Las fotos de la esfera son coherentes con un Ranger 9050 original: negro brillante, números 12-9-6, 'RANGER' en rojo, rosa Tudor, 'T SWISS T' abajo y ventana de fecha con el 4. La luma tiene una pátina color crema moteada y pareja entre índices, números y agujas, sin señales claras de repintado.",
+     "El fondo es el típico 'Original Oyster Case by Rolex Geneva' con el logo de corona y la corona está firmada Rolex. Ambos son correctos para un Tudor de esta época. La caja no parece pulida en exceso, con aristas razonablemente conservadas.",
+     "Faltan fotos del movimiento y del interior del fondo, que es donde se ven el rotor Tudor y el calibre 2834-2. Tampoco hay foto de los números de serie y referencia entre las asas. No puedo confirmar que la referencia, la serie y la esfera correspondan entre sí.",
+     "Hay riesgo de franken: agujas, esfera o fecha reemplazadas. El vendedor admite que no garantiza la originalidad de todos los componentes. Es un reloj de 50-60 años con servicio desconocido y sin garantía de resistencia al agua. Se debe presupuestar un servicio de unos US$300-450.",
+     "Venta final: sin devoluciones ni garantía de autenticidad, y el vendedor tiene solo 13 valoraciones (dato informativo). Sin caja ni papeles, lo cual es normal en esta referencia.",
+     "El precio de US$1,500 está muy por debajo de la mediana pedida (~US$2,925, inflada) y de lo que se cierra realmente. Un 9050 Ranger auténtico y original suele cerrar entre US$2,200 y 3,200. La diferencia es grande aunque se descuente el servicio, así que hay margen incluso con cierto riesgo.",
+     "Recomendación: pedir fotos del movimiento y de los números de serie antes de comprar. Si la esfera y las agujas coinciden con la época del número de serie, es una compra con buen margen."
+    ],
+    "precio_justo_usd": 2400,
+    "precio_reventa_rd_usd": 2900
+   },
+   "ratio_justo": 0.625
   }
  ]
 }
