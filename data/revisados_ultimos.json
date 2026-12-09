@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T09:53:58.198949+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40mm 127335 Rose Gold 2026 ",
-  "total": 59999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147718015086",
-  "item_id": "v1|147718015086|0",
-  "referencia": "127335",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Land-Dweller 40mm, oro Everose (identificación aproximada por imagen)",
-   "referencia": "127335",
-   "precio_justo_usd": 38000,
-   "interesante": false,
-   "nota": "El precio pedido de US$59,999 supera con claridad el valor estimado de venta; la identificación es aproximada y conviene verificar referencia, papeles y autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: El precio pedido de US$59,999 supera con claridad el valor estimado de venta; la identificación es aproximada y conviene verificar referencia, papeles y autenticidad antes de cualquier oferta. (justo 38000)"
- },
- {
   "fecha": "2026-12-07T11:08:57.792742+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Diamond 18K/Stainless Steel Watch 179173",
@@ -10887,5 +10864,22 @@
   },
   "ratio_mercado": 1.116,
   "motivo": "precio normal (112 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-12-09T09:55:43.842931+00:00",
+  "marca": "Rolex",
+  "titulo": "rolex datejust",
+  "total": 5663.8,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/801016371310",
+  "item_id": "v1|801016371310|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero, bisel acanalado, esfera plateada, brazalete Jubilee)",
+   "referencia": "126300 (probable, no verificable en la foto)",
+   "precio_justo_usd": 8500,
+   "interesante": false,
+   "nota": "Precio 33% por debajo del mercado para un 126300 de acero; la diferencia tan grande y la condición ambigua sugieren posible réplica o listado engañoso. Verificar con fotos del número de serie, papeles y caja."
+  },
+  "motivo": "triage: Precio 33% por debajo del mercado para un 126300 de acero; la diferencia tan grande y la condición ambigua sugieren posible réplica o listado engañoso. Verificar con fotos del número de serie, papeles y caja. (justo 8500)"
  }
 ]
