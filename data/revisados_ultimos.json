@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T11:39:08.784768+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 18k Yellow Gold & Stainless Steel Panthère Cougar Quartz Watch",
-  "total": 4006.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117560454414",
-  "item_id": "v1|117560454414|0",
-  "triage": {
-   "modelo": "Cartier Panthère Cougar de cuarzo, acero y oro amarillo 18k (bicolor, esfera crema con números romanos)",
-   "referencia": null,
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4007 muy por encima del valor de cierre estimado para un Cougar bicolor de cuarzo usado. La referencia exacta no es visible en las fotos y el oro podría ser solo en el bisel; sin verificar, no es una compra interesante."
-  },
-  "motivo": "triage: Precio pedido de US$4007 muy por encima del valor de cierre estimado para un Cougar bicolor de cuarzo usado. La referencia exacta no es visible en las fotos y el oro podría ser solo en el bisel; sin verificar, no es una compra interesante. (justo 2300)"
- },
- {
   "fecha": "2026-12-07T12:09:08.113534+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Date Automatic Stainless Steel Watch",
@@ -10881,5 +10864,22 @@
    "nota": "Precio pedido de US$5,300 está más de 30 % por encima de lo que este modelo nuevo con caja y papeles se vende realmente en el mercado secundario de EE. UU."
   },
   "motivo": "triage: Precio pedido de US$5,300 está más de 30 % por encima de lo que este modelo nuevo con caja y papeles se vende realmente en el mercado secundario de EE. UU. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-09T12:25:44.020345+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Guarantee CARD SLEEVE  Tag Yacht-Master II Ref 116688",
+  "total": 409.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920231887020",
+  "item_id": "v1|920231887020|0",
+  "referencia": "116688",
+  "mercado": {
+   "n": 35,
+   "p25": 39507,
+   "mediana": 41750
+  },
+  "ratio_mercado": 0.01,
+  "motivo": "demasiado barato (1 % del cuartil bajo): sospechoso"
  }
 ]
