@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T13:24:08.258992+00:00",
-  "marca": "Tudor",
-  "titulo": "STICKERED Tudor Black Bay Master Chronometer 41mm 7941A1A0NU Monochrome 2026",
-  "total": 5250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147718252102",
-  "item_id": "v1|147718252102|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Master Chronometer (esfera negra monocroma, brazalete de acero)",
-   "referencia": "7941A1A0NU",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,250 está por encima del retail (~US$4,000-4,400) y del mercado gris actual; no es oportunidad. La referencia no se puede verificar solo con la foto."
-  },
-  "motivo": "triage: Precio pedido de US$5,250 está por encima del retail (~US$4,000-4,400) y del mercado gris actual; no es oportunidad. La referencia no se puede verificar solo con la foto. (justo 3900)"
- },
- {
-  "fecha": "2026-12-07T13:39:08.605128+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Large Rose Gold, WGSA0019, 47.5 mm, Box & Papers",
-  "total": 22410.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960283962636",
-  "item_id": "v1|960283962636|0",
-  "referencia": "WGSA0019",
-  "mercado": {
-   "n": 1,
-   "p25": 19145,
-   "mediana": 19145
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Large, oro rosa 18k, esfera plateada, correa de piel negra, automático",
-   "referencia": "WGSA0019",
-   "precio_justo_usd": 20500,
-   "interesante": false,
-   "nota": "Precio pedido un ~9 % por encima de un estimado conservador de venta cerrada con caja y papeles en EE. UU.; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido un ~9 % por encima de un estimado conservador de venta cerrada con caja y papeles en EE. UU.; no hay descuento suficiente para considerarlo oportunidad. (justo 20500)"
- },
- {
   "fecha": "2026-12-07T13:54:07.660907+00:00",
   "marca": "Rolex",
   "titulo": "2022 Rolex GMT-Master II 126710BLRO 40mm \"Pepsi\"",
@@ -10887,5 +10847,39 @@
    "nota": "Precio muy bajo para un Cartier nuevo con 3 ct de diamantes; sospecha de diamantes simulados, réplica o listado engañoso. Verificar autenticidad antes de cualquier oferta."
   },
   "motivo": "triage: Precio muy bajo para un Cartier nuevo con 3 ct de diamantes; sospecha de diamantes simulados, réplica o listado engañoso. Verificar autenticidad antes de cualquier oferta. (justo 15000)"
+ },
+ {
+  "fecha": "2026-12-09T14:25:43.819588+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea Dweller 116660 Deepsea James Cameron 44MM Watch - Box & Papers!",
+  "total": 17500.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/900154302407",
+  "item_id": "v1|900154302407|0",
+  "referencia": "116660",
+  "mercado": {
+   "n": 50,
+   "p25": 10185,
+   "mediana": 11997
+  },
+  "ratio_mercado": 1.718,
+  "motivo": "precio normal (172 % del cuartil bajo de 116660)"
+ },
+ {
+  "fecha": "2026-12-09T14:25:43.819588+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 36",
+  "total": 4350.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563063529",
+  "item_id": "v1|117563063529|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 36 mm automático, acero, esfera plateada con numerales romanos",
+   "referencia": "WSBB0002 o W6920003 (no verificable solo con la foto)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro. (justo 4300)"
  }
 ]
