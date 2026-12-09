@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-07T04:08:48.730606+00:00",
-  "marca": "Rolex",
-  "titulo": "1993 Rolex GMT-Master \"Serti\" Two-Tone 18k Yellow Gold & Stainless Steel Jubilee",
-  "total": 30935.12,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287784418148",
-  "item_id": "v1|287784418148|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master (bisel y caja en oro amarillo 18k y acero, brazalete Jubilee, esfera champán con marcadores de diamante tipo Serti)",
-   "referencia": "16753",
-   "precio_justo_usd": 27000,
-   "interesante": false,
-   "nota": "Ref. 16753 de 1993 en oro 18k y acero con esfera Serti; el precio pedido de US$30.935 está por encima del valor de venta cerrada estimado, sin margen de compra."
-  },
-  "motivo": "triage: Ref. 16753 de 1993 en oro 18k y acero con esfera Serti; el precio pedido de US$30.935 está por encima del valor de venta cerrada estimado, sin margen de compra. (justo 27000)"
- },
- {
-  "fecha": "2026-12-07T04:08:48.730606+00:00",
   "marca": "Cartier",
   "titulo": "OEM Cartier Tank Stainless Steel Bracelet 23mm",
   "total": 1400.0,
@@ -10899,5 +10882,22 @@
   },
   "ratio_mercado": 1.128,
   "motivo": "precio normal (113 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-09T05:25:34.066445+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Watch Santos 100 2878 - Inventory 5800 Stainless Steel/Rose Gold 33mm",
+  "total": 5799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287788573374",
+  "item_id": "v1|287788573374|0",
+  "referencia": "2878",
+  "mercado": {
+   "n": 19,
+   "p25": 4975,
+   "mediana": 5495
+  },
+  "ratio_mercado": 1.166,
+  "motivo": "precio normal (117 % del cuartil bajo de 2878)"
  }
 ]
