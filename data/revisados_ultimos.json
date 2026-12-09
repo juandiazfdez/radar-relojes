@@ -1,126 +1,5 @@
 [
  {
-  "fecha": "2026-12-06T23:53:37.294153+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex GMT-Master II Batman 126710BLNR NEW Full Set Wooden Card 11/10/26",
-  "total": 19997.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/860210463134",
-  "item_id": "v1|860210463134|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 67,
-   "p25": 19660,
-   "mediana": 20506
-  },
-  "ratio_mercado": 1.017,
-  "motivo": "precio normal (102 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-06T23:53:37.294153+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini Ladies Watch 6110/8",
-  "total": 4400.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/257888363951",
-  "item_id": "v1|257888363951|0",
-  "referencia": "6110",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Cellini (caja de oro rosa, esfera champán, correa de cocodrilo marrón)",
-   "referencia": "6110/8 (según título, no verificable en la foto)",
-   "precio_justo_usd": 1600,
-   "interesante": false,
-   "nota": "Cellini de oro para piezas o sin funcionar: el precio pedido de US$4,400 supera con creces lo que se paga por un ejemplar así en ese estado."
-  },
-  "motivo": "triage: Cellini de oro para piezas o sin funcionar: el precio pedido de US$4,400 supera con creces lo que se paga por un ejemplar así en ese estado. (justo 1600)"
- },
- {
-  "fecha": "2026-12-06T23:53:37.294153+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36mm W6920047 18K Yellow Gold/Stainless Steel Automatic",
-  "total": 5755.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820446086615",
-  "item_id": "v1|820446086615|0",
-  "referencia": "W6920047",
-  "mercado": {
-   "n": 4,
-   "p25": 6835,
-   "mediana": 7079
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 36mm acero y oro amarillo 18K, automático",
-   "referencia": "W6920047",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,755 con envío queda por encima del rango de venta cerrada (aprox. US$4,500-5,200 sin caja ni papeles confirmados). No cumple el umbral de 15 % por debajo del mercado."
-  },
-  "motivo": "triage: Precio pedido de US$5,755 con envío queda por encima del rango de venta cerrada (aprox. US$4,500-5,200 sin caja ni papeles confirmados). No cumple el umbral de 15 % por debajo del mercado. (justo 4800)"
- },
- {
-  "fecha": "2026-12-07T00:08:48.662936+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 39mm Black Dial-NO RESERVE-Reference 214270-Box & Papers",
-  "total": 9600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366864462226",
-  "item_id": "v1|366864462226|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 23,
-   "p25": 8290,
-   "mediana": 9250
-  },
-  "ratio_mercado": 1.158,
-  "motivo": "precio normal (116 % del cuartil bajo de 214270)"
- },
- {
-  "fecha": "2026-12-07T00:08:48.662936+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 16710 “Pepsi” Stainless Steel Oyster Automatic 40mm Watch",
-  "total": 12450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206751542110",
-  "item_id": "v1|206751542110|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 77,
-   "p25": 13448,
-   "mediana": 14455
-  },
-  "ratio_mercado": 0.926,
-  "motivo": "precio normal (93 % del cuartil bajo de 16710)"
- },
- {
-  "fecha": "2026-12-07T00:23:48.439346+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Oyster Perpetual Air King 5500 Automatic Men's Watch",
-  "total": 3065.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128237349953",
-  "item_id": "v1|128237349953|0",
-  "referencia": "5500",
-  "mercado": {
-   "n": 22,
-   "p25": 4000,
-   "mediana": 4350
-  },
-  "ratio_mercado": 0.766,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2900,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, desgaste visible; brazalete rayado y probablemente estirado; solo reloj, sin servicio documentado"
-  },
-  "ratio_justo": 1.057,
-  "motivo": "precio normal segun revision (106 % del justo 2900)"
- },
- {
   "fecha": "2026-12-07T00:23:48.439346+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Date 34mm Silver On Silver Stainless Steel W/ Papers",
@@ -10907,5 +10786,114 @@
   },
   "ratio_mercado": 0.94,
   "motivo": "precio normal (94 % del cuartil bajo de 6085)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Rolex",
+  "titulo": "Brand New 2026 Rolex Yacht-Master Titanium 226627 42mm With Stickers",
+  "total": 23495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287788337685",
+  "item_id": "v1|287788337685|0",
+  "referencia": "226627",
+  "mercado": {
+   "n": 17,
+   "p25": 23648,
+   "mediana": 26019
+  },
+  "ratio_mercado": 0.994,
+  "motivo": "precio normal (99 % del cuartil bajo de 226627)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710BLRO Oyster 11/26 BNIB!! Rare",
+  "total": 25500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257891091195",
+  "item_id": "v1|257891091195|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 16,
+   "p25": 28745,
+   "mediana": 30762
+  },
+  "ratio_mercado": 0.887,
+  "motivo": "precio normal (89 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710GRNR BNIB 2026",
+  "total": 21500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257891091198",
+  "item_id": "v1|257891091198|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 72,
+   "p25": 20995,
+   "mediana": 22472
+  },
+  "ratio_mercado": 1.024,
+  "motivo": "precio normal (102 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Heritage Black Bay Dark 79230DK 41mm Black PVD Steel Automatic Watch Only",
+  "total": 2925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307325577186",
+  "item_id": "v1|307325577186|0",
+  "referencia": "79230DK",
+  "mercado": {
+   "n": 11,
+   "p25": 3445,
+   "mediana": 3609
+  },
+  "ratio_mercado": 0.849,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno a muy bueno; el PVD del brazalete muestra desgaste y no hay caja ni papeles"
+  },
+  "ratio_justo": 1.045,
+  "motivo": "precio normal segun revision (104 % del justo 2800)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Tudor",
+  "titulo": "2023 Tudor Black Bay GMT 41mm Opaline  79830RB Steel Full Set Box Papers pepsi",
+  "total": 3790.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407420859224",
+  "item_id": "v1|407420859224|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 51,
+   "p25": 3768,
+   "mediana": 3999
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-09T03:10:24.463679+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay GMT 41mm Pepsi 79830RB Box and Papers",
+  "total": 4495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128241266437",
+  "item_id": "v1|128241266437|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 51,
+   "p25": 3768,
+   "mediana": 3999
+  },
+  "ratio_mercado": 1.193,
+  "motivo": "precio normal (119 % del cuartil bajo de 79830RB)"
  }
 ]
