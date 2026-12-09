@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-07T17:24:32.515829+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 40mm 126720VTNR-0001 Sprite On Oyster 2026",
-  "total": 16999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147718495732",
-  "item_id": "v1|147718495732|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 89,
-   "p25": 17999,
-   "mediana": 18599
-  },
-  "ratio_mercado": 0.944,
-  "motivo": "precio normal (94 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-07T17:24:32.515829+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date President 36 118238 Champagne Jubilee Diamond 18K Gold Box Papers",
-  "total": 31000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128238757673",
-  "item_id": "v1|128238757673|0",
-  "referencia": "118238",
-  "mercado": {
-   "n": 56,
-   "p25": 28044,
-   "mediana": 28990
-  },
-  "ratio_mercado": 1.105,
-  "motivo": "precio normal (111 % del cuartil bajo de 118238)"
- },
- {
-  "fecha": "2026-12-07T17:24:32.515829+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu - Ref. W69011Z4 - 36mm Stainless Steel",
   "total": 3595.0,
@@ -10881,5 +10847,45 @@
   },
   "ratio_mercado": 1.287,
   "motivo": "precio normal (129 % del cuartil bajo de 1340)"
+ },
+ {
+  "fecha": "2026-12-09T19:40:57.231679+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 116710BLNR 2016",
+  "total": 15400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407420209050",
+  "item_id": "v1|407420209050|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 45,
+   "p25": 15990,
+   "mediana": 16657
+  },
+  "ratio_mercado": 0.963,
+  "motivo": "precio normal (96 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-09T19:40:57.231679+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W6920100",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920237089801",
+  "item_id": "v1|920237089801|0",
+  "referencia": "W6920100",
+  "mercado": {
+   "n": 4,
+   "p25": 5995,
+   "mediana": 6126
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 36 mm, acero, esfera rosa con números romanos (cuarzo)",
+   "referencia": "W6920100 (según título; la esfera rosa no parece coincidir con esa referencia, verificar)",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta cerrada estimado para un Ballon Bleu 36 mm de acero usado; la referencia del título debe confirmarse."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta cerrada estimado para un Ballon Bleu 36 mm de acero usado; la referencia del título debe confirmarse. (justo 4000)"
  }
 ]
