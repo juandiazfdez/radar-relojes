@@ -2,80 +2,6 @@
  {
   "fecha": "2026-12-07T21:54:30.177903+00:00",
   "marca": "Rolex",
-  "titulo": "1970s Vintage Rolex Day-Date President 36mm 18k Yellow Gold 1803 Watch",
-  "total": 13599.99,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/257889569887",
-  "item_id": "v1|257889569887|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 36mm oro amarillo 18k (President)",
-   "referencia": "1803",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "Referencia 1803 de los años 70 con esfera champagne y brazalete President; en estado Fair el precio pedido está cerca del valor de mercado, no 15 % por debajo."
-  },
-  "motivo": "triage: Referencia 1803 de los años 70 con esfera champagne y brazalete President; en estado Fair el precio pedido está cerca del valor de mercado, no 15 % por debajo. (justo 14000)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "42279: Rolex Oyster Perpetual 36, Celebration Dial, Full Set 2024",
-  "total": 20000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237233903529",
-  "item_id": "v1|237233903529|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 36 con esfera Celebration",
-   "referencia": "126000 (probable; el \"42279\" del título no es una referencia Rolex)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio pedido de US$20,000 muy por encima del valor de venta de un OP 36 Celebration de 2024 usado en excelente estado con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$20,000 muy por encima del valor de venta de un OP 36 Celebration de 2024 usado en excelente estado con caja y papeles; no es una oportunidad. (justo 12000)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "42271: Rolex Datejust 41, Ref. 126334, \"Wimbledon\" Dial, Full Set 2021",
-  "total": 16800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900153844226",
-  "item_id": "v1|900153844226|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 2,
-   "p25": 10389,
-   "mediana": 11944
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 acero y oro blanco, bisel acanalado, esfera gris Wimbledon con numerales romanos verdes, brazalete Jubilee",
-   "referencia": "126334",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Ref. 126334 de 2021 con set completo, en estado excelente; se vende cerca de US$14.500-15.500 en el mercado secundario. El precio pedido de US$16.800 está por encima del valor real."
-  },
-  "motivo": "triage: Ref. 126334 de 2021 con set completo, en estado excelente; se vende cerca de US$14.500-15.500 en el mercado secundario. El precio pedido de US$16.800 está por encima del valor real. (justo 15000)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41mm 2019 No box, no papers",
-  "total": 7500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/168911922322",
-  "item_id": "v1|168911922322|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 (esfera negra, bisel liso, brazalete Oyster)",
-   "referencia": "126300 (probable, generación 2017+; verificar con el número de serie)",
-   "precio_justo_usd": 7200,
-   "interesante": false,
-   "nota": "Sin caja ni papeles y en estado Fair, el precio pedido de 7.500 USD está por encima de lo que se vende realmente; no cumple el margen del 15 %."
-  },
-  "motivo": "triage: Sin caja ni papeles y en estado Fair, el precio pedido de 7.500 USD está por encima de lo que se vende realmente; no cumple el margen del 15 %. (justo 7200)"
- },
- {
-  "fecha": "2026-12-07T21:54:30.177903+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Ladies Datejust 26 mm Steel 18K Yellow Gold No Holes Watch 69173 1993",
   "total": 6550.0,
   "condicion": "Pre-owned - Excellent",
@@ -10924,5 +10850,91 @@
   },
   "ratio_mercado": 0.852,
   "motivo": "precio normal (85 % del cuartil bajo de 2423)"
+ },
+ {
+  "fecha": "2026-12-09T22:56:07.562659+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126613LB",
+  "total": 17200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960292540275",
+  "item_id": "v1|960292540275|0",
+  "referencia": "126613LB",
+  "mercado": {
+   "n": 1,
+   "p25": 19556,
+   "mediana": 19556
+  },
+  "triage": {
+   "modelo": "Rolex Submariner Date (esfera azul, bisel cerámico azul, acero y oro blanco)",
+   "referencia": "126613LB",
+   "precio_justo_usd": 20500,
+   "interesante": false,
+   "nota": "Precio 16% bajo una estimación conservadora, pero demasiado barato para esta referencia en el mercado secundario; con la foto de stock y la falta de detalle sobre papeles, revisar autenticidad antes de considerarlo."
+  },
+  "motivo": "triage: Precio 16% bajo una estimación conservadora, pero demasiado barato para esta referencia en el mercado secundario; con la foto de stock y la falta de detalle sobre papeles, revisar autenticidad antes de considerarlo. (justo 20500)"
+ },
+ {
+  "fecha": "2026-12-09T22:56:07.562659+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER Wristwatch (PNJ000155)",
+  "total": 5040.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840207088637",
+  "item_id": "v1|840207088637|0",
+  "triage": {
+   "modelo": "Cartier de caja cuadrada en acero, posiblemente Tank Française o Santos (no confirmable en la foto)",
+   "referencia": null,
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "El título no indica referencia y el PNJ000155 parece un SKU de tienda, no de Cartier. Sin referencia, año ni detalle de caja y papeles, el precio pedido de US$5040 está por encima de un valor conservador."
+  },
+  "motivo": "triage: El título no indica referencia y el PNJ000155 parece un SKU de tienda, no de Cartier. Sin referencia, año ni detalle de caja y papeles, el precio pedido de US$5040 está por encima de un valor conservador. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-09T22:56:07.562659+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Large White Gold Mens Watch W5001156 Box Papers",
+  "total": 7920.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336936057340",
+  "item_id": "v1|336936057340|0",
+  "referencia": "W5001156",
+  "mercado": {
+   "n": 1,
+   "p25": 7985,
+   "mediana": 7985
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française (tamaño grande, esfera plateada con números romanos, correa de piel negra)",
+   "referencia": "W5001156 (el título indica oro blanco; la foto muestra una caja de aspecto acero, así que la referencia y el material no cuadran y hay que verificarlos)",
+   "precio_justo_usd": 6500,
+   "interesante": false,
+   "nota": "Si es oro blanco con caja y papeles, el precio pedido no está al menos 15 % por debajo del mercado; si la caja es de acero, US$7920 es muy alto para ese modelo. Pedir fotos del fondo y el número de serie."
+  },
+  "motivo": "triage: Si es oro blanco con caja y papeles, el precio pedido no está al menos 15 % por debajo del mercado; si la caja es de acero, US$7920 es muy alto para ese modelo. Pedir fotos del fondo y el número de serie. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-09T22:56:07.562659+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Royal Day-Date 41 M28600-0002 – Silver Diamond Dial, 41mm",
+  "total": 2827.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117563532544",
+  "item_id": "v1|117563532544|0",
+  "referencia": "M28600-0002",
+  "mercado": {
+   "n": 4,
+   "p25": 2800,
+   "mediana": 2850
+  },
+  "triage": {
+   "modelo": "Tudor Royal Day-Date 41 mm, esfera plateada con diamantes, acero",
+   "referencia": "M28600-0002",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de US$2.827 queda unos 12 % bajo un valor estimado de ~US$3.200 para este estado; no supera el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$2.827 queda unos 12 % bajo un valor estimado de ~US$3.200 para este estado; no supera el umbral del 15 %. (justo 3200)"
  }
 ]
