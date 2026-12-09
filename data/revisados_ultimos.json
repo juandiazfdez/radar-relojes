@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-06T22:23:36.792844+00:00",
-  "marca": "Rolex",
-  "titulo": "1997 Ladies Rolex Oyster Perpetual Steel Warranty 24mm 6.75\" 67180 W1431",
-  "total": 3829.41,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327495552333",
-  "item_id": "v1|327495552333|0",
-  "referencia": "67180",
-  "mercado": {
-   "n": 15,
-   "p25": 4065,
-   "mediana": 4850
-  },
-  "ratio_mercado": 0.942,
-  "motivo": "precio normal (94 % del cuartil bajo de 67180)"
- },
- {
-  "fecha": "2026-12-06T22:23:36.792844+00:00",
   "marca": "Cartier",
   "titulo": "Vintage Cartier Must de Vendôme Ladies Watch, Quartz, Ref. 59000 Sterling Silver",
   "total": 1850.0,
@@ -10918,5 +10901,28 @@
    "nota": "Título inconsistente (XL vs 38 mm). Con caja y papeles, el precio pedido de US$6,300 está en línea o por encima del mercado para este modelo bicolor."
   },
   "motivo": "triage: Título inconsistente (XL vs 38 mm). Con caja y papeles, el precio pedido de US$6,300 está en línea o por encima del mercado para este modelo bicolor. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-09T01:25:24.098654+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX men's watch, CELLINI 50509, SOLID 18K WHITE GOLD, 39mm, Box/Papers, WOW!!!",
+  "total": 13999.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940155194953",
+  "item_id": "v1|940155194953|0",
+  "referencia": "50509",
+  "mercado": {
+   "n": 1,
+   "p25": 16895,
+   "mediana": 16895
+  },
+  "triage": {
+   "modelo": "Rolex Cellini Time (esfera blanca, bisel liso, correa de piel negra)",
+   "referencia": "50509",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Cellini Time 50509 en oro blanco 18k de 39 mm; el precio pedido de US$14.000 está cerca del valor de mercado, no 15 % por debajo."
+  },
+  "motivo": "triage: Cellini Time 50509 en oro blanco 18k de 39 mm; el precio pedido de US$14.000 está cerca del valor de mercado, no 15 % por debajo. (justo 13000)"
  }
 ]
