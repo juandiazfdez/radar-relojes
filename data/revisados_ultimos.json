@@ -1,154 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T02:09:41.163910+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht Master 40 16622 Pre-owned Box & Papers 2012",
-  "total": 10220.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137992791890",
-  "item_id": "v1|137992791890|0",
-  "referencia": "16622",
-  "mercado": {
-   "n": 27,
-   "p25": 9890,
-   "mediana": 11100
-  },
-  "ratio_mercado": 1.033,
-  "motivo": "precio normal (103 % del cuartil bajo de 16622)"
- },
- {
-  "fecha": "2026-12-08T02:24:41.529858+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX SUBMARINER  DATE BLUESY 40MM 116613LB STEEL 18K YELLOW GOLD CERAMIC B&P",
-  "total": 16497.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940152922257",
-  "item_id": "v1|940152922257|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 64,
-   "p25": 15200,
-   "mediana": 15992
-  },
-  "ratio_mercado": 1.085,
-  "motivo": "precio normal (109 % del cuartil bajo de 116613LB)"
- },
- {
-  "fecha": "2026-12-08T02:24:41.529858+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 1566 - Two Tone Mocha 18k Gold / Steel",
-  "total": 5505.71,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920230319330",
-  "item_id": "v1|920230319330|0",
-  "referencia": "1566",
-  "mercado": {
-   "n": 6,
-   "p25": 4995,
-   "mediana": 6372
-  },
-  "ratio_mercado": 1.102,
-  "motivo": "precio normal (110 % del cuartil bajo de 1566)"
- },
- {
-  "fecha": "2026-12-08T02:24:41.529858+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay GMT Pepsi Stainless Steel Watch 79830RB FULL SET (2020)",
-  "total": 3125.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128239370987",
-  "item_id": "v1|128239370987|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 51,
-   "p25": 3750,
-   "mediana": 3960
-  },
-  "ratio_mercado": 0.833,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3250,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado, con caja y garantía; sin fotos del fondo de caja ni del movimiento"
-  },
-  "ratio_justo": 0.962,
-  "motivo": "precio normal segun revision (96 % del justo 3250)"
- },
- {
-  "fecha": "2026-12-08T02:24:41.529858+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay One 79660-0002 Pre-owned Box & Papers 2023",
-  "total": 3250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137992803268",
-  "item_id": "v1|137992803268|0",
-  "referencia": "79660-0002",
-  "mercado": {
-   "n": 3,
-   "p25": 3600,
-   "mediana": 3799
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay One (esfera azul, bisel de acero, brazalete de eslabones)",
-   "referencia": "79660-0002 (según el título; no puedo verificarla en la foto)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un Tudor de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia y el año no se pueden confirmar con la imagen."
-  },
-  "motivo": "triage: Precio cercano al mercado para un Tudor de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia y el año no se pueden confirmar con la imagen. (justo 3300)"
- },
- {
-  "fecha": "2026-12-08T02:54:40.628633+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea James Cameron 116660 Steel 44mm Automatic Watch",
-  "total": 12499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900154352081",
-  "item_id": "v1|900154352081|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 47,
-   "p25": 10045,
-   "mediana": 11999
-  },
-  "ratio_mercado": 1.244,
-  "motivo": "precio normal (124 % del cuartil bajo de 116660)"
- },
- {
-  "fecha": "2026-12-08T02:54:40.628633+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph 79363N-0001 Pre-owned Box & Papers 2020",
-  "total": 5220.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137992833564",
-  "item_id": "v1|137992833564|0",
-  "referencia": "79363N-0001",
-  "mercado": {
-   "n": 9,
-   "p25": 6010,
-   "mediana": 6225
-  },
-  "ratio_mercado": 0.869,
-  "motivo": "precio normal (87 % del cuartil bajo de 79363N-0001)"
- },
- {
-  "fecha": "2026-12-08T03:09:41.733772+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Precision Lady Cocktail Diamond 14k Yellow Gold Vintage Wind-Up Watch",
-  "total": 3359.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900154375961",
-  "item_id": "v1|900154375961|0",
-  "triage": {
-   "modelo": "Rolex Precision Lady Cocktail con bisel de diamantes, caja oval y pulsera de malla en oro amarillo 14k (cuerda manual)",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio pedido por encima de la estimación; el valor principal es el oro 14k y los diamantes, y la malla de oro pesa en la valoración. Sin referencia visible; conviene verificar la caja y el peso del oro."
-  },
-  "motivo": "triage: Precio pedido por encima de la estimación; el valor principal es el oro 14k y los diamantes, y la malla de oro pesa en la valoración. Sin referencia visible; conviene verificar la caja y el peso del oro. (justo 2800)"
- },
- {
   "fecha": "2026-12-08T03:09:41.733772+00:00",
   "marca": "Rolex",
   "titulo": "FAKE Rolex Oyster Perpetual Day-Date READ!!!",
@@ -10963,5 +10814,141 @@
    "nota": "Referencia 114200 descatalogada, de producción aprox. 2007-2016. Su precio de venta cerrada está en torno a US$6.800-7.500 según estado y papeles; el pedido de US$8.970 con envío queda por encima."
   },
   "motivo": "triage: Referencia 114200 descatalogada, de producción aprox. 2007-2016. Su precio de venta cerrada está en torno a US$6.800-7.500 según estado y papeles; el pedido de US$8.970 con envío queda por encima. (justo 7200)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 41",
+  "total": 13290.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117564000861",
+  "item_id": "v1|117564000861|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 (bisel liso, esfera gris pizarra, brazalete Oyster)",
+   "referencia": "126300 (probable)",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Generación actual de 41 mm en acero; el precio pedido de US$13,290 está por encima del valor de venta cerrada en EE. UU. para uso en buen estado. Confirmar la referencia y el año con número de serie y papeles."
+  },
+  "motivo": "triage: Generación actual de 41 mm en acero; el precio pedido de US$13,290 está por encima del valor de venta cerrada en EE. UU. para uso en buen estado. Confirmar la referencia y el año con número de serie y papeles. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Submariner No Date 124060 ✨AMAZING Condition!!✨",
+  "total": 13060.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407423959668",
+  "item_id": "v1|407423959668|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 56,
+   "p25": 13765,
+   "mediana": 14048
+  },
+  "ratio_mercado": 0.949,
+  "motivo": "precio normal (95 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 31",
+  "total": 6265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128243718989",
+  "item_id": "v1|128243718989|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 31 mm (acero, esfera negra con índices de barra y árabes, bisel liso, brazalete Oyster)",
+   "referencia": "77080 (probable, c. 1999-2001; no verificable solo con la foto)",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Precio pedido de US$6.265 con envío está muy por encima del valor de venta cerrada de este modelo de acero usado en buen estado, aunque no se ve a simple vista la caja ni los papeles."
+  },
+  "motivo": "triage: Precio pedido de US$6.265 con envío está muy por encima del valor de venta cerrada de este modelo de acero usado en buen estado, aunque no se ve a simple vista la caja ni los papeles. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 31",
+  "total": 8965.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563999938",
+  "item_id": "v1|117563999938|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 31 (esfera azul con numerales romanos, bisel liso, brazalete Oyster)",
+   "referencia": "277200",
+   "precio_justo_usd": 7800,
+   "interesante": false,
+   "nota": "Acero de 31 mm con esfera azul romana; en el mercado secundario se vende por encima de retail, y el precio pedido de US$8,965 queda unos 15 % por encima de ese valor estimado."
+  },
+  "motivo": "triage: Acero de 31 mm con esfera azul romana; en el mercado secundario se vende por encima de retail, y el precio pedido de US$8,965 queda unos 15 % por encima de ese valor estimado. (justo 7800)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
+  "total": 12035.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563988263",
+  "item_id": "v1|117563988263|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm, acero y oro amarillo, bisel acanalado, esfera plateada tipo Jubilee con marcadores de diamante, brazalete Jubilee",
+   "referencia": "16233 (probable, verificar fondo de caja y número de serie)",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de mercado estimado para una 16233 con esfera de diamantes en estado usado; verificar autenticidad y si los diamantes son originales."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de mercado estimado para una 16233 con esfera de diamantes en estado usado; verificar autenticidad y si los diamantes son originales. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 36",
+  "total": 8760.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563988122",
+  "item_id": "v1|117563988122|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 (acero, bisel acanalado, esfera azul, brazalete Jubilee)",
+   "referencia": "16220",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Pedido de US$8.760 con envío, unos 25 % por encima de lo que suele cerrar un 16220 de esfera azul en condición Good. Confirmar referencia y año por el número de serie."
+  },
+  "motivo": "triage: Pedido de US$8.760 con envío, unos 25 % por encima de lo que suele cerrar un 16220 de esfera azul en condición Good. Confirmar referencia y año por el número de serie. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 36",
+  "total": 5460.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128243718810",
+  "item_id": "v1|128243718810|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier Automatic 36 mm, acero, esfera plateada con números romanos",
+   "referencia": "W69012Z4 (probable, verificar)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "El precio pedido de US$5460 está por encima del valor de venta real de esta referencia en acero, en estado Good. Sin caja y papeles, el precio sería aún menor."
+  },
+  "motivo": "triage: El precio pedido de US$5460 está por encima del valor de venta real de esta referencia en acero, en estado Good. Sin caja y papeles, el precio sería aún menor. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-10T09:41:27.362699+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Quartz Watch Stainless Steel 20",
+  "total": 4965.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128243718635",
+  "item_id": "v1|128243718635|0",
+  "triage": {
+   "modelo": "Cartier Tank Française, cuarzo, acero, esfera plateada con números romanos y manecillas azuladas (tamaño mediano)",
+   "referencia": "W51011Q3 (probable; no verificable solo con la foto)",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Precio pedido de US$4965 muy por encima del valor de mercado de usado en EE. UU. para esta referencia de cuarzo en acero; no es oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4965 muy por encima del valor de mercado de usado en EE. UU. para esta referencia de cuarzo en acero; no es oportunidad. (justo 2200)"
  }
 ]
