@@ -1,165 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T19:55:14.683757+00:00",
-  "marca": "Rolex",
-  "titulo": "41971: Rolex Explorer II, Ref. 216570, Full Set 2015",
-  "total": 10500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237236049136",
-  "item_id": "v1|237236049136|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 12,
-   "p25": 9540,
-   "mediana": 9924
-  },
-  "ratio_mercado": 1.101,
-  "motivo": "precio normal (110 % del cuartil bajo de 216570)"
- },
- {
-  "fecha": "2026-12-08T19:55:14.683757+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Américaine 18K YG Midsize Ref:1720",
-  "total": 7088.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960288502917",
-  "item_id": "v1|960288502917|0",
-  "referencia": "1720",
-  "mercado": {
-   "n": 2,
-   "p25": 8567,
-   "mediana": 12440
-  },
-  "triage": {
-   "modelo": "Cartier Tank Américaine Midsize, caja de oro amarillo 18K, esfera plateada con números romanos, correa de cuero negro (cuarzo)",
-   "referencia": "1720",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Precio pedido ~9% por encima de una estimación conservadora de venta cerrada para esta referencia en oro amarillo; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido ~9% por encima de una estimación conservadora de venta cerrada para esta referencia en oro amarillo; no hay descuento suficiente para considerarlo oportunidad. (justo 6500)"
- },
- {
-  "fecha": "2026-12-08T19:55:14.683757+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER 3939 RONDE SOLO DE CARTIER WATCH (ISP019119)",
-  "total": 2715.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840203769700",
-  "item_id": "v1|840203769700|0",
-  "referencia": "3939",
-  "mercado": {
-   "n": 2,
-   "p25": 2749,
-   "mediana": 3372
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier (cuarzo, acero, esfera plateada, correa de piel marrón; caja Cartier)",
-   "referencia": null,
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "El título cita '3939', que no coincide con una referencia conocida de la Ronde Solo actual (p. ej. W6700155); la referencia exacta no está verificada. Con caja, el precio pedido de US$2716 está por encima del valor de venta estimado para un modelo de cuarzo en estado Good."
-  },
-  "motivo": "triage: El título cita '3939', que no coincide con una referencia conocida de la Ronde Solo actual (p. ej. W6700155); la referencia exacta no está verificada. Con caja, el precio pedido de US$2716 está por encima del valor de venta estimado para un modelo de cuarzo en estado Good. (justo 2300)"
- },
- {
-  "fecha": "2026-12-08T20:10:15.105713+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II Green Arrow 2017 Blue Lume 116710LN + Warranty",
-  "total": 14150.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940154726122",
-  "item_id": "v1|940154726122|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 42,
-   "p25": 13799,
-   "mediana": 14824
-  },
-  "ratio_mercado": 1.025,
-  "motivo": "precio normal (103 % del cuartil bajo de 116710LN)"
- },
- {
-  "fecha": "2026-12-08T20:10:15.105713+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 36 100 Years Edition 126003 N/A N/A 2026 Watch with",
-  "total": 13375.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960288545113",
-  "item_id": "v1|960288545113|0",
-  "referencia": "126003",
-  "mercado": {
-   "n": 1,
-   "p25": 14495,
-   "mediana": 14495
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 36 bicolor (acero y oro amarillo, bisel liso, esfera gris)",
-   "referencia": "126003",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado secundario para la 126003. El título menciona una supuesta edición '100 Years', que no es una referencia oficial, y el listado parece impreciso."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado secundario para la 126003. El título menciona una supuesta edición '100 Years', que no es una referencia oficial, y el listado parece impreciso. (justo 10500)"
- },
- {
-  "fecha": "2026-12-08T20:10:15.105713+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 26 176234 Black Diamond Steel White Gold Ladies Watch",
-  "total": 5925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257890720413",
-  "item_id": "v1|257890720413|0",
-  "referencia": "176234",
-  "mercado": {
-   "n": 3,
-   "p25": 4985,
-   "mediana": 6995
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 26 acero con bisel acanalado de oro blanco, esfera negra con marcadores de diamante",
-   "referencia": "176234",
-   "precio_justo_usd": 6300,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para esta referencia con esfera de diamantes; el descuento es menor al 15 % y no se indica caja ni papeles."
-  },
-  "motivo": "triage: Precio cercano al mercado para esta referencia con esfera de diamantes; el descuento es menor al 15 % y no se indica caja ni papeles. (justo 6300)"
- },
- {
-  "fecha": "2026-12-08T20:10:15.105713+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 216570-0001 Pre-owned Watch Only",
-  "total": 9480.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137994364590",
-  "item_id": "v1|137994364590|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 12,
-   "p25": 9540,
-   "mediana": 9924
-  },
-  "ratio_mercado": 0.994,
-  "motivo": "precio normal (99 % del cuartil bajo de 216570)"
- },
- {
-  "fecha": "2026-12-08T20:10:15.105713+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 26 69173 Vintage Champagne Diamond Steel Yellow Gold Ladies Watch",
-  "total": 6425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257890711772",
-  "item_id": "v1|257890711772|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 20,
-   "p25": 4259,
-   "mediana": 4629
-  },
-  "ratio_mercado": 1.509,
-  "motivo": "precio normal (151 % del cuartil bajo de 69173)"
- },
- {
   "fecha": "2026-12-08T20:25:15.258040+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Ladies Date 26mm Gold & S/S Watch 6917",
@@ -10919,5 +10759,159 @@
   },
   "ratio_mercado": 1.083,
   "motivo": "precio normal (108 % del cuartil bajo de 25807KN)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 Rolex Submariner Date 116610LN Black Ceramic 40mm Steel Watch Box & Papers",
+  "total": 11975.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/137998819073",
+  "item_id": "v1|137998819073|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 59,
+   "p25": 12650,
+   "mediana": 13499
+  },
+  "ratio_mercado": 0.947,
+  "motivo": "precio normal (95 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Rolex",
+  "titulo": "UNWORN Rolex GMT II 40mm 126711CHNR RootBeer 2026",
+  "total": 22499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147723106244",
+  "item_id": "v1|147723106244|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 96,
+   "p25": 20495,
+   "mediana": 21534
+  },
+  "ratio_mercado": 1.098,
+  "motivo": "precio normal (110 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea Dweller Deepsea Stainless Steel Watch 116660",
+  "total": 9000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407425088372",
+  "item_id": "v1|407425088372|0",
+  "referencia": "116660",
+  "mercado": {
+   "n": 51,
+   "p25": 10185,
+   "mediana": 11999
+  },
+  "ratio_mercado": 0.884,
+  "motivo": "precio normal (88 % del cuartil bajo de 116660)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Rolex",
+  "titulo": "42011: Rolex Ladies Datejust 31, Ref. 278273, Full Set 2026 UNWORN",
+  "total": 23000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900161115628",
+  "item_id": "v1|900161115628|0",
+  "referencia": "278273",
+  "mercado": {
+   "n": 14,
+   "p25": 18685,
+   "mediana": 19460
+  },
+  "ratio_mercado": 1.231,
+  "motivo": "precio normal (123 % del cuartil bajo de 278273)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Americaine Midsize Yellow Gold Mens Watch W2603556 Box Card",
+  "total": 9280.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940159402012",
+  "item_id": "v1|940159402012|0",
+  "referencia": "W2603556",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tank Américaine Midsize (Medium) en oro amarillo de 18k, cuarzo, esfera plateada con números romanos y corona de espinela azul",
+   "referencia": "W2603556",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido US$9,280 está muy por encima del rango de venta real (~US$5,500-6,500 con caja y papeles); la correa rosa de la foto podría no ser la original."
+  },
+  "motivo": "triage: Precio pedido US$9,280 está muy por encima del rango de venta real (~US$5,500-6,500 con caja y papeles); la correa rosa de la foto podría no ser la original. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank WSTA0041 4323 25mm Large Silver Roman Steel Quartz Ladies Watch",
+  "total": 3425.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869154071",
+  "item_id": "v1|267869154071|0",
+  "referencia": "WSTA0041",
+  "mercado": {
+   "n": 4,
+   "p25": 3599,
+   "mediana": 3600
+  },
+  "triage": {
+   "modelo": "Cartier Tank Must (Large, esfera plateada con números romanos negros, correa de piel negra)",
+   "referencia": "WSTA0041",
+   "precio_justo_usd": 2100,
+   "interesante": false,
+   "nota": "Precio pedido de US$3425 supera el retail de esta referencia; en uso y sin caja ni papeles se vende bastante por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$3425 supera el retail de esta referencia; en uso y sin caja ni papeles se vende bastante por debajo. (justo 2100)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Cartier",
+  "titulo": "2013 Cartier W6900256 Ballon Bleu 28mm 18k Rose Gold Quartz Lady's  Watch",
+  "total": 5988.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407425081974",
+  "item_id": "v1|407425081974|0",
+  "referencia": "W6900256",
+  "mercado": {
+   "n": 3,
+   "p25": 6055,
+   "mediana": 7003
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 28mm oro rosa 18k, cuarzo, esfera plateada con numerales romanos",
+   "referencia": "W6900256",
+   "precio_justo_usd": 4900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,988 con envío está por encima de lo que se vende realmente este modelo usado, aunque el oro rosa sostiene bien el valor; sin caja y papeles la estimación baja aún más."
+  },
+  "motivo": "triage: Precio pedido de US$5,988 con envío está por encima de lo que se vende realmente este modelo usado, aunque el oro rosa sostiene bien el valor; sin caja y papeles la estimación baja aún más. (justo 4900)"
+ },
+ {
+  "fecha": "2026-12-10T19:41:38.737460+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Jumbo XL ' Stepped Case' Ref. 551211 27x37mm",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869149558",
+  "item_id": "v1|267869149558|0",
+  "triage": {
+   "modelo": "Cartier Tank Must XL (Tank Louis XL, caja escalonada) en chapado de oro/vermeil, esfera crema con números romanos y correa de cuero marrón",
+   "referencia": null,
+   "precio_justo_usd": 1800,
+   "interesante": false,
+   "nota": "El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles."
+  },
+  "motivo": "triage: El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles. (justo 1800)"
  }
 ]
