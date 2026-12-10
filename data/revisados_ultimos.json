@@ -1,103 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T00:25:23.587003+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920233792233",
-  "item_id": "v1|920233792233|0",
-  "triage": {
-   "modelo": "Tudor Oyster Prince Oysterdate Ranger (vintage, esfera negra con indices aplicados y manecillas luminosas naranjas)",
-   "referencia": "9050",
-   "precio_justo_usd": 2800,
-   "interesante": true,
-   "nota": "Precio ~46% bajo estimado de venta cerrada para ref. 9050 vintage en buen estado; verificar esfera, manecillas, fecha y autenticidad antes de comprar."
-  },
-  "referencia": "9050",
-  "mercado": {
-   "n": 5,
-   "p25": 2918,
-   "mediana": 2925
-  },
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 2800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Bueno, con desgaste normal de reloj vintage; el cristal y la caja parecen limpios y la lume muestra pátina homogénea"
-  },
-  "ratio_justo": 0.536,
-  "motivo": "ALERTA"
- },
- {
-  "fecha": "2026-12-09T00:40:23.996224+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona UNWORN 2026- Pikachu YML 40mm Golden Index Oyster Wood 126508",
-  "total": 73495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198855064733",
-  "item_id": "v1|198855064733|0",
-  "referencia": "126508",
-  "mercado": {
-   "n": 15,
-   "p25": 81499,
-   "mediana": 82808
-  },
-  "ratio_mercado": 0.902,
-  "motivo": "precio normal (90 % del cuartil bajo de 126508)"
- },
- {
-  "fecha": "2026-12-09T00:40:23.996224+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller 42mm UNWORN 2026- Chocolate Brown Index Jubilee Wood 336935",
-  "total": 76695.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198855064734",
-  "item_id": "v1|198855064734|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm, bisel de Everose con esfera chocolate (la foto parece mostrar un Datejust de menor tamaño)",
-   "referencia": "336935",
-   "precio_justo_usd": 32000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para un Sky-Dweller 336935 nuevo; además la foto no coincide con el modelo del título."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un Sky-Dweller 336935 nuevo; además la foto no coincide con el modelo del título. (justo 32000)"
- },
- {
-  "fecha": "2026-12-09T00:40:23.996224+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date 36mm UNWORN 2026 Green Baguette Diamond President Wood 128238",
-  "total": 61895.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198855064738",
-  "item_id": "v1|198855064738|0",
-  "referencia": "128238",
-  "mercado": {
-   "n": 9,
-   "p25": 57197,
-   "mediana": 62000
-  },
-  "ratio_mercado": 1.082,
-  "motivo": "precio normal (108 % del cuartil bajo de 128238)"
- },
- {
-  "fecha": "2026-12-09T00:40:23.996224+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex Datejust 41 Wimbledon Jubilee 126333 Complete Set",
-  "total": 17569.13,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287788111799",
-  "item_id": "v1|287788111799|0",
-  "referencia": "126333",
-  "mercado": {
-   "n": 28,
-   "p25": 14395,
-   "mediana": 14950
-  },
-  "ratio_mercado": 1.221,
-  "motivo": "precio normal (122 % del cuartil bajo de 126333)"
- },
- {
   "fecha": "2026-12-09T00:40:23.996224+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 40mm Black Dial/Bezel Auto Steel Bracelet Box Book",
@@ -10846,5 +10748,90 @@
    "nota": "El precio pedido de US$10,887 está muy por encima del valor de mercado de este modelo de cuarzo de acero, que suele venderse entre US$2,000 y US$2,600 según estado, caja y papeles."
   },
   "motivo": "triage: El precio pedido de US$10,887 está muy por encima del valor de mercado de este modelo de cuarzo de acero, que suele venderse entre US$2,000 y US$2,600 según estado, caja y papeles. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-10T22:41:49.994264+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Datejust Ref. 126231 – 36mm Everose Gold & Stainless | MOP | Fullset",
+  "total": 19750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840210356214",
+  "item_id": "v1|840210356214|0",
+  "referencia": "126231",
+  "mercado": {
+   "n": 28,
+   "p25": 16025,
+   "mediana": 17020
+  },
+  "ratio_mercado": 1.232,
+  "motivo": "precio normal (123 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-10T22:41:49.994264+00:00",
+  "marca": "Rolex",
+  "titulo": "UNWORN WOOD CARD  Rolex Daytona 40mm 126500LN 2026",
+  "total": 36999.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147723232675",
+  "item_id": "v1|147723232675|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 29,
+   "p25": 33990,
+   "mediana": 38050
+  },
+  "ratio_mercado": 1.089,
+  "motivo": "precio normal (109 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-10T22:41:49.994264+00:00",
+  "marca": "Rolex",
+  "titulo": "1956 Rolex Precision 9181 Ladies Watch 18K Gold Case 14K Rope Bracelet 7.75\" Box",
+  "total": 7535.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137999055978",
+  "item_id": "v1|137999055978|0",
+  "triage": {
+   "modelo": "Rolex Precision ref. 9181 (dama, vintage, años 50-60, caja de oro 18K)",
+   "referencia": "9181",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "Reloj de dama manual vintage; el precio pedido de US$7535 está muy por encima de lo que se vende realmente, aunque el oro y la pulsera pesan en el valor."
+  },
+  "motivo": "triage: Reloj de dama manual vintage; el precio pedido de US$7535 está muy por encima de lo que se vende realmente, aunque el oro y la pulsera pesan en el valor. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-10T22:41:49.994264+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 116660 Sea-Dweller Deepsea 44mm James Cameron Oyster Box and Papers 2016",
+  "total": 14500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801028577209",
+  "item_id": "v1|801028577209|0",
+  "referencia": "116660",
+  "mercado": {
+   "n": 51,
+   "p25": 10185,
+   "mediana": 11999
+  },
+  "ratio_mercado": 1.424,
+  "motivo": "precio normal (142 % del cuartil bajo de 116660)"
+ },
+ {
+  "fecha": "2026-12-10T22:41:49.994264+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Small 18K Yellow Gold & Steel Quartz W51007Q4 2384",
+  "total": 4855.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227656417655",
+  "item_id": "v1|227656417655|0",
+  "referencia": "2384",
+  "mercado": {
+   "n": 33,
+   "p25": 3785,
+   "mediana": 4095
+  },
+  "ratio_mercado": 1.283,
+  "motivo": "precio normal (128 % del cuartil bajo de 2384)"
  }
 ]
