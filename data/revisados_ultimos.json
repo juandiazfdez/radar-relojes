@@ -1,69 +1,6 @@
 [
  {
   "fecha": "2026-12-08T19:40:15.345047+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 68288G",
-  "total": 23990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840203733083",
-  "item_id": "v1|840203733083|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 con bisel de diamantes, pulsera President (oro de 18 k, aspecto rosado/champán en la foto)",
-   "referencia": "68288G (según el título; no verificable solo con la imagen)",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Precio pedido bastante por encima de lo que se cierra hoy para un Datejust 31 de oro de 18 k con bisel de diamantes; la referencia y el color del oro deben verificarse."
-  },
-  "motivo": "triage: Precio pedido bastante por encima de lo que se cierra hoy para un Datejust 31 de oro de 18 k con bisel de diamantes; la referencia y el color del oro deben verificarse. (justo 16000)"
- },
- {
-  "fecha": "2026-12-08T19:40:15.345047+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust, President Bracelet, White Diamond Dial, Yellow Gold, 179158",
-  "total": 26564.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/801020040744",
-  "item_id": "v1|801020040744|0",
-  "referencia": "179158",
-  "mercado": {
-   "n": 4,
-   "p25": 32040,
-   "mediana": 32735
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, oro amarillo, bisel de diamantes, esfera de nácar blanco con marcadores de diamantes, brazalete President",
-   "referencia": "179158",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26.564 muy por encima del valor de venta real de esta referencia en oro amarillo, aunque sea reacondicionado por el vendedor."
-  },
-  "motivo": "triage: Precio pedido de US$26.564 muy por encima del valor de venta real de esta referencia en oro amarillo, aunque sea reacondicionado por el vendedor. (justo 15000)"
- },
- {
-  "fecha": "2026-12-08T19:40:15.345047+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay One 31mm Stainless Steel M79600-0003",
-  "total": 3995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880190362830",
-  "item_id": "v1|880190362830|0",
-  "referencia": "M79600-0003",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay One 31 mm, acero, esfera plateada/champán con brazalete Jubilee (identificación aproximada por la foto)",
-   "referencia": "M79600-0003 (según título; no verificable en la imagen)",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido por encima del estimado de mercado gris para una pieza nueva con caja y papeles; no hay descuento claro del 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima del estimado de mercado gris para una pieza nueva con caja y papeles; no hay descuento claro del 15 %. (justo 3600)"
- },
- {
-  "fecha": "2026-12-08T19:40:15.345047+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay Chronograph 79360N Bund",
   "total": 4365.0,
@@ -10919,5 +10856,56 @@
   },
   "ratio_mercado": 1.087,
   "motivo": "precio normal (109 % del cuartil bajo de 126603)"
+ },
+ {
+  "fecha": "2026-12-10T18:56:38.814996+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust President 18k White Gold Pave Diamond & Sapphire 31mm Watch 68279",
+  "total": 24900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117564586224",
+  "item_id": "v1|117564586224|0",
+  "referencia": "68279",
+  "mercado": {
+   "n": 11,
+   "p25": 17580,
+   "mediana": 17905
+  },
+  "ratio_mercado": 1.416,
+  "motivo": "precio normal (142 % del cuartil bajo de 68279)"
+ },
+ {
+  "fecha": "2026-12-10T18:56:38.814996+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust President 18k Yellow Gold Diamond Iced Out Ruby 31mm Watch 68278",
+  "total": 29900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117564581160",
+  "item_id": "v1|117564581160|0",
+  "referencia": "68278",
+  "mercado": {
+   "n": 39,
+   "p25": 19630,
+   "mediana": 21358
+  },
+  "ratio_mercado": 1.523,
+  "motivo": "precio normal (152 % del cuartil bajo de 68278)"
+ },
+ {
+  "fecha": "2026-12-10T18:56:38.814996+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Datejust 31, 68278, Yellow Gold, President Bracelet, White Roma...",
+  "total": 21457.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/801028035948",
+  "item_id": "v1|801028035948|0",
+  "referencia": "68278",
+  "mercado": {
+   "n": 39,
+   "p25": 19630,
+   "mediana": 21358
+  },
+  "ratio_mercado": 1.093,
+  "motivo": "precio normal (109 % del cuartil bajo de 68278)"
  }
 ]
