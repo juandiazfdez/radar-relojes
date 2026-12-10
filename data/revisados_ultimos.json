@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-07T22:54:30.442145+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 14270 Explorer 36mm Stainless Steel Watch W-Series",
-  "total": 7400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960285272811",
-  "item_id": "v1|960285272811|0",
-  "referencia": "14270",
-  "mercado": {
-   "n": 1,
-   "p25": 6500,
-   "mediana": 6500
-  },
-  "triage": {
-   "modelo": "Rolex Explorer 36 mm (acero, esfera negra)",
-   "referencia": "14270",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Referencia 14270 de producción tardía (serie W), con precio de venta cerrada típico de unos US$6.000-7.500 según estado, caja y papeles; el pedido de US$7.400 con envío está por encima de ese rango."
-  },
-  "motivo": "triage: Referencia 14270 de producción tardía (serie W), con precio de venta cerrada típico de unos US$6.000-7.500 según estado, caja y papeles; el pedido de US$7.400 con envío está por encima de ese rango. (justo 6800)"
- },
- {
-  "fecha": "2026-12-07T22:54:30.442145+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller 336934 Stainless Steel Green 42mm Oyster",
-  "total": 23995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940152584413",
-  "item_id": "v1|940152584413|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller, Oystersteel y oro blanco, esfera verde menta, bisel acanalado",
-   "referencia": "336934",
-   "precio_justo_usd": 25500,
-   "interesante": false,
-   "nota": "Precio pedido unos 6% bajo el valor estimado de venta real; el título dice acero inoxidable, pero la referencia 336934 es acero con oro blanco. No puedo verificar autenticidad desde la foto."
-  },
-  "motivo": "triage: Precio pedido unos 6% bajo el valor estimado de venta real; el título dice acero inoxidable, pero la referencia 336934 es acero con oro blanco. No puedo verificar autenticidad desde la foto. (justo 25500)"
- },
- {
-  "fecha": "2026-12-07T22:54:30.442145+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Women’s Gold-Tone Analog Dress Watch, Roman Dial, Metal Bracelet",
   "total": 3120.0,
   "condicion": "Pre-owned - Good",
@@ -10955,5 +10915,39 @@
   },
   "ratio_mercado": 1.096,
   "motivo": "precio normal (110 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-10T00:56:07.756378+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex Submariner Date Bluesy 116613LB 40MM Blue Two-Tone 18K Yg Box Paper",
+  "total": 14899.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137997120796",
+  "item_id": "v1|137997120796|0",
+  "referencia": "116613LB",
+  "mercado": {
+   "n": 62,
+   "p25": 15200,
+   "mediana": 15995
+  },
+  "ratio_mercado": 0.98,
+  "motivo": "precio normal (98 % del cuartil bajo de 116613LB)"
+ },
+ {
+  "fecha": "2026-12-10T00:56:07.756378+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Sky-Dweller 336934 42MM Blue Fluted Oyster Steel Box Paper",
+  "total": 23500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117563623718",
+  "item_id": "v1|117563623718|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller 42 mm acero Oyster, bisel acanalado, esfera azul",
+   "referencia": "336934",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Modelo de acero con esfera azul y caja/papeles; el precio pedido está en línea con el mercado secundario, sin descuento de al menos 15 %. El '2026' del título no es un año de producción verificable."
+  },
+  "motivo": "triage: Modelo de acero con esfera azul y caja/papeles; el precio pedido está en línea con el mercado secundario, sin descuento de al menos 15 %. El '2026' del título no es un año de producción verificable. (justo 22000)"
  }
 ]
