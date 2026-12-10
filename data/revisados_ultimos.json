@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T10:55:02.112606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust II 40mm Stainless Bust Down",
-  "total": 4900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128239871811",
-  "item_id": "v1|128239871811|0",
-  "triage": {
-   "modelo": "Rolex Datejust (acero, bisel y pulsera con diamantes, esfera pavé con numerales romanos; personalización 'iced-out' de terceros)",
-   "referencia": "Probablemente 126300 (Datejust 41), no 40mm como indica el título; no verificable en la foto",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Modificación con diamantes que reduce la liquidez; sin caja, papeles ni número de serie visibles, y el precio pedido no supera en ≥15 % el valor real de una pieza así."
-  },
-  "motivo": "triage: Modificación con diamantes que reduce la liquidez; sin caja, papeles ni número de serie visibles, y el precio pedido no supera en ≥15 % el valor real de una pieza así. (justo 5500)"
- },
- {
-  "fecha": "2026-12-08T11:40:02.099901+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Two Tone Black And Gold",
-  "total": 11700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960287107079",
-  "item_id": "v1|960287107079|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date, acero y oro amarillo de 18k, bisel negro",
-   "referencia": "16613",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para la 16613 bicolor, pero sin ver año, papeles ni caja no se puede verificar la autenticidad ni el estado real."
-  },
-  "motivo": "triage: Precio cercano al mercado para la 16613 bicolor, pero sin ver año, papeles ni caja no se puede verificar la autenticidad ni el estado real. (justo 12000)"
- },
- {
-  "fecha": "2026-12-08T12:10:02.436428+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Classic Date 21013 38mm Two Tone Auto",
-  "total": 1285.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267866856508",
-  "item_id": "v1|267866856508|0",
-  "referencia": "21013",
-  "mercado": {
-   "n": 1,
-   "p25": 1750,
-   "mediana": 1750
-  },
-  "triage": {
-   "modelo": "Tudor Classic Date (bicolor acero y oro, bisel acanalado, esfera champán texturizada)",
-   "referencia": "21013",
-   "precio_justo_usd": 1500,
-   "interesante": false,
-   "nota": "El precio de US$1285 está unos 14% por debajo de un valor estimado conservador; no alcanza el 15% necesario, y el estado 'Good' sin detalles de caja o papeles limita la oferta."
-  },
-  "motivo": "triage: El precio de US$1285 está unos 14% por debajo de un valor estimado conservador; no alcanza el 15% necesario, y el estado 'Good' sin detalles de caja o papeles limita la oferta. (justo 1500)"
- },
- {
-  "fecha": "2026-12-08T12:40:02.400218+00:00",
-  "marca": "Rolex",
-  "titulo": "$30,000 REF 69178 ROLEX DATEJUST Diamond 18k Yellow Gold LADIES PRESIDENT WATCH",
-  "total": 10859.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237235187347",
-  "item_id": "v1|237235187347|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 6000
-  },
-  "ratio_mercado": 1.992,
-  "motivo": "precio normal (199 % del cuartil bajo de 69178)"
- },
- {
   "fecha": "2026-12-08T13:40:02.007759+00:00",
   "marca": "Rolex",
   "titulo": "1944 Rolex Oyster Perpetual 3696 BubbleBack Watch 9K Rose Gold Case Wristwatch",
@@ -10932,5 +10858,91 @@
    "nota": "Precio pedido por encima del mercado gris para un 25600TB nuevo con papeles; el sticker de noviembre 2026 y la foto de baja resolución requieren verificación de autenticidad."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para un 25600TB nuevo con papeles; el sticker de noviembre 2026 y la foto de baja resolución requieren verificación de autenticidad. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-10T15:56:39.469455+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date Men's Black Watch - 128235",
+  "total": 32975.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/237240181886",
+  "item_id": "v1|237240181886|0",
+  "referencia": "128235",
+  "mercado": {
+   "n": 10,
+   "p25": 53999,
+   "mediana": 62392
+  },
+  "ratio_mercado": 0.611,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 0,
+   "riesgo_autenticidad": "alto",
+   "estado": "Anunciado como nuevo con caja y papeles; las fotos muestran signos claros de réplica"
+  },
+  "motivo": "Claude descarto: Precio de US$32,975 frente a una mediana pedida de ~US$62k y un cuartil bajo de ~US$54k para el 128235 en Everose. Un descuento de ~40-45 % sobre el mercado en un Rolex de oro macizo es una señal típica de réplica o estafa, no una oportunidad.; Fotos probablemente de réplica: el título dice 'Black Watch' pero la esfera es chocolate/marrón. El anuncio mezcla datos incoherentes."
+ },
+ {
+  "fecha": "2026-12-10T15:56:39.469455+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Wimbledon Steel White Gold (126334)",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801027532707",
+  "item_id": "v1|801027532707|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10389,
+   "mediana": 11944
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 Wimbledon, acero y oro blanco (bisel estriado)",
+   "referencia": "126334",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "Precio pedido de US$16.500 por encima del valor de venta cerrada estimado para esta referencia con esfera Wimbledon; no aparece como oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$16.500 por encima del valor de venta cerrada estimado para esta referencia con esfera Wimbledon; no aparece como oportunidad. (justo 15000)"
+ },
+ {
+  "fecha": "2026-12-10T15:56:39.469455+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont  WSSA0022,Steel,Silver Roman Dial, BOX & PAPERS",
+  "total": 5250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336937031017",
+  "item_id": "v1|336937031017|0",
+  "referencia": "WSSA0022",
+  "mercado": {
+   "n": 3,
+   "p25": 4795,
+   "mediana": 5015
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont (tamaño grande, caja de acero, esfera plateada con números romanos, correa de piel negra)",
+   "referencia": "WSSA0022",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido de US$5.250 queda por encima de lo que se vende realmente este modelo de usado con caja y papeles; no parece oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$5.250 queda por encima de lo que se vende realmente este modelo de usado con caja y papeles; no parece oportunidad. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-10T15:56:39.469455+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 AUGUST Tudor Pelagos Black Titanium 25600TN 42mm Watch With Box and Papers",
+  "total": 4099.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267868994505",
+  "item_id": "v1|267868994505|0",
+  "referencia": "25600TN",
+  "mercado": {
+   "n": 7,
+   "p25": 4400,
+   "mediana": 4599
+  },
+  "ratio_mercado": 0.932,
+  "motivo": "precio normal (93 % del cuartil bajo de 25600TN)"
  }
 ]
