@@ -1,69 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T20:25:15.258040+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ladies Date 26mm Gold & S/S Watch 6917",
-  "total": 3770.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237236096765",
-  "item_id": "v1|237236096765|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 45,
-   "p25": 3990,
-   "mediana": 4066
-  },
-  "ratio_mercado": 0.945,
-  "motivo": "precio normal (94 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-08T20:25:15.258040+00:00",
-  "marca": "Cartier",
-  "titulo": "2011 Cartier WH100351 ref. 2788 Santos 31mm 18k Rose Gold Unisex Quartz Watch",
-  "total": 13988.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407420243408",
-  "item_id": "v1|407420243408|0",
-  "referencia": "WH100351",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont mediano, oro rosa 18k con bisel de diamantes, esfera blanca de números romanos, correa de cocodrilo negra",
-   "referencia": "WH100351",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "El título menciona ref. 2788, que no coincide con WH100351 ni con el modelo de la foto; el precio pedido está por encima del mercado para esta versión con diamantes."
-  },
-  "motivo": "triage: El título menciona ref. 2788, que no coincide con WH100351 ni con el modelo de la foto; el precio pedido está por encima del mercado para esta versión con diamantes. (justo 10500)"
- },
- {
-  "fecha": "2026-12-08T20:40:14.951074+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex datejust 16220",
-  "total": 4999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880190450197",
-  "item_id": "v1|880190450197|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 37,
-   "p25": 6000,
-   "mediana": 6855
-  },
-  "ratio_mercado": 0.833,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 5200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, desgaste visible; cristal y cyclops con aspecto dudoso, sin fotos del fondo ni de la caja entre los cuernos"
-  },
-  "ratio_justo": 0.962,
-  "motivo": "precio normal segun revision (96 % del justo 5200)"
- },
- {
   "fecha": "2026-12-08T20:40:14.951074+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Day-Date 40 Green Ombre 228238-0069 Box and Papers",
@@ -10913,5 +10849,62 @@
    "nota": "El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles."
   },
   "motivo": "triage: El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles. (justo 1800)"
+ },
+ {
+  "fecha": "2026-12-10T19:56:38.832311+00:00",
+  "marca": "Rolex",
+  "titulo": "2006 Rolex Daytona Grey Index 2-Tone Yellow Gold/Steel 40mm 116523 Box/Papers",
+  "total": 19000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237240563993",
+  "item_id": "v1|237240563993|0",
+  "referencia": "116523",
+  "mercado": {
+   "n": 47,
+   "p25": 19590,
+   "mediana": 20990
+  },
+  "ratio_mercado": 0.97,
+  "motivo": "precio normal (97 % del cuartil bajo de 116523)"
+ },
+ {
+  "fecha": "2026-12-10T19:56:38.832311+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 1926 - Ref. 91650 - 41mm Stainless Steel",
+  "total": 2495.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/287791551498",
+  "item_id": "v1|287791551498|0",
+  "referencia": "91650",
+  "mercado": {
+   "n": 2,
+   "p25": 2195,
+   "mediana": 2245
+  },
+  "triage": {
+   "modelo": "Tudor 1926",
+   "referencia": "91650",
+   "precio_justo_usd": 2700,
+   "interesante": false,
+   "nota": "Esfera negra texturizada con numeración arábiga, fecha y calibre automático; el precio está unos 8 % por debajo del valor estimado, sin llegar al umbral del 15 %, y 'New with imperfections' justifica parte del descuento."
+  },
+  "motivo": "triage: Esfera negra texturizada con numeración arábiga, fecha y calibre automático; el precio está unos 8 % por debajo del valor estimado, sin llegar al umbral del 15 %, y 'New with imperfections' justifica parte del descuento. (justo 2700)"
+ },
+ {
+  "fecha": "2026-12-10T19:56:38.832311+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Ranger 39 M79950-0001",
+  "total": 2999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128244474516",
+  "item_id": "v1|128244474516|0",
+  "referencia": "M79950-0001",
+  "mercado": {
+   "n": 6,
+   "p25": 2956,
+   "mediana": 3597
+  },
+  "ratio_mercado": 1.015,
+  "motivo": "precio normal (101 % del cuartil bajo de M79950-0001)"
  }
 ]
