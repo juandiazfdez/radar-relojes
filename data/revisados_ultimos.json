@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T05:09:53.526190+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1675 GMT-Master Pepsi Vintage 1965-1966 ",
-  "total": 11500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/168912582551",
-  "item_id": "v1|168912582551|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master 1675 (posible Pepsi, 1965-1966)",
-   "referencia": "1675",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "La foto no confirma el bisel Pepsi rojo/azul y el estado 'Fair' sugiere posibles piezas no originales o restauración. Sin verificar bisel, esfera y punteros, el descuento no es claro."
-  },
-  "motivo": "triage: La foto no confirma el bisel Pepsi rojo/azul y el estado 'Fair' sugiere posibles piezas no originales o restauración. Sin verificar bisel, esfera y punteros, el descuento no es claro. (justo 14000)"
- },
- {
-  "fecha": "2026-12-08T05:09:53.526190+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Monarch 2639W1A0U Complete Set w/Box and Papers",
-  "total": 6995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147719116950",
-  "item_id": "v1|147719116950|0",
-  "triage": {
-   "modelo": "Tudor Monarch (esfera crema, numerales arábigos, segundero pequeño a las 6, brazalete de acero)",
-   "referencia": null,
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "El precio pedido de US$6995 supera con creces el retail de un Monarch de acero nuevo, y la referencia 2639W1A0U no encaja con el formato habitual de Tudor, así que conviene verificar el número y la autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: El precio pedido de US$6995 supera con creces el retail de un Monarch de acero nuevo, y la referencia 2639W1A0U no encaja con el formato habitual de Tudor, así que conviene verificar el número y la autenticidad antes de cualquier oferta. (justo 3400)"
- },
- {
   "fecha": "2026-12-08T05:39:52.974015+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Roadster XL W62027Z1 Men's Watch Swiss Automatic 18K Yellow Gold & Steel",
@@ -10932,5 +10898,45 @@
    "nota": "Precio pedido de US$2765 muy por encima del valor de venta cerrada de este modelo de cuarzo en acero usado; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$2765 muy por encima del valor de venta cerrada de este modelo de cuarzo en acero usado; no es una oportunidad. (justo 1500)"
+ },
+ {
+  "fecha": "2026-12-10T14:26:38.679949+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 26 Blue 176200-0017",
+  "total": 6180.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/840209227461",
+  "item_id": "v1|840209227461|0",
+  "referencia": "176200",
+  "mercado": {
+   "n": 1,
+   "p25": 8999,
+   "mediana": 8999
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 26 esfera azul (acero)",
+   "referencia": "176200-0017",
+   "precio_justo_usd": 6500,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario, sin descuento del 15%. La foto muestra caja y papeles, pero el listado dice 'sin caja ni papeles'; hay que aclararlo y verificar autenticidad."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario, sin descuento del 15%. La foto muestra caja y papeles, pero el listado dice 'sin caja ni papeles'; hay que aclararlo y verificar autenticidad. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-10T14:26:38.679949+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 New Tudor Pelagos Ultra 11/26 Ref. 2543C1A7NU",
+  "total": 5848.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257892974701",
+  "item_id": "v1|257892974701|0",
+  "triage": {
+   "modelo": "Tudor Pelagos (titanio, bisel negro, brazalete metálico); el nombre 'Ultra' del título no lo confirmo",
+   "referencia": null,
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado gris para un Pelagos nuevo; la referencia 2543C1A7NU y la variante 'Ultra' no coinciden con la línea conocida, así que conviene verificar."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado gris para un Pelagos nuevo; la referencia 2543C1A7NU y la variante 'Ultra' no coinciden con la línea conocida, así que conviene verificar. (justo 4000)"
  }
 ]
