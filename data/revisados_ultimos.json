@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-08T01:54:41.047395+00:00",
-  "marca": "Rolex",
-  "titulo": "May 2026 Brand New Rolex 40mm 127334 Land Dweller Watch Stainless Steel Full Set",
-  "total": 22495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168912287721",
-  "item_id": "v1|168912287721|0",
-  "referencia": "127334",
-  "mercado": {
-   "n": 18,
-   "p25": 24525,
-   "mediana": 24950
-  },
-  "ratio_mercado": 0.917,
-  "motivo": "precio normal (92 % del cuartil bajo de 127334)"
- },
- {
-  "fecha": "2026-12-08T01:54:41.047395+00:00",
   "marca": "Cartier",
   "titulo": "Mossinate Cartier Watch",
   "total": 2000.0,
@@ -10957,5 +10940,28 @@
    "nota": "Precio pedido de US$4630 por encima del valor de venta cerrada estimado para esta referencia en estado excelente; el título es genérico y no confirma referencia, año ni papeles."
   },
   "motivo": "triage: Precio pedido de US$4630 por encima del valor de venta cerrada estimado para esta referencia en estado excelente; el título es genérico y no confirma referencia, año ni papeles. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-10T09:11:27.219945+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller Deepsea 44mm 136668lb Yellow Gold  2025",
+  "total": 58999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147722373037",
+  "item_id": "v1|147722373037|0",
+  "referencia": "136668LB",
+  "mercado": {
+   "n": 2,
+   "p25": 62999,
+   "mediana": 63999
+  },
+  "triage": {
+   "modelo": "Rolex Sea-Dweller Deepsea 44 mm en oro amarillo, esfera azul",
+   "referencia": "136668LB",
+   "precio_justo_usd": 50000,
+   "interesante": false,
+   "nota": "Precio pedido US$58,999 está por encima del valor de mercado estimado para esta referencia en oro; la foto no permite confirmar la referencia ni el año."
+  },
+  "motivo": "triage: Precio pedido US$58,999 está por encima del valor de mercado estimado para esta referencia en oro; la foto no permite confirmar la referencia ni el año. (justo 50000)"
  }
 ]
