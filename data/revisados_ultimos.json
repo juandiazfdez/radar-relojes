@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T22:54:30.442145+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Women’s Gold-Tone Analog Dress Watch, Roman Dial, Metal Bracelet",
-  "total": 3120.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880184933636",
-  "item_id": "v1|880184933636|0",
-  "triage": {
-   "modelo": "Reloj de dama de tono dorado con brazalete de malla tejida; no se aprecian marcas de Rolex (posible reloj de moda sin marca identificable)",
-   "referencia": null,
-   "precio_justo_usd": 150,
-   "interesante": false,
-   "nota": "Rolex no fabrica modelos 'gold-tone' con esfera romana y brazalete de malla sin referencia visible; el listado parece engañoso y el precio de US$3120 está muy por encima del valor de un reloj de moda chapado."
-  },
-  "motivo": "triage: Rolex no fabrica modelos 'gold-tone' con esfera romana y brazalete de malla sin referencia visible; el listado parece engañoso y el precio de US$3120 está muy por encima del valor de un reloj de moda chapado. (justo 150)"
- },
- {
-  "fecha": "2026-12-07T22:54:30.442145+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Two Tone 18k & Stainless Santos Demoiselle 20mm Quartz Watch Ref. 2698",
-  "total": 5506.75,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/117561091652",
-  "item_id": "v1|117561091652|0",
-  "referencia": "2698",
-  "mercado": {
-   "n": 5,
-   "p25": 3720,
-   "mediana": 4495
-  },
-  "ratio_mercado": 1.48,
-  "motivo": "precio normal (148 % del cuartil bajo de 2698)"
- },
- {
   "fecha": "2026-12-07T23:09:41.394480+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex Datejust 41, White Jubilee, Unworn Full Set, 126300-0006",
@@ -10949,5 +10915,45 @@
    "nota": "Modelo de acero con esfera azul y caja/papeles; el precio pedido está en línea con el mercado secundario, sin descuento de al menos 15 %. El '2026' del título no es un año de producción verificable."
   },
   "motivo": "triage: Modelo de acero con esfera azul y caja/papeles; el precio pedido está en línea con el mercado secundario, sin descuento de al menos 15 %. El '2026' del título no es un año de producción verificable. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-10T01:11:08.252800+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere W2pn0019 2-Tone Medium Watch 2026 Unused Gold & Steel Box/Card",
+  "total": 10530.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/377719363415",
+  "item_id": "v1|377719363415|0",
+  "referencia": "W2PN0019",
+  "mercado": {
+   "n": 2,
+   "p25": 11400,
+   "mediana": 13050
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier Medium 2-Tone (acero y oro amarillo), cuarzo, con brazalete de dos tonos",
+   "referencia": "W2PN0019",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido de US$10,530 muy por encima del valor de mercado gris para este modelo nuevo con caja y papeles (aprox. US$5,500-6,300). El título dice 2026, que no es un año de producción verificable."
+  },
+  "motivo": "triage: Precio pedido de US$10,530 muy por encima del valor de mercado gris para este modelo nuevo con caja y papeles (aprox. US$5,500-6,300). El título dice 2026, que no es un año de producción verificable. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-10T01:11:08.252800+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79360N-001",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336936192743",
+  "item_id": "v1|336936192743|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 68,
+   "p25": 4550,
+   "mediana": 4822
+  },
+  "ratio_mercado": 0.989,
+  "motivo": "precio normal (99 % del cuartil bajo de 79360N)"
  }
 ]
