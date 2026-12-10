@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T01:39:40.600905+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Harrods on Jubilee 79230G Excellent Full Set 2023",
-  "total": 6450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287786147252",
-  "item_id": "v1|287786147252|0",
-  "referencia": "79230G",
-  "mercado": {
-   "n": 3,
-   "p25": 4850,
-   "mediana": 4950
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay Harrods (bisel verde, brazalete Jubilee, edición especial 2023)",
-   "referencia": "79230G (según el título; no verificable en la foto)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$6,450 está muy por encima de lo que se vende este modelo de segunda mano, aunque tenga set completo; no parece replica, pero el precio no es atractivo."
-  },
-  "motivo": "triage: Precio pedido de US$6,450 está muy por encima de lo que se vende este modelo de segunda mano, aunque tenga set completo; no parece replica, pero el precio no es atractivo. (justo 5000)"
- },
- {
   "fecha": "2026-12-08T01:54:41.047395+00:00",
   "marca": "Rolex",
   "titulo": "May 2026 Brand New Rolex 40mm 127334 Land Dweller Watch Stainless Steel Full Set",
@@ -10963,5 +10940,22 @@
   },
   "ratio_mercado": 1.044,
   "motivo": "precio normal (104 % del cuartil bajo de W5330003)"
+ },
+ {
+  "fecha": "2026-12-10T08:56:26.737292+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Timepiece Automatic Swiss Watch Men's Luxury Watch Date Silver",
+  "total": 4629.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237239458812",
+  "item_id": "v1|237239458812|0",
+  "triage": {
+   "modelo": "Cartier Roadster XL automático, acero con correa de caucho, esfera plateada con números romanos y ventana de fecha",
+   "referencia": "W62000V1 (probable, sin confirmar)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4630 por encima del valor de venta cerrada estimado para esta referencia en estado excelente; el título es genérico y no confirma referencia, año ni papeles."
+  },
+  "motivo": "triage: Precio pedido de US$4630 por encima del valor de venta cerrada estimado para esta referencia en estado excelente; el título es genérico y no confirma referencia, año ni papeles. (justo 3300)"
  }
 ]
