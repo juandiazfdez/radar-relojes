@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T23:09:41.394480+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 39mm Stainless Steel 2026 M7939A1A0RU-0001",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198852426635",
-  "item_id": "v1|198852426635|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 39mm acero con bisel rojo/burdeos (edición de producción reciente)",
-   "referencia": "M7939A1A0RU-0001",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$3750 está cerca del retail actual para este modelo; en el mercado secundario de usado con caja y papeles se cierra por debajo. No hay descuento suficiente para ser interesante."
-  },
-  "motivo": "triage: Precio pedido de US$3750 está cerca del retail actual para este modelo; en el mercado secundario de usado con caja y papeles se cierra por debajo. No hay descuento suficiente para ser interesante. (justo 3200)"
- },
- {
-  "fecha": "2026-12-07T23:24:41.289815+00:00",
-  "marca": "Rolex",
-  "titulo": "2017 Rolex GMT-Master II Batman 40mm 116710BLNR Oyster",
-  "total": 16485.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801016580437",
-  "item_id": "v1|801016580437|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 45,
-   "p25": 15990,
-   "mediana": 16850
-  },
-  "ratio_mercado": 1.031,
-  "motivo": "precio normal (103 % del cuartil bajo de 116710BLNR)"
- },
- {
-  "fecha": "2026-12-07T23:24:41.289815+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Sprite 126720VTNR Oyster 40mm 2025 Box & Papers One Owner",
-  "total": 19000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287785950116",
-  "item_id": "v1|287785950116|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 89,
-   "p25": 17999,
-   "mediana": 18599
-  },
-  "ratio_mercado": 1.056,
-  "motivo": "precio normal (106 % del cuartil bajo de 126720VTNR)"
- },
- {
   "fecha": "2026-12-07T23:24:41.289815+00:00",
   "marca": "Cartier",
   "titulo": "2023 Cartier Tank Must XL WSTA0040 Automatic Black Leather ⌚",
@@ -10967,5 +10916,56 @@
    "nota": "Precio pedido de US$3000 por encima de lo que suele cerrar esta referencia de segunda mano en EE. UU. (aprox. US$2000-2600 según estado, esfera y papeles)."
   },
   "motivo": "triage: Precio pedido de US$3000 por encima de lo que suele cerrar esta referencia de segunda mano en EE. UU. (aprox. US$2000-2600 según estado, esfera y papeles). (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-10T01:56:08.369301+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1950s Rolex 14K Gold Octagonal Ladies Dress Watch Woven Mesh Bracelet",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960292985165",
+  "item_id": "v1|960292985165|0",
+  "triage": {
+   "modelo": "Rolex vintage de dama, caja octogonal de oro 14K con pulsera de malla tejida (cuerda manual, años 50-60 aprox.)",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Referencia no identificable en la foto; los Rolex de dama de oro 14K con pulsera de malla suelen venderse entre US$2.000 y 4.000, así que US$6.500 está muy por encima del mercado."
+  },
+  "motivo": "triage: Referencia no identificable en la foto; los Rolex de dama de oro 14K con pulsera de malla suelen venderse entre US$2.000 y 4.000, así que US$6.500 está muy por encima del mercado. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-10T01:56:08.369301+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date Starbucks Meteorite Hulk 41mm 126610LV Piece Unique",
+  "total": 29995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/168916811744",
+  "item_id": "v1|168916811744|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 40,
+   "p25": 16190,
+   "mediana": 16548
+  },
+  "ratio_mercado": 1.853,
+  "motivo": "precio normal (185 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-10T01:56:08.369301+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Dark 79230DK 41mm Black PVD Automatic Diver Watch Box papers",
+  "total": 3685.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267868495696",
+  "item_id": "v1|267868495696|0",
+  "referencia": "79230DK",
+  "mercado": {
+   "n": 10,
+   "p25": 3445,
+   "mediana": 3580
+  },
+  "ratio_mercado": 1.07,
+  "motivo": "precio normal (107 % del cuartil bajo de 79230DK)"
  }
 ]
