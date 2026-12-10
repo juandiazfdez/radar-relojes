@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-08T18:55:15.109089+00:00",
   "marca": "Rolex",
-  "titulo": "Unpolished Rolex Submariner Date 16610T Stainless Steel Black 40mm Oyster Watch",
-  "total": 9683.36,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900156005583",
-  "item_id": "v1|900156005583|0",
-  "referencia": "16610T",
-  "mercado": {
-   "n": 7,
-   "p25": 10600,
-   "mediana": 11199
-  },
-  "ratio_mercado": 0.914,
-  "motivo": "precio normal (91 % del cuartil bajo de 16610T)"
- },
- {
-  "fecha": "2026-12-08T18:55:15.109089+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Fantasy 18k Diamond Sapphire Stunning & Rare Ladies Cocktail Watch",
-  "total": 39999.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128240667196",
-  "item_id": "v1|128240667196|0",
-  "triage": {
-   "modelo": "Reloj de cóctel femenino vintage en oro amarillo 18k con diamantes y zafiros (estilo 'fantasy')",
-   "referencia": null,
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Sin referencia ni esfera visibles; el 'Rolex' del título no está verificado y muchas piezas fantasy son de otras marcas. Incluso si fuera Rolex, el precio pedido supera con creces su valor de mercado."
-  },
-  "motivo": "triage: Sin referencia ni esfera visibles; el 'Rolex' del título no está verificado y muchas piezas fantasy son de otras marcas. Incluso si fuera Rolex, el precio pedido supera con creces su valor de mercado. (justo 12000)"
- },
- {
-  "fecha": "2026-12-08T18:55:15.109089+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 28mm 2022 Champagne Diamond Fluted Jubilee 279173",
   "total": 16495.0,
   "condicion": "Pre-owned - Excellent",
@@ -10919,5 +10885,39 @@
   },
   "ratio_mercado": 0.985,
   "motivo": "precio normal (98 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-10T17:41:39.247721+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II Bruce Wayne 40mm 126710GRNR Jubilee",
+  "total": 23140.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147723014475",
+  "item_id": "v1|147723014475|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 94,
+   "p25": 22100,
+   "mediana": 23030
+  },
+  "ratio_mercado": 1.047,
+  "motivo": "precio normal (105 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-10T17:41:39.247721+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Limited Edition FIFA Germany 2006 one of 150 made",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940159197567",
+  "item_id": "v1|940159197567|0",
+  "triage": {
+   "modelo": "Cartier Roadster cronógrafo (edición limitada FIFA Alemania 2006, no verificada)",
+   "referencia": "null",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "El título de edición limitada (150 piezas) no se puede confirmar en la foto; sin papeles ni número de serie, el precio pedido de US$4,500 está por encima del valor de mercado de un Roadster cronógrafo de acero usado."
+  },
+  "motivo": "triage: El título de edición limitada (150 piezas) no se puede confirmar en la foto; sin papeles ni número de serie, el precio pedido de US$4,500 está por encima del valor de mercado de un Roadster cronógrafo de acero usado. (justo 4000)"
  }
 ]
