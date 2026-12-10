@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-08T21:25:15.435554+00:00",
   "marca": "Rolex",
-  "titulo": "2025 Rolex GMT-Master II Bruce Wayne 126710, 40MM, Men’s Watch W/Box & Paper",
-  "total": 22800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840203911404",
-  "item_id": "v1|840203911404|0",
-  "referencia": "126710",
-  "mercado": {
-   "n": 24,
-   "p25": 17364,
-   "mediana": 17760
-  },
-  "ratio_mercado": 1.313,
-  "motivo": "precio normal (131 % del cuartil bajo de 126710)"
- },
- {
-  "fecha": "2026-12-08T21:25:15.435554+00:00",
-  "marca": "Rolex",
-  "titulo": "1984 ROLEX 69160 OYSTER PERPETUAL DATE STAINLESS STEEL 26MM WATCH",
-  "total": 3025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307325152082",
-  "item_id": "v1|307325152082|0",
-  "referencia": "69160",
-  "mercado": {
-   "n": 9,
-   "p25": 4150,
-   "mediana": 4750
-  },
-  "ratio_mercado": 0.729,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 2650,
-   "riesgo_autenticidad": "medio",
-   "estado": "Uso visible: esfera envejecida con marcas, brazalete con desgaste, caja con rayas. Sin caja ni papeles."
-  },
-  "motivo": "Claude descarto: El precio de US$3,025 queda por encima del valor realista de cierre. Una 69160 de acero con desgaste, grabado en el fondo y sin caja ni papeles cierra normalmente en US$2,400-2,900. No deja margen de reventa tras comisiones y envío.; Los comparables (cuartil bajo 4,150 y mediana 4,750) son precios pedidos y están inflados. Sirven poco como referencia de cierre."
- },
- {
-  "fecha": "2026-12-08T21:25:15.435554+00:00",
-  "marca": "Rolex",
   "titulo": "1997 ROLEX 69163 18K/STAINLESS STEEL DATEJUST OYSTER WATCH 26MM",
   "total": 5275.0,
   "condicion": "Pre-owned - Excellent",
@@ -10906,5 +10866,45 @@
   },
   "ratio_mercado": 1.105,
   "motivo": "precio normal (110 % del cuartil bajo de 79830)"
+ },
+ {
+  "fecha": "2026-12-10T20:26:50.484235+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 126333 18K Yellow Gold Steel Champagne Diamond Jubilee Watch",
+  "total": 22895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840210125667",
+  "item_id": "v1|840210125667|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 29,
+   "p25": 14395,
+   "mediana": 14950
+  },
+  "ratio_mercado": 1.59,
+  "motivo": "precio normal (159 % del cuartil bajo de 126333)"
+ },
+ {
+  "fecha": "2026-12-10T20:26:50.484235+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster W6206007 2675 30mm Small Purple MOP Steel Ladies Watch",
+  "total": 5025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257893271602",
+  "item_id": "v1|257893271602|0",
+  "referencia": "W6206007",
+  "mercado": {
+   "n": 1,
+   "p25": 5395,
+   "mediana": 5395
+  },
+  "triage": {
+   "modelo": "Cartier Roadster pequeño, acero, cuarzo, esfera de nácar (MOP) lila",
+   "referencia": "W6206007 (2675)",
+   "precio_justo_usd": 2900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5025 muy por encima del valor de mercado para esta referencia de cuarzo usada; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$5025 muy por encima del valor de mercado para esta referencia de cuarzo usada; no es una oportunidad. (justo 2900)"
  }
 ]
