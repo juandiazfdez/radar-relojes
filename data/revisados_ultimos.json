@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-08T05:54:53.242990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date Everose Gold 228235",
-  "total": 63740.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940153219397",
-  "item_id": "v1|940153219397|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 44,
-   "p25": 52999,
-   "mediana": 56700
-  },
-  "ratio_mercado": 1.203,
-  "motivo": "precio normal (120 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-08T06:39:53.372904+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm Blue Dial, Fluted Jubilee, Stainless Steel (68274)",
-  "total": 7307.29,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860211288450",
-  "item_id": "v1|860211288450|0",
-  "referencia": "68274",
-  "mercado": {
-   "n": 34,
-   "p25": 7810,
-   "mediana": 9378
-  },
-  "ratio_mercado": 0.936,
-  "motivo": "precio normal (94 % del cuartil bajo de 68274)"
- },
- {
-  "fecha": "2026-12-08T07:24:54.351635+00:00",
-  "marca": "Tudor",
-  "titulo": "Brand New Tudor Black Bay 54 “Lagoon Blue” Full Set - M79000-0001 Full Set 2026",
-  "total": 6185.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860214526121",
-  "item_id": "v1|860214526121|0",
-  "referencia": "M79000-0001",
-  "mercado": {
-   "n": 9,
-   "p25": 3948,
-   "mediana": 4248
-  },
-  "ratio_mercado": 1.567,
-  "motivo": "precio normal (157 % del cuartil bajo de M79000-0001)"
- },
- {
-  "fecha": "2026-12-08T08:24:53.193347+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph | Ref. 79360N | 2023",
-  "total": 4350.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920231162984",
-  "item_id": "v1|920231162984|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 64,
-   "p25": 4550,
-   "mediana": 4750
-  },
-  "ratio_mercado": 0.956,
-  "motivo": "precio normal (96 % del cuartil bajo de 79360N)"
- },
- {
   "fecha": "2026-12-08T08:39:53.276803+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 124300 Full Set 41mm Stainless steel (Oystersteel)",
@@ -10938,5 +10870,73 @@
    "nota": "Precio ~18 % bajo el mercado secundario, sospechoso para un Rolex de acero nuevo con caja y papeles; el título dice 'Rhodium' pero la esfera parece gris. Verificar autenticidad antes de comprar."
   },
   "motivo": "triage: Precio ~18 % bajo el mercado secundario, sospechoso para un Rolex de acero nuevo con caja y papeles; el título dice 'Rhodium' pero la esfera parece gris. Verificar autenticidad antes de comprar. (justo 19500)"
+ },
+ {
+  "fecha": "2026-12-10T15:11:39.012468+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yachtmaster 35 Midsize Steel Platinum Mens Watch 168622 Box Papers",
+  "total": 9910.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940158928513",
+  "item_id": "v1|940158928513|0",
+  "referencia": "168622",
+  "mercado": {
+   "n": 8,
+   "p25": 8390,
+   "mediana": 9470
+  },
+  "ratio_mercado": 1.181,
+  "motivo": "precio normal (118 % del cuartil bajo de 168622)"
+ },
+ {
+  "fecha": "2026-12-10T15:11:39.012468+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 18k Yellow Gold/Steel & Diamond 31mm Oyster Watch +Card V 178313",
+  "total": 15450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147722797021",
+  "item_id": "v1|147722797021|0",
+  "referencia": "178313",
+  "mercado": {
+   "n": 7,
+   "p25": 13316,
+   "mediana": 14795
+  },
+  "ratio_mercado": 1.16,
+  "motivo": "precio normal (116 % del cuartil bajo de 178313)"
+ },
+ {
+  "fecha": "2026-12-10T15:11:39.012468+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Mint Green Automatic Watch Stainless Steel 41",
+  "total": 17255.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117564334462",
+  "item_id": "v1|117564334462|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 (bisel liso, esfera verde menta, brazalete Oyster de acero)",
+   "referencia": "126300",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$17.255 muy por encima del valor de venta cerrada de una 126300 verde menta usada en EE. UU. Sin ofertas de compra razonables."
+  },
+  "motivo": "triage: Precio pedido de US$17.255 muy por encima del valor de venta cerrada de una 126300 verde menta usada en EE. UU. Sin ofertas de compra razonables. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-10T15:11:39.012468+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT Stainless Steel / / Pepsi / Bracelet 79830RB-0001",
+  "total": 4250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880195252117",
+  "item_id": "v1|880195252117|0",
+  "referencia": "79830RB-0001",
+  "mercado": {
+   "n": 53,
+   "p25": 3768,
+   "mediana": 3999
+  },
+  "ratio_mercado": 1.128,
+  "motivo": "precio normal (113 % del cuartil bajo de 79830RB-0001)"
  }
 ]
