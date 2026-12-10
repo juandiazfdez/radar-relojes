@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-08T19:40:15.345047+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 41 Stainless Steel / Black 124300-0002",
-  "total": 9420.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840203736776",
-  "item_id": "v1|840203736776|0",
-  "referencia": "124300",
-  "mercado": {
-   "n": 27,
-   "p25": 10295,
-   "mediana": 11025
-  },
-  "ratio_mercado": 0.915,
-  "motivo": "precio normal (92 % del cuartil bajo de 124300)"
- },
- {
-  "fecha": "2026-12-08T19:40:15.345047+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Bluesy 126613lb",
-  "total": 19556.41,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960288451162",
-  "item_id": "v1|960288451162|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date 'Bluesy' (acero y oro amarillo, bisel y esfera azules)",
-   "referencia": "126613LB",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Precio pedido US$19.556 es ~11% bajo un valor conservador de US$22.000 para esta referencia usada en buen estado, no alcanza el 15%. Un precio tan bajo para un 126613LB obliga a verificar autenticidad (número de serie, papeles, caja) antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio pedido US$19.556 es ~11% bajo un valor conservador de US$22.000 para esta referencia usada en buen estado, no alcanza el 15%. Un precio tan bajo para un 126613LB obliga a verificar autenticidad (número de serie, papeles, caja) antes de cualquier oferta. (justo 22000)"
- },
- {
-  "fecha": "2026-12-08T19:40:15.345047+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 68288G",
   "total": 23990.0,
   "condicion": "Pre-owned - Good",
@@ -10925,5 +10885,39 @@
    "nota": "Precio pedido de US$1758 muy por encima del valor de venta cerrada de esta referencia de cuarzo en estado bueno; el 'Rare Bird' del título no aporta prima comprobable."
   },
   "motivo": "triage: Precio pedido de US$1758 muy por encima del valor de venta cerrada de esta referencia de cuarzo en estado bueno; el 'Rare Bird' del título no aporta prima comprobable. (justo 1000)"
+ },
+ {
+  "fecha": "2026-12-10T18:41:39.391709+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Women's Watch 6917 Swiss Automatic 18k Gold Case Diamond 26mm",
+  "total": 7699.98,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206761355848",
+  "item_id": "v1|206761355848|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 45,
+   "p25": 3990,
+   "mediana": 4066
+  },
+  "ratio_mercado": 1.93,
+  "motivo": "precio normal (193 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-10T18:41:39.391709+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 43 18k Yellow Gold/Steel Black Mens Watch +Card '22 126603",
+  "total": 19250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147723056666",
+  "item_id": "v1|147723056666|0",
+  "referencia": "126603",
+  "mercado": {
+   "n": 34,
+   "p25": 17715,
+   "mediana": 18050
+  },
+  "ratio_mercado": 1.087,
+  "motivo": "precio normal (109 % del cuartil bajo de 126603)"
  }
 ]
