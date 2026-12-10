@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-07T22:24:30.325167+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 68273 Factory White Roman Diamond Jubilee Two-Tone Box Paper 31mm",
-  "total": 8699.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920229680464",
-  "item_id": "v1|920229680464|0",
-  "referencia": "68273",
-  "mercado": {
-   "n": 31,
-   "p25": 7995,
-   "mediana": 8400
-  },
-  "ratio_mercado": 1.088,
-  "motivo": "precio normal (109 % del cuartil bajo de 68273)"
- },
- {
-  "fecha": "2026-12-07T22:24:30.325167+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1995 Lady President 79068",
-  "total": 14970.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418103204",
-  "item_id": "v1|407418103204|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust (Lady President) 26 mm, oro amarillo de 18k con brazalete President",
-   "referencia": "79068",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Referencia de oro amarillo de los años 90; en buen estado se vende aprox. US$6.500-9.000. El precio pedido está muy por encima de ese rango. No puedo verificar la referencia ni la autenticidad solo con la foto."
-  },
-  "motivo": "triage: Referencia de oro amarillo de los años 90; en buen estado se vende aprox. US$6.500-9.000. El precio pedido está muy por encima de ese rango. No puedo verificar la referencia ni la autenticidad solo con la foto. (justo 8000)"
- },
- {
-  "fecha": "2026-12-07T22:24:30.325167+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis Cartier XL Power Reserve Rose Gold Silver 39.2x30mm W1560003",
-  "total": 12900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307323495180",
-  "item_id": "v1|307323495180|0",
-  "referencia": "W1560003",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Louis Cartier XL Power Reserve, oro rosa, esfera plateada, correa de cocodrilo marrón",
-   "referencia": "W1560003",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Referencia discontinuada en oro rosa; el precio pedido de US$12,900 está por encima del rango de venta cerrada estimado para estado Good, sin confirmar caja ni papeles."
-  },
-  "motivo": "triage: Referencia discontinuada en oro rosa; el precio pedido de US$12,900 está por encima del rango de venta cerrada estimado para estado Good, sin confirmar caja ni papeles. (justo 10500)"
- },
- {
   "fecha": "2026-12-07T22:39:30.012304+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 126331 Datejust Wimbledon Rose Two-Tone Fluted 2023 w/Box Papers and tags",
@@ -10942,5 +10885,68 @@
   },
   "ratio_justo": 0.625,
   "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-10T00:11:08.560498+00:00",
+  "marca": "Cartier",
+  "titulo": "Diamond Cartier Santos WSSA0072 Large 40mm  Blue Watch FULL SET  NEW",
+  "total": 4999.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940157427048",
+  "item_id": "v1|940157427048|0",
+  "referencia": "WSSA0072",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (40 mm, acero, esfera azul, bisel con diamantes aparentemente añadidos)",
+   "referencia": "WSSA0072 (según título, no verificado)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "El bisel de diamantes parece modificación posterior, no de fábrica; el 'New' con caja y papeles y el precio sugieren verificar autenticidad y papeles antes de comprar."
+  },
+  "motivo": "triage: El bisel de diamantes parece modificación posterior, no de fábrica; el 'New' con caja y papeles y el precio sugieren verificar autenticidad y papeles antes de comprar. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-10T00:11:08.560498+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 1840 Automatic 18K Women's Gold Watch ",
+  "total": 7100.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257892235415",
+  "item_id": "v1|257892235415|0",
+  "referencia": "1840",
+  "mercado": {
+   "n": 12,
+   "p25": 7998,
+   "mediana": 20218
+  },
+  "ratio_mercado": 0.888,
+  "motivo": "precio normal (89 % del cuartil bajo de 1840)"
+ },
+ {
+  "fecha": "2026-12-10T00:11:08.560498+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Diamond Tank Must Large Ref #W4TA0017 2020",
+  "total": 4970.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407423041546",
+  "item_id": "v1|407423041546|0",
+  "referencia": "W4TA0017",
+  "mercado": {
+   "n": 1,
+   "p25": 6130,
+   "mediana": 6130
+  },
+  "triage": {
+   "modelo": "Cartier Tank Must (Large), esfera blanca con números romanos, caja rectangular de acero, correa de cuero negra",
+   "referencia": "W4TA0017 (según título; no verificable en la imagen)",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "La foto no muestra diamantes pese al título 'Diamond'; el precio pedido de US$4970 está muy por encima del valor de mercado de un Tank Must Large de acero, aunque tuviera caja y papeles."
+  },
+  "motivo": "triage: La foto no muestra diamantes pese al título 'Diamond'; el precio pedido de US$4970 está muy por encima del valor de mercado de un Tank Must Large de acero, aunque tuviera caja y papeles. (justo 2300)"
  }
 ]
