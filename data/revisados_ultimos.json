@@ -1,81 +1,6 @@
 [
  {
   "fecha": "2026-12-09T03:10:24.463679+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710BLRO Oyster 11/26 BNIB!! Rare",
-  "total": 25500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257891091195",
-  "item_id": "v1|257891091195|0",
-  "referencia": "126710BLRO",
-  "mercado": {
-   "n": 16,
-   "p25": 28745,
-   "mediana": 30762
-  },
-  "ratio_mercado": 0.887,
-  "motivo": "precio normal (89 % del cuartil bajo de 126710BLRO)"
- },
- {
-  "fecha": "2026-12-09T03:10:24.463679+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710GRNR BNIB 2026",
-  "total": 21500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257891091198",
-  "item_id": "v1|257891091198|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 72,
-   "p25": 20995,
-   "mediana": 22472
-  },
-  "ratio_mercado": 1.024,
-  "motivo": "precio normal (102 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-09T03:10:24.463679+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Heritage Black Bay Dark 79230DK 41mm Black PVD Steel Automatic Watch Only",
-  "total": 2925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307325577186",
-  "item_id": "v1|307325577186|0",
-  "referencia": "79230DK",
-  "mercado": {
-   "n": 11,
-   "p25": 3445,
-   "mediana": 3609
-  },
-  "ratio_mercado": 0.849,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Bueno a muy bueno; el PVD del brazalete muestra desgaste y no hay caja ni papeles"
-  },
-  "ratio_justo": 1.045,
-  "motivo": "precio normal segun revision (104 % del justo 2800)"
- },
- {
-  "fecha": "2026-12-09T03:10:24.463679+00:00",
-  "marca": "Tudor",
-  "titulo": "2023 Tudor Black Bay GMT 41mm Opaline  79830RB Steel Full Set Box Papers pepsi",
-  "total": 3790.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407420859224",
-  "item_id": "v1|407420859224|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 51,
-   "p25": 3768,
-   "mediana": 3999
-  },
-  "ratio_mercado": 1.006,
-  "motivo": "precio normal (101 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-09T03:10:24.463679+00:00",
   "marca": "Tudor",
   "titulo": "2025 Tudor Black Bay GMT 41mm Pepsi 79830RB Box and Papers",
   "total": 4495.0,
@@ -10832,5 +10757,79 @@
   },
   "ratio_mercado": 1.1,
   "motivo": "precio normal (110 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-10T23:41:49.955970+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II \"Zombie\" Jubilee 126713GRNR 40mm Full Set",
+  "total": 22990.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880196127668",
+  "item_id": "v1|880196127668|0",
+  "referencia": "126713GRNR",
+  "mercado": {
+   "n": 26,
+   "p25": 23675,
+   "mediana": 24919
+  },
+  "ratio_mercado": 0.971,
+  "motivo": "precio normal (97 % del cuartil bajo de 126713GRNR)"
+ },
+ {
+  "fecha": "2026-12-10T23:41:49.955970+00:00",
+  "marca": "Rolex",
+  "titulo": "PAPERS Rolex DateJust 36mm MOP DIAMOND Jubilee Two-Tone Fluted Watch 126233 BOX",
+  "total": 20125.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900161451116",
+  "item_id": "v1|900161451116|0",
+  "referencia": "126233",
+  "mercado": {
+   "n": 37,
+   "p25": 14988,
+   "mediana": 16295
+  },
+  "ratio_mercado": 1.343,
+  "motivo": "precio normal (134 % del cuartil bajo de 126233)"
+ },
+ {
+  "fecha": "2026-12-10T23:41:49.955970+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust  White Roman Two Tone Yellow Gold Smooth Oyster",
+  "total": 17495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801028717357",
+  "item_id": "v1|801028717357|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 mm, acero y oro amarillo, bisel liso, esfera blanca con numerales romanos, brazalete Oyster",
+   "referencia": "279163",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Precio pedido de US$17.495 supera con creces el valor de venta cerrada de esta referencia (aprox. US$10.000-12.000 con estado excelente). No es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$17.495 supera con creces el valor de venta cerrada de esta referencia (aprox. US$10.000-12.000 con estado excelente). No es una oportunidad. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-10T23:41:49.955970+00:00",
+  "marca": "Tudor",
+  "titulo": "2019 Tudor Prince Day Date 76213 Champagne Dial. 18K Gold 36mm Latest Production",
+  "total": 3140.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287791793051",
+  "item_id": "v1|287791793051|0",
+  "referencia": "76213",
+  "mercado": {
+   "n": 4,
+   "p25": 2940,
+   "mediana": 2990
+  },
+  "triage": {
+   "modelo": "Tudor Prince Day-Date (anunciado); la foto muestra un reloj bicolor acero/oro con bisel acanalado y esfera champán, que parece más un Rolex Day-Date/Datejust bicolor",
+   "referencia": "76213 (según título, sin verificar)",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "El título dice Tudor 18K 76213 pero la foto es bicolor y parece Rolex; el listado es inconsistente y no hay descuento claro. Verificar marca, referencia y autenticidad antes de comprar."
+  },
+  "motivo": "triage: El título dice Tudor 18K 76213 pero la foto es bicolor y parece Rolex; el listado es inconsistente y no hay descuento claro. Verificar marca, referencia y autenticidad antes de comprar. (justo 3000)"
  }
 ]
