@@ -1,80 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T02:40:23.921747+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Tudor by Rolex WWII Cushion Military 31mm Men's 1930's Stainless Watch",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287788280466",
-  "item_id": "v1|287788280466|0",
-  "triage": {
-   "modelo": "Tudor by Rolex vintage cushion militar (posible WWII, años 1930-40)",
-   "referencia": null,
-   "precio_justo_usd": 1200,
-   "interesante": false,
-   "nota": "Caja cojín de acero y esfera crema con números arábigos, pero la atribución y la fecha de 1930 no se pueden verificar en la foto. Sin escudo Tudor ni movimiento visibles, no hay margen claro de 15 % bajo el mercado."
-  },
-  "motivo": "triage: Caja cojín de acero y esfera crema con números arábigos, pero la atribución y la fecha de 1930 no se pueden verificar en la foto. Sin escudo Tudor ni movimiento visibles, no hay margen claro de 15 % bajo el mercado. (justo 1200)"
- },
- {
-  "fecha": "2026-12-09T02:40:23.921747+00:00",
-  "marca": "Rolex",
-  "titulo": "2020 Rolex Deepsea James Cameron 126660 44MM Blue Oyster Steel  Card  And Tag",
-  "total": 12500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960289456433",
-  "item_id": "v1|960289456433|0",
-  "referencia": "126660",
-  "mercado": {
-   "n": 70,
-   "p25": 12995,
-   "mediana": 13994
-  },
-  "ratio_mercado": 0.962,
-  "motivo": "precio normal (96 % del cuartil bajo de 126660)"
- },
- {
-  "fecha": "2026-12-09T02:40:23.921747+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master Ref. 16750",
-  "total": 10050.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336934852041",
-  "item_id": "v1|336934852041|0",
-  "referencia": "16750",
-  "mercado": {
-   "n": 13,
-   "p25": 12743,
-   "mediana": 14273
-  },
-  "ratio_mercado": 0.789,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 9300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado general, caja algo pulida, esfera de servicio (no original de fábrica), sin caja ni papeles"
-  },
-  "ratio_justo": 1.081,
-  "motivo": "precio normal segun revision (108 % del justo 9300)"
- },
- {
-  "fecha": "2026-12-09T02:40:23.921747+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier ballon bleu",
-  "total": 5300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257891068451",
-  "item_id": "v1|257891068451|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier (acero, esfera rosa, correa rosa de piel)",
-   "referencia": null,
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Referencia no legible en la foto; tamaño y tipo de movimiento inciertos. Precio estimado a la baja para acero, esfera rosa y correa de piel. El precio pedido no está 15% o más por debajo del mercado."
-  },
-  "motivo": "triage: Referencia no legible en la foto; tamaño y tipo de movimiento inciertos. Precio estimado a la baja para acero, esfera rosa y correa de piel. El precio pedido no está 15% o más por debajo del mercado. (justo 5000)"
- },
- {
   "fecha": "2026-12-09T02:55:23.841548+00:00",
   "marca": "Rolex",
   "titulo": "Vintage 1950's Rolex Oyster Perpetual Ref 6085 Two Tone Semi Bubble Back Watch ",
@@ -10833,5 +10758,79 @@
   },
   "ratio_mercado": 0.961,
   "motivo": "precio normal (96 % del cuartil bajo de M79950-0003)"
+ },
+ {
+  "fecha": "2026-12-10T23:11:49.883819+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Two-Tone 18K Gold Datejust 69173",
+  "total": 5360.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237240851049",
+  "item_id": "v1|237240851049|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 20,
+   "p25": 4259,
+   "mediana": 4496
+  },
+  "ratio_mercado": 1.259,
+  "motivo": "precio normal (126 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-12-10T23:11:49.883819+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Burgundy M7939A1A0RU Master Chronometer Full Set 2025 Card",
+  "total": 4695.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227656437029",
+  "item_id": "v1|227656437029|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Burgundy",
+   "referencia": "M7939A1A0RU",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido por encima del retail aproximado (~US$4.3k) y del secundario de nuevo; no hay descuento real."
+  },
+  "motivo": "triage: Precio pedido por encima del retail aproximado (~US$4.3k) y del secundario de nuevo; no hay descuento real. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-10T23:11:49.883819+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 79000 Watch with original box and papers",
+  "total": 6165.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801028640042",
+  "item_id": "v1|801028640042|0",
+  "referencia": "79000",
+  "mercado": {
+   "n": 23,
+   "p25": 4175,
+   "mediana": 5250
+  },
+  "ratio_mercado": 1.477,
+  "motivo": "precio normal (148 % del cuartil bajo de 79000)"
+ },
+ {
+  "fecha": "2026-12-10T23:11:49.883819+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Prince Day Date 76213 Silver Linen Dial. 18K Gold. 2011 Box & Paper",
+  "total": 3140.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287791743575",
+  "item_id": "v1|287791743575|0",
+  "referencia": "76213",
+  "mercado": {
+   "n": 4,
+   "p25": 2940,
+   "mediana": 2990
+  },
+  "triage": {
+   "modelo": "Rolex Datejust (acero y oro amarillo de 18K, bisel acanalado, brazalete Jubilee, esfera plateada texturizada) según la foto; el título dice Tudor Prince Day-Date 76213, que no coincide",
+   "referencia": null,
+   "precio_justo_usd": 7500,
+   "interesante": false,
+   "nota": "El título (Tudor Prince Day-Date 76213, 18K) no coincide con lo que se ve en la foto (Datejust de dos tonos, solo fecha). El listado parece engañoso o mal descrito; hay que verificar el modelo real, la referencia y la autenticidad antes de cualquier oferta."
+  },
+  "motivo": "triage: El título (Tudor Prince Day-Date 76213, 18K) no coincide con lo que se ve en la foto (Datejust de dos tonos, solo fecha). El listado parece engañoso o mal descrito; hay que verificar el modelo real, la referencia y la autenticidad antes de cualquier oferta. (justo 7500)"
  }
 ]
