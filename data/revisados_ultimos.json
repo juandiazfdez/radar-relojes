@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-07T23:09:41.394480+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Datejust 41, White Jubilee, Unworn Full Set, 126300-0006",
-  "total": 11900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/287785922560",
-  "item_id": "v1|287785922560|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 48,
-   "p25": 11895,
-   "mediana": 12017
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-07T23:09:41.394480+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Bracelet watch",
-  "total": 8825.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407418172697",
-  "item_id": "v1|407418172697|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier, versión iced out con pavé de diamantes (bisel, caja y brazalete), posible modificación posventa",
-   "referencia": null,
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "El pavé parece posventa, no de fábrica; sin referencia, año ni certificados. Valor incierto por autenticidad y calidad de piedras, y el precio pedido no está claramente por debajo del mercado."
-  },
-  "motivo": "triage: El pavé parece posventa, no de fábrica; sin referencia, año ni certificados. Valor incierto por autenticidad y calidad de piedras, y el precio pedido no está claramente por debajo del mercado. (justo 7500)"
- },
- {
-  "fecha": "2026-12-07T23:09:41.394480+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 39mm Stainless Steel 2026 M7939A1A0RU-0001",
   "total": 3750.0,
@@ -10955,5 +10921,51 @@
   },
   "ratio_mercado": 0.989,
   "motivo": "precio normal (99 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-10T01:26:08.405120+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DATEJUST 41mm 2025 FULL SET - 18K WG Fluted Jubilee 126334 PRICED TO SELL!",
+  "total": 14499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960292928766",
+  "item_id": "v1|960292928766|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10389,
+   "mediana": 11944
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 acero y oro blanco de 18K, bisel acanalado, brazalete Jubilee, esfera pizarra",
+   "referencia": "126334",
+   "precio_justo_usd": 15500,
+   "interesante": false,
+   "nota": "Precio pedido unos 6-7 % por debajo de un estimado conservador de venta cerrada en EE. UU. para esta referencia; no alcanza el umbral del 15 %. Verificar autenticidad, papeles y año real."
+  },
+  "motivo": "triage: Precio pedido unos 6-7 % por debajo de un estimado conservador de venta cerrada en EE. UU. para esta referencia; no alcanza el umbral del 15 %. Verificar autenticidad, papeles y año real. (justo 15500)"
+ },
+ {
+  "fecha": "2026-12-10T01:26:08.405120+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Prince Date+Day 76200",
+  "total": 3000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920237990810",
+  "item_id": "v1|920237990810|0",
+  "referencia": "76200",
+  "mercado": {
+   "n": 3,
+   "p25": 3450,
+   "mediana": 5671
+  },
+  "triage": {
+   "modelo": "Tudor Prince Date+Day (Oyster Prince Date+Day), esfera azul, brazalete de acero",
+   "referencia": "76200",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$3000 por encima de lo que suele cerrar esta referencia de segunda mano en EE. UU. (aprox. US$2000-2600 según estado, esfera y papeles)."
+  },
+  "motivo": "triage: Precio pedido de US$3000 por encima de lo que suele cerrar esta referencia de segunda mano en EE. UU. (aprox. US$2000-2600 según estado, esfera y papeles). (justo 2300)"
  }
 ]
