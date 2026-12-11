@@ -1,92 +1,6 @@
 [
  {
   "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Clé De Cartier 3803 WJCL0016 65 Gr. 18k Gold Diamonds 31MM Automatic",
-  "total": 9765.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880193247013",
-  "item_id": "v1|880193247013|0",
-  "referencia": "3803",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Clé de Cartier 31 mm, oro rosa 18k con bisel de diamantes, esfera plateada con números romanos y correa de cocodrilo granate",
-   "referencia": "WJCL0016 (según título; el '3803' del título no coincide con el formato de referencia de Cartier)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio ~19% bajo el estimado, pero el título es inconsistente (referencia, '65 Gr.' y 'automatic' no cuadran). Verificar referencia exacta, peso y papeles antes de comprar."
-  },
-  "motivo": "triage: Precio ~19% bajo el estimado, pero el título es inconsistente (referencia, '65 Gr.' y 'automatic' no cuadran). Verificar referencia exacta, peso y papeles antes de comprar. (justo 12000)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36mm Automatic 18k Yellow Gold/Steel Ladies Watch W2BB0012",
-  "total": 5900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128242810098",
-  "item_id": "v1|128242810098|0",
-  "referencia": "W2BB0012",
-  "mercado": {
-   "n": 2,
-   "p25": 7499,
-   "mediana": 10267
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier 36 mm automático, acero y oro amarillo de 18k, esfera blanca con números romanos",
-   "referencia": "W2BB0012",
-   "precio_justo_usd": 4700,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado de venta cerrada para esta referencia bicolor usada; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado de venta cerrada para esta referencia bicolor usada; no hay descuento suficiente para considerarlo oportunidad. (justo 4700)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER Stainless Steel & 18K Yellow Gold 36mm Ballon Bleu de Cartier W2BB0030",
-  "total": 6590.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287789887072",
-  "item_id": "v1|287789887072|0",
-  "referencia": "W2BB0030",
-  "mercado": {
-   "n": 2,
-   "p25": 9499,
-   "mediana": 9499
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier 36 mm acero y oro amarillo 18K",
-   "referencia": "W2BB0030",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado de segunda mano para esta referencia de 36 mm bicolor; verificar la referencia exacta y el calibre (cuarzo o automático)."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado de segunda mano para esta referencia de 36 mm bicolor; verificar la referencia exacta y el calibre (cuarzo o automático). (justo 3800)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Tudor",
-  "titulo": "NEW OCTOBER 2026 Tudor Pelagos GMT Fxd Black Titanium M2542G267NU 42mm Watch B&P",
-  "total": 5699.99,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267868355113",
-  "item_id": "v1|267868355113|0",
-  "triage": {
-   "modelo": "Tudor Pelagos FXD GMT (titanio, esfera negra, correa de tela verde)",
-   "referencia": null,
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "La referencia del título (M2542G267NU) no coincide con las referencias conocidas de Pelagos; verificar en Tudor. US$5,700 supera el mercado gris de un Pelagos nuevo, y la fecha 'October 2026' del título es anómala."
-  },
-  "motivo": "triage: La referencia del título (M2542G267NU) no coincide con las referencias conocidas de Pelagos; verificar en Tudor. US$5,700 supera el mercado gris de un Pelagos nuevo, y la fecha 'October 2026' del título es anómala. (justo 4000)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay 41mm Stainless Steel M7941A1A0NU-0002",
   "total": 4495.0,
@@ -10811,5 +10725,80 @@
   },
   "ratio_mercado": 0.865,
   "motivo": "precio normal (87 % del cuartil bajo de 79950)"
+ },
+ {
+  "fecha": "2026-12-11T23:45:18.361524+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Precision 6426 Silver",
+  "total": 2500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960300936441",
+  "item_id": "v1|960300936441|0",
+  "referencia": "6426",
+  "mercado": {
+   "n": 6,
+   "p25": 3000,
+   "mediana": 3448
+  },
+  "ratio_mercado": 0.833,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, funcional según el vendedor; cristal rayado, esfera con marcas, caja con pulido visible"
+  },
+  "ratio_justo": 1.25,
+  "motivo": "precio normal segun revision (125 % del justo 2000)"
+ },
+ {
+  "fecha": "2026-12-11T23:45:18.361524+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 118208 18K Gold Champagne Roman President 2003 Full Set Receipt",
+  "total": 24900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198862477601",
+  "item_id": "v1|198862477601|0",
+  "referencia": "118208",
+  "mercado": {
+   "n": 9,
+   "p25": 25990,
+   "mediana": 27990
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 118208)"
+ },
+ {
+  "fecha": "2026-12-11T23:45:18.361524+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex GMT-Master II “Batman” Oyster Bracelet Ref 116710BLNR Box & Papers",
+  "total": 14995.45,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117565978686",
+  "item_id": "v1|117565978686|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 48,
+   "p25": 15990,
+   "mediana": 16492
+  },
+  "ratio_mercado": 0.938,
+  "motivo": "precio normal (94 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-11T23:45:18.361524+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Caran d'Ache GMT MASTER II colored metal pen set.",
+  "total": 750.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/860222636596",
+  "item_id": "v1|860222636596|0",
+  "triage": {
+   "modelo": "Set de 5 bolígrafos Rolex (Caran d'Ache, metal de colores); no es un reloj",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "El listado es de bolígrafos de colección con marca Rolex, no de un reloj, y el título habla de un GMT-Master II que no aparece en la foto. Fuera del alcance de compra."
+  },
+  "motivo": "triage: El listado es de bolígrafos de colección con marca Rolex, no de un reloj, y el título habla de un GMT-Master II que no aparece en la foto. Fuera del alcance de compra. (justo 150)"
  }
 ]
