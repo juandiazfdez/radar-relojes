@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T06:25:33.633179+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16613 “Bluesy”",
-  "total": 10500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/900154659345",
-  "item_id": "v1|900154659345|0",
-  "referencia": "16613",
-  "mercado": {
-   "n": 88,
-   "p25": 11500,
-   "mediana": 11997
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 16613)"
- },
- {
-  "fecha": "2026-12-09T06:25:33.633179+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller 326939 White Gold",
-  "total": 31000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900154656416",
-  "item_id": "v1|900154656416|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller (oro blanco, bisel acanalado, esfera blanca con numerales romanos)",
-   "referencia": "326939",
-   "precio_justo_usd": 36000,
-   "interesante": false,
-   "nota": "Precio pedido ~14% bajo estimación; sin caja y papeles visibles en el listado, conviene verificar set completo y autenticidad antes de comprar."
-  },
-  "motivo": "triage: Precio pedido ~14% bajo estimación; sin caja y papeles visibles en el listado, conviene verificar set completo y autenticidad antes de comprar. (justo 36000)"
- },
- {
-  "fecha": "2026-12-09T06:40:34.176758+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 116713LN 40mm Two-Tone 18k Gold Steel 2013 Full Set Good Con",
-  "total": 14250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920234802378",
-  "item_id": "v1|920234802378|0",
-  "referencia": "116713LN",
-  "mercado": {
-   "n": 37,
-   "p25": 14250,
-   "mediana": 14990
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116713LN)"
- },
- {
   "fecha": "2026-12-09T06:40:34.176758+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay 79230B",
@@ -10812,5 +10761,62 @@
   },
   "ratio_mercado": 1.139,
   "motivo": "precio normal (114 % del cuartil bajo de 15053)"
+ },
+ {
+  "fecha": "2026-12-11T01:57:00.398636+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 124270 Silver Oyster Bracelet (Full Set) - 36mm - 2023",
+  "total": 7999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869383641",
+  "item_id": "v1|267869383641|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 26,
+   "p25": 8860,
+   "mediana": 9414
+  },
+  "ratio_mercado": 0.903,
+  "motivo": "precio normal (90 % del cuartil bajo de 124270)"
+ },
+ {
+  "fecha": "2026-12-11T01:57:00.398636+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Galbee",
+  "total": 5500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840210701059",
+  "item_id": "v1|840210701059|0",
+  "triage": {
+   "modelo": "Cartier Santos Galbée acero y oro amarillo (dial plateado con numerales romanos)",
+   "referencia": "1567 (probable, cuarzo, tamaño mediano; no verificable solo con la foto)",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,500 muy por encima del valor de mercado de este modelo de cuarzo bicolor usado; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$5,500 muy por encima del valor de mercado de este modelo de cuarzo bicolor usado; no es una oportunidad. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-11T01:57:00.398636+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Classic Date 21013 38mm Two Tone Auto",
+  "total": 1185.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869396578",
+  "item_id": "v1|267869396578|0",
+  "referencia": "21013",
+  "mercado": {
+   "n": 1,
+   "p25": 1750,
+   "mediana": 1750
+  },
+  "triage": {
+   "modelo": "Tudor Classic Date bicolor, esfera champán con textura, bisel dorado acanalado, 38 mm",
+   "referencia": "21013",
+   "precio_justo_usd": 1700,
+   "interesante": false,
+   "nota": "Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar."
+  },
+  "motivo": "triage: Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar. (justo 1700)"
  }
 ]
