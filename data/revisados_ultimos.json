@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T06:40:34.176758+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79230B",
-  "total": 3400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/137995353137",
-  "item_id": "v1|137995353137|0",
-  "referencia": "79230B",
-  "mercado": {
-   "n": 6,
-   "p25": 3450,
-   "mediana": 3545
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 79230B)"
- },
- {
-  "fecha": "2026-12-09T07:40:34.335322+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 | Rolex Deepsea 136660 D-Blue | 44mm | Steel | Full Set",
-  "total": 15095.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137995407566",
-  "item_id": "v1|137995407566|0",
-  "referencia": "136660",
-  "mercado": {
-   "n": 58,
-   "p25": 15500,
-   "mediana": 16011
-  },
-  "ratio_mercado": 0.974,
-  "motivo": "precio normal (97 % del cuartil bajo de 136660)"
- },
- {
   "fecha": "2026-12-09T07:40:34.335322+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 278243 · Dark Grey Diamond Dial- 2022- FULL SET",
@@ -10818,5 +10784,39 @@
    "nota": "Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar."
   },
   "motivo": "triage: Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar. (justo 1700)"
+ },
+ {
+  "fecha": "2026-12-11T02:12:00.182464+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 B&P ROLEX DAY-DATE 40 228235 18K EVEROSE GOLD OLIVE GREEN WATCH",
+  "total": 53874.15,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880193288588",
+  "item_id": "v1|880193288588|0",
+  "referencia": "228235",
+  "mercado": {
+   "n": 46,
+   "p25": 52999,
+   "mediana": 56950
+  },
+  "ratio_mercado": 1.017,
+  "motivo": "precio normal (102 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-11T02:12:00.182464+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33mm Automatic",
+  "total": 3980.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407423217247",
+  "item_id": "v1|407423217247|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de acero, esfera plateada con números romanos y correa de piel negra",
+   "referencia": null,
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Ballon Bleu automático de acero; la referencia exacta no se distingue en la foto y el tamaño de 33 mm debe verificarse. Precio pedido US$3980 con envío, sin descuento claro frente al mercado de usados."
+  },
+  "motivo": "triage: Ballon Bleu automático de acero; la referencia exacta no se distingue en la foto y el tamaño de 33 mm debe verificarse. Precio pedido US$3980 con envío, sin descuento claro frente al mercado de usados. (justo 3700)"
  }
 ]
