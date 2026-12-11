@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T06:10:33.739465+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 39mm 214270 MK1 Watch Black/Silver (READ)",
-  "total": 6500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267867633608",
-  "item_id": "v1|267867633608|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 22,
-   "p25": 8290,
-   "mediana": 9212
-  },
-  "ratio_mercado": 0.784,
-  "motivo": "descripcion: not running"
- },
- {
-  "fecha": "2026-12-09T06:25:33.633179+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph chocolate Daytona Rose Gold 126515ln 2026",
-  "total": 47500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960290023182",
-  "item_id": "v1|960290023182|0",
-  "referencia": "126515LN",
-  "mercado": {
-   "n": 6,
-   "p25": 48799,
-   "mediana": 55000
-  },
-  "ratio_mercado": 0.973,
-  "motivo": "precio normal (97 % del cuartil bajo de 126515LN)"
- },
- {
   "fecha": "2026-12-09T06:25:33.633179+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16613 “Bluesy”",
@@ -10812,5 +10778,39 @@
    "nota": "Listado para piezas o no funcionando, y la foto solo muestra la caja sin correa. Aun con caja y papeles, un Tank Française de acero funcional rondaría US$1,500-1,900, así que US$2,120 por una pieza no funcional está muy por encima de su valor."
   },
   "motivo": "triage: Listado para piezas o no funcionando, y la foto solo muestra la caja sin correa. Aun con caja y papeles, un Tank Française de acero funcional rondaría US$1,500-1,900, así que US$2,120 por una pieza no funcional está muy por encima de su valor. (justo 600)"
+ },
+ {
+  "fecha": "2026-12-11T01:41:50.089721+00:00",
+  "marca": "Rolex",
+  "titulo": "Women's Genuine Rolex Two-Tone Oyster Perpetual DateJust Watch Works!",
+  "total": 3900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117564952007",
+  "item_id": "v1|117564952007|0",
+  "triage": {
+   "modelo": "Rolex Lady Datejust 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera blanca con numerales romanos, brazalete Oyster",
+   "referencia": "79173 (probable; podría ser 69173 según la generación)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio pedido un ~7% por debajo de la estimación, sin margen de 15%. Verificar autenticidad, esfera y fecha con fotos adicionales, ya que la imagen es de baja resolución."
+  },
+  "motivo": "triage: Precio pedido un ~7% por debajo de la estimación, sin margen de 15%. Verificar autenticidad, esfera y fecha con fotos adicionales, ya que la imagen es de baja resolución. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-11T01:41:50.089721+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date 15053 Two-Tone 18k Gold White Roman Jubilee w/ Box",
+  "total": 6495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860222830077",
+  "item_id": "v1|860222830077|0",
+  "referencia": "15053",
+  "mercado": {
+   "n": 25,
+   "p25": 5700,
+   "mediana": 5760
+  },
+  "ratio_mercado": 1.139,
+  "motivo": "precio normal (114 % del cuartil bajo de 15053)"
  }
 ]
