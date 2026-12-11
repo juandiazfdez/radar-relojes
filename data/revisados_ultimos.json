@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T04:25:34.229741+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Prince Oysterdate Jumbo 38mm",
-  "total": 1550.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/840204696924",
-  "item_id": "v1|840204696924|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Jumbo (automático, esfera plateada, bisel acanalado)",
-   "referencia": null,
-   "precio_justo_usd": 1700,
-   "interesante": false,
-   "nota": "Precio pedido ~9% bajo estimado para estado Fair; referencia exacta no confirmada en la foto y el estado reduce el valor."
-  },
-  "motivo": "triage: Precio pedido ~9% bajo estimado para estado Fair; referencia exacta no confirmada en la foto y el estado reduce el valor. (justo 1700)"
- },
- {
-  "fecha": "2026-12-09T05:10:34.285008+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40 mm 2026 DECEMBER UNWORN 127334 White Flat Jubilee Steel",
-  "total": 24000.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840204766906",
-  "item_id": "v1|840204766906|0",
-  "referencia": "127334",
-  "mercado": {
-   "n": 17,
-   "p25": 24525,
-   "mediana": 24999
-  },
-  "ratio_mercado": 0.979,
-  "motivo": "precio normal (98 % del cuartil bajo de 127334)"
- },
- {
-  "fecha": "2026-12-09T05:10:34.285008+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 2026 NOVEMBER UNWORN 126500LN White Panda Oyster Steel",
-  "total": 38050.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840204766786",
-  "item_id": "v1|840204766786|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 27,
-   "p25": 33746,
-   "mediana": 38173
-  },
-  "ratio_mercado": 1.128,
-  "motivo": "precio normal (113 % del cuartil bajo de 126500LN)"
- },
- {
   "fecha": "2026-12-09T05:25:34.066445+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Watch Santos 100 2878 - Inventory 5800 Stainless Steel/Rose Gold 33mm",
@@ -10806,5 +10755,62 @@
    "nota": "El título dice Ref. 1511, que parece ser acero, y la foto muestra caja de oro, así que la referencia no cuadra. Estado Fair, sin brazalete ni caja/papeles, y el precio pedido de $5520 está muy por encima de lo que se vende realmente."
   },
   "motivo": "triage: El título dice Ref. 1511, que parece ser acero, y la foto muestra caja de oro, así que la referencia no cuadra. Estado Fair, sin brazalete ni caja/papeles, y el precio pedido de $5520 está muy por encima de lo que se vende realmente. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-11T00:56:49.855093+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual datejust 36mm",
+  "total": 9540.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920241806484",
+  "item_id": "v1|920241806484|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 (aparente, esfera champán con índices de barra, bisel acanalado, brazalete tipo President)",
+   "referencia": null,
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "La foto no permite confirmar referencia ni material; el aspecto dorado sugiere chapado o réplica. Un Datejust 36 en oro macizo nuevo con papeles se vende muy por encima de US$9.540, así que el precio es sospechosamente bajo. Verificar con foto de cerca, número de serie y certificado antes de comprar."
+  },
+  "motivo": "triage: La foto no permite confirmar referencia ni material; el aspecto dorado sugiere chapado o réplica. Un Datejust 36 en oro macizo nuevo con papeles se vende muy por encima de US$9.540, así que el precio es sospechosamente bajo. Verificar con foto de cerca, número de serie y certificado antes de comprar. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-11T00:56:49.855093+00:00",
+  "marca": "Rolex",
+  "titulo": "rolex mens watch 40mm land dweller everose",
+  "total": 25000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860222746024",
+  "item_id": "v1|860222746024|0",
+  "triage": {
+   "modelo": "Rolex en oro Everose con brazalete President/Jubilee y bisel acanalado (posible Day-Date 40 o Datejust); el título dice Land-Dweller, que no coincide con lo visible",
+   "referencia": null,
+   "precio_justo_usd": 28000,
+   "interesante": false,
+   "nota": "El título (Land-Dweller) no coincide con el bisel acanalado y el brazalete visibles, y la foto es de baja calidad; sin referencia ni papeles verificables, no se puede confirmar autenticidad ni modelo. El precio está solo ~11% por debajo de una estimación conservadora, bajo el umbral del 15%."
+  },
+  "motivo": "triage: El título (Land-Dweller) no coincide con el bisel acanalado y el brazalete visibles, y la foto es de baja calidad; sin referencia ni papeles verificables, no se puede confirmar autenticidad ni modelo. El precio está solo ~11% por debajo de una estimación conservadora, bajo el umbral del 15%. (justo 28000)"
+ },
+ {
+  "fecha": "2026-12-11T00:56:49.855093+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier SANTOS W2SA0007",
+  "total": 8000.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/237240989976",
+  "item_id": "v1|237240989976|0",
+  "referencia": "W2SA0007",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier (grande, acero y oro amarillo, cuarzo)",
+   "referencia": "W2SA0007",
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Precio pedido de US$8000 está muy por encima del valor de venta real para este modelo bicolor sin caja ni papeles; no hay descuento significativo."
+  },
+  "motivo": "triage: Precio pedido de US$8000 está muy por encima del valor de venta real para este modelo bicolor sin caja ni papeles; no hay descuento significativo. (justo 5500)"
  }
 ]
