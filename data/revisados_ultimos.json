@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T10:10:44.061897+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1958 Rolex Pepsi GMT-Master Ref 6542 Watch",
-  "total": 65006.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117562775502",
-  "item_id": "v1|117562775502|0",
-  "referencia": "6542",
-  "mercado": {
-   "n": 3,
-   "p25": 24718,
-   "mediana": 35699
-  },
-  "triage": {
-   "modelo": "Rolex GMT-Master (Pepsi), años 1950s",
-   "referencia": "6542",
-   "precio_justo_usd": 55000,
-   "interesante": false,
-   "nota": "Referencia 6542 de acero con bisel Pepsi en estado 'Good'; el precio pedido queda por encima del rango de venta, y la autenticidad y originalidad del esfera y las manecillas deben verificarse antes de cualquier compra."
-  },
-  "motivo": "triage: Referencia 6542 de acero con bisel Pepsi en estado 'Good'; el precio pedido queda por encima del rango de venta, y la autenticidad y originalidad del esfera y las manecillas deben verificarse antes de cualquier compra. (justo 55000)"
- },
- {
-  "fecha": "2026-12-09T10:10:44.061897+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier 18k Yellow Gold Vendôme 24mm Quartz Watch",
-  "total": 4506.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117562775491",
-  "item_id": "v1|117562775491|0",
-  "triage": {
-   "modelo": "Cartier Vendôme (estilo Louis Cartier), cuarzo, caja dorada, esfera blanca con numerales romanos y correa de piel negra",
-   "referencia": null,
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor estimado; la referencia exacta, el oro (18k vs. vermeil) y la autenticidad no se pueden verificar en la foto."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor estimado; la referencia exacta, el oro (18k vs. vermeil) y la autenticidad no se pueden verificar en la foto. (justo 2500)"
- },
- {
-  "fecha": "2026-12-09T10:25:44.186626+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 Stainless Blue  37mm Automatic ",
-  "total": 2900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307326029363",
-  "item_id": "v1|307326029363|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 54 Stainless Blue (esfera y bisel azules, brazalete jubileo)",
-   "referencia": null,
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado de segunda mano; no hay descuento de al menos 15 % y la referencia exacta no es verificable en la imagen."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano; no hay descuento de al menos 15 % y la referencia exacta no es verificable en la imagen. (justo 3000)"
- },
- {
-  "fecha": "2026-12-09T10:55:44.101027+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Model Black Bay GMT Sub-model Stainless Steel / / Pepsi",
-  "total": 5300.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/820457154782",
-  "item_id": "v1|820457154782|0",
-  "triage": {
-   "modelo": "Tudor Black Bay GMT 'Pepsi' (esfera negra, bisel rojo/azul, brazalete de acero)",
-   "referencia": "M79830RB-0001",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,300 está más de 30 % por encima de lo que este modelo nuevo con caja y papeles se vende realmente en el mercado secundario de EE. UU."
-  },
-  "motivo": "triage: Precio pedido de US$5,300 está más de 30 % por encima de lo que este modelo nuevo con caja y papeles se vende realmente en el mercado secundario de EE. UU. (justo 4000)"
- },
- {
   "fecha": "2026-12-09T12:25:44.020345+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Guarantee CARD SLEEVE  Tag Yacht-Master II Ref 116688",
@@ -10812,5 +10738,73 @@
   },
   "ratio_mercado": 1.086,
   "motivo": "precio normal (109 % del cuartil bajo de 79360N-0002)"
+ },
+ {
+  "fecha": "2026-12-11T02:57:00.143516+00:00",
+  "marca": "Rolex",
+  "titulo": "2007 Rolex Submariner Date 16610 Black 40mm Stainless Steel Box Paper",
+  "total": 11295.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206761836955",
+  "item_id": "v1|206761836955|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 80,
+   "p25": 9900,
+   "mediana": 10320
+  },
+  "ratio_mercado": 1.141,
+  "motivo": "precio normal (114 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-11T02:57:00.143516+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Steel & 18K Yellow Gold 31mm Datejust 278273 Factory Diamond Box Warranty",
+  "total": 13990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869427374",
+  "item_id": "v1|267869427374|0",
+  "referencia": "278273",
+  "mercado": {
+   "n": 17,
+   "p25": 18588,
+   "mediana": 19495
+  },
+  "ratio_mercado": 0.753,
+  "motivo": "descripcion: broken"
+ },
+ {
+  "fecha": "2026-12-11T02:57:00.143516+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex Submariner Date 126610LN 41mm Black Ceramic Steel Box Paper",
+  "total": 15295.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880196060407",
+  "item_id": "v1|880196060407|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 32,
+   "p25": 15800,
+   "mediana": 16150
+  },
+  "ratio_mercado": 0.968,
+  "motivo": "precio normal (97 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-11T02:57:00.143516+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II \"Zombie\" 126713GRNR Black & Gold 40mm Watch + Full Set",
+  "total": 22999.99,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206762092266",
+  "item_id": "v1|206762092266|0",
+  "referencia": "126713GRNR",
+  "mercado": {
+   "n": 27,
+   "p25": 23500,
+   "mediana": 24888
+  },
+  "ratio_mercado": 0.979,
+  "motivo": "precio normal (98 % del cuartil bajo de 126713GRNR)"
  }
 ]
