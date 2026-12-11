@@ -1,96 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T21:56:07.937062+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor lagoon Blue",
-  "total": 5799.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336935971674",
-  "item_id": "v1|336935971674|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Lagoon Blue (esfera azul turquesa, brazalete Jubilee)",
-   "referencia": null,
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para un modelo de acero de producción actual en estado usado; la referencia exacta no es legible en la imagen."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para un modelo de acero de producción actual en estado usado; la referencia exacta no es legible en la imagen. (justo 3900)"
- },
- {
-  "fecha": "2026-12-09T21:56:07.937062+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos 25600TN",
-  "total": 4499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336935971053",
-  "item_id": "v1|336935971053|0",
-  "referencia": "25600TN",
-  "mercado": {
-   "n": 5,
-   "p25": 4400,
-   "mediana": 4599
-  },
-  "ratio_mercado": 1.022,
-  "motivo": "precio normal (102 % del cuartil bajo de 25600TN)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1970s Rolex Woven Mesh Watch Bracelet 18K YG K18 Made in Japan",
-  "total": 25199.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128242819870",
-  "item_id": "v1|128242819870|0",
-  "triage": {
-   "modelo": "Pulsera de malla tejida (mesh) de tono oro, supuestamente Rolex vintage de los años 70, K18 (no es un reloj completo)",
-   "referencia": null,
-   "precio_justo_usd": 7000,
-   "interesante": false,
-   "nota": "La foto muestra solo una pulsera suelta, sin esfera ni caja, y no se distingue su peso ni que sea oro macizo de 18K. El precio pedido de US$25,200 supera con creces el valor de metal y de reventa de una pulsera de este tipo."
-  },
-  "motivo": "triage: La foto muestra solo una pulsera suelta, sin esfera ni caja, y no se distingue su peso ni que sea oro macizo de 18K. El precio pedido de US$25,200 supera con creces el valor de metal y de reventa de una pulsera de este tipo. (justo 7000)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex OP \"Bubble Back\" 2940",
-  "total": 2939.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377719078922",
-  "item_id": "v1|377719078922|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 'Bubble Back' (caja de acero, dial plateado con numerales arábigos)",
-   "referencia": "2940",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio aprox. 35% bajo estimado, pero los Bubble Back vintage son muy falsificados. Verificar autenticidad, dial, movimiento y número de serie antes de comprar."
-  },
-  "motivo": "triage: Precio aprox. 35% bajo estimado, pero los Bubble Back vintage son muy falsificados. Verificar autenticidad, dial, movimiento y número de serie antes de comprar. (justo 4500)"
- },
- {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise LM Stainless Steel Watch WSTA0067",
-  "total": 6000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407422895211",
-  "item_id": "v1|407422895211|0",
-  "referencia": "WSTA0067",
-  "mercado": {
-   "n": 3,
-   "p25": 5600,
-   "mediana": 6000
-  },
-  "triage": {
-   "modelo": "Cartier Tank Française Large Model (LM) acero, esfera blanca con numerales romanos",
-   "referencia": "WSTA0067",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$6000 por encima del rango de venta cerrada (aprox. US$3500-4500) para esta referencia de cuarzo en estado excelente; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$6000 por encima del rango de venta cerrada (aprox. US$3500-4500) para esta referencia de cuarzo en estado excelente; no hay descuento claro. (justo 4000)"
- },
- {
   "fecha": "2026-12-09T22:11:07.715256+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Clé De Cartier 3803 WJCL0016 65 Gr. 18k Gold Diamonds 31MM Automatic",
@@ -10811,5 +10720,96 @@
    "nota": "Must de Cartier en chapado de oro, de cuarzo, de la era 1980-90s. Se vende aproximadamente entre 600 y 900 USD según estado. El precio pedido de 3345 USD está muy por encima del mercado."
   },
   "motivo": "triage: Must de Cartier en chapado de oro, de cuarzo, de la era 1980-90s. Se vende aproximadamente entre 600 y 900 USD según estado. El precio pedido de 3345 USD está muy por encima del mercado. (justo 750)"
+ },
+ {
+  "fecha": "2026-12-11T23:30:18.390705+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex President Day-Date 36 Yellow Gold Champagne Diamond Mens Watch 18388",
+  "total": 31330.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257894726400",
+  "item_id": "v1|257894726400|0",
+  "referencia": "18388",
+  "mercado": {
+   "n": 4,
+   "p25": 29444,
+   "mediana": 31690
+  },
+  "triage": {
+   "modelo": "Rolex Day-Date 36 President en oro amarillo de 18 k con bisel y lunetas de diamantes, esfera champán con índices de diamante",
+   "referencia": "18388",
+   "precio_justo_usd": 36000,
+   "interesante": false,
+   "nota": "Precio pedido unos 13 % por debajo de mi estimación para esta versión con diamantes, en estado excelente; el descuento no alcanza el umbral del 15 %. Sin caja ni papeles visibles en el listado, y la autenticidad solo se puede confirmar en persona."
+  },
+  "motivo": "triage: Precio pedido unos 13 % por debajo de mi estimación para esta versión con diamantes, en estado excelente; el descuento no alcanza el umbral del 15 %. Sin caja ni papeles visibles en el listado, y la autenticidad solo se puede confirmar en persona. (justo 36000)"
+ },
+ {
+  "fecha": "2026-12-11T23:30:18.390705+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 1005 Stainless Steel & 14K Yellow Gold 34mm Watch 1974",
+  "total": 5330.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128246566382",
+  "item_id": "v1|128246566382|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm acero y oro amarillo de 14K (bisel liso dorado, esfera gris)",
+   "referencia": "1005",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Ref. 1005 bicolor de los años 70; con estado 'Good' se vende de forma realista alrededor de US$2,600-3,400, así que US$5,330 está muy por encima del mercado."
+  },
+  "motivo": "triage: Ref. 1005 bicolor de los años 70; con estado 'Good' se vende de forma realista alrededor de US$2,600-3,400, así que US$5,330 está muy por encima del mercado. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-11T23:30:18.390705+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust II 126300 Stainless Steel 41mm Watch",
+  "total": 11770.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128246566280",
+  "item_id": "v1|128246566280|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 21,
+   "p25": 9854,
+   "mediana": 10240
+  },
+  "ratio_mercado": 1.194,
+  "motivo": "precio normal (119 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-11T23:30:18.390705+00:00",
+  "marca": "Rolex",
+  "titulo": "Unpolished Complete Set Mint Green Rolex Sky-Dweller 336934",
+  "total": 22850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960300873019",
+  "item_id": "v1|960300873019|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, esfera verde menta, acero y oro blanco (bisel acanalado)",
+   "referencia": "336934",
+   "precio_justo_usd": 30000,
+   "interesante": false,
+   "nota": "Precio 24% bajo el valor de mercado de la referencia, sin explicación clara. Con Rolex, un descuento así exige verificar autenticidad antes de comprar, así que no lo marco como oportunidad."
+  },
+  "motivo": "triage: Precio 24% bajo el valor de mercado de la referencia, sin explicación clara. Con Rolex, un descuento así exige verificar autenticidad antes de comprar, así que no lo marco como oportunidad. (justo 30000)"
+ },
+ {
+  "fecha": "2026-12-11T23:30:18.390705+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Ranger 79950 on stainless steel. Original box and papers. 39MM",
+  "total": 2711.8,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336938925928",
+  "item_id": "v1|336938925928|0",
+  "referencia": "79950",
+  "mercado": {
+   "n": 11,
+   "p25": 3134,
+   "mediana": 3594
+  },
+  "ratio_mercado": 0.865,
+  "motivo": "precio normal (87 % del cuartil bajo de 79950)"
  }
 ]
