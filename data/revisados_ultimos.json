@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-09T18:55:57.411543+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Day-Date Platinum Black MOP & Diamonds 36mm Watch P 118206",
-  "total": 27800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147721594917",
-  "item_id": "v1|147721594917|0",
-  "referencia": "118206",
-  "mercado": {
-   "n": 4,
-   "p25": 37990,
-   "mediana": 38490
-  },
-  "triage": {
-   "modelo": "Rolex Day-Date 36 Platino con bisel de diamantes y esfera de nácar negro (posible personalización con diamantes)",
-   "referencia": "118206",
-   "precio_justo_usd": 24000,
-   "interesante": false,
-   "nota": "Los diamantes parecen añadidos o no de fábrica; el precio ya supera el valor razonable para una Day-Date de platino en estado Good, y no hay papeles ni detalles para verificar autenticidad o modificaciones."
-  },
-  "motivo": "triage: Los diamantes parecen añadidos o no de fábrica; el precio ya supera el valor razonable para una Day-Date de platino en estado Good, y no hay papeles ni detalles para verificar autenticidad o modificaciones. (justo 24000)"
- },
- {
-  "fecha": "2026-12-09T18:55:57.411543+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Daytona Chronograph Steel Rainbow Diamond 40mm Watch P 116520",
   "total": 30100.0,
   "condicion": "Pre-owned - Good",
@@ -10836,5 +10813,22 @@
   },
   "ratio_mercado": 1.155,
   "motivo": "precio normal (116 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-12-11T14:57:22.711530+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterquartz Day-Date Presidential – 18K Yellow Gold",
+  "total": 22750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117565581603",
+  "item_id": "v1|117565581603|0",
+  "triage": {
+   "modelo": "Rolex Oysterquartz Day-Date Presidential, 18K oro amarillo, con bisel de diamantes baguette y esfera tipo madera con marcadores de diamante (posible personalización)",
+   "referencia": "19018 (probable, no verificable en la foto)",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Sin factory diamond bezel ni esfera original confirmada, el precio pedido de US$22,750 supera lo que este reloj personalizado vende realmente; la foto no permite verificar autenticidad ni movimiento."
+  },
+  "motivo": "triage: Sin factory diamond bezel ni esfera original confirmada, el precio pedido de US$22,750 supera lo que este reloj personalizado vende realmente; la foto no permite verificar autenticidad ni movimiento. (justo 16000)"
  }
 ]
