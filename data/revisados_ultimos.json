@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T16:40:57.345490+00:00",
-  "marca": "Rolex",
-  "titulo": "1978 Rolex Oyster Perpetual 1002 14K Solid Gold Automatic  - Unique Provinance",
-  "total": 6850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/137996321339",
-  "item_id": "v1|137996321339|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 mm en oro amarillo 14K (años 1970-1980)",
-   "referencia": "1002",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido de US$6850 muy por encima del valor de venta real de esta referencia en oro; el título 'Unique Provenance' no añade valor comprobable y el oro 14K no se puede verificar en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$6850 muy por encima del valor de venta real de esta referencia en oro; el título 'Unique Provenance' no añade valor comprobable y el oro 14K no se puede verificar en la foto. (justo 3800)"
- },
- {
-  "fecha": "2026-12-09T16:40:57.345490+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona Chronograph 18k White Gold Blue Dial/Bezel 40mm Watch Z 116509",
-  "total": 42400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366870741242",
-  "item_id": "v1|366870741242|0",
-  "referencia": "116509",
-  "mercado": {
-   "n": 18,
-   "p25": 39990,
-   "mediana": 42999
-  },
-  "ratio_mercado": 1.06,
-  "motivo": "precio normal (106 % del cuartil bajo de 116509)"
- },
- {
-  "fecha": "2026-12-09T16:55:56.922530+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Day-Date 36, 18038, Yellow Gold, White Roman Dial, President Br...",
-  "total": 26349.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206758501412",
-  "item_id": "v1|206758501412|0",
-  "referencia": "18038",
-  "mercado": {
-   "n": 19,
-   "p25": 9165,
-   "mediana": 10459
-  },
-  "ratio_mercado": 2.875,
-  "motivo": "precio normal (287 % del cuartil bajo de 18038)"
- },
- {
   "fecha": "2026-12-09T16:55:56.922530+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Mini Tonneau Lanier Quartz Watch Yellow Gold 16",
@@ -10824,5 +10773,62 @@
   },
   "ratio_mercado": 1.342,
   "motivo": "precio normal (134 % del cuartil bajo de M79000-0001)"
+ },
+ {
+  "fecha": "2026-12-11T05:42:00.281894+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona 126515LN Meteorite Everose Gold Oysterflex Unworn 2026 Full Set",
+  "total": 99495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267869530391",
+  "item_id": "v1|267869530391|0",
+  "referencia": "126515LN",
+  "mercado": {
+   "n": 8,
+   "p25": 59975,
+   "mediana": 74500
+  },
+  "ratio_mercado": 1.659,
+  "motivo": "precio normal (166 % del cuartil bajo de 126515LN)"
+ },
+ {
+  "fecha": "2026-12-11T05:42:00.281894+00:00",
+  "marca": "Rolex",
+  "titulo": "1969 Vintage Rolex Lady-Date 6517 Oyster Perpetual 14K Gold Steel Jubilee 26mm",
+  "total": 2950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/137999711659",
+  "item_id": "v1|137999711659|0",
+  "referencia": "6517",
+  "mercado": {
+   "n": 21,
+   "p25": 3995,
+   "mediana": 4550
+  },
+  "ratio_mercado": 0.738,
+  "motivo": "descripcion: as-is"
+ },
+ {
+  "fecha": "2026-12-11T05:42:00.281894+00:00",
+  "marca": "Tudor",
+  "titulo": "New Tudor Pelagos FXD Marine Nationale Titanium Watch 25707B/23 001 FullSet",
+  "total": 4812.64,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147723593640",
+  "item_id": "v1|147723593640|0",
+  "referencia": "25707B",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos FXD Marine Nationale (titanio, esfera azul, correa NATO azul/gris)",
+   "referencia": "M25707B-0001 (listado como 25707B/23 001)",
+   "precio_justo_usd": 3750,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de mercado gris para un modelo nuevo con caja y papeles; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de mercado gris para un modelo nuevo con caja y papeles; no hay descuento suficiente. (justo 3750)"
  }
 ]
