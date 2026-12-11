@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T05:55:34.111606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II  Ref. 126710GRNR  \"Bruce Wayne\" Jubilee Bracelet",
-  "total": 20000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237236914531",
-  "item_id": "v1|237236914531|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 94,
-   "p25": 22149,
-   "mediana": 23228
-  },
-  "ratio_mercado": 0.903,
-  "motivo": "precio normal (90 % del cuartil bajo de 126710GRNR)"
- },
- {
   "fecha": "2026-12-09T06:10:33.739465+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Explorer 39mm 214270 MK1 Watch Black/Silver (READ)",
@@ -10812,5 +10795,22 @@
   },
   "ratio_mercado": 0.915,
   "motivo": "precio normal (92 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-11T01:26:50.047788+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Française Stainless Steel Watch Date Roman Numerals Swiss Made",
+  "total": 2120.0,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/198860493312",
+  "item_id": "v1|198860493312|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (acero, cuarzo, numerales romanos, con ventana de fecha)",
+   "referencia": "W51011Q3 (probable, tamaño grande)",
+   "precio_justo_usd": 600,
+   "interesante": false,
+   "nota": "Listado para piezas o no funcionando, y la foto solo muestra la caja sin correa. Aun con caja y papeles, un Tank Française de acero funcional rondaría US$1,500-1,900, así que US$2,120 por una pieza no funcional está muy por encima de su valor."
+  },
+  "motivo": "triage: Listado para piezas o no funcionando, y la foto solo muestra la caja sin correa. Aun con caja y papeles, un Tank Française de acero funcional rondaría US$1,500-1,900, así que US$2,120 por una pieza no funcional está muy por encima de su valor. (justo 600)"
  }
 ]
