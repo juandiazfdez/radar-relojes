@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T14:25:43.819588+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 36",
-  "total": 4350.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117563063529",
-  "item_id": "v1|117563063529|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier 36 mm automático, acero, esfera plateada con numerales romanos",
-   "referencia": "WSBB0002 o W6920003 (no verificable solo con la foto)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano para acero 36 mm automático en estado Good; sin confirmar papeles ni año, no hay descuento claro. (justo 4300)"
- },
- {
-  "fecha": "2026-12-09T14:40:43.841683+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date HULK 116610LV. 2014.",
-  "total": 18999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820457915366",
-  "item_id": "v1|820457915366|0",
-  "referencia": "116610LV",
-  "mercado": {
-   "n": 27,
-   "p25": 19569,
-   "mediana": 20589
-  },
-  "ratio_mercado": 0.971,
-  "motivo": "precio normal (97 % del cuartil bajo de 116610LV)"
- },
- {
-  "fecha": "2026-12-09T14:40:43.841683+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Men's Automatic 41mm Watch",
-  "total": 7335.8,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940156484789",
-  "item_id": "v1|940156484789|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Dark 41mm (caja PVD negra, esfera negra, correa negra con costuras beige)",
-   "referencia": "M79230DK (identificación probable por la imagen; no confirmada)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$7.336 muy por encima del mercado para un Black Bay Dark nuevo con caja y papeles (aprox. US$3.000-3.600)."
-  },
-  "motivo": "triage: Precio pedido de US$7.336 muy por encima del mercado para un Black Bay Dark nuevo con caja y papeles (aprox. US$3.000-3.600). (justo 3300)"
- },
- {
   "fecha": "2026-12-09T14:40:43.841683+00:00",
   "marca": "Tudor",
   "titulo": "Omega Speedmaster Professional and Tudor Black Bay One S&G",
@@ -10806,5 +10755,62 @@
    "nota": "Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto."
   },
   "motivo": "triage: Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-11T03:42:00.136640+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Vintage Stainless Steel and Rose Gold Oyster Perpetual Date 6517 Warranty",
+  "total": 2990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237241211787",
+  "item_id": "v1|237241211787|0",
+  "referencia": "6517",
+  "mercado": {
+   "n": 21,
+   "p25": 3995,
+   "mediana": 4550
+  },
+  "ratio_mercado": 0.748,
+  "motivo": "descripcion: broken"
+ },
+ {
+  "fecha": "2026-12-11T03:42:00.136640+00:00",
+  "marca": "Rolex",
+  "titulo": "18k Gold 31mm Midsize President Rolex Datejust 31 6827",
+  "total": 19988.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920238383363",
+  "item_id": "v1|920238383363|0",
+  "referencia": "6827",
+  "mercado": {
+   "n": 17,
+   "p25": 6215,
+   "mediana": 12938
+  },
+  "ratio_mercado": 3.216,
+  "motivo": "precio normal (322 % del cuartil bajo de 6827)"
+ },
+ {
+  "fecha": "2026-12-11T03:42:00.136640+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Oyster Prince Watch On OEM Bracelet - Serviced - Ref 74300",
+  "total": 1695.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/168919309417",
+  "item_id": "v1|168919309417|0",
+  "referencia": "74300",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Oyster Prince Date (vintage, automático, esfera plateada, brazalete OEM)",
+   "referencia": "74300",
+   "precio_justo_usd": 1100,
+   "interesante": false,
+   "nota": "Precio pedido de US$1695 está bastante por encima del valor de venta cerrada de un 74300 vintage servicio, y 'seller refurbished' puede implicar restauración que reduce el valor."
+  },
+  "motivo": "triage: Precio pedido de US$1695 está bastante por encima del valor de venta cerrada de un 74300 vintage servicio, y 'seller refurbished' puede implicar restauración que reduce el valor. (justo 1100)"
  }
 ]
