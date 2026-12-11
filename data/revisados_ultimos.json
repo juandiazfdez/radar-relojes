@@ -1,130 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T12:25:44.020345+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Guarantee CARD SLEEVE  Tag Yacht-Master II Ref 116688",
-  "total": 409.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920231887020",
-  "item_id": "v1|920231887020|0",
-  "referencia": "116688",
-  "mercado": {
-   "n": 35,
-   "p25": 39507,
-   "mediana": 41750
-  },
-  "ratio_mercado": 0.01,
-  "motivo": "demasiado barato (1 % del cuartil bajo): sospechoso"
- },
- {
-  "fecha": "2026-12-09T12:40:44.204946+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Starbucks 126610LV",
-  "total": 16500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/820457447288",
-  "item_id": "v1|820457447288|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 39,
-   "p25": 16150,
-   "mediana": 16595
-  },
-  "ratio_mercado": 1.022,
-  "motivo": "precio normal (102 % del cuartil bajo de 126610LV)"
- },
- {
-  "fecha": "2026-12-09T12:40:44.204946+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT II Rootbeer 126711CHNR",
-  "total": 22000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820457426971",
-  "item_id": "v1|820457426971|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 96,
-   "p25": 20499,
-   "mediana": 21589
-  },
-  "ratio_mercado": 1.073,
-  "motivo": "precio normal (107 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-12-09T12:40:44.204946+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 39 / Stainless steel / Black 214270-0001",
-  "total": 8300.03,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820457380601",
-  "item_id": "v1|820457380601|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 22,
-   "p25": 8290,
-   "mediana": 9212
-  },
-  "ratio_mercado": 1.001,
-  "motivo": "precio normal (100 % del cuartil bajo de 214270)"
- },
- {
-  "fecha": "2026-12-09T12:40:44.204946+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph #M79363N-0002",
-  "total": 5600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820457401881",
-  "item_id": "v1|820457401881|0",
-  "referencia": "M79363N-0002",
-  "mercado": {
-   "n": 3,
-   "p25": 5095,
-   "mediana": 6995
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono, acero y oro amarillo, esfera negra con subesferas doradas",
-   "referencia": "M79363N-0002",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5600 con envío está por encima del valor de venta estimado para esta referencia en estado bueno; la caja y los papeles visibles no compensan la diferencia."
-  },
-  "motivo": "triage: Precio pedido de US$5600 con envío está por encima del valor de venta estimado para esta referencia en estado bueno; la caja y los papeles visibles no compensan la diferencia. (justo 5000)"
- },
- {
-  "fecha": "2026-12-09T13:40:44.532012+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier.  40mm. Blue Dial. 3ct Natural Diamonds. Box & Papers",
-  "total": 7500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860218509268",
-  "item_id": "v1|860218509268|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier 40 mm, esfera azul con diamantes (según el listado; la foto no permite confirmar la línea exacta)",
-   "referencia": null,
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio muy bajo para un Cartier nuevo con 3 ct de diamantes; sospecha de diamantes simulados, réplica o listado engañoso. Verificar autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio muy bajo para un Cartier nuevo con 3 ct de diamantes; sospecha de diamantes simulados, réplica o listado engañoso. Verificar autenticidad antes de cualquier oferta. (justo 15000)"
- },
- {
-  "fecha": "2026-12-09T14:25:43.819588+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea Dweller 116660 Deepsea James Cameron 44MM Watch - Box & Papers!",
-  "total": 17500.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/900154302407",
-  "item_id": "v1|900154302407|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 50,
-   "p25": 10185,
-   "mediana": 11997
-  },
-  "ratio_mercado": 1.718,
-  "motivo": "precio normal (172 % del cuartil bajo de 116660)"
- },
- {
   "fecha": "2026-12-09T14:25:43.819588+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 36",
@@ -10806,5 +10681,130 @@
   },
   "ratio_mercado": 0.979,
   "motivo": "precio normal (98 % del cuartil bajo de 126713GRNR)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Steel & 18K Yellow Gold 41mm Submariner Blue 126613LB Box Warranty New",
+  "total": 21990.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267869449250",
+  "item_id": "v1|267869449250|0",
+  "referencia": "126613LB",
+  "mercado": {
+   "n": 10,
+   "p25": 22000,
+   "mediana": 22300
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 126613LB)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX  Vintage Stainless Steel  Precision Oyster Date # 6694 Box Warranty",
+  "total": 3290.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869446460",
+  "item_id": "v1|267869446460|0",
+  "referencia": "6694",
+  "mercado": {
+   "n": 13,
+   "p25": 3499,
+   "mediana": 3950
+  },
+  "ratio_mercado": 0.94,
+  "motivo": "precio normal (94 % del cuartil bajo de 6694)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona 116506 Platinum 40mm auto watch",
+  "total": 112008.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206762127671",
+  "item_id": "v1|206762127671|0",
+  "referencia": "116506",
+  "mercado": {
+   "n": 12,
+   "p25": 109000,
+   "mediana": 113599
+  },
+  "ratio_mercado": 1.028,
+  "motivo": "precio normal (103 % del cuartil bajo de 116506)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 16013 18k & steel 36mm auto watch",
+  "total": 13548.88,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206762127626",
+  "item_id": "v1|206762127626|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 16,
+   "p25": 1514,
+   "mediana": 4370
+  },
+  "ratio_mercado": 8.949,
+  "motivo": "precio normal (895 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 36mm Oyster Perpetual Datejust Black Iced Out 9ct Diamond Watch Ref 116200",
+  "total": 21149.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820464601371",
+  "item_id": "v1|820464601371|0",
+  "referencia": "116200",
+  "mercado": {
+   "n": 60,
+   "p25": 8025,
+   "mediana": 8679
+  },
+  "ratio_mercado": 2.636,
+  "motivo": "precio normal (264 % del cuartil bajo de 116200)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Fifty-Eight Blue 39mm 79030B 2021 Full Set",
+  "total": 3695.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920242194829",
+  "item_id": "v1|920242194829|0",
+  "referencia": "79030B",
+  "mercado": {
+   "n": 10,
+   "p25": 3495,
+   "mediana": 3520
+  },
+  "ratio_mercado": 1.057,
+  "motivo": "precio normal (106 % del cuartil bajo de 79030B)"
+ },
+ {
+  "fecha": "2026-12-11T03:27:00.110606+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 TUDOR Black Bay 54 \"Tudor Blue\" 37mm — Ref. M79000B-0001 (Complete AD Full",
+  "total": 3750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128245020395",
+  "item_id": "v1|128245020395|0",
+  "referencia": "M79000B-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 3800,
+   "mediana": 3988
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54 \"Tudor Blue\" 37 mm, acero con esfera y bisel azules",
+   "referencia": "M79000B-0001",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto."
+  },
+  "motivo": "triage: Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto. (justo 3400)"
  }
 ]
