@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-09T18:25:57.109468+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Thunderbird Datejust 36mm SS/YG 1625",
-  "total": 5539.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377718652083",
-  "item_id": "v1|377718652083|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36mm acero y oro amarillo con bisel Thunderbird",
-   "referencia": "1625",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5540 con envío, por encima de lo que se cierra normalmente para esta referencia en condición Good con correa de cuero y esfera champán. No cumple el umbral del 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido de US$5540 con envío, por encima de lo que se cierra normalmente para esta referencia en condición Good con correa de cuero y esfera champán. No cumple el umbral del 15 % por debajo. (justo 5000)"
- },
- {
-  "fecha": "2026-12-09T18:25:57.109468+00:00",
-  "marca": "Rolex",
   "titulo": "Brand New 2026 Rolex 228235 Olive Green Day Date President Rose Gold Never Worn",
   "total": 80600.0,
   "condicion": "New with box and papers",
@@ -10836,5 +10819,22 @@
    "nota": "Precio pedido de US$1433 con envío, cerca del valor de mercado para un Prince Oysterdate 74000 de acero, en estado Good y con servicio. No hay descuento de al menos 15 %."
   },
   "motivo": "triage: Precio pedido de US$1433 con envío, cerca del valor de mercado para un Prince Oysterdate 74000 de acero, en estado Good y con servicio. No hay descuento de al menos 15 %. (justo 1500)"
+ },
+ {
+  "fecha": "2026-12-11T13:12:09.665084+00:00",
+  "marca": "Tudor",
+  "titulo": "2024 Tudor Black Bay 58 Men's Watch 79030N 39mm Automatic Watch - B/P",
+  "total": 3795.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257894192685",
+  "item_id": "v1|257894192685|0",
+  "referencia": "79030N",
+  "mercado": {
+   "n": 8,
+   "p25": 3995,
+   "mediana": 4013
+  },
+  "ratio_mercado": 0.95,
+  "motivo": "precio normal (95 % del cuartil bajo de 79030N)"
  }
 ]
