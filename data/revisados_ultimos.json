@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-09T16:25:56.855501+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40mm Stainless Steel Bracelet 127334 B&P 2026 - 47639",
-  "total": 30175.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128242384308",
-  "item_id": "v1|128242384308|0",
-  "referencia": "127334",
-  "mercado": {
-   "n": 15,
-   "p25": 27195,
-   "mediana": 29999
-  },
-  "ratio_mercado": 1.11,
-  "motivo": "precio normal (111 % del cuartil bajo de 127334)"
- },
- {
-  "fecha": "2026-12-09T16:25:56.855501+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master II Ref 116688, 44mm, 18K Yellow Gold Men’s Watch",
-  "total": 35000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960291637340",
-  "item_id": "v1|960291637340|0",
-  "referencia": "116688",
-  "mercado": {
-   "n": 35,
-   "p25": 39507,
-   "mediana": 41750
-  },
-  "ratio_mercado": 0.886,
-  "motivo": "precio normal (89 % del cuartil bajo de 116688)"
- },
- {
-  "fecha": "2026-12-09T16:25:56.855501+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner Two Tone Bluesy 41mm 126613LB 2024",
   "total": 18899.0,
   "condicion": "Pre-owned - Excellent",
@@ -10824,5 +10790,45 @@
    "nota": "Referencia 67480 de 1995 en buen estado, sin caja ni papeles indicados; el precio pedido de US$3,300 supera con holgura lo que se vende realmente."
   },
   "motivo": "triage: Referencia 67480 de 1995 en buen estado, sin caja ni papeles indicados; el precio pedido de US$3,300 supera con holgura lo que se vende realmente. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-11T04:56:59.530443+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tortue CPCP 2496C (W1531851) 34mm",
+  "total": 14499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168919419471",
+  "item_id": "v1|168919419471|0",
+  "referencia": "W1531851",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tortue (caja de oro de 18k, esfera blanca con numerales romanos, correa de cuero marrón)",
+   "referencia": "W1531851 (CPCP 2496C según el título; no puedo verificar la referencia exacta en la imagen)",
+   "precio_justo_usd": 9000,
+   "interesante": false,
+   "nota": "Precio pedido de US$14,499 muy por encima de lo que se vende un Tortue de oro de cuarzo de este tamaño en EE. UU.; sin caja ni papeles visibles, conviene verificar la referencia exacta antes de cualquier oferta."
+  },
+  "motivo": "triage: Precio pedido de US$14,499 muy por encima de lo que se vende un Tortue de oro de cuarzo de este tamaño en EE. UU.; sin caja ni papeles visibles, conviene verificar la referencia exacta antes de cualquier oferta. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-11T04:56:59.530443+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 54 - Complete w/ Box & Papers + Extra Bracelet",
+  "total": 3500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880196747031",
+  "item_id": "v1|880196747031|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 (esfera oscura, caja de acero, 37 mm)",
+   "referencia": "M79000N (probable, no verificable en la foto)",
+   "precio_justo_usd": 2900,
+   "interesante": false,
+   "nota": "Con caja, papeles y eslabón extra, el precio pedido de US$3,500 supera el precio de venta real estimado; no hay descuento suficiente."
+  },
+  "motivo": "triage: Con caja, papeles y eslabón extra, el precio pedido de US$3,500 supera el precio de venta real estimado; no hay descuento suficiente. (justo 2900)"
  }
 ]
