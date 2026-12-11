@@ -1,30 +1,6 @@
 [
  {
   "fecha": "2026-12-09T19:25:57.035083+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Ref. 16200 White Roman Oyster Bracelet",
-  "total": 5150.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960288449382",
-  "item_id": "v1|960288449382|0",
-  "referencia": "16200",
-  "mercado": {
-   "n": 33,
-   "p25": 7000,
-   "mediana": 7481
-  },
-  "ratio_mercado": 0.736,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 4900,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado en estado bueno, con rayones y desgaste normal; brazalete con algo de holgura y sin caja ni papeles"
-  },
-  "ratio_justo": 1.051,
-  "motivo": "precio normal segun revision (105 % del justo 4900)"
- },
- {
-  "fecha": "2026-12-09T19:25:57.035083+00:00",
   "marca": "Cartier",
   "titulo": "Vintage Cartier Womens Panthere Ronde PM Kleines Two Tone Quartz Watch Pre-Owned",
   "total": 1999.99,
@@ -10836,5 +10812,22 @@
    "nota": "Nuevo con caja y papeles, el precio pedido de US$4395 supera el precio de tienda del modelo y está por encima del mercado gris; no cumple el umbral de 15 % por debajo."
   },
   "motivo": "triage: Nuevo con caja y papeles, el precio pedido de US$4395 supera el precio de tienda del modelo y está por encima del mercado gris; no cumple el umbral de 15 % por debajo. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-11T16:00:07.185363+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Geneve Chronograph Men's Quartz Watch Stainless Steel Tachymeter 40mm",
+  "total": 2150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900163319252",
+  "item_id": "v1|900163319252|0",
+  "triage": {
+   "modelo": "Tudor Chronograph de cuarzo (posible Tudor Geneve/Chrono, esfera negra con subesferas plateadas, bisel taquimétrico, brazalete de acero)",
+   "referencia": null,
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "Cuarzo de acero usado; el precio pedido de US$2150 está muy por encima de lo que se vende realmente. La referencia exacta no se distingue en la foto."
+  },
+  "motivo": "triage: Cuarzo de acero usado; el precio pedido de US$2150 está muy por encima de lo que se vende realmente. La referencia exacta no se distingue en la foto. (justo 900)"
  }
 ]
