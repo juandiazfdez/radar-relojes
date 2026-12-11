@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-09T18:10:56.858770+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Watch Pasha Seatimer W31077M7 - Inventory 9553 Stainless Steel 40mm",
-  "total": 2699.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287789574078",
-  "item_id": "v1|287789574078|0",
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier Seatimer, acero, esfera negra con numerales arábigos",
-   "referencia": "W31077M7 (el título indica 40 mm; verificar, ya que esta referencia suele asociarse al tamaño de 35 mm)",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido ~10 % bajo una estimación conservadora; la referencia y el tamaño no coinciden claramente, así que hay que confirmar el calibre y el diámetro antes de valorar la oferta."
-  },
-  "motivo": "triage: Precio pedido ~10 % bajo una estimación conservadora; la referencia y el tamaño no coinciden claramente, así que hay que confirmar el calibre y el diámetro antes de valorar la oferta. (justo 3000)"
- },
- {
-  "fecha": "2026-12-09T18:10:56.858770+00:00",
-  "marca": "Cartier",
   "titulo": "Vintage Cartier Santos Galbée, Medium Stainless & Gold Quartz Watch",
   "total": 5900.0,
   "condicion": "Pre-owned - Good",
@@ -10836,5 +10819,22 @@
    "nota": "Precio pedido de US$3.448 por encima del valor de venta estimado para un Pasha cronógrafo de cuarzo en acero usado; no hay descuento."
   },
   "motivo": "triage: Precio pedido de US$3.448 por encima del valor de venta estimado para un Pasha cronógrafo de cuarzo en acero usado; no hay descuento. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-11T12:12:10.330874+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Diamond Stainless Steel Watch 16220",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407426725403",
+  "item_id": "v1|407426725403|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 36,
+   "p25": 5900,
+   "mediana": 6587
+  },
+  "ratio_mercado": 1.017,
+  "motivo": "precio normal (102 % del cuartil bajo de 16220)"
  }
 ]
