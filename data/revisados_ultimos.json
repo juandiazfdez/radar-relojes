@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T18:40:57.034686+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster - Ref. W62019X6 - 43mm * 49mm Stainless Steel",
-  "total": 6095.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287789592464",
-  "item_id": "v1|287789592464|0",
-  "triage": {
-   "modelo": "Cartier Roadster Chronograph (XL), acero, esfera plateada con números romanos",
-   "referencia": "W62019X6",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Referencia y estilo coinciden con la foto. Precio pedido algo por debajo del valor de mercado, pero sin el ahorro del 15 %; falta confirmar caja y papeles y el estado 'Good'."
-  },
-  "motivo": "triage: Referencia y estilo coinciden con la foto. Precio pedido algo por debajo del valor de mercado, pero sin el ahorro del 15 %; falta confirmar caja y papeles y el estado 'Good'. (justo 6500)"
- },
- {
-  "fecha": "2026-12-09T18:55:57.411543+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex GMT-Master 2 ref. 126711CHNR Root Beer Oyster 126711",
-  "total": 19815.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206758730516",
-  "item_id": "v1|206758730516|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 96,
-   "p25": 20499,
-   "mediana": 21589
-  },
-  "ratio_mercado": 0.967,
-  "motivo": "precio normal (97 % del cuartil bajo de 126711CHNR)"
- },
- {
   "fecha": "2026-12-09T18:55:57.411543+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Day-Date Platinum Black MOP & Diamonds 36mm Watch P 118206",
@@ -10836,5 +10802,39 @@
   },
   "ratio_mercado": 1.12,
   "motivo": "precio normal (112 % del cuartil bajo de 126234)"
+ },
+ {
+  "fecha": "2026-12-11T14:42:22.393902+00:00",
+  "marca": "Rolex",
+  "titulo": "1943 ROLEX Very Rare OYSTER AQUA Vintage Mens SS Steel Watch - Original",
+  "total": 3295.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307328540865",
+  "item_id": "v1|307328540865|0",
+  "triage": {
+   "modelo": "Rolex Oyster vintage de acero, años 1940 (identificación incierta; el título menciona 'Aqua', término no usado por Rolex en esa época)",
+   "referencia": null,
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Título sospechoso ('Aqua', 'Very Rare') y la esfera no permite confirmar autenticidad ni referencia; un precio bajo para un Rolex de los 40 exige verificación antes de comprar."
+  },
+  "motivo": "triage: Título sospechoso ('Aqua', 'Very Rare') y la esfera no permite confirmar autenticidad ni referencia; un precio bajo para un Rolex de los 40 exige verificación antes de comprar. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-11T14:42:22.393902+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Oyster Perpetual Women's  - 69173  26 mm   Two Tone Champagne",
+  "total": 4921.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138000651689",
+  "item_id": "v1|138000651689|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 18,
+   "p25": 4259,
+   "mediana": 4769
+  },
+  "ratio_mercado": 1.155,
+  "motivo": "precio normal (116 % del cuartil bajo de 69173)"
  }
 ]
