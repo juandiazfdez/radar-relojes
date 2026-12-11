@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-09T04:25:34.229741+00:00",
-  "marca": "Rolex",
-  "titulo": "The Watch Book Rolex:Updated & Expanded Edition by Gisbert L. Brunner Hardcover ",
-  "total": 114.99,
-  "condicion": null,
-  "url": "https://www.ebay.com/itm/267866637028",
-  "item_id": "v1|267866637028|0",
-  "triage": {
-   "modelo": "Libro: The Watch Book Rolex (Gisbert L. Brunner), edición actualizada y ampliada",
-   "referencia": null,
-   "precio_justo_usd": 45,
-   "interesante": false,
-   "nota": "No es un reloj sino un libro de referencia; el precio pedido de US$115 está muy por encima de su valor de reventa usado."
-  },
-  "motivo": "triage: No es un reloj sino un libro de referencia; el precio pedido de US$115 está muy por encima de su valor de reventa usado. (justo 45)"
- },
- {
-  "fecha": "2026-12-09T04:25:34.229741+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Prince Oysterdate Jumbo 38mm",
   "total": 1550.0,
@@ -10806,5 +10789,22 @@
   },
   "ratio_mercado": 1.067,
   "motivo": "precio normal (107 % del cuartil bajo de 42000)"
+ },
+ {
+  "fecha": "2026-12-11T00:41:49.913209+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1968–1969 Rolex Watch Oyster Perpetual Date (Ref. 1511) – 18k Solid Gold",
+  "total": 5520.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/137999270445",
+  "item_id": "v1|137999270445|0",
+  "triage": {
+   "modelo": "Rolex Datejust/Oyster Perpetual Date vintage en oro amarillo, esfera plateada, bisel acanalado (caja sin brazalete)",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "El título dice Ref. 1511, que parece ser acero, y la foto muestra caja de oro, así que la referencia no cuadra. Estado Fair, sin brazalete ni caja/papeles, y el precio pedido de $5520 está muy por encima de lo que se vende realmente."
+  },
+  "motivo": "triage: El título dice Ref. 1511, que parece ser acero, y la foto muestra caja de oro, así que la referencia no cuadra. Estado Fair, sin brazalete ni caja/papeles, y el precio pedido de $5520 está muy por encima de lo que se vende realmente. (justo 3000)"
  }
 ]
