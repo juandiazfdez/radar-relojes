@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T17:10:57.728869+00:00",
-  "marca": "Rolex",
-  "titulo": "42258: Rolex Oyster Perpetual 36, Pistachio Dial, Ref. 126000, Full Set 2026",
-  "total": 12500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237238026464",
-  "item_id": "v1|237238026464|0",
-  "referencia": "126000",
-  "mercado": {
-   "n": 35,
-   "p25": 10472,
-   "mediana": 12362
-  },
-  "ratio_mercado": 1.194,
-  "motivo": "precio normal (119 % del cuartil bajo de 126000)"
- },
- {
   "fecha": "2026-12-09T17:25:56.907897+00:00",
   "marca": "Rolex",
   "titulo": "Rolex President Datejust Yellow Gold Diamond Ladies Watch 179178 Box Card",
@@ -10830,5 +10813,28 @@
   },
   "ratio_mercado": 0.929,
   "motivo": "precio normal (93 % del cuartil bajo de M79360B-0002)"
+ },
+ {
+  "fecha": "2026-12-11T06:26:59.725964+00:00",
+  "marca": "Tudor",
+  "titulo": "2024 Tudor Pelagos FXD M25707KN-0001 Blue Papers 42mm",
+  "total": 3285.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366874201620",
+  "item_id": "v1|366874201620|0",
+  "referencia": "M25707KN-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 3395,
+   "mediana": 3495
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos FXD (titanio, esfera azul, correa de tela azul)",
+   "referencia": "M25707KN-0001",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$3285 con envío por encima del valor estimado de reventa (~US$3000) para un 2024 de segunda mano con papeles; no cumple el umbral del 15 % de descuento."
+  },
+  "motivo": "triage: Precio pedido de US$3285 con envío por encima del valor estimado de reventa (~US$3000) para un 2024 de segunda mano con papeles; no cumple el umbral del 15 % de descuento. (justo 3000)"
  }
 ]
