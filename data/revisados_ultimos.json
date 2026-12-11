@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T16:25:56.855501+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Two Tone Bluesy 41mm 126613LB 2024",
-  "total": 18899.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147721427582",
-  "item_id": "v1|147721427582|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 1,
-   "p25": 19556,
-   "mediana": 19556
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date two-tone azul (bisel cerámica azul, esfera azul, 41 mm)",
-   "referencia": "126613LB",
-   "precio_justo_usd": 19500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado secundario para un 126613LB de 2024 Excellent; no hay descuento de 15 % y el listado no confirma caja ni papeles."
-  },
-  "motivo": "triage: Precio cercano al mercado secundario para un 126613LB de 2024 Excellent; no hay descuento de 15 % y el listado no confirma caja ni papeles. (justo 19500)"
- },
- {
-  "fecha": "2026-12-09T16:25:56.855501+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 W20106X8  Medium With Papers",
-  "total": 4545.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287789399473",
-  "item_id": "v1|287789399473|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 (acero, esfera plateada con números romanos, correa de cocodrilo marrón)",
-   "referencia": "W20106X8",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado para este modelo usado con papeles; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado para este modelo usado con papeles; no hay descuento de al menos 15 %. (justo 4300)"
- },
- {
   "fecha": "2026-12-09T16:40:57.345490+00:00",
   "marca": "Rolex",
   "titulo": "1978 Rolex Oyster Perpetual 1002 14K Solid Gold Automatic  - Unique Provinance",
@@ -10830,5 +10790,39 @@
    "nota": "Con caja, papeles y eslabón extra, el precio pedido de US$3,500 supera el precio de venta real estimado; no hay descuento suficiente."
   },
   "motivo": "triage: Con caja, papeles y eslabón extra, el precio pedido de US$3,500 supera el precio de venta real estimado; no hay descuento suficiente. (justo 2900)"
+ },
+ {
+  "fecha": "2026-12-11T05:27:00.354849+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay Chrono “Pink Flamingo” 41mm | M79360N-0019",
+  "total": 8995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820464963027",
+  "item_id": "v1|820464963027|0",
+  "referencia": "M79360N-0019",
+  "mercado": {
+   "n": 31,
+   "p25": 4750,
+   "mediana": 5500
+  },
+  "ratio_mercado": 1.894,
+  "motivo": "precio normal (189 % del cuartil bajo de M79360N-0019)"
+ },
+ {
+  "fecha": "2026-12-11T05:27:00.354849+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 NEW Tudor Black Bay 54 Blue Lagoon Jubilee Bracelet 37mm M79000-0001",
+  "total": 5700.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/860223367350",
+  "item_id": "v1|860223367350|0",
+  "referencia": "M79000-0001",
+  "mercado": {
+   "n": 8,
+   "p25": 4248,
+   "mediana": 4454
+  },
+  "ratio_mercado": 1.342,
+  "motivo": "precio normal (134 % del cuartil bajo de M79000-0001)"
  }
 ]
