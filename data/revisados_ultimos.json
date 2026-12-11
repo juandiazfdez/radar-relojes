@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-09T17:25:56.907897+00:00",
-  "marca": "Cartier",
-  "titulo": "AUTHENTIC CARTIER WATCH TANK MUST DE CARTIER QUARTZ GOLD PL-925 SERVICED UNISEX",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267868118677",
-  "item_id": "v1|267868118677|0",
-  "triage": {
-   "modelo": "Cartier Tank Must de Cartier (cuarzo, chapado en oro, correa de piel)",
-   "referencia": null,
-   "precio_justo_usd": 450,
-   "interesante": false,
-   "nota": "Tank Must chapada en oro de cuarzo con correa de piel suele venderse entre US$300 y 600; el precio de US$3999 está muy por encima. El título 'PL-925' es contradictorio (chapado no es plata 925), así que el listado es poco fiable."
-  },
-  "motivo": "triage: Tank Must chapada en oro de cuarzo con correa de piel suele venderse entre US$300 y 600; el precio de US$3999 está muy por encima. El título 'PL-925' es contradictorio (chapado no es plata 925), así que el listado es poco fiable. (justo 450)"
- },
- {
-  "fecha": "2026-12-09T17:25:56.907897+00:00",
   "marca": "Tudor",
   "titulo": "2025 Tudor Black Bay Chronograph 79360N 41MM Flamingo Blue Steel Box Paper",
   "total": 9800.0,
@@ -10836,5 +10819,22 @@
    "nota": "US$300 es imposible para un Submariner Date original nuevo con caja y papeles; el precio real ronda US$13.000-16.000. Muy probable réplica o listado engañoso. No comprar."
   },
   "motivo": "triage: US$300 es imposible para un Submariner Date original nuevo con caja y papeles; el precio real ronda US$13.000-16.000. Muy probable réplica o listado engañoso. No comprar. (justo 13500)"
+ },
+ {
+  "fecha": "2026-12-11T07:27:00.330834+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Oyster Perpetual 41mm Multicolored Jubilee Motif Graffiti 134300-0010",
+  "total": 19495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940160438400",
+  "item_id": "v1|940160438400|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 47,
+   "p25": 11249,
+   "mediana": 11500
+  },
+  "ratio_mercado": 1.733,
+  "motivo": "precio normal (173 % del cuartil bajo de 134300)"
  }
 ]
