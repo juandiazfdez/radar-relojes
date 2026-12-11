@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T19:25:57.035083+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier Womens Panthere Ronde PM Kleines Two Tone Quartz Watch Pre-Owned",
-  "total": 1999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366871071840",
-  "item_id": "v1|366871071840|0",
-  "triage": {
-   "modelo": "Cartier Panthère Ronde PM, dos tonos (acero y oro), cuarzo, para mujer",
-   "referencia": null,
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido US$2000 está solo ~9% bajo el valor estimado sin caja ni papeles confirmados; el título es vago (\"Vintage\", \"Kleines\") y no se identifica la referencia exacta."
-  },
-  "motivo": "triage: Precio pedido US$2000 está solo ~9% bajo el valor estimado sin caja ni papeles confirmados; el título es vago (\"Vintage\", \"Kleines\") y no se identifica la referencia exacta. (justo 2200)"
- },
- {
-  "fecha": "2026-12-09T19:25:57.035083+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must de 21 Ref. 1340 TT",
-  "total": 1800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960288439185",
-  "item_id": "v1|960288439185|0",
-  "referencia": "1340",
-  "mercado": {
-   "n": 6,
-   "p25": 1399,
-   "mediana": 1742
-  },
-  "ratio_mercado": 1.287,
-  "motivo": "precio normal (129 % del cuartil bajo de 1340)"
- },
- {
   "fecha": "2026-12-09T19:40:57.231679+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 116710BLNR 2016",
@@ -10829,5 +10795,39 @@
    "nota": "Cuarzo de acero usado; el precio pedido de US$2150 está muy por encima de lo que se vende realmente. La referencia exacta no se distingue en la foto."
   },
   "motivo": "triage: Cuarzo de acero usado; el precio pedido de US$2150 está muy por encima de lo que se vende realmente. La referencia exacta no se distingue en la foto. (justo 900)"
+ },
+ {
+  "fecha": "2026-12-11T16:15:06.854279+00:00",
+  "marca": "Rolex",
+  "titulo": "Watch Is Almost Brand New Wore It Once Box And Papers Bought From Rolex",
+  "total": 14300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307330354133",
+  "item_id": "v1|307330354133|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, esfera azul, brazalete Jubilee)",
+   "referencia": "126334 (probable, según la imagen)",
+   "precio_justo_usd": 13500,
+   "interesante": false,
+   "nota": "Con caja y papeles, el precio pedido de US$14,300 queda por encima del valor de venta cerrada estimado para este modelo en EE. UU."
+  },
+  "motivo": "triage: Con caja y papeles, el precio pedido de US$14,300 queda por encima del valor de venta cerrada estimado para este modelo en EE. UU. (justo 13500)"
+ },
+ {
+  "fecha": "2026-12-11T16:15:06.854279+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II SEL 16570. 3186 movement. No box no papers. Read description ",
+  "total": 7850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206763400797",
+  "item_id": "v1|206763400797|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 35,
+   "p25": 8445,
+   "mediana": 8990
+  },
+  "ratio_mercado": 0.93,
+  "motivo": "precio normal (93 % del cuartil bajo de 16570)"
  }
 ]
