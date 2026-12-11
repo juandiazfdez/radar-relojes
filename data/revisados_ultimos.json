@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-09T21:26:08.206804+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Batman Steel Oyster Watch 116710BLNR 1167108BLNR",
-  "total": 15997.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840206934331",
-  "item_id": "v1|840206934331|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 45,
-   "p25": 15990,
-   "mediana": 16657
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116710BLNR)"
- },
- {
-  "fecha": "2026-12-09T21:26:08.206804+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Cosmograph Daytona, White \"Panda\" Dial, Steel, 116500LN",
-  "total": 32638.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/366871220876",
-  "item_id": "v1|366871220876|0",
-  "referencia": "116500LN",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona, esfera blanca, bisel cerámico negro, acero (Oyster)",
-   "referencia": "116500LN",
-   "precio_justo_usd": 28500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado secundario, sin descuento claro; 'Renewed' con refurbished del vendedor exige verificar originalidad y servicio."
-  },
-  "motivo": "triage: Precio cercano al mercado secundario, sin descuento claro; 'Renewed' con refurbished del vendedor exige verificar originalidad y servicio. (justo 28500)"
- },
- {
-  "fecha": "2026-12-09T21:26:08.206804+00:00",
-  "marca": "Rolex",
   "titulo": "41mm 2023 Rolex Submariner Automatic Wristwatch 3230 Swiss Steel 124060 Full Kit",
   "total": 14464.0,
   "condicion": "Pre-owned - Good",
@@ -10841,5 +10801,39 @@
    "nota": "Precio pedido US$7.699 por encima de lo que se paga hoy por una pieza de este tipo con caja y papeles; el título menciona 'garantía 2034' y 'año 2026', incoherentes para un usado, conviene verificarlo."
   },
   "motivo": "triage: Precio pedido US$7.699 por encima de lo que se paga hoy por una pieza de este tipo con caja y papeles; el título menciona 'garantía 2034' y 'año 2026', incoherentes para un usado, conviene verificarlo. (justo 6600)"
+ },
+ {
+  "fecha": "2026-12-11T21:00:07.921308+00:00",
+  "marca": "Rolex",
+  "titulo": "UNWORN STICKERED Rolex GMT-Master II 40mm 126710GRNR \"Bruce Wayne\" Oyster 2026",
+  "total": 19499.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147724857179",
+  "item_id": "v1|147724857179|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 71,
+   "p25": 21500,
+   "mediana": 22494
+  },
+  "ratio_mercado": 0.907,
+  "motivo": "precio normal (91 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-11T21:00:07.921308+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 36 Steel Watch 124270",
+  "total": 9844.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198862270731",
+  "item_id": "v1|198862270731|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 26,
+   "p25": 8860,
+   "mediana": 9414
+  },
+  "ratio_mercado": 1.111,
+  "motivo": "precio normal (111 % del cuartil bajo de 124270)"
  }
 ]
