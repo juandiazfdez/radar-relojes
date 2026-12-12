@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T23:11:08.005493+00:00",
-  "marca": "Tudor",
-  "titulo": "tudor oyster 1950s \"Bumper\" ref. 951~ 34mm vintage ",
-  "total": 2765.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336936080077",
-  "item_id": "v1|336936080077|0",
-  "triage": {
-   "modelo": "Tudor Oyster vintage 'Bumper' (años 1950, caja de acero, esfera crema con índices aplicados)",
-   "referencia": null,
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good."
-  },
-  "motivo": "triage: Título indica ref. 951~ (no verificable en la foto); el precio pedido de US$2765 queda por encima de lo que se vende este tipo de Oyster Bumper en estado Good. (justo 2300)"
- },
- {
-  "fecha": "2026-12-09T23:26:08.113341+00:00",
-  "marca": "Rolex",
-  "titulo": "Box & Card Z Blue Rolex Milgauss 116400GV",
-  "total": 13999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960292632430",
-  "item_id": "v1|960292632430|0",
-  "referencia": "116400GV",
-  "mercado": {
-   "n": 19,
-   "p25": 11918,
-   "mediana": 12250
-  },
-  "ratio_mercado": 1.175,
-  "motivo": "precio normal (117 % del cuartil bajo de 116400GV)"
- },
- {
   "fecha": "2026-12-09T23:26:08.113341+00:00",
   "marca": "Rolex",
   "titulo": "Rolex | GMT-Master II \"Sprite\" | 40mm | 126720VTNR | 2022 | Full Set",
@@ -10783,5 +10749,39 @@
   },
   "ratio_mercado": 0.915,
   "motivo": "precio normal (92 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-12T01:15:18.115818+00:00",
+  "marca": "Rolex",
+  "titulo": "1528593 Rolex Mother of Pearl Datejust 31",
+  "total": 17395.83,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336939045934",
+  "item_id": "v1|336939045934|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 con esfera de nácar (Mother of Pearl), solo se ve la caja",
+   "referencia": null,
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "La referencia 1528593 no tiene formato de Rolex válido; la foto solo muestra la caja, y US$17,396 está muy por encima de lo que se vende un Datejust 31 de nácar de esta época."
+  },
+  "motivo": "triage: La referencia 1528593 no tiene formato de Rolex válido; la foto solo muestra la caja, y US$17,396 está muy por encima de lo que se vende un Datejust 31 de nácar de esta época. (justo 10000)"
+ },
+ {
+  "fecha": "2026-12-12T01:15:18.115818+00:00",
+  "marca": "Rolex",
+  "titulo": "1970's Vintage Ladies Tudor Princess Oysterdate 7614 Automatic Rolex Era ",
+  "total": 1614.8,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377725453838",
+  "item_id": "v1|377725453838|0",
+  "triage": {
+   "modelo": "Tudor Oysterdate (Prince/Princess), años 1970, esfera plateada, brazalete jubilee de acero",
+   "referencia": "7614 (no verificada con certeza en la foto)",
+   "precio_justo_usd": 1400,
+   "interesante": false,
+   "nota": "El precio pedido supera la estimación conservadora; la foto sugiere una caja de tamaño masculino, no femenino, y la referencia no se puede confirmar con las imágenes."
+  },
+  "motivo": "triage: El precio pedido supera la estimación conservadora; la foto sugiere una caja de tamaño masculino, no femenino, y la referencia no se puede confirmar con las imágenes. (justo 1400)"
  }
 ]
