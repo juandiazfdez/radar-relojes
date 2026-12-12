@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T15:26:39.544205+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT Stainless Steel / White / Bracelet 79830RB-0010",
-  "total": 4250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880195254751",
-  "item_id": "v1|880195254751|0",
-  "referencia": "79830RB-0010",
-  "mercado": {
-   "n": 53,
-   "p25": 3768,
-   "mediana": 3999
-  },
-  "ratio_mercado": 1.128,
-  "motivo": "precio normal (113 % del cuartil bajo de 79830RB-0010)"
- },
- {
-  "fecha": "2026-12-10T15:41:38.906739+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Deweler Deep Sea",
-  "total": 17500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168918147138",
-  "item_id": "v1|168918147138|0",
-  "triage": {
-   "modelo": "Rolex Sea-Dweller Deepsea (probable, según título y foto)",
-   "referencia": "126660",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "Precio pedido cerca del valor de mercado para esta referencia; el título mal escrito y la foto de caja sin verificar serial requieren autenticación antes de considerar la compra."
-  },
-  "motivo": "triage: Precio pedido cerca del valor de mercado para esta referencia; el título mal escrito y la foto de caja sin verificar serial requieren autenticación antes de considerar la compra. (justo 16500)"
- },
- {
   "fecha": "2026-12-10T15:41:38.906739+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Mens Stainless Steel Oyster Watch Ivory Anniversary D (PD4060139)",
@@ -10757,5 +10723,39 @@
    "nota": "Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra."
   },
   "motivo": "triage: Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-12T17:45:51.814742+00:00",
+  "marca": "Rolex",
+  "titulo": "Naked 1966 1601 Rolex Oyster Perpetual two-tone Datejust 36mm",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407429369144",
+  "item_id": "v1|407429369144|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Datejust 36mm dos tonos (oro y acero), 1966",
+   "referencia": "1601",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "El precio está cerca del valor de mercado; además, la foto muestra un reloj con correa de cuero y caja Rolex, no el brazalete del título, así que hay que verificar qué se vende realmente."
+  },
+  "motivo": "triage: El precio está cerca del valor de mercado; además, la foto muestra un reloj con correa de cuero y caja Rolex, no el brazalete del título, así que hay que verificar qué se vende realmente. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-12T17:45:51.814742+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterdate Precision 6694 + 34 mm Circa 1969",
+  "total": 4470.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198864062988",
+  "item_id": "v1|198864062988|0",
+  "referencia": "6694",
+  "mercado": {
+   "n": 13,
+   "p25": 3299,
+   "mediana": 3950
+  },
+  "ratio_mercado": 1.355,
+  "motivo": "precio normal (135 % del cuartil bajo de 6694)"
  }
 ]
