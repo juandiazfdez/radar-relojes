@@ -1,131 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T15:41:38.906739+00:00",
-  "marca": "Tudor",
-  "titulo": "NEW STICKERED NOVEMBER 2026 Tudor Pelagos Blue Titanium 25600TB 42mm Watch B&P",
-  "total": 4799.99,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267868967213",
-  "item_id": "v1|267868967213|0",
-  "referencia": "25600TB",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos (titanio, esfera azul)",
-   "referencia": "25600TB",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un 25600TB nuevo con papeles; el sticker de noviembre 2026 y la foto de baja resolución requieren verificación de autenticidad."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un 25600TB nuevo con papeles; el sticker de noviembre 2026 y la foto de baja resolución requieren verificación de autenticidad. (justo 3700)"
- },
- {
-  "fecha": "2026-12-10T15:56:39.469455+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date Men's Black Watch - 128235",
-  "total": 32975.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/237240181886",
-  "item_id": "v1|237240181886|0",
-  "referencia": "128235",
-  "mercado": {
-   "n": 10,
-   "p25": 53999,
-   "mediana": 62392
-  },
-  "ratio_mercado": 0.611,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 0,
-   "riesgo_autenticidad": "alto",
-   "estado": "Anunciado como nuevo con caja y papeles; las fotos muestran signos claros de réplica"
-  },
-  "motivo": "Claude descarto: Precio de US$32,975 frente a una mediana pedida de ~US$62k y un cuartil bajo de ~US$54k para el 128235 en Everose. Un descuento de ~40-45 % sobre el mercado en un Rolex de oro macizo es una señal típica de réplica o estafa, no una oportunidad.; Fotos probablemente de réplica: el título dice 'Black Watch' pero la esfera es chocolate/marrón. El anuncio mezcla datos incoherentes."
- },
- {
-  "fecha": "2026-12-10T15:56:39.469455+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 Wimbledon Steel White Gold (126334)",
-  "total": 16500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801027532707",
-  "item_id": "v1|801027532707|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 2,
-   "p25": 10389,
-   "mediana": 11944
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 Wimbledon, acero y oro blanco (bisel estriado)",
-   "referencia": "126334",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$16.500 por encima del valor de venta cerrada estimado para esta referencia con esfera Wimbledon; no aparece como oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$16.500 por encima del valor de venta cerrada estimado para esta referencia con esfera Wimbledon; no aparece como oportunidad. (justo 15000)"
- },
- {
-  "fecha": "2026-12-10T15:56:39.469455+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Dumont  WSSA0022,Steel,Silver Roman Dial, BOX & PAPERS",
-  "total": 5250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336937031017",
-  "item_id": "v1|336937031017|0",
-  "referencia": "WSSA0022",
-  "mercado": {
-   "n": 3,
-   "p25": 4795,
-   "mediana": 5015
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont (tamaño grande, caja de acero, esfera plateada con números romanos, correa de piel negra)",
-   "referencia": "WSSA0022",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Precio pedido de US$5.250 queda por encima de lo que se vende realmente este modelo de usado con caja y papeles; no parece oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$5.250 queda por encima de lo que se vende realmente este modelo de usado con caja y papeles; no parece oportunidad. (justo 4800)"
- },
- {
-  "fecha": "2026-12-10T15:56:39.469455+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 AUGUST Tudor Pelagos Black Titanium 25600TN 42mm Watch With Box and Papers",
-  "total": 4099.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267868994505",
-  "item_id": "v1|267868994505|0",
-  "referencia": "25600TN",
-  "mercado": {
-   "n": 7,
-   "p25": 4400,
-   "mediana": 4599
-  },
-  "ratio_mercado": 0.932,
-  "motivo": "precio normal (93 % del cuartil bajo de 25600TN)"
- },
- {
-  "fecha": "2026-12-10T16:11:39.088801+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 41mm Datejust Steel White Stick Oyster Smooth 116300 - 2016 Card",
-  "total": 11645.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366872920863",
-  "item_id": "v1|366872920863|0",
-  "referencia": "116300",
-  "mercado": {
-   "n": 34,
-   "p25": 9500,
-   "mediana": 10498
-  },
-  "ratio_mercado": 1.226,
-  "motivo": "precio normal (123 % del cuartil bajo de 116300)"
- },
- {
   "fecha": "2026-12-10T16:11:39.088801+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 41MM Datejust Steel Blue Roman Oyster Fluted 126334 - 2023 Card",
@@ -10757,5 +10631,113 @@
    "nota": "Precio pedido US$9.500 supera el valor de mercado (~US$6.000-7.000) para 78087 en oro 18K. La foto parece mostrar un Tank Must (vermeil), no oro macizo: verificar material, marcas y referencia antes de considerar."
   },
   "motivo": "triage: Precio pedido US$9.500 supera el valor de mercado (~US$6.000-7.000) para 78087 en oro 18K. La foto parece mostrar un Tank Must (vermeil), no oro macizo: verificar material, marcas y referencia antes de considerar. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Coke 16710",
+  "total": 12275.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336939906051",
+  "item_id": "v1|336939906051|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 75,
+   "p25": 13400,
+   "mediana": 14410
+  },
+  "ratio_mercado": 0.916,
+  "motivo": "precio normal (92 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Precision Steel Watch",
+  "total": 3727.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820472177889",
+  "item_id": "v1|820472177889|0",
+  "triage": {
+   "modelo": "Rolex Oyster Precision (acero, esfera plateada, indices de bastón, bisel liso, correa de piel)",
+   "referencia": "Probablemente 6426 o similar de la era 1960-70 (no verificable en la foto)",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Vintage hand-wound de acero, sin caja ni papeles visibles y con estado 'Good'; el precio pedido de US$3727 queda muy por encima del valor de venta real."
+  },
+  "motivo": "triage: Vintage hand-wound de acero, sin caja ni papeles visibles y con estado 'Good'; el precio pedido de US$3727 queda muy por encima del valor de venta real. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 Steel Watch",
+  "total": 6226.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820472177350",
+  "item_id": "v1|820472177350|0",
+  "triage": {
+   "modelo": "Rolex Datejust Turn-O-Graph (vintage, 36 mm, acero, brazalete jubilee, esfera plateada)",
+   "referencia": "1625 (probable; verificar número de serie y bisel)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para un 1625 en buen estado; sin descuento claro de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para un 1625 en buen estado; sin descuento claro de al menos 15 %. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sky-Dweller 336934 Stainless Steel / 18K White Gold 42mm",
+  "total": 25600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336939897018",
+  "item_id": "v1|336939897018|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller (acero y oro blanco 18K, brazalete Jubilee, esfera oscura)",
+   "referencia": "336934",
+   "precio_justo_usd": 26000,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de venta cerrada para esta referencia en condición usada; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de venta cerrada para esta referencia en condición usada; no hay descuento de al menos 15 %. (justo 26000)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Chronograph 18K gold & SS 41mm Full Set M79363N-0001",
+  "total": 5100.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267870860648",
+  "item_id": "v1|267870860648|0",
+  "referencia": "M79363N-0001",
+  "mercado": {
+   "n": 4,
+   "p25": 5600,
+   "mediana": 6298
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono S&G (acero y oro amarillo de 18k)",
+   "referencia": "M79363N-0001",
+   "precio_justo_usd": 5300,
+   "interesante": false,
+   "nota": "Precio a 5.100 USD, en línea con el mercado secundario para esta referencia con caja y papeles; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio a 5.100 USD, en línea con el mercado secundario para esta referencia con caja y papeles; no hay descuento de al menos 15 %. (justo 5300)"
+ },
+ {
+  "fecha": "2026-12-12T18:15:52.424850+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor · Master Chronometer Black Bay 41 REF. M7941A1A0RU-0003  |  2024 WARRANTY",
+  "total": 3700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138003397504",
+  "item_id": "v1|138003397504|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Master Chronometer (bisel rojo, esfera negra, brazalete acero)",
+   "referencia": "M7941A1A0RU-0003",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido US$3700 solo ~5-7 % bajo retail; el descuento secundario típico para este modelo nuevo/seminuevo con papeles es mayor, así que no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido US$3700 solo ~5-7 % bajo retail; el descuento secundario típico para este modelo nuevo/seminuevo con papeles es mayor, así que no cumple el umbral del 15 %. (justo 3500)"
  }
 ]
