@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T22:11:07.715256+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 41mm Stainless Steel M7941A1A0NU-0002",
-  "total": 4495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880193233607",
-  "item_id": "v1|880193233607|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (acero, esfera negra, bisel negro, correa de caucho)",
-   "referencia": "M7941A1A0NU-0002",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Pedido por encima del mercado gris para la referencia nueva; no hay descuento real. Verificar en persona el modelo, la correa y los papeles."
-  },
-  "motivo": "triage: Pedido por encima del mercado gris para la referencia nueva; no hay descuento real. Verificar en persona el modelo, la correa y los papeles. (justo 3700)"
- },
- {
-  "fecha": "2026-12-09T22:26:08.398869+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date 18078 18K Yellow Gold Bark Finish W. Box Circa 1980",
-  "total": 22995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820459333208",
-  "item_id": "v1|820459333208|0",
-  "referencia": "18078",
-  "mercado": {
-   "n": 20,
-   "p25": 16362,
-   "mediana": 17730
-  },
-  "ratio_mercado": 1.405,
-  "motivo": "precio normal (141 % del cuartil bajo de 18078)"
- },
- {
   "fecha": "2026-12-09T22:26:08.398869+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT Master II Batman 40mm Ref. 116710BLNR Oyster Bracelet Full Set",
@@ -10800,5 +10766,46 @@
    "nota": "El listado es de bolígrafos de colección con marca Rolex, no de un reloj, y el título habla de un GMT-Master II que no aparece en la foto. Fuera del alcance de compra."
   },
   "motivo": "triage: El listado es de bolígrafos de colección con marca Rolex, no de un reloj, y el título habla de un GMT-Master II que no aparece en la foto. Fuera del alcance de compra. (justo 150)"
+ },
+ {
+  "fecha": "2026-12-12T00:00:18.360137+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 116233 Datejust 36 18K Gold/Steel Slate Grey Roman Orig Full Set/ RSC Card",
+  "total": 10495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206764051318",
+  "item_id": "v1|206764051318|0",
+  "referencia": "116233",
+  "mercado": {
+   "n": 62,
+   "p25": 10890,
+   "mediana": 11238
+  },
+  "ratio_mercado": 0.964,
+  "motivo": "precio normal (96 % del cuartil bajo de 116233)"
+ },
+ {
+  "fecha": "2026-12-12T00:00:18.360137+00:00",
+  "marca": "Tudor",
+  "titulo": "2022 Tudor Black Bay GMT Pepsi 79830RB 41mm Box & Papers Forstner Bracelet",
+  "total": 3075.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801032749983",
+  "item_id": "v1|801032749983|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 54,
+   "p25": 3800,
+   "mediana": 4000
+  },
+  "ratio_mercado": 0.809,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aparentemente excelente, sin desgaste visible en las fotos, pero con brazalete no original"
+  },
+  "ratio_justo": 0.932,
+  "motivo": "precio normal segun revision (93 % del justo 3300)"
  }
 ]
