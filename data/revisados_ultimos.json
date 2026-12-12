@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-10T15:11:39.012468+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Mint Green Automatic Watch Stainless Steel 41",
-  "total": 17255.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117564334462",
-  "item_id": "v1|117564334462|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 (bisel liso, esfera verde menta, brazalete Oyster de acero)",
-   "referencia": "126300",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "Precio pedido de US$17.255 muy por encima del valor de venta cerrada de una 126300 verde menta usada en EE. UU. Sin ofertas de compra razonables."
-  },
-  "motivo": "triage: Precio pedido de US$17.255 muy por encima del valor de venta cerrada de una 126300 verde menta usada en EE. UU. Sin ofertas de compra razonables. (justo 11000)"
- },
- {
-  "fecha": "2026-12-10T15:11:39.012468+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay GMT Stainless Steel / / Pepsi / Bracelet 79830RB-0001",
   "total": 4250.0,
@@ -10757,5 +10740,22 @@
    "nota": "Precio pedido US$24.650 por encima de la estimación de venta real; el bisel y la esfera con diamantes pueden ser de taller, lo que reduce el valor."
   },
   "motivo": "triage: Precio pedido US$24.650 por encima de la estimación de venta real; el bisel y la esfera con diamantes pueden ser de taller, lo que reduce el valor. (justo 19500)"
+ },
+ {
+  "fecha": "2026-12-12T17:00:52.567637+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II Bruce Wayne 126710GRNR 40mm (Full-Set)",
+  "total": 20462.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287795406657",
+  "item_id": "v1|287795406657|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 98,
+   "p25": 21950,
+   "mediana": 23011
+  },
+  "ratio_mercado": 0.932,
+  "motivo": "precio normal (93 % del cuartil bajo de 126710GRNR)"
  }
 ]
