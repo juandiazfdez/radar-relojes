@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-10T09:41:27.362699+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
-  "total": 12035.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117563988263",
-  "item_id": "v1|117563988263|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm, acero y oro amarillo, bisel acanalado, esfera plateada tipo Jubilee con marcadores de diamante, brazalete Jubilee",
-   "referencia": "16233 (probable, verificar fondo de caja y número de serie)",
-   "precio_justo_usd": 9500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado estimado para una 16233 con esfera de diamantes en estado usado; verificar autenticidad y si los diamantes son originales."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado estimado para una 16233 con esfera de diamantes en estado usado; verificar autenticidad y si los diamantes son originales. (justo 9500)"
- },
- {
-  "fecha": "2026-12-10T09:41:27.362699+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 36",
-  "total": 8760.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117563988122",
-  "item_id": "v1|117563988122|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 (acero, bisel acanalado, esfera azul, brazalete Jubilee)",
-   "referencia": "16220",
-   "precio_justo_usd": 7000,
-   "interesante": false,
-   "nota": "Pedido de US$8.760 con envío, unos 25 % por encima de lo que suele cerrar un 16220 de esfera azul en condición Good. Confirmar referencia y año por el número de serie."
-  },
-  "motivo": "triage: Pedido de US$8.760 con envío, unos 25 % por encima de lo que suele cerrar un 16220 de esfera azul en condición Good. Confirmar referencia y año por el número de serie. (justo 7000)"
- },
- {
-  "fecha": "2026-12-10T09:41:27.362699+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 36",
   "total": 5460.0,
@@ -10751,5 +10717,39 @@
   },
   "ratio_mercado": 1.006,
   "motivo": "precio normal (101 % del cuartil bajo de 3170)"
+ },
+ {
+  "fecha": "2026-12-12T15:30:52.058972+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust 126231 White 18K Rose Gold Stainless Steel Jubilee 36mm Watch",
+  "total": 13958.18,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940164039502",
+  "item_id": "v1|940164039502|0",
+  "referencia": "126231",
+  "mercado": {
+   "n": 29,
+   "p25": 16025,
+   "mediana": 17040
+  },
+  "ratio_mercado": 0.871,
+  "motivo": "precio normal (87 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-12T15:30:52.058972+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR 1926 w/ Box and COA (Papers)",
+  "total": 2520.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920247605999",
+  "item_id": "v1|920247605999|0",
+  "triage": {
+   "modelo": "Tudor 1926 acero, esfera plateada, brazalete de acero, con caja y papeles",
+   "referencia": "91650 (probable, verificar tamaño y número en el reverso)",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado secundario con caja y papeles; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado secundario con caja y papeles; no hay descuento de al menos 15 %. (justo 2600)"
  }
 ]
