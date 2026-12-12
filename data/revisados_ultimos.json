@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T16:26:38.979054+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 41mm Datejust Steel Silver Stick Oyster Smooth 116300 - 2016 Card",
-  "total": 11645.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366872921507",
-  "item_id": "v1|366872921507|0",
-  "referencia": "116300",
-  "mercado": {
-   "n": 34,
-   "p25": 9500,
-   "mediana": 10498
-  },
-  "ratio_mercado": 1.226,
-  "motivo": "precio normal (123 % del cuartil bajo de 116300)"
- },
- {
-  "fecha": "2026-12-10T16:26:38.979054+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 41mm Datejust Green Roman TTRG Fluted Jubilee 126331 - 2026 Card",
-  "total": 27950.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/366872921399",
-  "item_id": "v1|366872921399|0",
-  "referencia": "126331",
-  "mercado": {
-   "n": 53,
-   "p25": 20499,
-   "mediana": 21999
-  },
-  "ratio_mercado": 1.363,
-  "motivo": "precio normal (136 % del cuartil bajo de 126331)"
- },
- {
-  "fecha": "2026-12-10T16:26:38.979054+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex 41mm Datejust Blue Roman Jubilee Smooth 126300 - 2026 Card",
   "total": 16875.0,
   "condicion": "New without box or papers",
@@ -10746,5 +10712,51 @@
   },
   "ratio_mercado": 1.25,
   "motivo": "precio normal (125 % del cuartil bajo de 126000)"
+ },
+ {
+  "fecha": "2026-12-12T23:16:02.116557+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex President Datejust 31 Rose Gold Diamond Ladies Watch 278285 Box Card",
+  "total": 52330.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336940179655",
+  "item_id": "v1|336940179655|0",
+  "referencia": "278285",
+  "mercado": {
+   "n": 2,
+   "p25": 45945,
+   "mediana": 50015
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 Everose (oro rosa) con bisel de diamantes, esfera de nácar con marcadores de diamante y brazalete President",
+   "referencia": "278285RBR",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Precio pedido de US$52,330 es más del doble del valor de mercado de esta referencia usada; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$52,330 es más del doble del valor de mercado de esta referencia usada; no es una oportunidad. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-12T23:16:02.116557+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Diver 42mm Steel W7100057 2015 BOX & PAPERS",
+  "total": 5515.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801036287805",
+  "item_id": "v1|801036287805|0",
+  "referencia": "W7100057",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver 42 mm acero, esfera negra",
+   "referencia": "W7100057",
+   "precio_justo_usd": 5600,
+   "interesante": false,
+   "nota": "Precio pedido de US$5515 está en línea con el mercado para esta referencia de 2015 con caja y papeles; no alcanza el umbral del 15 % y no puedo verificar en la foto la referencia, el año ni los papeles."
+  },
+  "motivo": "triage: Precio pedido de US$5515 está en línea con el mercado para esta referencia de 2015 con caja y papeles; no alcanza el umbral del 15 % y no puedo verificar en la foto la referencia, el año ni los papeles. (justo 5600)"
  }
 ]
