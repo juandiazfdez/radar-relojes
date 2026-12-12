@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T23:41:07.527156+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II Batgirl 40mm 126710BLNR Jubilee-NEW CARD/STICKERED",
-  "total": 21920.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147721861859",
-  "item_id": "v1|147721861859|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 67,
-   "p25": 19660,
-   "mediana": 20506
-  },
-  "ratio_mercado": 1.115,
-  "motivo": "precio normal (111 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-09T23:41:07.527156+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 40mm Stainless Steel/Yellow Gold M2840D1A3-0002",
-  "total": 5595.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880193426700",
-  "item_id": "v1|880193426700|0",
-  "triage": {
-   "modelo": "Tudor Royal, acero y oro amarillo, esfera champagne, brazalete integrado",
-   "referencia": "M2840D1A3-0002 (según el título, no verificable en la foto)",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un Tudor Royal bimetal nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportuno."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un Tudor Royal bimetal nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportuno. (justo 3800)"
- },
- {
-  "fecha": "2026-12-09T23:41:07.527156+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 41mm Stainless Steel M7941A1A0RU-0002",
-  "total": 4095.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880193411599",
-  "item_id": "v1|880193411599|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (bisel rojo, correa de caucho)",
-   "referencia": "M7941A1A0RU-0002",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Reloj nuevo de producción actual; el precio pedido de US$4095 está por encima del mercado gris típico (aprox. US$3000-3600), por lo que no ofrece descuento."
-  },
-  "motivo": "triage: Reloj nuevo de producción actual; el precio pedido de US$4095 está por encima del mercado gris típico (aprox. US$3000-3600), por lo que no ofrece descuento. (justo 3300)"
- },
- {
   "fecha": "2026-12-09T23:56:08.567468+00:00",
   "marca": "Rolex",
   "titulo": "Unpolished 2023 Rolex Sky-Dweller 336934 42MM Blue Fluted Jubilee Steel B/p",
@@ -10783,5 +10732,56 @@
    "nota": "Con la foto no se puede confirmar la referencia, el material (oro macizo o chapado) ni si es cuarzo o automático. Precio de $2,700 no está al menos 15 % por debajo del valor estimado; verificar material y autenticidad antes de considerarlo."
   },
   "motivo": "triage: Con la foto no se puede confirmar la referencia, el material (oro macizo o chapado) ni si es cuarzo o automático. Precio de $2,700 no está al menos 15 % por debajo del valor estimado; verificar material y autenticidad antes de considerarlo. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-12T01:45:18.359857+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX GMT-Master \"Pepsi\", Ref.16700, Stainless Steel, Year:1994",
+  "total": 13750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138001902014",
+  "item_id": "v1|138001902014|0",
+  "referencia": "16700",
+  "mercado": {
+   "n": 35,
+   "p25": 12695,
+   "mediana": 14250
+  },
+  "ratio_mercado": 1.083,
+  "motivo": "precio normal (108 % del cuartil bajo de 16700)"
+ },
+ {
+  "fecha": "2026-12-12T01:45:18.359857+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master 42 Titanium 226627",
+  "total": 22595.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168921523535",
+  "item_id": "v1|168921523535|0",
+  "referencia": "226627",
+  "mercado": {
+   "n": 18,
+   "p25": 24583,
+   "mediana": 26475
+  },
+  "ratio_mercado": 0.919,
+  "motivo": "precio normal (92 % del cuartil bajo de 226627)"
+ },
+ {
+  "fecha": "2026-12-12T01:45:18.359857+00:00",
+  "marca": "Rolex",
+  "titulo": "Wrist Watch Used Daytona Automatic Not Real Rolex Please Read Description Clone ",
+  "total": 350.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287791947057",
+  "item_id": "v1|287791947057|0",
+  "triage": {
+   "modelo": "Réplica tipo Rolex Daytona (esfera blanca, subesferas negras, brazalete de acero)",
+   "referencia": null,
+   "precio_justo_usd": 80,
+   "interesante": false,
+   "nota": "El título dice expresamente 'Not Real Rolex' y 'Clone'. Es una réplica, sin valor de reventa como Rolex auténtico."
+  },
+  "motivo": "triage: El título dice expresamente 'Not Real Rolex' y 'Clone'. Es una réplica, sin valor de reventa como Rolex auténtico. (justo 80)"
  }
 ]
