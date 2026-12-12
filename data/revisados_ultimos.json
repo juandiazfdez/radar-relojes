@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-10T16:26:38.979054+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 36mm Datejust Champagne Linen TTYG Fluted Jubilee 16013 - No Papers",
-  "total": 7000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287791331232",
-  "item_id": "v1|287791331232|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 17,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 4.624,
-  "motivo": "precio normal (462 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-10T16:26:38.979054+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 41mm Submariner TTYG \"Bluesy\" Oyster Ceramic 126613LB - 2021 Card",
-  "total": 22275.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366872921987",
-  "item_id": "v1|366872921987|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 1,
-   "p25": 19556,
-   "mediana": 19556
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date TTYG \"Bluesy\" (Oyster, bisel cerámico azul)",
-   "referencia": "126613LB",
-   "precio_justo_usd": 21500,
-   "interesante": false,
-   "nota": "Referencia 126613LB en oro amarillo y acero con esfera y bisel azules; el precio pedido queda cerca del valor de mercado para estado Good con tarjeta, sin descuento de al menos 15 %."
-  },
-  "motivo": "triage: Referencia 126613LB en oro amarillo y acero con esfera y bisel azules; el precio pedido queda cerca del valor de mercado para estado Good con tarjeta, sin descuento de al menos 15 %. (justo 21500)"
- },
- {
-  "fecha": "2026-12-10T16:26:38.979054+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex 40mm Daytona \"Panda\" White Oyster Ceramic 116500LN - 2023 Card",
   "total": 39650.0,
   "condicion": "Pre-owned - Good",
@@ -10758,5 +10718,39 @@
   },
   "ratio_justo": 0.967,
   "motivo": "precio normal segun revision (97 % del justo 23000)"
+ },
+ {
+  "fecha": "2026-12-12T22:01:01.977214+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Yellow Gold/Steel Diamond Iced Out 36mm Vintage Watch '72 1601",
+  "total": 13550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366877905347",
+  "item_id": "v1|366877905347|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 bicolor (acero y oro amarillo) con bisel, esfera y brazalete de diamantes (iced out)",
+   "referencia": "1601",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Un 1601 bicolor sin modificar ronda US$4.000-6.000; los diamantes añadidos aportan poco valor de reventa. El precio pedido de US$13.550 está muy por encima."
+  },
+  "motivo": "triage: Un 1601 bicolor sin modificar ronda US$4.000-6.000; los diamantes añadidos aportan poco valor de reventa. El precio pedido de US$13.550 está muy por encima. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-12T22:01:01.977214+00:00",
+  "marca": "Tudor",
+  "titulo": "[Near MINT] TUDOR Black Bay 58 GMT 7939G1A0NRU 39mm Coke Box & Papers 2024",
+  "total": 4595.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257896096124",
+  "item_id": "v1|257896096124|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 39mm (bisel Coke rojo/negro, brazalete de acero)",
+   "referencia": "7939G1A0NRU",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4595 con envío supera el mercado gris actual para un 2024 nuevo con caja y papeles (aprox. US$3800-4200); no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$4595 con envío supera el mercado gris actual para un 2024 nuevo con caja y papeles (aprox. US$3800-4200); no hay descuento. (justo 4000)"
  }
 ]
