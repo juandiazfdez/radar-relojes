@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T04:41:16.920497+00:00",
   "marca": "Rolex",
-  "titulo": "TUDOR Black Bay 54 & ROLEX Explorer 36mm Full Sets, Box Papers, Tags",
-  "total": 15999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920238475825",
-  "item_id": "v1|920238475825|0",
-  "triage": {
-   "modelo": "Lote: Tudor Black Bay 54 + Rolex Explorer 36 mm (con cajas, papeles y etiquetas)",
-   "referencia": "Tudor 79000N y Rolex 124270 (probables, no verificables en la foto)",
-   "precio_justo_usd": 12500,
-   "interesante": false,
-   "nota": "Lote de dos relojes: el precio pedido de US$15,999 supera la suma de valores de venta realista de ambos en EE. UU. (aprox. US$3,200 el Tudor y US$8,500-9,500 el Rolex usado)."
-  },
-  "motivo": "triage: Lote de dos relojes: el precio pedido de US$15,999 supera la suma de valores de venta realista de ambos en EE. UU. (aprox. US$3,200 el Tudor y US$8,500-9,500 el Rolex usado). (justo 12500)"
- },
- {
-  "fecha": "2026-12-10T04:41:16.920497+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16610 stainless 40mm box & papers",
   "total": 13999.99,
   "condicion": "Pre-owned - Excellent",
@@ -10756,5 +10739,22 @@
    "nota": "El precio pedido de US$5500 supera el valor de mercado de una 1601 de acero con caja; el cristal de zafiro no original reduce el valor frente a un ejemplar de fábrica."
   },
   "motivo": "triage: El precio pedido de US$5500 supera el valor de mercado de una 1601 de acero con caja; el cristal de zafiro no original reduce el valor frente a un ejemplar de fábrica. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-12T06:15:27.295895+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 40mm Ref. 16610 - Recently Serviced, With Card/ Papers",
+  "total": 8750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206764569689",
+  "item_id": "v1|206764569689|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 79,
+   "p25": 9875,
+   "mediana": 10295
+  },
+  "ratio_mercado": 0.886,
+  "motivo": "precio normal (89 % del cuartil bajo de 16610)"
  }
 ]
