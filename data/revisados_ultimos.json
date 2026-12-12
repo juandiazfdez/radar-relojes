@@ -1,47 +1,6 @@
 [
  {
   "fecha": "2026-12-10T03:26:17.562016+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 16030 Stainless Steel mm auto watch",
-  "total": 7533.17,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227655121992",
-  "item_id": "v1|227655121992|0",
-  "referencia": "16030",
-  "mercado": {
-   "n": 6,
-   "p25": 710,
-   "mediana": 3731
-  },
-  "ratio_mercado": 10.61,
-  "motivo": "precio normal (1061 % del cuartil bajo de 16030)"
- },
- {
-  "fecha": "2026-12-10T03:26:17.562016+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $8000 ROLEX OYSTER PERPETUAL PINK MOP DIAMOND SS Ladies Watch SERVICED",
-  "total": 2659.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237238987419",
-  "item_id": "v1|237238987419|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Lady 26 mm, esfera rosa nácar con marcadores de diamante (aparente), acero",
-   "referencia": "176200 (probable; no verificable en la foto)",
-   "precio_justo_usd": 3200,
-   "interesante": true,
-   "nota": "Foto de baja resolución; hay que confirmar referencia, número de serie, diamantes reales y autenticidad antes de comprar. El precio pedido queda cerca del 17 % por debajo de la estimación conservadora para esta referencia en estado bueno sin caja ni papeles."
-  },
-  "referencia": null,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 1800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto bueno, con servicio declarado, pero la esfera no es original de Rolex y faltan fotos clave"
-  },
-  "motivo": "Claude descarto: Rolex nunca fabricó de serie una esfera de nácar rosa con marcadores 'string' de diamantes en un Oyster Perpetual de acero. Es una esfera aftermarket, y probablemente los diamantes y las agujas también. Para el coleccionista eso resta mucho valor frente a una pieza con esfera original.; El título dice 'Estate $8000', una cifra de tasación inflada que no refleja ventas reales. El mismo reloj con esfera original se vende cerca de US$1,800-2,300, y las versiones con esfera custom suelen cerrar en el mismo rango o por debajo."
- },
- {
-  "fecha": "2026-12-10T03:26:17.562016+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Diabolo 1440 18k 27.5mm Quartz watch",
   "total": 17884.52,
@@ -10757,5 +10716,45 @@
    "nota": "Es un lote de dos relojes, no uno. El precio pedido de US$15,999 supera la suma de valores de mercado secundario estimados; no hay señal de ganga y no se pueden verificar referencias ni autenticidad desde la foto."
   },
   "motivo": "triage: Es un lote de dos relojes, no uno. El precio pedido de US$15,999 supera la suma de valores de mercado secundario estimados; no hay señal de ganga y no se pueden verificar referencias ni autenticidad desde la foto. (justo 12500)"
+ },
+ {
+  "fecha": "2026-12-12T04:45:27.323030+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Explorer 36mm and Tudor Black Bay 54 Full Sets. Boxes, papers, tags",
+  "total": 15999.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/920245992919",
+  "item_id": "v1|920245992919|0",
+  "triage": {
+   "modelo": "Rolex Explorer 36 mm + Tudor Black Bay 54 (lote de dos relojes, sets completos)",
+   "referencia": "Explorer 36: 124270 (probable); Black Bay 54: M79000N/M79001 (probable)",
+   "precio_justo_usd": 12500,
+   "interesante": false,
+   "nota": "Lote de dos relojes nuevos; el precio pedido de US$15,999 supera lo que se vende en mercado secundario. Confirmar referencias y estado de 'imperfecciones'."
+  },
+  "motivo": "triage: Lote de dos relojes nuevos; el precio pedido de US$15,999 supera lo que se vende en mercado secundario. Confirmar referencias y estado de 'imperfecciones'. (justo 12500)"
+ },
+ {
+  "fecha": "2026-12-12T04:45:27.323030+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos-Dumont Large WSSA0085 Steel Watch - Full Set - Nov 2026",
+  "total": 4995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/137999647467",
+  "item_id": "v1|137999647467|0",
+  "referencia": "WSSA0085",
+  "mercado": {
+   "n": 4,
+   "p25": 5150,
+   "mediana": 6025
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont (tamaño grande/XL, caja de acero, esfera plateada con numerales romanos, correa de cuero negro)",
+   "referencia": null,
+   "precio_justo_usd": 5300,
+   "interesante": false,
+   "nota": "La referencia WSSA0085 no pude verificarla; el título indica 'Nov 2026', una fecha futura que conviene aclarar. Precio ~6% bajo el estimado de mercado para un nuevo con caja y papeles, sin descuento suficiente."
+  },
+  "motivo": "triage: La referencia WSSA0085 no pude verificarla; el título indica 'Nov 2026', una fecha futura que conviene aclarar. Precio ~6% bajo el estimado de mercado para un nuevo con caja y papeles, sin descuento suficiente. (justo 5300)"
  }
 ]
