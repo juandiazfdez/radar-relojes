@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T04:41:16.920497+00:00",
   "marca": "Rolex",
-  "titulo": "Brand New unworn Rolex GMT-Master II 126720VTNR Watch Box & Papers",
-  "total": 18210.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880193987896",
-  "item_id": "v1|880193987896|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 65,
-   "p25": 18470,
-   "mediana": 19020
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-10T04:41:16.920497+00:00",
-  "marca": "Rolex",
   "titulo": "TUDOR Black Bay 54 & ROLEX Explorer 36mm Full Sets, Box Papers, Tags",
   "total": 15999.0,
   "condicion": "Pre-owned - Good",
@@ -10756,5 +10739,22 @@
   },
   "ratio_mercado": 1.21,
   "motivo": "precio normal (121 % del cuartil bajo de 3515)"
+ },
+ {
+  "fecha": "2026-12-12T06:00:26.921678+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36mm Ref 1601 Sapphire Upgrade Factory Bracelet Box",
+  "total": 5500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287794588088",
+  "item_id": "v1|287794588088|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36mm (acero, bisel acanalado, esfera plateada, brazalete Oyster)",
+   "referencia": "1601",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "El precio pedido de US$5500 supera el valor de mercado de una 1601 de acero con caja; el cristal de zafiro no original reduce el valor frente a un ejemplar de fábrica."
+  },
+  "motivo": "triage: El precio pedido de US$5500 supera el valor de mercado de una 1601 de acero con caja; el cristal de zafiro no original reduce el valor frente a un ejemplar de fábrica. (justo 4200)"
  }
 ]
