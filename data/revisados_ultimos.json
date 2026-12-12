@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T15:11:39.012468+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT Stainless Steel / / Pepsi / Bracelet 79830RB-0001",
-  "total": 4250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880195252117",
-  "item_id": "v1|880195252117|0",
-  "referencia": "79830RB-0001",
-  "mercado": {
-   "n": 53,
-   "p25": 3768,
-   "mediana": 3999
-  },
-  "ratio_mercado": 1.128,
-  "motivo": "precio normal (113 % del cuartil bajo de 79830RB-0001)"
- },
- {
-  "fecha": "2026-12-10T15:26:39.544205+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 36mm 1987 Watch Model 1600",
-  "total": 6108.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920240303798",
-  "item_id": "v1|920240303798|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36mm (acero, bisel acanalado, esfera blanca con números romanos, brazalete jubilee)",
-   "referencia": "1600",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Datejust 1600 de 1987 en estado Good; el precio pedido de US$6108 está por encima del valor de venta cerrada estimado."
-  },
-  "motivo": "triage: Datejust 1600 de 1987 en estado Good; el precio pedido de US$6108 está por encima del valor de venta cerrada estimado. (justo 5800)"
- },
- {
-  "fecha": "2026-12-10T15:26:39.544205+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Steel Yellow Gold Diamond Ladies Watch 179383 Box Card",
-  "total": 20100.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257893008508",
-  "item_id": "v1|257893008508|0",
-  "referencia": "179383",
-  "mercado": {
-   "n": 22,
-   "p25": 14270,
-   "mediana": 14669
-  },
-  "ratio_mercado": 1.409,
-  "motivo": "precio normal (141 % del cuartil bajo de 179383)"
- },
- {
   "fecha": "2026-12-10T15:26:39.544205+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay GMT Stainless Steel / White / Bracelet 79830RB-0010",
@@ -10757,5 +10706,56 @@
   },
   "ratio_mercado": 0.932,
   "motivo": "precio normal (93 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-12T17:15:52.458638+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date President 228235 Chocolate Baguette Diamond 18K 40mm Box Papers",
+  "total": 51188.82,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267870825652",
+  "item_id": "v1|267870825652|0",
+  "referencia": "228235",
+  "mercado": {
+   "n": 47,
+   "p25": 52999,
+   "mediana": 56900
+  },
+  "ratio_mercado": 0.966,
+  "motivo": "precio normal (97 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-12T17:15:52.458638+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust President 18k Yellow Gold MOP Diamond Ladies 31mm Watch '81 6827",
+  "total": 21650.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366877436153",
+  "item_id": "v1|366877436153|0",
+  "referencia": "6827",
+  "mercado": {
+   "n": 17,
+   "p25": 6215,
+   "mediana": 12938
+  },
+  "ratio_mercado": 3.484,
+  "motivo": "precio normal (348 % del cuartil bajo de 6827)"
+ },
+ {
+  "fecha": "2026-12-12T17:15:52.458638+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos LHD 25610TNL 42mm Titanium Automatic Jubilee Bracelet Included",
+  "total": 3999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960303923796",
+  "item_id": "v1|960303923796|0",
+  "triage": {
+   "modelo": "Tudor Pelagos LHD (corona a la izquierda), caja de titanio",
+   "referencia": "25610TNL",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra."
+  },
+  "motivo": "triage: Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra. (justo 3900)"
  }
 ]
