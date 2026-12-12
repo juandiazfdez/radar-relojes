@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T09:41:27.362699+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 31",
-  "total": 6265.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128243718989",
-  "item_id": "v1|128243718989|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 mm (acero, esfera negra con índices de barra y árabes, bisel liso, brazalete Oyster)",
-   "referencia": "77080 (probable, c. 1999-2001; no verificable solo con la foto)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido de US$6.265 con envío está muy por encima del valor de venta cerrada de este modelo de acero usado en buen estado, aunque no se ve a simple vista la caja ni los papeles."
-  },
-  "motivo": "triage: Precio pedido de US$6.265 con envío está muy por encima del valor de venta cerrada de este modelo de acero usado en buen estado, aunque no se ve a simple vista la caja ni los papeles. (justo 4500)"
- },
- {
-  "fecha": "2026-12-10T09:41:27.362699+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 31",
-  "total": 8965.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117563999938",
-  "item_id": "v1|117563999938|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 (esfera azul con numerales romanos, bisel liso, brazalete Oyster)",
-   "referencia": "277200",
-   "precio_justo_usd": 7800,
-   "interesante": false,
-   "nota": "Acero de 31 mm con esfera azul romana; en el mercado secundario se vende por encima de retail, y el precio pedido de US$8,965 queda unos 15 % por encima de ese valor estimado."
-  },
-  "motivo": "triage: Acero de 31 mm con esfera azul romana; en el mercado secundario se vende por encima de retail, y el precio pedido de US$8,965 queda unos 15 % por encima de ese valor estimado. (justo 7800)"
- },
- {
-  "fecha": "2026-12-10T09:41:27.362699+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel and Yellow Gold",
   "total": 12035.0,
   "condicion": "Pre-owned - Good",
@@ -10751,5 +10717,39 @@
   },
   "ratio_mercado": 1.084,
   "motivo": "precio normal (108 % del cuartil bajo de WSSA0039)"
+ },
+ {
+  "fecha": "2026-12-12T15:15:51.765810+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 43 18k Yellow Gold/Steel Black Mens Watch +Card '20 126603",
+  "total": 19250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366877301611",
+  "item_id": "v1|366877301611|0",
+  "referencia": "126603",
+  "mercado": {
+   "n": 35,
+   "p25": 17885,
+   "mediana": 18260
+  },
+  "ratio_mercado": 1.076,
+  "motivo": "precio normal (108 % del cuartil bajo de 126603)"
+ },
+ {
+  "fecha": "2026-12-12T15:15:51.765810+00:00",
+  "marca": "Cartier",
+  "titulo": "2015 Cartier Tank Solo Small 31mm ref 3170 Quartz W/ PAPERS | MINT",
+  "total": 3165.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820471670866",
+  "item_id": "v1|820471670866|0",
+  "referencia": "3170",
+  "mercado": {
+   "n": 6,
+   "p25": 3145,
+   "mediana": 3622
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 3170)"
  }
 ]
