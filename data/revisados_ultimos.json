@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-09T22:26:08.398869+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle W25066Z6 / 25mm / Two-Tone / Full Set",
-  "total": 6950.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/227654819495",
-  "item_id": "v1|227654819495|0",
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle acero y oro amarillo, esfera plateada con números romanos",
-   "referencia": "W25066Z6",
-   "precio_justo_usd": 5400,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado para esta referencia nueva con caja y papeles; el tamaño de 25 mm del título parece incorrecto para esta referencia, que es de caja más pequeña."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado para esta referencia nueva con caja y papeles; el tamaño de 25 mm del título parece incorrecto para esta referencia, que es de caja más pequeña. (justo 5400)"
- },
- {
-  "fecha": "2026-12-09T22:26:08.398869+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR North Flag 91210N-0002 Black Stainless Steel Men's Automatic Watch-FullSet",
   "total": 2690.0,
@@ -10807,5 +10790,22 @@
    "nota": "Panthère pequeña de acero con brazalete integrado. El precio pedido está cerca del mercado gris para pieza nueva con caja y papeles, sin descuento suficiente. El título dice 2026 y 23x30 mm; conviene verificar ambos datos y el número de serie."
   },
   "motivo": "triage: Panthère pequeña de acero con brazalete integrado. El precio pedido está cerca del mercado gris para pieza nueva con caja y papeles, sin descuento suficiente. El título dice 2026 y 23x30 mm; conviene verificar ambos datos y el número de serie. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-12T00:45:18.471415+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Oyster 16234 36 mm 18K White Gold Stainless Steel White Roman",
+  "total": 7600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267869349791",
+  "item_id": "v1|267869349791|0",
+  "referencia": "16234",
+  "mercado": {
+   "n": 38,
+   "p25": 6500,
+   "mediana": 6665
+  },
+  "ratio_mercado": 1.169,
+  "motivo": "precio normal (117 % del cuartil bajo de 16234)"
  }
 ]
