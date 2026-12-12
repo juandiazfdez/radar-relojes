@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-10T16:11:39.088801+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 40mm Daytona 18KRG Chocolate Stick Oysterflex 116515LN -2021 Card",
-  "total": 52000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287791328572",
-  "item_id": "v1|287791328572|0",
-  "referencia": "116515LN",
-  "mercado": {
-   "n": 13,
-   "p25": 40999,
-   "mediana": 42518
-  },
-  "ratio_mercado": 1.268,
-  "motivo": "precio normal (127 % del cuartil bajo de 116515LN)"
- },
- {
-  "fecha": "2026-12-10T16:11:39.088801+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 40mm Daytona Panda Steel White Oyster 126500LN - 2025 Card",
-  "total": 46150.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366872916730",
-  "item_id": "v1|366872916730|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 14,
-   "p25": 35659,
-   "mediana": 36991
-  },
-  "ratio_mercado": 1.294,
-  "motivo": "precio normal (129 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-10T16:11:39.088801+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm Vintage Steel & 18k YG Champagne Index 16233",
-  "total": 9495.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/117564425942",
-  "item_id": "v1|117564425942|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 21,
-   "p25": 5599,
-   "mediana": 5994
-  },
-  "ratio_mercado": 1.696,
-  "motivo": "precio normal (170 % del cuartil bajo de 16233)"
- },
- {
-  "fecha": "2026-12-10T16:11:39.088801+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Day-Date 36 Yellow Gold Bark Finish 18078 1987 Box & Papers",
   "total": 25101.0,
   "condicion": "Pre-owned - Excellent",
@@ -10721,5 +10670,68 @@
   },
   "ratio_mercado": 0.959,
   "motivo": "precio normal (96 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-12-12T19:30:52.238422+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Midsize Steel White Gold Ladies Watch 278274 Box Card",
+  "total": 11490.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336939966852",
+  "item_id": "v1|336939966852|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 26,
+   "p25": 13950,
+   "mediana": 14410
+  },
+  "ratio_mercado": 0.824,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 10200,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Excelente según el vendedor, aparentemente casi sin uso; las fotos de dealer no muestran desgaste visible"
+  },
+  "motivo": "Claude descarto: El precio pedido de US$11,490 está por encima de lo que esta referencia cierra realmente. Las ventas cerradas de la 278274 con esfera blanca romana, de 2021 y con caja y tarjeta, rondan US$9,800-10,800. No hay margen para reventa.; La mediana de comparables (14,410) son precios pedidos e inflados, y no justifican pagar 11,490. Las ventas reales están bastante por debajo."
+ },
+ {
+  "fecha": "2026-12-12T19:30:52.238422+00:00",
+  "marca": "Rolex",
+  "titulo": "2000 Rolex Lady-Datejust  79173 Champagne Stick Two-Tone Jubilee Box & Papers",
+  "total": 7299.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920248108430",
+  "item_id": "v1|920248108430|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero y oro amarillo, bisel acanalado, esfera champagne con índices de barra, brazalete Jubilee",
+   "referencia": "79173",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Ref. 79173 de ~2000 en buen estado con caja y papeles se vende realmente en torno a US$4,500-5,500; el precio pedido de US$7,299 está muy por encima."
+  },
+  "motivo": "triage: Ref. 79173 de ~2000 en buen estado con caja y papeles se vende realmente en torno a US$4,500-5,500; el precio pedido de US$7,299 está muy por encima. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-12T19:30:52.238422+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor 1926 Black 12/26 Ref# 91450",
+  "total": 2348.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257895938154",
+  "item_id": "v1|257895938154|0",
+  "referencia": "91450",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor 1926 36 mm, esfera negra, brazalete Jubilee, nuevo con caja y papeles",
+   "referencia": "M91450 (según el título; no verificable en la imagen)",
+   "precio_justo_usd": 2500,
+   "interesante": false,
+   "nota": "Precio pedido de US$2348 es solo ~6 % bajo mi estimación de mercado gris para nuevo con papeles; no cumple el umbral del 15 %. Verificar la referencia y la fecha de los papeles (12/26)."
+  },
+  "motivo": "triage: Precio pedido de US$2348 es solo ~6 % bajo mi estimación de mercado gris para nuevo con papeles; no cumple el umbral del 15 %. Verificar la referencia y la fecha de los papeles (12/26). (justo 2500)"
  }
 ]
