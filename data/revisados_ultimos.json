@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T09:41:27.362699+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Quartz Watch Stainless Steel 20",
-  "total": 4965.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128243718635",
-  "item_id": "v1|128243718635|0",
-  "triage": {
-   "modelo": "Cartier Tank Française, cuarzo, acero, esfera plateada con números romanos y manecillas azuladas (tamaño mediano)",
-   "referencia": "W51011Q3 (probable; no verificable solo con la foto)",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido de US$4965 muy por encima del valor de mercado de usado en EE. UU. para esta referencia de cuarzo en acero; no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4965 muy por encima del valor de mercado de usado en EE. UU. para esta referencia de cuarzo en acero; no es oportunidad. (justo 2200)"
- },
- {
-  "fecha": "2026-12-10T10:26:26.730995+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 116660 Deep Blue James Cameron 44mm",
-  "total": 11999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327501430113",
-  "item_id": "v1|327501430113|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 51,
-   "p25": 10185,
-   "mediana": 11999
-  },
-  "ratio_mercado": 1.178,
-  "motivo": "precio normal (118 % del cuartil bajo de 116660)"
- },
- {
   "fecha": "2026-12-10T11:26:26.735178+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Sea-Dweller 126600",
@@ -10757,5 +10723,39 @@
    "nota": "Precio pedido de US$6295 con envío queda por encima de lo que este modelo de acero con caja y papeles suele cerrar en el mercado secundario de EE. UU."
   },
   "motivo": "triage: Precio pedido de US$6295 con envío queda por encima de lo que este modelo de acero con caja y papeles suele cerrar en el mercado secundario de EE. UU. (justo 5600)"
+ },
+ {
+  "fecha": "2026-12-12T16:00:51.686614+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 116610 LN Black Ceramic Stainless Steel 40mm Oyster Watch",
+  "total": 11407.87,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960303731370",
+  "item_id": "v1|960303731370|0",
+  "referencia": "116610",
+  "mercado": {
+   "n": 44,
+   "p25": 12300,
+   "mediana": 12610
+  },
+  "ratio_mercado": 0.927,
+  "motivo": "precio normal (93 % del cuartil bajo de 116610)"
+ },
+ {
+  "fecha": "2026-12-12T16:00:51.686614+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust 78273 Champagne Diamond Jubilee 18K Steel 31mm Watch Box Papers",
+  "total": 10388.87,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940164091694",
+  "item_id": "v1|940164091694|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero y oro amarillo de 18 k, esfera champán con diamantes y bisel de diamantes, brazalete Jubilee",
+   "referencia": "78273",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido de US$10.389 muy por encima del valor de venta cerrada estimado para esta referencia, aunque tenga caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$10.389 muy por encima del valor de venta cerrada estimado para esta referencia, aunque tenga caja y papeles. (justo 7000)"
  }
 ]
