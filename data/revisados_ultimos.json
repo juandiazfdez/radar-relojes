@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T04:11:16.975155+00:00",
-  "marca": "Rolex",
-  "titulo": "TUDOR Black Bay 54 & ROLEX Explorer 36mm Full Sets, Box Papers, Tags",
-  "total": 15999.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/920238438142",
-  "item_id": "v1|920238438142|0",
-  "triage": {
-   "modelo": "Lote: TUDOR Black Bay 54 + ROLEX Explorer 36 mm (dos relojes)",
-   "referencia": "Rolex 124270 (Explorer 36 mm, probable); Tudor Black Bay 54 (referencia no identificable con certeza)",
-   "precio_justo_usd": 12500,
-   "interesante": false,
-   "nota": "Lote de dos relojes nuevos con cajas, papeles y etiquetas. El precio pedido (US$15,999) supera claramente el valor de mercado gris estimado (~US$12,000-13,000 en total), así que no es una oportunidad."
-  },
-  "motivo": "triage: Lote de dos relojes nuevos con cajas, papeles y etiquetas. El precio pedido (US$15,999) supera claramente el valor de mercado gris estimado (~US$12,000-13,000 en total), así que no es una oportunidad. (justo 12500)"
- },
- {
-  "fecha": "2026-12-10T04:26:16.957280+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex GMT-Master II Batman 126710BLNR 40MM Black Oyster Steel Box Paper",
-  "total": 16570.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117563760835",
-  "item_id": "v1|117563760835|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 65,
-   "p25": 18149,
-   "mediana": 18900
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-10T04:26:16.957280+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 Tudor Black Bay Chrono 79360N TURQUOISE Flamingo Blue Box Papers",
-  "total": 9915.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366871800523",
-  "item_id": "v1|366871800523|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 68,
-   "p25": 4550,
-   "mediana": 4822
-  },
-  "ratio_mercado": 2.179,
-  "motivo": "precio normal (218 % del cuartil bajo de 79360N)"
- },
- {
   "fecha": "2026-12-10T04:41:16.920497+00:00",
   "marca": "Rolex",
   "titulo": "Brand New unworn Rolex GMT-Master II 126720VTNR Watch Box & Papers",
@@ -10750,5 +10699,62 @@
    "nota": "Modelo de producción reciente con caja y papeles; se vende cerca o algo por debajo de retail, y el precio pedido de US$5,030 con envío está por encima del valor de mercado."
   },
   "motivo": "triage: Modelo de producción reciente con caja y papeles; se vende cerca o algo por debajo de retail, y el precio pedido de US$5,030 con envío está por encima del valor de mercado. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-12T05:45:26.770579+00:00",
+  "marca": "Rolex",
+  "titulo": "Authentic Rolex Explorer I 114270 Stainless Steel Mechanical Automatic",
+  "total": 6150.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307331238403",
+  "item_id": "v1|307331238403|0",
+  "referencia": "114270",
+  "mercado": {
+   "n": 9,
+   "p25": 7125,
+   "mediana": 7845
+  },
+  "ratio_mercado": 0.863,
+  "motivo": "precio normal (86 % del cuartil bajo de 114270)"
+ },
+ {
+  "fecha": "2026-12-12T05:45:26.770579+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Medium WSPN0007 27mm Stainless Steel NEW Unworn Stickered",
+  "total": 6075.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/407426067425",
+  "item_id": "v1|407426067425|0",
+  "referencia": "WSPN0007",
+  "mercado": {
+   "n": 1,
+   "p25": 5800,
+   "mediana": 5800
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier Medium (cuarzo, acero, esfera blanca)",
+   "referencia": "WSPN0007",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Panthère mediana de acero con esfera blanca. Sin caja ni papeles, el precio de venta cerrada en EE. UU. ronda US$4.800-5.200, y el pedido de US$6.075 queda por encima."
+  },
+  "motivo": "triage: Panthère mediana de acero con esfera blanca. Sin caja ni papeles, el precio de venta cerrada en EE. UU. ronda US$4.800-5.200, y el pedido de US$6.075 queda por encima. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-12T05:45:26.770579+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo XL Automatic Stainless Ref. 3515 Ref. W5200027 Box&Papers",
+  "total": 4297.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940162964925",
+  "item_id": "v1|940162964925|0",
+  "referencia": "3515",
+  "mercado": {
+   "n": 8,
+   "p25": 3550,
+   "mediana": 3600
+  },
+  "ratio_mercado": 1.21,
+  "motivo": "precio normal (121 % del cuartil bajo de 3515)"
  }
 ]
