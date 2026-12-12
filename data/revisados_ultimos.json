@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T03:26:17.562016+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 114300 Stainless Steel 39mm auto watch",
-  "total": 9971.97,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227655122082",
-  "item_id": "v1|227655122082|0",
-  "referencia": "114300",
-  "mercado": {
-   "n": 18,
-   "p25": 9300,
-   "mediana": 9720
-  },
-  "ratio_mercado": 1.072,
-  "motivo": "precio normal (107 % del cuartil bajo de 114300)"
- },
- {
-  "fecha": "2026-12-10T03:26:17.562016+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 116506 Platinum 40mm auto watch",
-  "total": 112008.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206759665567",
-  "item_id": "v1|206759665567|0",
-  "referencia": "116506",
-  "mercado": {
-   "n": 12,
-   "p25": 109000,
-   "mediana": 113599
-  },
-  "ratio_mercado": 1.028,
-  "motivo": "precio normal (103 % del cuartil bajo de 116506)"
- },
- {
-  "fecha": "2026-12-10T03:26:17.562016+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust Ladies Stainless Steel Jubilee 69174",
   "total": 6449.26,
   "condicion": "Pre-owned - Good",
@@ -10757,5 +10723,39 @@
    "nota": "Modelo identificable por la esfera negra con números arábigos y el bisel. Pagar US$2300 representa unos 8 % menos que el precio estimado, por debajo del umbral del 15 %. Caja sin papeles indicada."
   },
   "motivo": "triage: Modelo identificable por la esfera negra con números arábigos y el bisel. Pagar US$2300 representa unos 8 % menos que el precio estimado, por debajo del umbral del 15 %. Caja sin papeles indicada. (justo 2500)"
+ },
+ {
+  "fecha": "2026-12-12T04:15:27.199273+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona Panda New Old Stock 2017",
+  "total": 31009.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/407428150968",
+  "item_id": "v1|407428150968|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona (esfera blanca, subdiales negros, bisel cerámica negra con sección azul)",
+   "referencia": "116500LN (probable; el bisel azul visible no coincide con esta referencia y requiere verificación)",
+   "precio_justo_usd": 30000,
+   "interesante": false,
+   "nota": "El bisel con sección azul no coincide con un Daytona 116500LN estándar y la imagen es de baja calidad; hay que verificar autenticidad y referencia antes de considerar el precio, que en sí está en rango de mercado."
+  },
+  "motivo": "triage: El bisel con sección azul no coincide con un Daytona 116500LN estándar y la imagen es de baja calidad; hay que verificar autenticidad y referencia antes de considerar el precio, que en sí está en rango de mercado. (justo 30000)"
+ },
+ {
+  "fecha": "2026-12-12T04:15:27.199273+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 116710LN Very Good Condition",
+  "total": 14950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168921766901",
+  "item_id": "v1|168921766901|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 41,
+   "p25": 13999,
+   "mediana": 14999
+  },
+  "ratio_mercado": 1.068,
+  "motivo": "precio normal (107 % del cuartil bajo de 116710LN)"
  }
 ]
