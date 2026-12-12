@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T05:56:17.614439+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage Rolex Precision 18K YG Wristwatch",
-  "total": 2450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960293585862",
-  "item_id": "v1|960293585862|0",
-  "triage": {
-   "modelo": "Rolex Precision (vintage, cuerda manual, caja de oro amarillo)",
-   "referencia": null,
-   "precio_justo_usd": 1800,
-   "interesante": false,
-   "nota": "Precision de los años 50-60 en oro amarillo, condición buena; el precio pedido (US$2450) supera el valor de venta cerrada estimado, y el metal no se puede verificar solo con la foto."
-  },
-  "motivo": "triage: Precision de los años 50-60 en oro amarillo, condición buena; el precio pedido (US$2450) supera el valor de venta cerrada estimado, y el metal no se puede verificar solo con la foto. (justo 1800)"
- },
- {
-  "fecha": "2026-12-10T05:56:17.614439+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Steel GMT-Master II 40mm 116710LN Green Arrow Oyster 2008",
   "total": 13499.0,
   "condicion": "Pre-owned - Excellent",
@@ -10763,5 +10746,22 @@
   },
   "ratio_mercado": 1.034,
   "motivo": "precio normal (103 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-12T14:00:40.571270+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yachtmaster 126622 Steel Platinum Watch Full Set 2025 Silver Surfer",
+  "total": 14639.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366877193335",
+  "item_id": "v1|366877193335|0",
+  "referencia": "126622",
+  "mercado": {
+   "n": 25,
+   "p25": 14876,
+   "mediana": 15293
+  },
+  "ratio_mercado": 0.984,
+  "motivo": "precio normal (98 % del cuartil bajo de 126622)"
  }
 ]
