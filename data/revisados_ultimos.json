@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T04:41:16.920497+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Large W20121U2 Automatic Black Rubber Cartier Serviced",
-  "total": 6190.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366871817953",
-  "item_id": "v1|366871817953|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 Large (XL), automático, acero, correa de caucho negra",
-   "referencia": "W20121U2",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio pedido unos 9% por debajo de la estimación de venta real; no cumple el umbral del 15%. Sin caja ni papeles visibles, el estado 'Good' limita el valor."
-  },
-  "motivo": "triage: Precio pedido unos 9% por debajo de la estimación de venta real; no cumple el umbral del 15%. Sin caja ni papeles visibles, el estado 'Good' limita el valor. (justo 6800)"
- },
- {
   "fecha": "2026-12-10T05:11:17.137031+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 79030B 39mm | Full Set | 2021",
@@ -10756,5 +10739,22 @@
   },
   "ratio_mercado": 1.072,
   "motivo": "precio normal (107 % del cuartil bajo de M79360-0014)"
+ },
+ {
+  "fecha": "2026-12-12T07:45:27.449038+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Large Black ADLC WSSA0039 2021 Full Set Box & Papers",
+  "total": 8495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840214145899",
+  "item_id": "v1|840214145899|0",
+  "referencia": "WSSA0039",
+  "mercado": {
+   "n": 5,
+   "p25": 7838,
+   "mediana": 7838
+  },
+  "ratio_mercado": 1.084,
+  "motivo": "precio normal (108 % del cuartil bajo de WSSA0039)"
  }
 ]
