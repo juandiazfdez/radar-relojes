@@ -1,35 +1,5 @@
 [
  {
-  "fecha": "2026-12-09T23:56:08.567468+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920237715268",
-  "item_id": "v1|920237715268|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra, acero)",
-   "referencia": "9050",
-   "precio_justo_usd": 1800,
-   "interesante": true,
-   "nota": "Precio ~17% bajo estimación conservadora para vintage en buen estado; verificar autenticidad, esfera original, movimiento y estado de la caja antes de comprar."
-  },
-  "referencia": "9050",
-  "mercado": {
-   "n": 5,
-   "p25": 2918,
-   "mediana": 2925
-  },
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 2400,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado cosmético con pátina natural; caja con desgaste leve, solo reloj, sin servicio reciente"
-  },
-  "ratio_justo": 0.625,
-  "motivo": "ALERTA"
- },
- {
   "fecha": "2026-12-10T00:11:08.560498+00:00",
   "marca": "Cartier",
   "titulo": "Diamond Cartier Santos WSSA0072 Large 40mm  Blue Watch FULL SET  NEW",
@@ -10790,5 +10760,22 @@
   },
   "ratio_justo": 1.0,
   "motivo": "precio normal segun revision (100 % del justo 2700)"
+ },
+ {
+  "fecha": "2026-12-12T02:15:18.234002+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 42mm Steel W69012Z4 Box & Papers - Cartier Serviced 2026",
+  "total": 5200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147725287378",
+  "item_id": "v1|147725287378|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 42 mm acero, esfera plateada, brazalete de acero (con caja)",
+   "referencia": "W69012Z4",
+   "precio_justo_usd": 5600,
+   "interesante": false,
+   "nota": "Precio cercano al mercado de usado con caja y papeles; descuento de solo ~7%, por debajo del umbral del 15%."
+  },
+  "motivo": "triage: Precio cercano al mercado de usado con caja y papeles; descuento de solo ~7%, por debajo del umbral del 15%. (justo 5600)"
  }
 ]
