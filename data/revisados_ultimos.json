@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-09T22:26:08.398869+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Panthere Diamond 18K Yellow Gold Watch 866911",
-  "total": 18000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407422911608",
-  "item_id": "v1|407422911608|0",
-  "triage": {
-   "modelo": "Cartier Panthère pequeña, cuarzo, oro amarillo 18K con bisel de diamantes",
-   "referencia": null,
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "El título cita 866911, que no reconozco como referencia Panthère; la referencia debe verificarse. Con el precio pedido de US$18.000 queda muy por encima del valor de reventa de este modelo en oro con diamantes."
-  },
-  "motivo": "triage: El título cita 866911, que no reconozco como referencia Panthère; la referencia debe verificarse. Con el precio pedido de US$18.000 queda muy por encima del valor de reventa de este modelo en oro con diamantes. (justo 11000)"
- },
- {
-  "fecha": "2026-12-09T22:26:08.398869+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos Demoiselle W25066Z6 / 25mm / Two-Tone / Full Set",
   "total": 6950.0,
   "condicion": "New with box and papers",
@@ -10801,5 +10784,28 @@
   },
   "ratio_mercado": 1.248,
   "motivo": "precio normal (125 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-12T00:30:17.596816+00:00",
+  "marca": "Cartier",
+  "titulo": "2026 Cartier Panthere de Cartier Small 23 x 30mm Stainless Steel WSPN0013",
+  "total": 4995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880198964134",
+  "item_id": "v1|880198964134|0",
+  "referencia": "WSPN0013",
+  "mercado": {
+   "n": 3,
+   "p25": 5299,
+   "mediana": 5500
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier Small, acero inoxidable, cuarzo",
+   "referencia": "WSPN0013",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Panthère pequeña de acero con brazalete integrado. El precio pedido está cerca del mercado gris para pieza nueva con caja y papeles, sin descuento suficiente. El título dice 2026 y 23x30 mm; conviene verificar ambos datos y el número de serie."
+  },
+  "motivo": "triage: Panthère pequeña de acero con brazalete integrado. El precio pedido está cerca del mercado gris para pieza nueva con caja y papeles, sin descuento suficiente. El título dice 2026 y 23x30 mm; conviene verificar ambos datos y el número de serie. (justo 4800)"
  }
 ]
