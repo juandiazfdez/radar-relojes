@@ -665,12 +665,12 @@
   "max": 13005
  },
  "Cartier 2878|usado": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-13",
   "consulta": "Cartier 2878",
-  "n": 19,
-  "mediana": 5495,
-  "p25": 4975,
-  "p75": 5975,
+  "n": 17,
+  "mediana": 5500,
+  "p25": 4995,
+  "p75": 5988,
   "min": 4250,
   "max": 7000
  },
@@ -5805,13 +5805,13 @@
   "max": 18925
  },
  "Rolex 124060|usado": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-13",
   "consulta": "Rolex 124060",
-  "n": 59,
-  "mediana": 14095,
-  "p25": 13765,
-  "p75": 15014,
-  "min": 11850,
+  "n": 53,
+  "mediana": 14220,
+  "p25": 13895,
+  "p75": 14995,
+  "min": 12000,
   "max": 18888
  },
  "Rolex 16613|usado": {
@@ -25177,6 +25177,11 @@
  "Tudor 79377K|usado": {
   "fecha": "2026-12-12",
   "consulta": "Tudor 79377K",
+  "n": 0
+ },
+ "Cartier WGCL0004|usado": {
+  "fecha": "2026-12-13",
+  "consulta": "Cartier WGCL0004",
   "n": 0
  }
 }

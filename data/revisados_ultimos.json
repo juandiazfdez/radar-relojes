@@ -1,85 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T18:26:38.964192+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date Gold x Steel Bluesy 116613LB Complete Set + Service Card",
-  "total": 14999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880195573875",
-  "item_id": "v1|880195573875|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 62,
-   "p25": 15200,
-   "mediana": 15995
-  },
-  "ratio_mercado": 0.987,
-  "motivo": "precio normal (99 % del cuartil bajo de 116613LB)"
- },
- {
-  "fecha": "2026-12-10T18:26:38.964192+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Midsize 31 Steel Yellow Gold Ladies Watch 278273 Box Card",
-  "total": 15690.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336937152434",
-  "item_id": "v1|336937152434|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 14,
-   "p25": 18685,
-   "mediana": 19460
-  },
-  "ratio_mercado": 0.84,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 11800,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Pre-owned excelente según el vendedor; fotos de catálogo con aspecto de casi nuevo, sin desgaste visible"
-  },
-  "motivo": "Claude descarto: Precio pedido de US$15,690, muy por encima de lo que se vende realmente. Este 278273 usado de 2023 con caja y tarjeta se cierra alrededor de US$11,500-12,500 en el mercado secundario. El retail actual ronda los US$13-14k, y el de acero/oro con esfera blanca no cotiza por encima de retail como lo hacen los Rolex de acero.; Los comparables de eBay (mediana US$19,460) son precios pedidos e inflados, así que no justifican el precio. No hay margen de reventa con una compra a US$15.7k."
- },
- {
-  "fecha": "2026-12-10T18:26:38.964192+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 43mm Roadster XL Chronograph 2618 Automatic W62019X6 White Roman Date",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893176491",
-  "item_id": "v1|257893176491|0",
-  "referencia": "2618",
-  "mercado": {
-   "n": 14,
-   "p25": 5300,
-   "mediana": 5878
-  },
-  "ratio_mercado": 0.981,
-  "motivo": "precio normal (98 % del cuartil bajo de 2618)"
- },
- {
-  "fecha": "2026-12-10T18:26:38.964192+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince-Quartz Oysterdate 84100 \"Rare Bird\" 1980'S Mens Watch 34mm",
-  "total": 1758.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940159248889",
-  "item_id": "v1|940159248889|0",
-  "referencia": "84100",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Quartz (esfera negra, acero, 34 mm)",
-   "referencia": "84100",
-   "precio_justo_usd": 1000,
-   "interesante": false,
-   "nota": "Precio pedido de US$1758 muy por encima del valor de venta cerrada de esta referencia de cuarzo en estado bueno; el 'Rare Bird' del título no aporta prima comprobable."
-  },
-  "motivo": "triage: Precio pedido de US$1758 muy por encima del valor de venta cerrada de esta referencia de cuarzo en estado bueno; el 'Rare Bird' del título no aporta prima comprobable. (justo 1000)"
- },
- {
   "fecha": "2026-12-10T18:41:39.391709+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Women's Watch 6917 Swiss Automatic 18k Gold Case Diamond 26mm",
@@ -10849,5 +10769,79 @@
   },
   "ratio_justo": 1.03,
   "motivo": "precio normal segun revision (103 % del justo 2450)"
+ },
+ {
+  "fecha": "2026-12-13T01:16:02.454020+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner No-Date 41mm Oystersteel (124060)",
+  "total": 14500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801036541488",
+  "item_id": "v1|801036541488|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 53,
+   "p25": 13895,
+   "mediana": 14220
+  },
+  "ratio_mercado": 1.044,
+  "motivo": "precio normal (104 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-13T01:16:02.454020+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date \"Single Red\" Steel Circa 1970 (1680)",
+  "total": 25500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801036541559",
+  "item_id": "v1|801036541559|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (acero, bisel negro unidireccional, dial negro con marcadores dorados)",
+   "referencia": "1680",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Submariner Date 1680 de ~1970 con dial 'single red'; el precio pedido de US$25.500 está unos 16 % por encima de la estimación de venta real, y sin caja ni papeles la autenticidad y el estado del dial deben verificarse."
+  },
+  "motivo": "triage: Submariner Date 1680 de ~1970 con dial 'single red'; el precio pedido de US$25.500 está unos 16 % por encima de la estimación de venta real, y sin caja ni papeles la autenticidad y el estado del dial deben verificarse. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-13T01:16:02.454020+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 2878 W20106X8 Diamonds Stainless Steel 33MM Unisex Automatic",
+  "total": 5035.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880201651042",
+  "item_id": "v1|880201651042|0",
+  "referencia": "2878",
+  "mercado": {
+   "n": 17,
+   "p25": 4995,
+   "mediana": 5500
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 2878)"
+ },
+ {
+  "fecha": "2026-12-13T01:16:02.454020+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Cle De Cartier 18k Rose Gold 40mm Automatic Men's Watch WGCL0004",
+  "total": 11950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168923655198",
+  "item_id": "v1|168923655198|0",
+  "referencia": "WGCL0004",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Clé de Cartier 40mm oro rosa 18k, automático, esfera plateada",
+   "referencia": "WGCL0004",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta real para esta referencia en usado; el título no indica caja ni papeles, lo que reduce su valor."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta real para esta referencia en usado; el título no indica caja ni papeles, lo que reduce su valor. (justo 10500)"
  }
 ]
