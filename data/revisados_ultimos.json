@@ -2,52 +2,6 @@
  {
   "fecha": "2026-12-10T19:41:38.737460+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Americaine Midsize Yellow Gold Mens Watch W2603556 Box Card",
-  "total": 9280.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940159402012",
-  "item_id": "v1|940159402012|0",
-  "referencia": "W2603556",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Américaine Midsize (Medium) en oro amarillo de 18k, cuarzo, esfera plateada con números romanos y corona de espinela azul",
-   "referencia": "W2603556",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido US$9,280 está muy por encima del rango de venta real (~US$5,500-6,500 con caja y papeles); la correa rosa de la foto podría no ser la original."
-  },
-  "motivo": "triage: Precio pedido US$9,280 está muy por encima del rango de venta real (~US$5,500-6,500 con caja y papeles); la correa rosa de la foto podría no ser la original. (justo 6000)"
- },
- {
-  "fecha": "2026-12-10T19:41:38.737460+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank WSTA0041 4323 25mm Large Silver Roman Steel Quartz Ladies Watch",
-  "total": 3425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869154071",
-  "item_id": "v1|267869154071|0",
-  "referencia": "WSTA0041",
-  "mercado": {
-   "n": 4,
-   "p25": 3599,
-   "mediana": 3600
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must (Large, esfera plateada con números romanos negros, correa de piel negra)",
-   "referencia": "WSTA0041",
-   "precio_justo_usd": 2100,
-   "interesante": false,
-   "nota": "Precio pedido de US$3425 supera el retail de esta referencia; en uso y sin caja ni papeles se vende bastante por debajo."
-  },
-  "motivo": "triage: Precio pedido de US$3425 supera el retail de esta referencia; en uso y sin caja ni papeles se vende bastante por debajo. (justo 2100)"
- },
- {
-  "fecha": "2026-12-10T19:41:38.737460+00:00",
-  "marca": "Cartier",
   "titulo": "2013 Cartier W6900256 Ballon Bleu 28mm 18k Rose Gold Quartz Lady's  Watch",
   "total": 5988.0,
   "condicion": "Pre-owned - Good",
@@ -10850,5 +10804,39 @@
   },
   "ratio_mercado": 1.031,
   "motivo": "precio normal (103 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-12-13T05:31:14.431304+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Quartz Stainless Steel And Rose Gold With Mother Of",
+  "total": 3431.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267871253106",
+  "item_id": "v1|267871253106|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (acero, cuarzo, esfera plateada con numerales romanos y ventana de fecha)",
+   "referencia": "W51011Q3 (probable, tamaño mediano; confirmar en la caja o el reverso)",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "El precio pedido supera el valor de mercado, y el título menciona oro rosa y nácar que no se ven en la foto (acero y esfera plateada), así que el listado puede ser engañoso."
+  },
+  "motivo": "triage: El precio pedido supera el valor de mercado, y el título menciona oro rosa y nácar que no se ven en la foto (acero y esfera plateada), así que el listado puede ser engañoso. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-13T05:31:14.431304+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Hydronaut II Date Automatic Stainless Steel Watch",
+  "total": 2272.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820474173934",
+  "item_id": "v1|820474173934|0",
+  "triage": {
+   "modelo": "Tudor Hydronaut II Date (automático, acero)",
+   "referencia": "20020 (probable, confirmar caso y reverso)",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles."
+  },
+  "motivo": "triage: Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles. (justo 2400)"
  }
 ]
