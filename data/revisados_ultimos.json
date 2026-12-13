@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T21:11:49.929205+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 79210CNU 41mm Black Ceramic B&P 2024",
-  "total": 4595.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820463552294",
-  "item_id": "v1|820463552294|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (caja y bisel negros, esfera negra, correa de cuero negro)",
-   "referencia": "79210CNU (según título; no verificable en la foto)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$4595 supera el retail y el mercado gris de un 2024 con caja y papeles; no hay descuento real."
-  },
-  "motivo": "triage: Precio pedido de US$4595 supera el retail y el mercado gris de un 2024 con caja y papeles; no hay descuento real. (justo 3400)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date Steel Green Stones & Diamond 40mm Watch 116610",
-  "total": 18400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366873371789",
-  "item_id": "v1|366873371789|0",
-  "referencia": "116610",
-  "mercado": {
-   "n": 42,
-   "p25": 12300,
-   "mediana": 12641
-  },
-  "ratio_mercado": 1.496,
-  "motivo": "precio normal (150 % del cuartil bajo de 116610)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex SeaDweller 43mm 126600 Red Letter Black 2020",
-  "total": 12750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147723191956",
-  "item_id": "v1|147723191956|0",
-  "referencia": "126600",
-  "mercado": {
-   "n": 53,
-   "p25": 12800,
-   "mediana": 13995
-  },
-  "ratio_mercado": 0.996,
-  "motivo": "precio normal (100 % del cuartil bajo de 126600)"
- },
- {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Rolex",
   "titulo": "1969 Vintage Ladies Rolex Oyster Perpetual Ref. 6618– Oyster Bracelet | Pink MOP",
@@ -10862,5 +10811,56 @@
    "nota": "Referencia no verificable en la foto; confirmar en el fondo de caja. Precio pedido cerca del valor de mercado, sin descuento claro de al menos 15 %."
   },
   "motivo": "triage: Referencia no verificable en la foto; confirmar en el fondo de caja. Precio pedido cerca del valor de mercado, sin descuento claro de al menos 15 %. (justo 1300)"
+ },
+ {
+  "fecha": "2026-12-13T17:31:36.949916+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Automatic Yellow Gold With Diamond Markers Watch",
+  "total": 3009.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267871642170",
+  "item_id": "v1|267871642170|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Lady 26 mm bicolor (acero y oro amarillo), esfera champán con marcadores; posiblemente diamantes",
+   "referencia": "67193 (probable, no confirmada en la imagen)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "El título dice oro amarillo macizo, pero la foto muestra acero y oro bicolor. Precio pedido cerca del valor de mercado, sin margen del 15 %."
+  },
+  "motivo": "triage: El título dice oro amarillo macizo, pero la foto muestra acero y oro bicolor. Precio pedido cerca del valor de mercado, sin margen del 15 %. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-13T17:31:36.949916+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo XL W5200028 Automatic Stainless Steel Wristwatch Box & Papers",
+  "total": 4195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407431095272",
+  "item_id": "v1|407431095272|0",
+  "referencia": "W5200028",
+  "mercado": {
+   "n": 7,
+   "p25": 3699,
+   "mediana": 3930
+  },
+  "ratio_mercado": 1.134,
+  "motivo": "precio normal (113 % del cuartil bajo de W5200028)"
+ },
+ {
+  "fecha": "2026-12-13T17:31:36.949916+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor watch Oyster Prince with shield and Date Self-winding Works",
+  "total": 1032.5,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/147727839809",
+  "item_id": "v1|147727839809|0",
+  "triage": {
+   "modelo": "Tudor Oyster Prince Date (escudo, vintage, cuerda automática)",
+   "referencia": "7994/7996 (probable, no confirmada en la foto)",
+   "precio_justo_usd": 1150,
+   "interesante": false,
+   "nota": "Esfera plateada con escudo y ventana de fecha; el correa de goma no es original y el estado Fair reduce el valor. El precio está cerca del mercado, no a >=15 % por debajo."
+  },
+  "motivo": "triage: Esfera plateada con escudo y ventana de fecha; el correa de goma no es original y el estado Fair reduce el valor. El precio está cerca del mercado, no a >=15 % por debajo. (justo 1150)"
  }
 ]
