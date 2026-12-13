@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-10T20:11:50.837754+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Solo 27mm 18k Yellow Gold W1018855 - 2013",
-  "total": 6495.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/117564667210",
-  "item_id": "v1|117564667210|0",
-  "referencia": "W1018855",
-  "mercado": {
-   "n": 2,
-   "p25": 6495,
-   "mediana": 6970
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo (oro amarillo 18k, esfera crema con numerales romanos, correa de cocodrilo marrón)",
-   "referencia": "W1018855",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido de US$6495 está muy por encima de lo que se vende un Tank Solo de oro amarillo 18k de 2013, reacondicionado y de segunda mano. Las dimensiones en la foto podrían no coincidir con los 27mm del título; conviene verificarlo."
-  },
-  "motivo": "triage: Precio pedido de US$6495 está muy por encima de lo que se vende un Tank Solo de oro amarillo 18k de 2013, reacondicionado y de segunda mano. Las dimensiones en la foto podrían no coincidir con los 27mm del título; conviene verificarlo. (justo 4500)"
- },
- {
-  "fecha": "2026-12-10T20:11:50.837754+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha C Big Date Midsize Steel Mens Watch W31055M7",
-  "total": 3510.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336937270716",
-  "item_id": "v1|336937270716|0",
-  "triage": {
-   "modelo": "Cartier Pasha C Midsize (35 mm), automático, acero, esfera blanca",
-   "referencia": "W31055M7 (según el título; el dial de la foto no muestra ventana de fecha, así que el título \"Big Date\" parece inexacto)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del rango de venta real para este modelo; además el título menciona Big Date, que no coincide con lo visible."
-  },
-  "motivo": "triage: Precio pedido por encima del rango de venta real para este modelo; además el título menciona Big Date, que no coincide con lo visible. (justo 3300)"
- },
- {
-  "fecha": "2026-12-10T20:11:50.837754+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Ronde 40mm Ronde Louis 18k RG Auto WGRN0011 - 2023",
   "total": 10495.0,
   "condicion": "Seller refurbished",
@@ -10838,5 +10798,51 @@
    "nota": "Precio ~25% bajo el estimado de mercado gris para un 1926 nuevo con caja y papeles, pero es demasiado bajo para un modelo actual de retail cercano a US$3.600; alto riesgo de replica o listado engañoso. Verificar autenticidad y papeles antes de considerar."
   },
   "motivo": "triage: Precio ~25% bajo el estimado de mercado gris para un 1926 nuevo con caja y papeles, pero es demasiado bajo para un modelo actual de retail cercano a US$3.600; alto riesgo de replica o listado engañoso. Verificar autenticidad y papeles antes de considerar. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-13T14:31:36.853133+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Perpetual RARE 5002  BubbleBack 14K, 1952",
+  "total": 4695.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147727572569",
+  "item_id": "v1|147727572569|0",
+  "referencia": "5002",
+  "mercado": {
+   "n": 1,
+   "p25": 3266,
+   "mediana": 3266
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual bubbleback en oro 14K, años 1950",
+   "referencia": "5002 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido por encima de lo que suele cerrarse para un bubbleback de oro 14K en estado Good; la referencia 5002 no se confirma en la foto y el 'RARE' del título no justifica la prima."
+  },
+  "motivo": "triage: Precio pedido por encima de lo que suele cerrarse para un bubbleback de oro 14K en estado Good; la referencia 5002 no se confirma en la foto y el 'RARE' del título no justifica la prima. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-13T14:31:36.853133+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos \"Thaitanium\" 25th Anniversary Limited Edition (50pcs) 25600TN.",
+  "total": 5295.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206767119582",
+  "item_id": "v1|206767119582|0",
+  "referencia": "25600TN",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos Thaitanium (titanio, bisel cerámico negro, pulsera de titanio)",
+   "referencia": "25600TN",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido de US$5295 por encima de lo que se paga por la 25600TN de titanio con caja y papeles; la edición limitada de 25 aniversario no está verificada y podría justificar algo más, pero conviene confirmar el grabado del fondo y la numeración."
+  },
+  "motivo": "triage: Precio pedido de US$5295 por encima de lo que se paga por la 25600TN de titanio con caja y papeles; la edición limitada de 25 aniversario no está verificada y podría justificar algo más, pero conviene confirmar el grabado del fondo y la numeración. (justo 4800)"
  }
 ]
