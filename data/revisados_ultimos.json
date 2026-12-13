@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T19:11:39.233801+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16613 40mm Vintage Purple Steel Yellow Gold Mens Watch",
-  "total": 12825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893213960",
-  "item_id": "v1|257893213960|0",
-  "referencia": "16613",
-  "mercado": {
-   "n": 88,
-   "p25": 11500,
-   "mediana": 12000
-  },
-  "ratio_mercado": 1.115,
-  "motivo": "precio normal (112 % del cuartil bajo de 16613)"
- },
- {
-  "fecha": "2026-12-10T19:11:39.233801+00:00",
-  "marca": "Rolex",
   "titulo": "42178: Rolex Mid-Size Datejust 31, Ref. 178240",
   "total": 6800.0,
   "condicion": "Pre-owned - Excellent",
@@ -10849,5 +10832,22 @@
    "nota": "Precio pedido por encima del valor estimado para una Everose nueva con papeles. La foto no muestra claramente la referencia del título, así que confirma el modelo y el número de serie antes de cualquier oferta."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado para una Everose nueva con papeles. La foto no muestra claramente la referencia del título, así que confirma el modelo y el número de serie antes de cualquier oferta. (justo 42000)"
+ },
+ {
+  "fecha": "2026-12-13T02:16:15.285476+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Pro Opaline Full Set",
+  "total": 4050.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336940309181",
+  "item_id": "v1|336940309181|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Pro Opaline (esfera opalina, 39 mm, brazalete de acero)",
+   "referencia": "M79470-0001 (probable, según el título y el dial; verificar en el caso)",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Con caja y papeles, el precio pedido de US$4050 está por encima de lo que suele cerrarse en el mercado secundario; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Con caja y papeles, el precio pedido de US$4050 está por encima de lo que suele cerrarse en el mercado secundario; no hay descuento de al menos 15 %. (justo 3700)"
  }
 ]
