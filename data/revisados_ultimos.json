@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T21:56:49.867301+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller, Black Dial, Steel, 16600",
-  "total": 10875.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801028473903",
-  "item_id": "v1|801028473903|0",
-  "referencia": "16600",
-  "mercado": {
-   "n": 51,
-   "p25": 9845,
-   "mediana": 10140
-  },
-  "ratio_mercado": 1.105,
-  "motivo": "precio normal (110 % del cuartil bajo de 16600)"
- },
- {
-  "fecha": "2026-12-10T22:11:50.338775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 41 Date Ceramic Steel Black 126610LN 2025 Box & Papers",
-  "total": 17440.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267869252818",
-  "item_id": "v1|267869252818|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 79,
-   "p25": 14264,
-   "mediana": 14990
-  },
-  "ratio_mercado": 1.223,
-  "motivo": "precio normal (122 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-10T22:11:50.338775+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX 277200 Oyster Perpetual 31mm Beige Stainless Steel Box Paper 2026",
@@ -10893,5 +10859,39 @@
    "nota": "Acero de cuarzo usado con caja y papeles; el precio pedido de US$2,999 está por encima de lo que se vende realmente, sin descuento claro."
   },
   "motivo": "triage: Acero de cuarzo usado con caja y papeles; el precio pedido de US$2,999 está por encima de lo que se vende realmente, sin descuento claro. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-13T22:01:53.215471+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Submariner Date 126610 LN - Black Dial, 41mm, Oyster bracelet",
+  "total": 14900.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206767786494",
+  "item_id": "v1|206767786494|0",
+  "referencia": "126610",
+  "mercado": {
+   "n": 71,
+   "p25": 15990,
+   "mediana": 16395
+  },
+  "ratio_mercado": 0.932,
+  "motivo": "precio normal (93 % del cuartil bajo de 126610)"
+ },
+ {
+  "fecha": "2026-12-13T22:01:53.215471+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos FXD GMT 2026               Box/Papers",
+  "total": 5475.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880203658668",
+  "item_id": "v1|880203658668|0",
+  "triage": {
+   "modelo": "Tudor Pelagos FXD GMT (titanio, correa de tela verde)",
+   "referencia": "M25707KN",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Pedido por encima del precio de mercado secundario para esta referencia actual; el precio no ofrece descuento."
+  },
+  "motivo": "triage: Pedido por encima del precio de mercado secundario para esta referencia actual; el precio no ofrece descuento. (justo 4300)"
  }
 ]
