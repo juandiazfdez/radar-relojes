@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Boutique Blue Chronograph Ref 79360B",
-  "total": 4750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287791658609",
-  "item_id": "v1|287791658609|0",
-  "referencia": "79360B",
-  "mercado": {
-   "n": 17,
-   "p25": 5249,
-   "mediana": 5455
-  },
-  "ratio_mercado": 0.905,
-  "motivo": "precio normal (90 % del cuartil bajo de 79360B)"
- },
- {
-  "fecha": "2026-12-10T21:41:49.557557+00:00",
-  "marca": "Rolex",
-  "titulo": "1979 Vintage Rolex Air-King Ref. 5500 – 34mm Stainless Steel | Oyster Bracelet",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840210255382",
-  "item_id": "v1|840210255382|0",
-  "referencia": "5500",
-  "mercado": {
-   "n": 23,
-   "p25": 4000,
-   "mediana": 4300
-  },
-  "ratio_mercado": 1.125,
-  "motivo": "precio normal (112 % del cuartil bajo de 5500)"
- },
- {
   "fecha": "2026-12-10T21:41:49.557557+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex GMT-Master II Root Beer 126711CHNR 40mm Full Set",
@@ -10881,5 +10847,45 @@
    "nota": "Precio pedido en línea con el mercado para un 1601 en condición Good. La foto parece mostrar esfera champán/dorada, no plateada como indica el título; verificar antes de comprar."
   },
   "motivo": "triage: Precio pedido en línea con el mercado para un 1601 en condición Good. La foto parece mostrar esfera champán/dorada, no plateada como indica el título; verificar antes de comprar. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-13T20:46:53.375431+00:00",
+  "marca": "Rolex",
+  "titulo": "1999 Rolex Sea-Dweller 16600",
+  "total": 10540.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407431344998",
+  "item_id": "v1|407431344998|0",
+  "referencia": "16600",
+  "mercado": {
+   "n": 52,
+   "p25": 9845,
+   "mediana": 10232
+  },
+  "ratio_mercado": 1.071,
+  "motivo": "precio normal (107 % del cuartil bajo de 16600)"
+ },
+ {
+  "fecha": "2026-12-13T20:46:53.375431+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Datejust 41 | Oystersteel & 18K White Gold | Jubilee | 126334 | Full Set",
+  "total": 14495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257897247615",
+  "item_id": "v1|257897247615|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 1,
+   "p25": 10389,
+   "mediana": 10389
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 Oystersteel y oro blanco de 18K, bisel acanalado, esfera blanca con números romanos, brazalete Jubilee",
+   "referencia": "126334",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido unos 11 % por encima de la estimación de venta cerrada para esta referencia en estado excelente con caja y papeles; no cumple el umbral del 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido unos 11 % por encima de la estimación de venta cerrada para esta referencia en estado excelente con caja y papeles; no cumple el umbral del 15 % por debajo. (justo 13000)"
  }
 ]
