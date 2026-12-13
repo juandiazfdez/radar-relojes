@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T22:26:49.952490+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Bluesy 18K YG & Stainless Steel 116613LB Ceramic W/ Papers 2009",
-  "total": 15200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880195964575",
-  "item_id": "v1|880195964575|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 62,
-   "p25": 15200,
-   "mediana": 15995
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116613LB)"
- },
- {
-  "fecha": "2026-12-10T22:26:49.952490+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roman Numerals Ronde Solo 36mm | Black Leather Faux Alligator | Quartz",
-  "total": 10887.25,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168918730208",
-  "item_id": "v1|168918730208|0",
-  "triage": {
-   "modelo": "Cartier Ronde Solo 36 mm de acero, cuarzo, numeración romana, con fecha y correa de piel negra",
-   "referencia": "W6700255 (probable)",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "El precio pedido de US$10,887 está muy por encima del valor de mercado de este modelo de cuarzo de acero, que suele venderse entre US$2,000 y US$2,600 según estado, caja y papeles."
-  },
-  "motivo": "triage: El precio pedido de US$10,887 está muy por encima del valor de mercado de este modelo de cuarzo de acero, que suele venderse entre US$2,000 y US$2,600 según estado, caja y papeles. (justo 2300)"
- },
- {
   "fecha": "2026-12-10T22:41:49.994264+00:00",
   "marca": "Rolex",
   "titulo": "2024 Rolex Datejust Ref. 126231 – 36mm Everose Gold & Stainless | MOP | Fullset",
@@ -10899,5 +10865,39 @@
    "nota": "La esfera muestra la marca ROLEX, no Tudor, así que el listado es engañoso. Aunque fuera un Rolex vintage de acero en buen estado, US$5,000 está muy por encima de su valor de mercado."
   },
   "motivo": "triage: La esfera muestra la marca ROLEX, no Tudor, así que el listado es engañoso. Aunque fuera un Rolex vintage de acero en buen estado, US$5,000 está muy por encima de su valor de mercado. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-13T23:46:52.725694+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Diver 3729 Automatic Men’s Watch",
+  "total": 3999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168923488581",
+  "item_id": "v1|168923488581|0",
+  "referencia": "3729",
+  "mercado": {
+   "n": 6,
+   "p25": 4583,
+   "mediana": 5207
+  },
+  "ratio_mercado": 0.873,
+  "motivo": "precio normal (87 % del cuartil bajo de 3729)"
+ },
+ {
+  "fecha": "2026-12-13T23:46:52.725694+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 TUDOR Pelagos 42mm - 25600TN Titanium - Full Set - Preowned",
+  "total": 4350.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307333802839",
+  "item_id": "v1|307333802839|0",
+  "referencia": "25600TN",
+  "mercado": {
+   "n": 7,
+   "p25": 4400,
+   "mediana": 4599
+  },
+  "ratio_mercado": 0.989,
+  "motivo": "precio normal (99 % del cuartil bajo de 25600TN)"
  }
 ]
