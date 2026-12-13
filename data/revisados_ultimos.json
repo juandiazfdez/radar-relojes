@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34 15200 Vintage Silver Index Steel Mens Watch",
-  "total": 5325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869222174",
-  "item_id": "v1|267869222174|0",
-  "referencia": "15200",
-  "mercado": {
-   "n": 15,
-   "p25": 5299,
-   "mediana": 5825
-  },
-  "ratio_mercado": 1.005,
-  "motivo": "precio normal (100 % del cuartil bajo de 15200)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 26 69174 Vintage Salmon Pink Roman Steel Jubilee Ladies Watch",
-  "total": 5525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869221960",
-  "item_id": "v1|267869221960|0",
-  "referencia": "69174",
-  "mercado": {
-   "n": 32,
-   "p25": 5090,
-   "mediana": 5496
-  },
-  "ratio_mercado": 1.085,
-  "motivo": "precio normal (109 % del cuartil bajo de 69174)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 26 79174 Silver Diamonds Steel Jubilee Automatic Ladies Watch",
   "total": 6025.0,
   "condicion": "Pre-owned - Good",
@@ -10868,5 +10834,45 @@
   },
   "ratio_mercado": 1.13,
   "motivo": "precio normal (113 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-13T18:16:36.809745+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Chronograph XL Watch W6206019 box and papers HOT",
+  "total": 5270.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168925104339",
+  "item_id": "v1|168925104339|0",
+  "referencia": "W6206019",
+  "mercado": {
+   "n": 3,
+   "p25": 6000,
+   "mediana": 6500
+  },
+  "triage": {
+   "modelo": "Cartier Roadster Chronograph XL (acero, esfera plateada)",
+   "referencia": "W6206019",
+   "precio_justo_usd": 5900,
+   "interesante": false,
+   "nota": "Precio pedido unos 11 % por debajo de mi estimación de venta cerrada con caja y papeles; no cumple el umbral del 15 %. Estimación basada solo en la foto y el título."
+  },
+  "motivo": "triage: Precio pedido unos 11 % por debajo de mi estimación de venta cerrada con caja y papeles; no cumple el umbral del 15 %. Estimación basada solo en la foto y el título. (justo 5900)"
+ },
+ {
+  "fecha": "2026-12-13T18:16:36.809745+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster S Automatic Stainless Steel Men's Luxury Wristwatch (No Box )",
+  "total": 4599.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168923090111",
+  "item_id": "v1|168923090111|0",
+  "triage": {
+   "modelo": "Cartier Roadster S Automatic (acero, correa de caucho, fecha a las 3)",
+   "referencia": "W62025V3 (probable; verificar en el caso)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta cerrada estimado para este modelo de acero sin caja, en estado bueno; no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este modelo de acero sin caja, en estado bueno; no cumple el umbral del 15 %. (justo 3900)"
  }
 ]
