@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T19:41:38.737460+00:00",
-  "marca": "Cartier",
-  "titulo": "2013 Cartier W6900256 Ballon Bleu 28mm 18k Rose Gold Quartz Lady's  Watch",
-  "total": 5988.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407425081974",
-  "item_id": "v1|407425081974|0",
-  "referencia": "W6900256",
-  "mercado": {
-   "n": 3,
-   "p25": 6055,
-   "mediana": 7003
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 28mm oro rosa 18k, cuarzo, esfera plateada con numerales romanos",
-   "referencia": "W6900256",
-   "precio_justo_usd": 4900,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,988 con envío está por encima de lo que se vende realmente este modelo usado, aunque el oro rosa sostiene bien el valor; sin caja y papeles la estimación baja aún más."
-  },
-  "motivo": "triage: Precio pedido de US$5,988 con envío está por encima de lo que se vende realmente este modelo usado, aunque el oro rosa sostiene bien el valor; sin caja y papeles la estimación baja aún más. (justo 4900)"
- },
- {
-  "fecha": "2026-12-10T19:41:38.737460+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Jumbo XL ' Stepped Case' Ref. 551211 27x37mm",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869149558",
-  "item_id": "v1|267869149558|0",
-  "triage": {
-   "modelo": "Cartier Tank Must XL (Tank Louis XL, caja escalonada) en chapado de oro/vermeil, esfera crema con números romanos y correa de cuero marrón",
-   "referencia": null,
-   "precio_justo_usd": 1800,
-   "interesante": false,
-   "nota": "El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles."
-  },
-  "motivo": "triage: El número 551211 no corresponde a un formato de referencia Cartier que reconozca; hay que verificarlo. Si es chapado u otro metal no macizo, el precio pedido de US$4,500 está muy por encima del mercado. Solo sería razonable con oro macizo, caja y papeles. (justo 1800)"
- },
- {
   "fecha": "2026-12-10T19:56:38.832311+00:00",
   "marca": "Rolex",
   "titulo": "2006 Rolex Daytona Grey Index 2-Tone Yellow Gold/Steel 40mm 116523 Box/Papers",
@@ -10838,5 +10798,45 @@
    "nota": "Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles."
   },
   "motivo": "triage: Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-13T06:16:14.327580+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex Datejust 41mm White Two Tone Gold Stainless Steel - 126303 - B&Ps",
+  "total": 13500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307332744649",
+  "item_id": "v1|307332744649|0",
+  "referencia": "126303",
+  "mercado": {
+   "n": 21,
+   "p25": 14990,
+   "mediana": 15365
+  },
+  "ratio_mercado": 0.901,
+  "motivo": "precio normal (90 % del cuartil bajo de 126303)"
+ },
+ {
+  "fecha": "2026-12-13T06:16:14.327580+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Prince Oysterdate 72033-Authentic!",
+  "total": 1699.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206766461098",
+  "item_id": "v1|206766461098|0",
+  "referencia": "72033",
+  "mercado": {
+   "n": 3,
+   "p25": 1815,
+   "mediana": 1854
+  },
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate (acero y oro, bisel acanalado dorado, esfera champán con numerales romanos, ventana de fecha)",
+   "referencia": "72033",
+   "precio_justo_usd": 1900,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para un 72033 bicolor en estado bueno con correa de cuero; no hay margen de 15 % y no se ven caja, papeles ni el reverso para verificar."
+  },
+  "motivo": "triage: Precio cercano al mercado para un 72033 bicolor en estado bueno con correa de cuero; no hay margen de 15 % y no se ven caja, papeles ni el reverso para verificar. (justo 1900)"
  }
 ]
