@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T22:11:50.338775+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX 277200 Oyster Perpetual 31mm Beige Stainless Steel Box Paper 2026",
-  "total": 10995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227656366496",
-  "item_id": "v1|227656366496|0",
-  "referencia": "277200",
-  "mercado": {
-   "n": 18,
-   "p25": 8529,
-   "mediana": 11598
-  },
-  "ratio_mercado": 1.289,
-  "motivo": "precio normal (129 % del cuartil bajo de 277200)"
- },
- {
-  "fecha": "2026-12-10T22:26:49.952490+00:00",
-  "marca": "Rolex",
-  "titulo": "1989 Vintage Rolex Oyster Perpetual Ref. 67193 – Stainless Steel & 18K YG",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206761707583",
-  "item_id": "v1|206761707583|0",
-  "referencia": "67193",
-  "mercado": {
-   "n": 18,
-   "p25": 4850,
-   "mediana": 5085
-  },
-  "ratio_mercado": 1.03,
-  "motivo": "precio normal (103 % del cuartil bajo de 67193)"
- },
- {
   "fecha": "2026-12-10T22:26:49.952490+00:00",
   "marca": "Rolex",
   "titulo": "NEW 2026 Rolex Datejust 31mm Green Index Fluted Jubilee Watch 278274",
@@ -10893,5 +10859,51 @@
    "nota": "Pedido por encima del precio de mercado secundario para esta referencia actual; el precio no ofrece descuento."
   },
   "motivo": "triage: Pedido por encima del precio de mercado secundario para esta referencia actual; el precio no ofrece descuento. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-13T22:16:52.901839+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier W7100041 - Full Set",
+  "total": 4260.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168923390788",
+  "item_id": "v1|168923390788|0",
+  "referencia": "W7100041",
+  "mercado": {
+   "n": 3,
+   "p25": 4779,
+   "mediana": 4997
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier 42 mm, acero, esfera negra, correa de cuero negro",
+   "referencia": "W7100041",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido de US$4260 con envío, unos 9 % por encima de un valor estimado de ~US$3900 para este modelo en acero, con caja y papeles y estado bueno. Estimación basada en la referencia visible; conviene verificar generación y estado real."
+  },
+  "motivo": "triage: Precio pedido de US$4260 con envío, unos 9 % por encima de un valor estimado de ~US$3900 para este modelo en acero, con caja y papeles y estado bueno. Estimación basada en la referencia visible; conviene verificar generación y estado real. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-13T22:16:52.901839+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay One 41 M79680-0001 Anthracite 5-Link Full Set Warranty to 2031",
+  "total": 3745.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860231236150",
+  "item_id": "v1|860231236150|0",
+  "referencia": "M79680-0001",
+  "mercado": {
+   "n": 1,
+   "p25": 4775,
+   "mediana": 4775
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay One 41 (anthracite, bracelet de 5 eslabones)",
+   "referencia": "M79680-0001",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$3745 supera el valor de venta cerrada estimado para un usado excelente con garantía vigente; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$3745 supera el valor de venta cerrada estimado para un usado excelente con garantía vigente; no hay descuento suficiente. (justo 3300)"
  }
 ]
