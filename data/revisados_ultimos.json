@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 26 69178 Vintage Champagne Diamonds Yellow Gold President Ladies",
-  "total": 14825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893343225",
-  "item_id": "v1|257893343225|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 6000
-  },
-  "ratio_mercado": 2.72,
-  "motivo": "precio normal (272 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Air King 34 14000 Vintage White Roman Steel Oyster Mens Watch",
   "total": 5025.0,
   "condicion": "Pre-owned - Good",
@@ -10874,5 +10857,22 @@
    "nota": "Precio pedido de US$4400 por encima de lo que se vende realmente en el mercado secundario para este modelo con set completo; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido de US$4400 por encima de lo que se vende realmente en el mercado secundario para este modelo con set completo; no hay descuento claro. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-13T18:46:37.162523+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha de Cartier 18K Yellow Gold Auto 38.5mm Date 100m Vintage Diver",
+  "total": 14098.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940166814737",
+  "item_id": "v1|940166814737|0",
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier 38 mm, caja de oro amarillo 18k, esfera blanca con fecha (posiblemente automática)",
+   "referencia": null,
+   "precio_justo_usd": 8500,
+   "interesante": false,
+   "nota": "Precio pedido de US$14,098 está muy por encima del valor de venta cerrada estimado (~US$8,500 en correa de piel). El título 'Vintage Diver' es engañoso: la Pasha no es un reloj de buceo."
+  },
+  "motivo": "triage: Precio pedido de US$14,098 está muy por encima del valor de venta cerrada estimado (~US$8,500 en correa de piel). El título 'Vintage Diver' es engañoso: la Pasha no es un reloj de buceo. (justo 8500)"
  }
 ]
