@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T20:11:50.837754+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Diamond Mother of Pearl and White Gold 'Pasha De Cartier' Wristwatch",
-  "total": 25000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407425123117",
-  "item_id": "v1|407425123117|0",
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier, versión dama de oro blanco con bisel de diamantes y esfera de nácar",
-   "referencia": null,
-   "precio_justo_usd": 9000,
-   "interesante": false,
-   "nota": "La referencia exacta no se distingue en la foto; el precio pedido de US$25.000 supera ampliamente lo que se vende esta configuración en el mercado secundario."
-  },
-  "motivo": "triage: La referencia exacta no se distingue en la foto; el precio pedido de US$25.000 supera ampliamente lo que se vende esta configuración en el mercado secundario. (justo 9000)"
- },
- {
-  "fecha": "2026-12-10T20:11:50.837754+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay GMT - Red and Blue (\"Pepsi\")  ref. 79830",
-  "total": 4199.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900161141478",
-  "item_id": "v1|900161141478|0",
-  "referencia": "79830",
-  "mercado": {
-   "n": 58,
-   "p25": 3800,
-   "mediana": 4012
-  },
-  "ratio_mercado": 1.105,
-  "motivo": "precio normal (110 % del cuartil bajo de 79830)"
- },
- {
   "fecha": "2026-12-10T20:26:50.484235+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 41 126333 18K Yellow Gold Steel Champagne Diamond Jubilee Watch",
@@ -10844,5 +10810,39 @@
    "nota": "Nuevo con caja y papeles; el precio pedido queda cerca del retail y por encima del mercado gris estimado, así que no hay descuento de al menos 15 %."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio pedido queda cerca del retail y por encima del mercado gris estimado, así que no hay descuento de al menos 15 %. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-13T15:16:37.257191+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies 6917 14k Yellow Gold & Stainless Steel Datejust Watch",
+  "total": 2980.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/147727644518",
+  "item_id": "v1|147727644518|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 44,
+   "p25": 3965,
+   "mediana": 4000
+  },
+  "ratio_mercado": 0.752,
+  "motivo": "descripcion: cracked, broken"
+ },
+ {
+  "fecha": "2026-12-13T15:16:37.257191+00:00",
+  "marca": "Rolex",
+  "titulo": "41mm Rolex Datejust Diamond Watch",
+  "total": 18921.5,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407430866385",
+  "item_id": "v1|407430866385|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 bicolor con bisel, esfera de madreperla con números romanos y brazalete Jubilee con diamantes (aspecto de personalización tipo iced)",
+   "referencia": "126333 (probable, no confirmada)",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado; el valor depende de los diamantes, y la personalización posterior reduce la reventa. Verificar autenticidad y certificación de diamantes."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado; el valor depende de los diamantes, y la personalización posterior reduce la reventa. Verificar autenticidad y certificación de diamantes. (justo 16000)"
  }
 ]
