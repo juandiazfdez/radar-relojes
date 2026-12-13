@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T19:26:39.310802+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16610LV 40mm Kermit Black Green Steel Oyster Mens Watch",
-  "total": 13825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869135511",
-  "item_id": "v1|267869135511|0",
-  "referencia": "16610LV",
-  "mercado": {
-   "n": 27,
-   "p25": 14468,
-   "mediana": 16120
-  },
-  "ratio_mercado": 0.956,
-  "motivo": "precio normal (96 % del cuartil bajo de 16610LV)"
- },
- {
-  "fecha": "2026-12-10T19:26:39.310802+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere Small 18K/Stainless Steel Watch W2PN0006",
-  "total": 9000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407425063166",
-  "item_id": "v1|407425063166|0",
-  "referencia": "W2PN0006",
-  "mercado": {
-   "n": 2,
-   "p25": 9785,
-   "mediana": 10242
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, acero y oro amarillo 18k, cuarzo, esfera blanca con números romanos, tamaño pequeño/mediano",
-   "referencia": "W2PN0006",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Precio pedido de US$9000 está muy por encima del valor de mercado de un Panthère bicolor de cuarzo en estado excelente (aprox. US$4,000-5,500). No es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$9000 está muy por encima del valor de mercado de un Panthère bicolor de cuarzo en estado excelente (aprox. US$4,000-5,500). No es una oportunidad. (justo 4800)"
- },
- {
-  "fecha": "2026-12-10T19:26:39.310802+00:00",
-  "marca": "Tudor",
-  "titulo": "2024 Tudor Pelagos FXD Chronograph Alinghi Red Bull 43mm Watch 25807KN - B/P",
-  "total": 3895.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267869137625",
-  "item_id": "v1|267869137625|0",
-  "referencia": "25807KN",
-  "mercado": {
-   "n": 6,
-   "p25": 3595,
-   "mediana": 4098
-  },
-  "ratio_mercado": 1.083,
-  "motivo": "precio normal (108 % del cuartil bajo de 25807KN)"
- },
- {
   "fecha": "2026-12-10T19:41:38.737460+00:00",
   "marca": "Rolex",
   "titulo": "2019 Rolex Submariner Date 116610LN Black Ceramic 40mm Steel Watch Box & Papers",
@@ -10850,5 +10793,56 @@
   },
   "ratio_mercado": 4.105,
   "motivo": "precio normal (411 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-13T03:16:14.590792+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona in 18k yellow gold and stainless steel",
+  "total": 23733.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198864749897",
+  "item_id": "v1|198864749897|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona bicolor (acero y oro amarillo 18k), esfera blanca",
+   "referencia": "16523 (probable, sin confirmar desde la imagen)",
+   "precio_justo_usd": 21000,
+   "interesante": false,
+   "nota": "Precio pedido de US$23.733 está por encima del rango de venta cerrada para esta referencia en buen estado; no hay descuento suficiente para considerarlo oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$23.733 está por encima del rango de venta cerrada para esta referencia en buen estado; no hay descuento suficiente para considerarlo oportunidad. (justo 21000)"
+ },
+ {
+  "fecha": "2026-12-13T03:16:14.590792+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Française Medium 30mm 18k YG & SS Diamond Encrusted Watch W51012Q4",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257896348083",
+  "item_id": "v1|257896348083|0",
+  "triage": {
+   "modelo": "Cartier Tank Française Medium, acero y oro amarillo de 18k con bisel de diamantes (esfera plateada, numerales romanos)",
+   "referencia": "W51012Q4",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido de US$6,500 está por encima del rango de venta cerrada de esta referencia de cuarzo bicolor con diamantes, que ronda US$4,000-5,500 según estado, caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$6,500 está por encima del rango de venta cerrada de esta referencia de cuarzo bicolor con diamantes, que ronda US$4,000-5,500 según estado, caja y papeles. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-13T03:16:14.590792+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33mm 18k YG and Steel Diamond Encrusted Watch W2BB0002",
+  "total": 7700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257896346488",
+  "item_id": "v1|257896346488|0",
+  "referencia": "W2BB0002",
+  "mercado": {
+   "n": 9,
+   "p25": 7323,
+   "mediana": 7500
+  },
+  "ratio_mercado": 1.051,
+  "motivo": "precio normal (105 % del cuartil bajo de W2BB0002)"
  }
 ]
