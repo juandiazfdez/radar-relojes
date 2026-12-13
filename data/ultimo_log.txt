@@ -1,2 +1,3 @@
-Latido: telegram=True
-2026-12-13 19:46Z  nuevos=5  descartes={'precio_normal': 1, 'titulo': 2, 'triage': 2}  ALERTAS=0  llamadas eBay=3
+Telegram latido fallo: HTTP Error 502: Bad Gateway
+Latido: telegram=False
+2026-12-13 20:01Z  nuevos=5  descartes={'triage': 3, 'precio_normal': 1, 'titulo': 1}  ALERTAS=0  llamadas eBay=4
