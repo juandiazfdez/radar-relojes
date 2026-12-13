@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T19:11:39.233801+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee W20024D6 1565 24mm Small Silver Steel Ladies Watch",
-  "total": 4525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869123727",
-  "item_id": "v1|267869123727|0",
-  "referencia": "1565",
-  "mercado": {
-   "n": 10,
-   "p25": 4000,
-   "mediana": 4197
-  },
-  "ratio_mercado": 1.131,
-  "motivo": "precio normal (113 % del cuartil bajo de 1565)"
- },
- {
-  "fecha": "2026-12-10T19:11:39.233801+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster W6206007 2675 30mm Small Purple MOP Steel Ladies Watch",
-  "total": 5025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893211946",
-  "item_id": "v1|257893211946|0",
-  "referencia": "W6206007",
-  "mercado": {
-   "n": 1,
-   "p25": 5395,
-   "mediana": 5395
-  },
-  "triage": {
-   "modelo": "Cartier Roadster (pequeño, 30 mm, acero, esfera de nácar lila con números romanos y fecha)",
-   "referencia": "W6206007 (2675)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$5025 está muy por encima del valor de venta cerrada para este modelo de acero usado; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$5025 está muy por encima del valor de venta cerrada para este modelo de acero usado; no es una oportunidad. (justo 3400)"
- },
- {
   "fecha": "2026-12-10T19:26:39.310802+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Day-Date President 18k Yellow Gold Diamond Dial/Bezel 36mm Watch '87 18038",
@@ -10843,5 +10803,52 @@
    "nota": "Precio pedido de US$1400 está muy por encima de lo que se vende este Must 21 de acero usado en buen estado; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$1400 está muy por encima de lo que se vende este Must 21 de acero usado en buen estado; no es una oportunidad. (justo 850)"
+ },
+ {
+  "fecha": "2026-12-13T02:46:14.557751+00:00",
+  "marca": "Rolex",
+  "titulo": "Pre-owned Rolex Date Oyster perpetual RF:15200 34mm Unpolish (tropical Dail)",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920245777583",
+  "item_id": "v1|920245777583|0",
+  "referencia": "15200",
+  "mercado": {
+   "n": 15,
+   "p25": 5299,
+   "mediana": 5825
+  },
+  "ratio_mercado": 0.849,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 4000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto de buen estado general, pero con esfera amarillenta de origen incierto y sin fotos del fondo, el movimiento ni el cierre"
+  },
+  "ratio_justo": 1.125,
+  "motivo": "precio normal segun revision (112 % del justo 4000)"
+ },
+ {
+  "fecha": "2026-12-13T02:46:14.557751+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Glamour 39mm Stainless Steel M56000-005",
+  "total": 2175.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366878299994",
+  "item_id": "v1|366878299994|0",
+  "referencia": "M56000",
+  "mercado": {
+   "n": 2,
+   "p25": 1950,
+   "mediana": 2350
+  },
+  "triage": {
+   "modelo": "Tudor Glamour Date+Day (esfera plateada con indicación de día, acero, automático)",
+   "referencia": "M56000-0005 (según título; no verificable con certeza desde la foto)",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "El precio pedido de US$2175 supera la estimación de venta real de un Glamour de acero usado en buen estado; no hay descuento claro."
+  },
+  "motivo": "triage: El precio pedido de US$2175 supera la estimación de venta real de un Glamour de acero usado en buen estado; no hay descuento claro. (justo 2000)"
  }
 ]
