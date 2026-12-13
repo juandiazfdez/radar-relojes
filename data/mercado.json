@@ -7180,11 +7180,11 @@
   "max": 4295
  },
  "Cartier WSSA0018|usado": {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "consulta": "Cartier WSSA0018",
   "n": 29,
   "mediana": 10000,
-  "p25": 8225,
+  "p25": 8285,
   "p75": 18510,
   "min": 6350,
   "max": 28000
@@ -7255,12 +7255,12 @@
   "max": 8220
  },
  "Cartier 2384|usado": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-13",
   "consulta": "Cartier 2384",
-  "n": 33,
-  "mediana": 4095,
-  "p25": 3785,
-  "p75": 4793,
+  "n": 34,
+  "mediana": 4138,
+  "p25": 3700,
+  "p75": 4855,
   "min": 2800,
   "max": 6265
  },
@@ -11690,14 +11690,14 @@
   "max": 21475
  },
  "Cartier 3169|usado": {
-  "fecha": "2026-11-06",
+  "fecha": "2026-12-13",
   "consulta": "Cartier 3169",
-  "n": 13,
-  "mediana": 3360,
+  "n": 9,
+  "mediana": 3435,
   "p25": 3170,
   "p75": 3755,
-  "min": 2995,
-  "max": 12488
+  "min": 2850,
+  "max": 6309
  },
  "Tudor 28600|usado": {
   "fecha": "2026-11-13",
@@ -17870,12 +17870,12 @@
   "n": 0
  },
  "Cartier 3009|usado": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-13",
   "consulta": "Cartier 3009",
-  "n": 12,
-  "mediana": 4330,
+  "n": 7,
+  "mediana": 4445,
   "p25": 3875,
-  "p75": 4595,
+  "p75": 4848,
   "min": 2950,
   "max": 5430
  },
@@ -23520,14 +23520,14 @@
   "max": 10125
  },
  "Cartier 3600|usado": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-12-13",
   "consulta": "Cartier 3600",
   "n": 2,
-  "mediana": 4216,
-  "p25": 4120,
-  "p75": 4312,
-  "min": 4120,
-  "max": 4312
+  "mediana": 3994,
+  "p25": 3962,
+  "p75": 4025,
+  "min": 3962,
+  "max": 4025
  },
  "Rolex 6426|usado": {
   "fecha": "2026-12-11",
@@ -25242,6 +25242,21 @@
  "Cartier W4BB0016|nuevo": {
   "fecha": "2026-12-13",
   "consulta": "Cartier W4BB0016",
+  "n": 0
+ },
+ "Cartier 2987|usado": {
+  "fecha": "2026-12-13",
+  "consulta": "Cartier 2987",
+  "n": 2,
+  "mediana": 3978,
+  "p25": 3930,
+  "p75": 4025,
+  "min": 3930,
+  "max": 4025
+ },
+ "Tudor 79430P|nuevo": {
+  "fecha": "2026-12-13",
+  "consulta": "Tudor 79430P",
   "n": 0
  }
 }
