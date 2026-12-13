@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T21:41:49.557557+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex GMT-Master II Root Beer 126711CHNR 40mm Full Set",
-  "total": 22750.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880195885201",
-  "item_id": "v1|880195885201|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 28,
-   "p25": 23499,
-   "mediana": 23750
-  },
-  "ratio_mercado": 0.968,
-  "motivo": "precio normal (97 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-12-10T21:56:49.867301+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 2025, Complete Set, Purchased New from Authorized Dealer",
-  "total": 14130.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287791685377",
-  "item_id": "v1|287791685377|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date (generación actual, bisel cerámico negro, esfera negra, brazalete de acero)",
-   "referencia": "126610LN",
-   "precio_justo_usd": 13800,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de reventa actual de esta referencia con set completo; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de reventa actual de esta referencia con set completo; no hay descuento de al menos 15 %. (justo 13800)"
- },
- {
   "fecha": "2026-12-10T21:56:49.867301+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Batman Steel Oyster Watch 126710BLNR",
@@ -10887,5 +10853,45 @@
    "nota": "Precio pedido unos 11 % por encima de la estimación de venta cerrada para esta referencia en estado excelente con caja y papeles; no cumple el umbral del 15 % por debajo."
   },
   "motivo": "triage: Precio pedido unos 11 % por encima de la estimación de venta cerrada para esta referencia en estado excelente con caja y papeles; no cumple el umbral del 15 % por debajo. (justo 13000)"
+ },
+ {
+  "fecha": "2026-12-13T21:01:53.056142+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Dark Rhodium Automatic Men's Oyster Watch 126334RSO",
+  "total": 16275.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801039238006",
+  "item_id": "v1|801039238006|0",
+  "referencia": "126334RSO",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, esfera dark rhodium, brazalete Oyster)",
+   "referencia": "126334",
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Precio pedido de US$16.275 supera aprox. 16 % el valor de venta estimado para esta referencia nueva con caja y papeles, y el sufijo 'RSO' del título no es una nomenclatura estándar de Rolex; conviene verificar el número de serie."
+  },
+  "motivo": "triage: Precio pedido de US$16.275 supera aprox. 16 % el valor de venta estimado para esta referencia nueva con caja y papeles, y el sufijo 'RSO' del título no es una nomenclatura estándar de Rolex; conviene verificar el número de serie. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-13T21:01:53.056142+00:00",
+  "marca": "Rolex",
+  "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
+  "total": 1003.95,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/198866331791",
+  "item_id": "v1|198866331791|0",
+  "triage": {
+   "modelo": "Reloj de pulsera vintage de dama, caja tipo cojín en oro de 9 ct (época años 1920), Rolex no verificable en la foto",
+   "referencia": null,
+   "precio_justo_usd": 250,
+   "interesante": false,
+   "nota": "La foto no muestra el logotipo Rolex ni el movimiento, y el listado es para piezas y no funciona. US$1004 está muy por encima del valor de piezas y del oro de 9 ct."
+  },
+  "motivo": "triage: La foto no muestra el logotipo Rolex ni el movimiento, y el listado es para piezas y no funciona. US$1004 está muy por encima del valor de piezas y del oro de 9 ct. (justo 250)"
  }
 ]
