@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 16203 Vintage White Roman Steel Yellow Gold Oyster Mens Watch",
-  "total": 7525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893339675",
-  "item_id": "v1|257893339675|0",
-  "referencia": "16203",
-  "mercado": {
-   "n": 11,
-   "p25": 7950,
-   "mediana": 8950
-  },
-  "ratio_mercado": 0.947,
-  "motivo": "precio normal (95 % del cuartil bajo de 16203)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual OP 41 134300 Candy Pink BNIB",
-  "total": 11315.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940159559495",
-  "item_id": "v1|940159559495|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 45,
-   "p25": 11249,
-   "mediana": 11605
-  },
-  "ratio_mercado": 1.006,
-  "motivo": "precio normal (101 % del cuartil bajo de 134300)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
   "titulo": "Rare 1940’s ROLEX 3131 Bubble Back 14k Gold Watch-32mm-Running-With Original Box",
   "total": 7499.99,
   "condicion": "Pre-owned - Good",
@@ -10874,5 +10840,39 @@
    "nota": "Precio pedido US$13,000 muy por encima del valor de venta real estimado; el título 'NOS' contradice la condición 'Pre-owned - Good' y la referencia no se puede verificar en la foto."
   },
   "motivo": "triage: Precio pedido US$13,000 muy por encima del valor de venta real estimado; el título 'NOS' contradice la condición 'Pre-owned - Good' y la referencia no se puede verificar en la foto. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-13T19:31:55.644960+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must Watch 2025 Stainless Steel 41mm WSTA0053 Complete",
+  "total": 6015.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960308364978",
+  "item_id": "v1|960308364978|0",
+  "referencia": "WSTA0053",
+  "mercado": {
+   "n": 7,
+   "p25": 4798,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.254,
+  "motivo": "precio normal (125 % del cuartil bajo de WSTA0053)"
+ },
+ {
+  "fecha": "2026-12-13T19:31:55.644960+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos W20106X8 - Full Set",
+  "total": 4410.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168923216223",
+  "item_id": "v1|168923216223|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 (Large Model), acero, esfera blanca con números romanos, correa de cuero negra",
+   "referencia": "W20106X8",
+   "precio_justo_usd": 4600,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para Santos 100 LM de acero con caja y papeles; descuento inferior al 15 %. La referencia se toma del título, no se puede verificar en la foto."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para Santos 100 LM de acero con caja y papeles; descuento inferior al 15 %. La referencia se toma del título, no se puede verificar en la foto. (justo 4600)"
  }
 ]
