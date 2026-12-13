@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 26 79174 Silver Diamonds Steel Jubilee Automatic Ladies Watch",
-  "total": 6025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869221736",
-  "item_id": "v1|267869221736|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 (acero y oro blanco, bisel acanalado, esfera plateada con diamantes, brazalete Jubilee)",
-   "referencia": "79174",
-   "precio_justo_usd": 5200,
-   "interesante": false,
-   "nota": "Precio pedido de US$6025 está por encima de la venta real estimada para esta referencia y variante de esfera con diamantes en estado usado; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$6025 está por encima de la venta real estimada para esta referencia y variante de esfera con diamantes en estado usado; no hay descuento. (justo 5200)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 16570 40mm Black Steel Oyster Automatic Mens Watch",
-  "total": 8325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869221615",
-  "item_id": "v1|267869221615|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 35,
-   "p25": 8445,
-   "mediana": 8990
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 26 69178 Vintage Champagne Diamonds Yellow Gold President Ladies",
   "total": 14825.0,
   "condicion": "Pre-owned - Good",
@@ -10874,5 +10840,39 @@
    "nota": "Precio pedido por encima del valor de venta cerrada estimado para este modelo de acero sin caja, en estado bueno; no cumple el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este modelo de acero sin caja, en estado bueno; no cumple el umbral del 15 %. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-13T18:31:37.293242+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner * CLONE *Date 40mm Black Dial/Bezel Steel Auto 300m Bracelet",
+  "total": 499.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880203278605",
+  "item_id": "v1|880203278605|0",
+  "triage": {
+   "modelo": "Réplica estilo Rolex Submariner Date 40 mm (bisel y esfera negros, brazalete de acero), listada como CLONE",
+   "referencia": null,
+   "precio_justo_usd": 120,
+   "interesante": false,
+   "nota": "El propio listado admite que es clon; no es un Rolex genuino y no tiene valor de reventa como Submariner."
+  },
+  "motivo": "triage: El propio listado admite que es clon; no es un Rolex genuino y no tiene valor de reventa como Submariner. (justo 120)"
+ },
+ {
+  "fecha": "2026-12-13T18:31:37.293242+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 41 Monochrome 41mm 7941A1A0NU-0001 | March 2026 Complete Set",
+  "total": 4400.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336941117400",
+  "item_id": "v1|336941117400|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Monochrome",
+   "referencia": "7941A1A0NU-0001",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$4400 por encima de lo que se vende realmente en el mercado secundario para este modelo con set completo; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$4400 por encima de lo que se vende realmente en el mercado secundario para este modelo con set completo; no hay descuento claro. (justo 3400)"
  }
 ]
