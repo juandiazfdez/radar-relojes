@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-10T20:56:50.061985+00:00",
   "marca": "Rolex",
-  "titulo": "MINT Pearl Diamond Ladies Rolex 26mm DateJust 69173 Two Tone Gold Jubilee Watch",
-  "total": 6860.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287791606415",
-  "item_id": "v1|287791606415|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 20,
-   "p25": 4259,
-   "mediana": 4496
-  },
-  "ratio_mercado": 1.611,
-  "motivo": "precio normal (161 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-10T20:56:50.061985+00:00",
-  "marca": "Rolex",
-  "titulo": "2020 MINT Rolex Yacht-Master 268622 Steel Rhodium 37mm Blue hand Watch Box",
-  "total": 11304.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287791606192",
-  "item_id": "v1|287791606192|0",
-  "referencia": "268622",
-  "mercado": {
-   "n": 9,
-   "p25": 11900,
-   "mediana": 12390
-  },
-  "ratio_mercado": 0.95,
-  "motivo": "precio normal (95 % del cuartil bajo de 268622)"
- },
- {
-  "fecha": "2026-12-10T20:56:50.061985+00:00",
-  "marca": "Rolex",
   "titulo": "MINT PAPERS Rolex 126660 Sea-Dweller Deepsea 44mm James Cameron Stainless Steel",
   "total": 13122.05,
   "condicion": "Pre-owned - Excellent",
@@ -10874,5 +10840,39 @@
   },
   "ratio_justo": 0.789,
   "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-13T16:31:36.718859+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Automatic Two-Tone 40mm Date Watch Box & Papers",
+  "total": 12000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900167907009",
+  "item_id": "v1|900167907009|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Automatic Two-Tone 40mm (acero y oro amarillo)",
+   "referencia": "W2SA0007 (probable; no confirmable solo con la foto)",
+   "precio_justo_usd": 7800,
+   "interesante": false,
+   "nota": "Precio pedido de US$12.000 muy por encima del valor de venta cerrada de este modelo usado con caja y papeles; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$12.000 muy por encima del valor de venta cerrada de este modelo usado con caja y papeles; no hay descuento. (justo 7800)"
+ },
+ {
+  "fecha": "2026-12-13T16:31:36.718859+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Riviera Ref. 78248, 1970s",
+  "total": 4895.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147727774665",
+  "item_id": "v1|147727774665|0",
+  "triage": {
+   "modelo": "Cartier Riviera (1970s), caja dorada, esfera blanca con numerales romanos",
+   "referencia": "78248 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de 4895 USD por encima del valor estimado; sin confirmar si la caja es de oro macizo o chapado, y el estado es Good."
+  },
+  "motivo": "triage: Precio pedido de 4895 USD por encima del valor estimado; sin confirmar si la caja es de oro macizo o chapado, y el estado es Good. (justo 3200)"
  }
 ]
