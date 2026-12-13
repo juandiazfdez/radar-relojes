@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-10T20:11:50.837754+00:00",
   "marca": "Rolex",
-  "titulo": "2025 Rolex Oyster Perpetual 41 Lavender 134300 OP41 Complete Set Excellent ",
-  "total": 12745.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960296006679",
-  "item_id": "v1|960296006679|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 18,
-   "p25": 11900,
-   "mediana": 12708
-  },
-  "ratio_mercado": 1.071,
-  "motivo": "precio normal (107 % del cuartil bajo de 134300)"
- },
- {
-  "fecha": "2026-12-10T20:11:50.837754+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Yachtmaster 40 Blue Captain America 126622 Mint 2022",
   "total": 13950.0,
   "condicion": "Pre-owned - Excellent",
@@ -10832,5 +10815,22 @@
   },
   "ratio_mercado": 1.083,
   "motivo": "precio normal (108 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2026-12-13T11:16:25.390064+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Men's Rolex Oyster Date 1500, 1969, Tropical Patina Dial, Caliber 1560, ",
+  "total": 4095.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227660043088",
+  "item_id": "v1|227660043088|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (34 mm, acero, esfera tropical)",
+   "referencia": "1500",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Ref. 1500 de finales de los 60 con esfera tropical; el precio pedido de US$4095 está por encima del valor de venta cerrada, y el calibre 1560 del título conviene verificarlo."
+  },
+  "motivo": "triage: Ref. 1500 de finales de los 60 con esfera tropical; el precio pedido de US$4095 está por encima del valor de venta cerrada, y el calibre 1560 del título conviene verificarlo. (justo 3400)"
  }
 ]
