@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36mm W6920046 3284 Silver Roman Steel Mens Watch Papers",
-  "total": 3925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893347356",
-  "item_id": "v1|257893347356|0",
-  "referencia": "W6920046",
-  "mercado": {
-   "n": 26,
-   "p25": 4285,
-   "mediana": 4624
-  },
-  "ratio_mercado": 0.916,
-  "motivo": "precio normal (92 % del cuartil bajo de W6920046)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 54 Ref. 79000N 37mm Divers Wristwatch - Box & Manauls",
-  "total": 3899.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/137998973112",
-  "item_id": "v1|137998973112|0",
-  "referencia": "79000N",
-  "mercado": {
-   "n": 3,
-   "p25": 3700,
-   "mediana": 4100
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54",
-   "referencia": "79000N",
-   "precio_justo_usd": 3100,
-   "interesante": false,
-   "nota": "Precio pedido de US$3,899 por encima del mercado secundario para acero 37 mm con caja y papeles; verificar que la foto corresponda a la referencia 79000N."
-  },
-  "motivo": "triage: Precio pedido de US$3,899 por encima del mercado secundario para acero 37 mm con caja y papeles; verificar que la foto corresponda a la referencia 79000N. (justo 3100)"
- },
- {
-  "fecha": "2026-12-10T21:26:50.348433+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 79030N Stainless Steel 39mm on Leather B&P 2022",
   "total": 3795.0,
@@ -10880,5 +10840,46 @@
    "nota": "Precio pedido de US$7920 por encima del valor de venta cerrada estimado para este modelo bicolor en estado excelente; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$7920 por encima del valor de venta cerrada estimado para este modelo bicolor en estado excelente; no es una oportunidad. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-13T20:16:52.395101+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Oyster Perpetual 126000 36 MM Black Dial, Box & Papers",
+  "total": 8299.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138005943490",
+  "item_id": "v1|138005943490|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 37,
+   "p25": 10472,
+   "mediana": 12419
+  },
+  "ratio_mercado": 0.792,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 8800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Muy bueno a excelente; rayón visible en el cierre, caja verde actual"
+  },
+  "ratio_justo": 0.943,
+  "motivo": "precio normal segun revision (94 % del justo 8800)"
+ },
+ {
+  "fecha": "2026-12-13T20:16:52.395101+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 126610LN 41mm 2026 Full Set Unworn Bracelet + Oysterflex",
+  "total": 15549.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366879671315",
+  "item_id": "v1|366879671315|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 80,
+   "p25": 14499,
+   "mediana": 14992
+  },
+  "ratio_mercado": 1.072,
+  "motivo": "precio normal (107 % del cuartil bajo de 126610LN)"
  }
 ]
