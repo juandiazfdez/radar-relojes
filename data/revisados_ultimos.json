@@ -1,107 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T20:41:50.963619+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini Rolex Cellini 4127 18k Yellow Gold, Champagne Dial, Hobnail",
-  "total": 8690.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336937307590",
-  "item_id": "v1|336937307590|0",
-  "triage": {
-   "modelo": "Rolex Cellini (oro amarillo 18k, esfera champán, bisel hobnail, caja rectangular)",
-   "referencia": "4127 (según título, no verificable en la imagen)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Cellini de oro 18k con correa de cocodrilo no original; el precio pedido de US$8690 está por encima del valor de venta estimado. Foto de baja resolución, no se puede confirmar referencia ni papeles."
-  },
-  "motivo": "triage: Cellini de oro 18k con correa de cocodrilo no original; el precio pedido de US$8690 está por encima del valor de venta estimado. Foto de baja resolución, no se puede confirmar referencia ni papeles. (justo 6000)"
- },
- {
-  "fecha": "2026-12-10T20:41:50.963619+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Diamond 18K Yellow Gold Watch WE1001R8",
-  "total": 20200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117564682278",
-  "item_id": "v1|117564682278|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (mediano, cuarzo, oro amarillo 18K con bisel de diamantes y brazalete integrado)",
-   "referencia": "WE1001R8",
-   "precio_justo_usd": 13500,
-   "interesante": false,
-   "nota": "El precio pedido de US$20,200 está muy por encima del valor de venta cerrada estimado para esta referencia en estado usado; no hay descuento claro."
-  },
-  "motivo": "triage: El precio pedido de US$20,200 está muy por encima del valor de venta cerrada estimado para esta referencia en estado usado; no hay descuento claro. (justo 13500)"
- },
- {
-  "fecha": "2026-12-10T20:41:50.963619+00:00",
-  "marca": "Tudor",
-  "titulo": "10/2026 Tudor Black Bay 54 Stainless Lagoon Blue 37mm Watch M79000-0001",
-  "total": 5495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869188206",
-  "item_id": "v1|267869188206|0",
-  "referencia": "M79000-0001",
-  "mercado": {
-   "n": 12,
-   "p25": 4175,
-   "mediana": 5322
-  },
-  "ratio_mercado": 1.316,
-  "motivo": "precio normal (132 % del cuartil bajo de M79000-0001)"
- },
- {
-  "fecha": "2026-12-10T20:41:50.963619+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 40 Black Gold Markers 8/26 Ref# 2840D1A0",
-  "total": 3048.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257893280489",
-  "item_id": "v1|257893280489|0",
-  "triage": {
-   "modelo": "Tudor Royal (38/41 mm aprox.), esfera marrón, bisel y brazalete de acero, fecha a las 3",
-   "referencia": null,
-   "precio_justo_usd": 2700,
-   "interesante": false,
-   "nota": "La ref. 2840D1A0 no coincide con el formato habitual de Tudor (M28xxx), y el título menciona 'Black Gold Markers' mientras la esfera se ve marrón. Precio cercano al de mercado gris, sin descuento suficiente; verificar referencia y autenticidad antes de considerarlo."
-  },
-  "motivo": "triage: La ref. 2840D1A0 no coincide con el formato habitual de Tudor (M28xxx), y el título menciona 'Black Gold Markers' mientras la esfera se ve marrón. Precio cercano al de mercado gris, sin descuento suficiente; verificar referencia y autenticidad antes de considerarlo. (justo 2700)"
- },
- {
-  "fecha": "2026-12-10T20:41:50.963619+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Heritage Black Bay GMT Pepsi Wrist Watch for Men Box Card 79830 41MM MINT",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117564682384",
-  "item_id": "v1|117564682384|0",
-  "referencia": "79830",
-  "mercado": {
-   "n": 58,
-   "p25": 3800,
-   "mediana": 4012
-  },
-  "ratio_mercado": 1.368,
-  "motivo": "precio normal (137 % del cuartil bajo de 79830)"
- },
- {
-  "fecha": "2026-12-10T20:56:50.061985+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2025 Rolex Yacht-Master 126622 Rhodium 40mm Steel Platinum 126622 Box Papers",
-  "total": 16313.38,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/900161222362",
-  "item_id": "v1|900161222362|0",
-  "referencia": "126622",
-  "mercado": {
-   "n": 16,
-   "p25": 17300,
-   "mediana": 17656
-  },
-  "ratio_mercado": 0.943,
-  "motivo": "precio normal (94 % del cuartil bajo de 126622)"
- },
- {
   "fecha": "2026-12-10T20:56:50.061985+00:00",
   "marca": "Rolex",
   "titulo": "2003 Rolex Day-Date President 118238 Silvered Champagne 18K 36mm Box Papers",
@@ -10838,5 +10736,137 @@
   },
   "ratio_mercado": 0.925,
   "motivo": "precio normal (92 % del cuartil bajo de 2618)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Unworn Rolex Datejust 41 \"Mint Green\" Ref 126334 Jubilee Bracelet w/ B&P",
+  "total": 18100.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/117567723680",
+  "item_id": "v1|117567723680|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 'Mint Green' (esfera verde menta, con caja y papeles)",
+   "referencia": "126334",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado secundario para un 126334 nuevo; el título dice 2026 y 'New with imperfections', y la brazalete de la foto parece distinta al Jubilee anunciado."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado secundario para un 126334 nuevo; el título dice 2026 y 'New with imperfections', y la brazalete de la foto parece distinta al Jubilee anunciado. (justo 13000)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W6920063 / 44mm / Two-Tone / Full Set",
+  "total": 8450.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227660359149",
+  "item_id": "v1|227660359149|0",
+  "referencia": "W6920063",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu Chronograph, acero y oro rosa, esfera plateada",
+   "referencia": "W6920063 (no confirmable solo con la foto; el listado indica 44 mm, pero esta variante cronógrafo suele ser de 42 mm)",
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "Precio pedido de US$8450 está por encima de un estimado conservador de US$8000 para un Ballon Bleu cronógrafo bicolor nuevo con caja y papeles; no hay descuento de al menos 15%."
+  },
+  "motivo": "triage: Precio pedido de US$8450 está por encima de un estimado conservador de US$8000 para un Ballon Bleu cronógrafo bicolor nuevo con caja y papeles; no hay descuento de al menos 15%. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W6920037 / 42mm / Rose Gold / Full Set",
+  "total": 13950.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227660359153",
+  "item_id": "v1|227660359153|0",
+  "referencia": "W6920037",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 42 mm automático, oro rosa, esfera marrón",
+   "referencia": "W6920037",
+   "precio_justo_usd": 15500,
+   "interesante": false,
+   "nota": "Precio pedido unos 10 % por debajo de mi estimación conservadora para un modelo nuevo con caja y papeles; el descuento no alcanza el 15 % necesario."
+  },
+  "motivo": "triage: Precio pedido unos 10 % por debajo de mi estimación conservadora para un modelo nuevo con caja y papeles; el descuento no alcanza el 15 % necesario. (justo 15500)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W2BB0004 / 42mm / Two-Tone / Full Set",
+  "total": 7685.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227660359156",
+  "item_id": "v1|227660359156|0",
+  "referencia": "W2BB0004",
+  "mercado": {
+   "n": 2,
+   "p25": 8334,
+   "mediana": 8387
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 42 mm, acero y oro rosa, automático, esfera plateada",
+   "referencia": "W2BB0004",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Precio pedido de US$7685 supera la estimación de venta real en el mercado secundario para estado usado en buen estado con set completo; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$7685 supera la estimación de venta real en el mercado secundario para estado usado en buen estado con set completo; no hay descuento claro. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W4BB0016 / 33mm / Stainless Steel / Full Set",
+  "total": 6850.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227660359158",
+  "item_id": "v1|227660359158|0",
+  "referencia": "W4BB0016",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 33 mm automático, acero con bisel de diamantes, esfera plateada con números romanos",
+   "referencia": "W4BB0016",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido US$6850 por encima de lo que se vende este modelo nuevo con caja y papeles en el mercado secundario; no es oportunidad."
+  },
+  "motivo": "triage: Precio pedido US$6850 por encima de lo que se vende este modelo nuevo con caja y papeles en el mercado secundario; no es oportunidad. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-13T16:01:37.011098+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W69009Z3 / 42.1mm / Two-Tone / Full Set",
+  "total": 6950.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227660359160",
+  "item_id": "v1|227660359160|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 42 mm acero y oro amarillo, automático, esfera plateada",
+   "referencia": "W69009Z3",
+   "precio_justo_usd": 6500,
+   "interesante": false,
+   "nota": "Precio pedido de US$6950 queda unos 7 % por encima de una estimación conservadora de venta real para un modelo nuevo con caja y papeles; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$6950 queda unos 7 % por encima de una estimación conservadora de venta real para un modelo nuevo con caja y papeles; no hay descuento suficiente. (justo 6500)"
  }
 ]
