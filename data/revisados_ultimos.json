@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T23:11:49.883819+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 54 79000 Watch with original box and papers",
-  "total": 6165.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801028640042",
-  "item_id": "v1|801028640042|0",
-  "referencia": "79000",
-  "mercado": {
-   "n": 23,
-   "p25": 4175,
-   "mediana": 5250
-  },
-  "ratio_mercado": 1.477,
-  "motivo": "precio normal (148 % del cuartil bajo de 79000)"
- },
- {
-  "fecha": "2026-12-10T23:11:49.883819+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince Day Date 76213 Silver Linen Dial. 18K Gold. 2011 Box & Paper",
-  "total": 3140.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287791743575",
-  "item_id": "v1|287791743575|0",
-  "referencia": "76213",
-  "mercado": {
-   "n": 4,
-   "p25": 2940,
-   "mediana": 2990
-  },
-  "triage": {
-   "modelo": "Rolex Datejust (acero y oro amarillo de 18K, bisel acanalado, brazalete Jubilee, esfera plateada texturizada) según la foto; el título dice Tudor Prince Day-Date 76213, que no coincide",
-   "referencia": null,
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "El título (Tudor Prince Day-Date 76213, 18K) no coincide con lo que se ve en la foto (Datejust de dos tonos, solo fecha). El listado parece engañoso o mal descrito; hay que verificar el modelo real, la referencia y la autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: El título (Tudor Prince Day-Date 76213, 18K) no coincide con lo que se ve en la foto (Datejust de dos tonos, solo fecha). El listado parece engañoso o mal descrito; hay que verificar el modelo real, la referencia y la autenticidad antes de cualquier oferta. (justo 7500)"
- },
- {
   "fecha": "2026-12-10T23:26:49.638287+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Batman 116710BLNR 40mm Box Papers Rolex Serviced 2022",
@@ -10906,5 +10866,52 @@
    "nota": "No se distingue la referencia exacta ni la corona en la foto; el título cargado de palabras clave y el precio de un Speedking vintage sin papeles claros exigen verificación de autenticidad antes de considerar cualquier descuento."
   },
   "motivo": "triage: No se distingue la referencia exacta ni la corona en la foto; el título cargado de palabras clave y el precio de un Speedking vintage sin papeles claros exigen verificación de autenticidad antes de considerar cualquier descuento. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-14T01:47:02.989486+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26, 79163, Steel & Yellow Gold, White Dial, Oyste...",
+  "total": 5350.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840218793579",
+  "item_id": "v1|840218793579|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26, acero y oro amarillo, esfera plateada, brazalete Oyster",
+   "referencia": "79163",
+   "precio_justo_usd": 5900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5350 queda solo unos 9-10 % bajo la estimación de venta real; no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$5350 queda solo unos 9-10 % bajo la estimación de venta real; no cumple el umbral del 15 %. (justo 5900)"
+ },
+ {
+  "fecha": "2026-12-14T01:47:02.989486+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "total": 1500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407431748673",
+  "item_id": "v1|407431748673|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra)",
+   "referencia": "9050 (según título; no verificable en la foto)",
+   "precio_justo_usd": 2000,
+   "interesante": true,
+   "nota": "Precio ~25% bajo estimación conservadora; verificar esfera, referencia y autenticidad antes de comprar."
+  },
+  "referencia": "9050",
+  "mercado": {
+   "n": 5,
+   "p25": 2918,
+   "mediana": 2925
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2600,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto vintage genuino y buen estado general, pero sin caja ni papeles, sin foto del movimiento y con servicio desconocido"
+  },
+  "ratio_justo": 0.577,
+  "motivo": "ALERTA"
  }
 ]
