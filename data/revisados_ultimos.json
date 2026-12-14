@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Fifty-Eight Blue 39mm 79030B 2021 Full Set",
-  "total": 3695.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920242194829",
-  "item_id": "v1|920242194829|0",
-  "referencia": "79030B",
-  "mercado": {
-   "n": 10,
-   "p25": 3495,
-   "mediana": 3520
-  },
-  "ratio_mercado": 1.057,
-  "motivo": "precio normal (106 % del cuartil bajo de 79030B)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 TUDOR Black Bay 54 \"Tudor Blue\" 37mm — Ref. M79000B-0001 (Complete AD Full",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128245020395",
-  "item_id": "v1|128245020395|0",
-  "referencia": "M79000B-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 3800,
-   "mediana": 3988
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54 \"Tudor Blue\" 37 mm, acero con esfera y bisel azules",
-   "referencia": "M79000B-0001",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$3750 con envío está por encima del valor de mercado para un BB54 azul de acero pre-owned con caja y papeles; no hay descuento de al menos 15 %. La referencia exacta no se distingue con certeza en la foto. (justo 3400)"
- },
- {
   "fecha": "2026-12-11T03:42:00.136640+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX Vintage Stainless Steel and Rose Gold Oyster Perpetual Date 6517 Warranty",
@@ -10943,5 +10903,39 @@
    "nota": "El precio está ~25% bajo un nuevo de mercado gris, pero el título menciona 'Black Gold', que no es un nombre de modelo Tudor, y la foto no permite verificar autenticidad, así que podría ser un listado engañoso o réplica."
   },
   "motivo": "triage: El precio está ~25% bajo un nuevo de mercado gris, pero el título menciona 'Black Gold', que no es un nombre de modelo Tudor, y la foto no permite verificar autenticidad, así que podría ser un listado engañoso o réplica. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-14T14:47:27.592813+00:00",
+  "marca": "Rolex",
+  "titulo": "2024  Rolex Submariner Date Black 41mm Watch 126610LN",
+  "total": 14300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168926844500",
+  "item_id": "v1|168926844500|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 81,
+   "p25": 14499,
+   "mediana": 14995
+  },
+  "ratio_mercado": 0.986,
+  "motivo": "precio normal (99 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-14T14:47:27.592813+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos 42 blue",
+  "total": 4360.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168926846502",
+  "item_id": "v1|168926846502|0",
+  "triage": {
+   "modelo": "Tudor Pelagos 42 (titanio, esfera azul, bisel azul)",
+   "referencia": "25500TB",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad. (justo 3400)"
  }
 ]
