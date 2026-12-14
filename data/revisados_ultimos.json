@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T00:11:50.304684+00:00",
-  "marca": "Tudor",
-  "titulo": "Authentic estate Tudor Prince Date+Day stainless-steel wristwatch",
-  "total": 2229.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237240926013",
-  "item_id": "v1|237240926013|0",
-  "triage": {
-   "modelo": "Tudor Prince Date+Day (Day-Date, automático con rotor, acero, brazalete Jubilee)",
-   "referencia": "79200 (probable, verificar el caso y el movimiento)",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido de US$2229 con envío, por encima de lo que se vende este modelo en estado Good; no cumple el umbral de 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido de US$2229 con envío, por encima de lo que se vende este modelo en estado Good; no cumple el umbral de 15 % por debajo. (justo 2000)"
- },
- {
-  "fecha": "2026-12-11T00:11:50.304684+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT S&G “Rootbeer” 2024 Paper $8K MSRP eBay Live 79833MN",
-  "total": 5435.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880196170537",
-  "item_id": "v1|880196170537|0",
-  "referencia": "79833MN",
-  "mercado": {
-   "n": 16,
-   "p25": 4560,
-   "mediana": 4995
-  },
-  "ratio_mercado": 1.192,
-  "motivo": "precio normal (119 % del cuartil bajo de 79833MN)"
- },
- {
   "fecha": "2026-12-11T00:26:49.788650+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Fastrider Chronograph 42 mm Complete Box Papers Black eBay Live 42000",
@@ -10913,5 +10879,39 @@
   },
   "ratio_mercado": 0.914,
   "motivo": "precio normal (91 % del cuartil bajo de 42000)"
+ },
+ {
+  "fecha": "2026-12-14T03:02:03.156479+00:00",
+  "marca": "Tudor",
+  "titulo": "Circa 1968 Tudor Submariner 7016/0 Cal 2483 Blue Vintage Automatic Watch",
+  "total": 8000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820478095872",
+  "item_id": "v1|820478095872|0",
+  "triage": {
+   "modelo": "Tudor Submariner (Oyster Prince, bisel azul, esfera azul envejecida con marcadores dorados)",
+   "referencia": "7016/0",
+   "precio_justo_usd": 7500,
+   "interesante": false,
+   "nota": "Referencia 7016/0 de finales de los 60 con calibre 2483, en estado 'Good' y esfera con patina. Precio pedido cercano al valor de mercado; sin ventaja clara y conviene verificar autenticidad, esfera y calibre antes de comprar."
+  },
+  "motivo": "triage: Referencia 7016/0 de finales de los 60 con calibre 2483, en estado 'Good' y esfera con patina. Precio pedido cercano al valor de mercado; sin ventaja clara y conviene verificar autenticidad, esfera y calibre antes de comprar. (justo 7500)"
+ },
+ {
+  "fecha": "2026-12-14T03:02:03.156479+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79830RB",
+  "total": 3550.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860231735200",
+  "item_id": "v1|860231735200|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 54,
+   "p25": 3800,
+   "mediana": 4000
+  },
+  "ratio_mercado": 0.934,
+  "motivo": "precio normal (93 % del cuartil bajo de 79830RB)"
  }
 ]
