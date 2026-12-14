@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T15:12:21.613239+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 40mm  224270 Full Set, Excellent Condition, 2025",
-  "total": 8875.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227657525153",
-  "item_id": "v1|227657525153|0",
-  "referencia": "224270",
-  "mercado": {
-   "n": 14,
-   "p25": 9695,
-   "mediana": 10172
-  },
-  "ratio_mercado": 0.915,
-  "motivo": "precio normal (92 % del cuartil bajo de 224270)"
- },
- {
-  "fecha": "2026-12-11T15:12:21.613239+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33 Rose Gold Diamond Ladies Watch WE902062 Box Papers",
-  "total": 21040.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336938482884",
-  "item_id": "v1|336938482884|0",
-  "referencia": "WE902062",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33 automático, oro rosa con diamantes (esfera plateada)",
-   "referencia": "WE902062",
-   "precio_justo_usd": 15500,
-   "interesante": false,
-   "nota": "Precio pedido de US$21,040 supera claramente el valor de venta cerrada estimado para este modelo en oro rosa con caja y papeles, aunque la referencia coincide."
-  },
-  "motivo": "triage: Precio pedido de US$21,040 supera claramente el valor de venta cerrada estimado para este modelo en oro rosa con caja y papeles, aunque la referencia coincide. (justo 15500)"
- },
- {
-  "fecha": "2026-12-11T15:27:22.396990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller, 336933, 42mm, Steel & Gold, Bright Black Dial, Jubilee Bra...",
-  "total": 25950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366875135728",
-  "item_id": "v1|366875135728|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller de acero y oro amarillo, 42 mm, bisel acanalado, esfera negra, brazalete Jubilee",
-   "referencia": "336933",
-   "precio_justo_usd": 26500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado secundario para esta referencia en estado Good; sin confirmar caja ni papeles, no hay descuento claro de al menos 15 %."
-  },
-  "motivo": "triage: Precio cercano al mercado secundario para esta referencia en estado Good; sin confirmar caja ni papeles, no hay descuento claro de al menos 15 %. (justo 26500)"
- },
- {
   "fecha": "2026-12-11T15:27:22.396990+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust II, 116333, Steel & Yellow Gold, Ivory Index Dial, Oyster Brac...",
@@ -10956,5 +10899,62 @@
   },
   "ratio_mercado": 0.866,
   "motivo": "precio normal (87 % del cuartil bajo de 25707B)"
+ },
+ {
+  "fecha": "2026-12-14T18:17:27.376504+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Original 54.00.08 Black Leather Box with Outer Box",
+  "total": 550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327508253875",
+  "item_id": "v1|327508253875|0",
+  "triage": {
+   "modelo": "Estuche de cuero negro Rolex con caja exterior (sin reloj)",
+   "referencia": "54.00.08 (según el título, no verificable en la imagen)",
+   "precio_justo_usd": 120,
+   "interesante": false,
+   "nota": "Solo es el estuche, no incluye reloj; el precio pedido de US$550 está muy por encima del valor de mercado de una caja usada."
+  },
+  "motivo": "triage: Solo es el estuche, no incluye reloj; el precio pedido de US$550 está muy por encima del valor de mercado de una caja usada. (justo 120)"
+ },
+ {
+  "fecha": "2026-12-14T18:17:27.376504+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20mm Quartz Women’s Watch 2403",
+  "total": 19995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138008210226",
+  "item_id": "v1|138008210226|0",
+  "referencia": "2403",
+  "mercado": {
+   "n": 11,
+   "p25": 6000,
+   "mediana": 9875
+  },
+  "ratio_mercado": 3.333,
+  "motivo": "precio normal (333 % del cuartil bajo de 2403)"
+ },
+ {
+  "fecha": "2026-12-14T18:17:27.376504+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20mm Quartz Women’s Watch 2300",
+  "total": 6995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138008209352",
+  "item_id": "v1|138008209352|0",
+  "referencia": "2300",
+  "mercado": {
+   "n": 3,
+   "p25": 3500,
+   "mediana": 4025
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française (acero y oro amarillo, cuarzo, tamaño pequeño de 20 mm)",
+   "referencia": "2300",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación."
+  },
+  "motivo": "triage: Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación. (justo 2400)"
  }
 ]
