@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T01:57:00.398636+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Classic Date 21013 38mm Two Tone Auto",
-  "total": 1185.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869396578",
-  "item_id": "v1|267869396578|0",
-  "referencia": "21013",
-  "mercado": {
-   "n": 1,
-   "p25": 1750,
-   "mediana": 1750
-  },
-  "triage": {
-   "modelo": "Tudor Classic Date bicolor, esfera champán con textura, bisel dorado acanalado, 38 mm",
-   "referencia": "21013",
-   "precio_justo_usd": 1700,
-   "interesante": false,
-   "nota": "Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar."
-  },
-  "motivo": "triage: Precio ~30 % bajo el valor de mercado sin caja ni papeles confirmados; un descuento tan grande en un Tudor bicolor exige verificar autenticidad y estado del movimiento antes de comprar. (justo 1700)"
- },
- {
-  "fecha": "2026-12-11T02:12:00.182464+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 B&P ROLEX DAY-DATE 40 228235 18K EVEROSE GOLD OLIVE GREEN WATCH",
-  "total": 53874.15,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880193288588",
-  "item_id": "v1|880193288588|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 46,
-   "p25": 52999,
-   "mediana": 56950
-  },
-  "ratio_mercado": 1.017,
-  "motivo": "precio normal (102 % del cuartil bajo de 228235)"
- },
- {
   "fecha": "2026-12-11T02:12:00.182464+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 33mm Automatic",
@@ -10919,5 +10879,45 @@
   },
   "ratio_mercado": 0.956,
   "motivo": "precio normal (96 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-14T09:17:14.048831+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust 18kt Everose Gold Automatic Ladies Watch M279175-0027",
+  "total": 37800.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801040932748",
+  "item_id": "v1|801040932748|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 mm en oro Everose 18k, bisel acanalado, brazalete President, esfera rosa con numerales romanos",
+   "referencia": "M279175-0027",
+   "precio_justo_usd": 36000,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles; el precio pedido de US$37.800 está algo por encima del mercado gris actual para esta referencia de oro Everose, no 15 % por debajo."
+  },
+  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$37.800 está algo por encima del mercado gris actual para esta referencia de oro Everose, no 15 % por debajo. (justo 36000)"
+ },
+ {
+  "fecha": "2026-12-14T09:17:14.048831+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Medium Model Quartz Watch WJTA0061",
+  "total": 50050.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801040932961",
+  "item_id": "v1|801040932961|0",
+  "referencia": "WJTA0061",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française mediano, oro amarillo con bisel de diamantes, cuarzo",
+   "referencia": "WJTA0061 según el título (no verificable en la foto; la imagen muestra oro amarillo y bisel de diamantes)",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "El precio pedido (US$50,050) supera con creces el retail de este modelo; además, la referencia del título no coincide claramente con la foto."
+  },
+  "motivo": "triage: El precio pedido (US$50,050) supera con creces el retail de este modelo; además, la referencia del título no coincide claramente con la foto. (justo 22000)"
  }
 ]
