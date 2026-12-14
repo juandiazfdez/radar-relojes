@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T02:57:00.143516+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex GMT-Master II \"Zombie\" 126713GRNR Black & Gold 40mm Watch + Full Set",
-  "total": 22999.99,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206762092266",
-  "item_id": "v1|206762092266|0",
-  "referencia": "126713GRNR",
-  "mercado": {
-   "n": 27,
-   "p25": 23500,
-   "mediana": 24888
-  },
-  "ratio_mercado": 0.979,
-  "motivo": "precio normal (98 % del cuartil bajo de 126713GRNR)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Steel & 18K Yellow Gold 41mm Submariner Blue 126613LB Box Warranty New",
-  "total": 21990.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267869449250",
-  "item_id": "v1|267869449250|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 10,
-   "p25": 22000,
-   "mediana": 22300
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 126613LB)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX  Vintage Stainless Steel  Precision Oyster Date # 6694 Box Warranty",
-  "total": 3290.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267869446460",
-  "item_id": "v1|267869446460|0",
-  "referencia": "6694",
-  "mercado": {
-   "n": 13,
-   "p25": 3499,
-   "mediana": 3950
-  },
-  "ratio_mercado": 0.94,
-  "motivo": "precio normal (94 % del cuartil bajo de 6694)"
- },
- {
   "fecha": "2026-12-11T03:27:00.110606+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona 116506 Platinum 40mm auto watch",
@@ -10931,5 +10880,62 @@
    "nota": "La foto muestra un reloj tipo brazalete sin logotipo ni rasgos de Rolex; el título de WWII/RCAF 1943 no coincide con lo que se ve y es probable un listado engañoso."
   },
   "motivo": "triage: La foto muestra un reloj tipo brazalete sin logotipo ni rasgos de Rolex; el título de WWII/RCAF 1943 no coincide con lo que se ve y es probable un listado engañoso. (justo 80)"
+ },
+ {
+  "fecha": "2026-12-14T14:17:26.792771+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Champagne Women's Watch - 69173",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168926789737",
+  "item_id": "v1|168926789737|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 84,
+   "p25": 160,
+   "mediana": 160
+  },
+  "ratio_mercado": 40.625,
+  "motivo": "precio normal (4062 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-12-14T14:17:26.792771+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor 1926 White Gold Diamonds 39mm 12/26 Ref# 91551",
+  "total": 3034.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257898139081",
+  "item_id": "v1|257898139081|0",
+  "referencia": "91551",
+  "mercado": {
+   "n": 2,
+   "p25": 3130,
+   "mediana": 3130
+  },
+  "triage": {
+   "modelo": "Tudor 1926 39 mm, bisel y corona en oro rosa con brazalete de acero (bicolor), esfera blanca con numerales arábigos",
+   "referencia": "91551 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "El título dice oro blanco con diamantes, pero la foto muestra un bicolor acero/oro rosa sin diamantes, así que el listado es inconsistente. Para el reloj de la foto, el precio es normal, no una ganga. Verificar número de serie y papeles."
+  },
+  "motivo": "triage: El título dice oro blanco con diamantes, pero la foto muestra un bicolor acero/oro rosa sin diamantes, así que el listado es inconsistente. Para el reloj de la foto, el precio es normal, no una ganga. Verificar número de serie y papeles. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-14T14:17:26.792771+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79030B Box and Papers Black Bay 58 Great Condition",
+  "total": 3995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377731921114",
+  "item_id": "v1|377731921114|0",
+  "referencia": "79030B",
+  "mercado": {
+   "n": 12,
+   "p25": 3495,
+   "mediana": 3544
+  },
+  "ratio_mercado": 1.143,
+  "motivo": "precio normal (114 % del cuartil bajo de 79030B)"
  }
 ]
