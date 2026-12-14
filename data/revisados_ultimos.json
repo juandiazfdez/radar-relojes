@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T20:30:08.541393+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Bruce Wayne Steel Oyster Watch 126710GRNR",
-  "total": 22952.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960300417531",
-  "item_id": "v1|960300417531|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 97,
-   "p25": 21950,
-   "mediana": 23025
-  },
-  "ratio_mercado": 1.046,
-  "motivo": "precio normal (105 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-11T20:30:08.541393+00:00",
-  "marca": "Cartier",
-  "titulo": "Complete Set Large Cartier Santos Dumont WSSA0022",
-  "total": 4850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960296068485",
-  "item_id": "v1|960296068485|0",
-  "referencia": "WSSA0022",
-  "mercado": {
-   "n": 5,
-   "p25": 4795,
-   "mediana": 5015
-  },
-  "ratio_mercado": 1.011,
-  "motivo": "precio normal (101 % del cuartil bajo de WSSA0022)"
- },
- {
   "fecha": "2026-12-11T20:45:08.236914+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Yacht-Master 42 Titanium 226627",
@@ -10956,5 +10922,39 @@
    "nota": "Precio pedido de US$3725 está por encima de lo que se vende este modelo usado en excelente estado con caja y papeles; la referencia no se puede confirmar solo con la foto."
   },
   "motivo": "triage: Precio pedido de US$3725 está por encima de lo que se vende este modelo usado en excelente estado con caja y papeles; la referencia no se puede confirmar solo con la foto. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-14T20:47:38.972365+00:00",
+  "marca": "Cartier",
+  "titulo": "2016 Cartier Roadster Large 37mm Automatic Stainless Steel Black Ref 2510 W/card",
+  "total": 4025.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820481699351",
+  "item_id": "v1|820481699351|0",
+  "referencia": "2510",
+  "mercado": {
+   "n": 21,
+   "p25": 3995,
+   "mediana": 4295
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 2510)"
+ },
+ {
+  "fecha": "2026-12-14T20:47:38.972365+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Large 37mm Automatic Stainless Steel Gray  Ref 2510",
+  "total": 3825.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820481674063",
+  "item_id": "v1|820481674063|0",
+  "referencia": "2510",
+  "mercado": {
+   "n": 21,
+   "p25": 3995,
+   "mediana": 4295
+  },
+  "ratio_mercado": 0.957,
+  "motivo": "precio normal (96 % del cuartil bajo de 2510)"
  }
 ]
