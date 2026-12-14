@@ -1,63 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T00:00:18.360137+00:00",
-  "marca": "Tudor",
-  "titulo": "2022 Tudor Black Bay GMT Pepsi 79830RB 41mm Box & Papers Forstner Bracelet",
-  "total": 3075.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801032749983",
-  "item_id": "v1|801032749983|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 54,
-   "p25": 3800,
-   "mediana": 4000
-  },
-  "ratio_mercado": 0.809,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aparentemente excelente, sin desgaste visible en las fotos, pero con brazalete no original"
-  },
-  "ratio_justo": 0.932,
-  "motivo": "precio normal segun revision (93 % del justo 3300)"
- },
- {
-  "fecha": "2026-12-12T00:15:18.344836+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date 18038 36mm 18K Yellow Gold Genuine Diamonds President Auto Watch",
-  "total": 27995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/117566006577",
-  "item_id": "v1|117566006577|0",
-  "referencia": "18038",
-  "mercado": {
-   "n": 18,
-   "p25": 9165,
-   "mediana": 10484
-  },
-  "ratio_mercado": 3.055,
-  "motivo": "precio normal (305 % del cuartil bajo de 18038)"
- },
- {
-  "fecha": "2026-12-12T00:15:18.344836+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust 6917 Diamond and Sapphire Blue 26mm",
-  "total": 4940.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198862502492",
-  "item_id": "v1|198862502492|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 43,
-   "p25": 3959,
-   "mediana": 3999
-  },
-  "ratio_mercado": 1.248,
-  "motivo": "precio normal (125 % del cuartil bajo de 6917)"
- },
- {
   "fecha": "2026-12-12T00:30:17.596816+00:00",
   "marca": "Cartier",
   "titulo": "2026 Cartier Panthere de Cartier Small 23 x 30mm Stainless Steel WSPN0013",
@@ -10980,5 +10922,62 @@
    "nota": "Precio pedido de US$9,000 muy por encima del mercado secundario para este modelo usado; el retail ronda US$4,700-5,000."
   },
   "motivo": "triage: Precio pedido de US$9,000 muy por encima del mercado secundario para este modelo usado; el retail ronda US$4,700-5,000. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-14T21:47:38.914226+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II 126710BLNR “Batman” UNWORN Box & Papers",
+  "total": 17800.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257898527992",
+  "item_id": "v1|257898527992|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 19550,
+   "mediana": 20425
+  },
+  "ratio_mercado": 0.91,
+  "motivo": "precio normal (91 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-14T21:47:38.914226+00:00",
+  "marca": "Cartier",
+  "titulo": "Ladies Cartier Ballon  Bleu 28mm   732675ZX",
+  "total": 2955.77,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336942515164",
+  "item_id": "v1|336942515164|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 28mm cuarzo, acero, esfera plateada con numerales romanos",
+   "referencia": null,
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "La referencia 732675ZX no corresponde al formato de Cartier; el modelo visible parece ser el 28mm de cuarzo (p. ej. W69010Z4). Precio cercano al mercado, no claramente por debajo. Verificar autenticidad y referencia grabada antes de comprar."
+  },
+  "motivo": "triage: La referencia 732675ZX no corresponde al formato de Cartier; el modelo visible parece ser el 28mm de cuarzo (p. ej. W69010Z4). Precio cercano al mercado, no claramente por debajo. Verificar autenticidad y referencia grabada antes de comprar. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-14T21:47:38.914226+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Fifty-Eight Navy Blue 39mm M79030B Full Set B&P",
+  "total": 3595.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168927485444",
+  "item_id": "v1|168927485444|0",
+  "referencia": "M79030B",
+  "mercado": {
+   "n": 2,
+   "p25": 3549,
+   "mediana": 3624
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Navy Blue 39mm",
+   "referencia": "M79030B",
+   "precio_justo_usd": 3250,
+   "interesante": false,
+   "nota": "Referencia correcta según el listado. Usado con caja y papeles se vende en torno a US$3.100-3.400, así que el precio pedido está por encima del mercado."
+  },
+  "motivo": "triage: Referencia correcta según el listado. Usado con caja y papeles se vende en torno a US$3.100-3.400, así que el precio pedido está por encima del mercado. (justo 3250)"
  }
 ]
