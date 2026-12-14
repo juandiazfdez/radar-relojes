@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-10T22:56:50.481366+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 39mm M7939A1A0RU-0001",
-  "total": 4673.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117564777558",
-  "item_id": "v1|117564777558|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Fifty-Eight 39mm, esfera y bisel burdeos, brazalete de acero",
-   "referencia": "M7939A1A0RU-0001",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido US$4673 por encima del valor de mercado usado (cerca o bajo retail de esta referencia); no hay descuento."
-  },
-  "motivo": "triage: Precio pedido US$4673 por encima del valor de mercado usado (cerca o bajo retail de esta referencia); no hay descuento. (justo 3500)"
- },
- {
-  "fecha": "2026-12-10T22:56:50.481366+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Ranger M79950-0003 70th Expedition 1952 39mm $3,675 LNIB",
-  "total": 2840.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336937471643",
-  "item_id": "v1|336937471643|0",
-  "referencia": "M79950-0003",
-  "mercado": {
-   "n": 6,
-   "p25": 2956,
-   "mediana": 3597
-  },
-  "ratio_mercado": 0.961,
-  "motivo": "precio normal (96 % del cuartil bajo de M79950-0003)"
- },
- {
   "fecha": "2026-12-10T23:11:49.883819+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Two-Tone 18K Gold Datejust 69173",
@@ -10893,5 +10859,46 @@
   },
   "ratio_mercado": 1.118,
   "motivo": "precio normal (112 % del cuartil bajo de 79230B)"
+ },
+ {
+  "fecha": "2026-12-14T01:01:52.528404+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Oyster Prince Big Rose Automatic",
+  "total": 1450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407431667349",
+  "item_id": "v1|407431667349|0",
+  "triage": {
+   "modelo": "Tudor Oyster Prince 'Big Rose' vintage (esfera negra, posiblemente de los años 50-60)",
+   "referencia": null,
+   "precio_justo_usd": 1750,
+   "interesante": false,
+   "nota": "La referencia no se identifica con certeza en la foto; la esfera negra es poco habitual en este modelo y el estado 'Good' exige verificar autenticidad y servicio antes de comprar."
+  },
+  "motivo": "triage: La referencia no se identifica con certeza en la foto; la esfera negra es poco habitual en este modelo y el estado 'Good' exige verificar autenticidad y servicio antes de comprar. (justo 1750)"
+ },
+ {
+  "fecha": "2026-12-14T01:01:52.528404+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79830RB GMT Pepsi",
+  "total": 3125.79,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336941427941",
+  "item_id": "v1|336941427941|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 54,
+   "p25": 3800,
+   "mediana": 4000
+  },
+  "ratio_mercado": 0.823,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 3450,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno a muy bueno: rayones finos en brazalete y cierre, caja pulida con desgaste leve, caja Tudor original incluida"
+  },
+  "ratio_justo": 0.906,
+  "motivo": "precio normal segun revision (91 % del justo 3450)"
  }
 ]
