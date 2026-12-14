@@ -1,74 +1,6 @@
 [
  {
   "fecha": "2026-12-11T15:27:22.396990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust II, 116333, Steel & Yellow Gold, Ivory Index Dial, Oyster Brac...",
-  "total": 13216.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801031424932",
-  "item_id": "v1|801031424932|0",
-  "referencia": "116333",
-  "mercado": {
-   "n": 62,
-   "p25": 13216,
-   "mediana": 14184
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116333)"
- },
- {
-  "fecha": "2026-12-11T15:27:22.396990+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1970s Rolex Woven Mesh Watch Bracelet 18K YG Japanese Stamp 19mm",
-  "total": 25199.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128245954550",
-  "item_id": "v1|128245954550|0",
-  "triage": {
-   "modelo": "Rolex, brazalete de malla tejida vintage (años 70) en oro amarillo 18K, 19 mm, sin reloj",
-   "referencia": null,
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Es solo el brazalete, no el reloj completo; el precio pedido de US$25.200 está muy por encima del valor real de la pieza. La foto muestra un acabado que podría ser chapado, así que hay que verificar punzones 18K y Rolex antes de cualquier oferta."
-  },
-  "motivo": "triage: Es solo el brazalete, no el reloj completo; el precio pedido de US$25.200 está muy por encima del valor real de la pieza. La foto muestra un acabado que podría ser chapado, así que hay que verificar punzones 18K y Rolex antes de cualquier oferta. (justo 5000)"
- },
- {
-  "fecha": "2026-12-11T15:27:22.396990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust II, 116333, Steel & Yellow Gold, Ivory Diamond Dial, Oyster Br...",
-  "total": 13216.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206763325056",
-  "item_id": "v1|206763325056|0",
-  "referencia": "116333",
-  "mercado": {
-   "n": 62,
-   "p25": 13216,
-   "mediana": 14184
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 116333)"
- },
- {
-  "fecha": "2026-12-11T15:27:22.396990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Salmon Arabic Index Steel 26mm 79240 Box/Papers",
-  "total": 5100.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336938484030",
-  "item_id": "v1|336938484030|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (Lady, 26 mm, acero, esfera salmón con índices arábigos)",
-   "referencia": "79240",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Con caja y papeles, la esfera salmón se paga algo más que la versión estándar, pero US$5,100 queda por encima del precio de venta cerrada estimado para este estado."
-  },
-  "motivo": "triage: Con caja y papeles, la esfera salmón se paga algo más que la versión estándar, pero US$5,100 queda por encima del precio de venta cerrada estimado para este estado. (justo 4300)"
- },
- {
-  "fecha": "2026-12-11T15:27:22.396990+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 36 Rose Gold Ladies Watch WGBB0009 Papers",
   "total": 10440.0,
@@ -10956,5 +10888,80 @@
    "nota": "Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación."
   },
   "motivo": "triage: Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-14T18:32:39.250739+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126719BLRO 2022 Box and Papers",
+  "total": 47500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820481206263",
+  "item_id": "v1|820481206263|0",
+  "referencia": "126719BLRO",
+  "mercado": {
+   "n": 17,
+   "p25": 62000,
+   "mediana": 65890
+  },
+  "ratio_mercado": 0.766,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 52000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aparenta muy buen estado, casi sin uso visible, con caja y papeles (tarjeta borrosa en la foto)"
+  },
+  "ratio_justo": 0.913,
+  "motivo": "precio normal segun revision (91 % del justo 52000)"
+ },
+ {
+  "fecha": "2026-12-14T18:32:39.250739+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona 126500LN Panda 2026 Box and Papers",
+  "total": 39500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820481187320",
+  "item_id": "v1|820481187320|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 14,
+   "p25": 36090,
+   "mediana": 37870
+  },
+  "ratio_mercado": 1.094,
+  "motivo": "precio normal (109 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-14T18:32:39.250739+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Date 26mm Steel Jubilee White Roman Automatic Watch 6917 Circa 1981",
+  "total": 3990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407433494661",
+  "item_id": "v1|407433494661|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 47,
+   "p25": 3959,
+   "mediana": 4000
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-14T18:32:39.250739+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR HERITAGE RANGER Swiss Automatic 41mm Steel bracelet ",
+  "total": 1999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880206147550",
+  "item_id": "v1|880206147550|0",
+  "triage": {
+   "modelo": "Tudor Heritage Ranger (acero, esfera negra, pulsera de eslabones)",
+   "referencia": "79950 (probable, no verificable en la imagen)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido ~40% por debajo del mercado para un Ranger de acero usado; una oferta tan baja en Tudor sugiere posible replica o listado engañoso. Verificar número de serie, papeles y fotos del movimiento antes de comprar."
+  },
+  "motivo": "triage: Precio pedido ~40% por debajo del mercado para un Ranger de acero usado; una oferta tan baja en Tudor sugiere posible replica o listado engañoso. Verificar número de serie, papeles y fotos del movimiento antes de comprar. (justo 3300)"
  }
 ]
