@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T23:46:52.725694+00:00",
+ "actualizado": "2026-12-14T00:01:53.329312+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,90 +7,14 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 7,
+  "nuevos_vistos": 13,
   "descartes": {
-   "titulo": 5,
-   "precio_normal": 2
+   "triage": 8,
+   "titulo": 5
   },
   "alertas_nuevas": 0,
-  "llamadas_ebay": 5,
+  "llamadas_ebay": 3,
   "cuota_agotada": false
  },
- "alertas_hoy": [
-  {
-   "fecha": "2026-12-13T16:16:37.430301+00:00",
-   "marca": "Tudor",
-   "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-   "precio": 1500.0,
-   "envio": 0.0,
-   "total": 1500.0,
-   "mercado": {
-    "fecha": "2026-12-13",
-    "consulta": "Tudor 9050",
-    "n": 6,
-    "mediana": 2921,
-    "p25": 2507,
-    "p75": 3153,
-    "min": 1500,
-    "max": 9710
-   },
-   "triage": {
-    "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra con texto rojo 'Ranger')",
-    "referencia": "9050",
-    "precio_justo_usd": 1900,
-    "interesante": true,
-    "nota": "Ref. 9050 vintage en estado Good; precio pedido ~20% bajo el valor de venta estimado. Verificar autenticidad, esfera, manecillas y funcionamiento antes de comprar."
-   },
-   "vendedor": "wristwatch26",
-   "valoraciones": 13,
-   "pct_positivo": "100.0",
-   "url": "https://www.ebay.com/itm/920250842870",
-   "item_id": "v1|920250842870|0",
-   "info": {
-    "departamento": "Men",
-    "referencia": "9050",
-    "modelo_esp": "TUDOR Prince",
-    "caja_mm": "34 mm",
-    "material": "Stainless Steel",
-    "ano": null,
-    "movimiento": "Mechanical (Automatic)",
-    "caja_original": "No",
-    "papeles": "No",
-    "condicion": "Pre-owned - Good",
-    "condicion_id": "3000",
-    "condicion_desc": "",
-    "garantia_autenticidad": false,
-    "devoluciones": false,
-    "amarillas": [],
-    "imagenes": [
-     "https://i.ebayimg.com/images/g/mdQAAeSwyolrGjVa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/mmYAAeSw7q9rGjVa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/fqcAAeSwbuFrGjVa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/gqIAAeSwJFVrGjVa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/mX8AAeSwfCJrGjVa/s-l1600.jpg",
-     "https://i.ebayimg.com/images/g/g00AAeSwZIBrGjVa/s-l1600.jpg"
-    ]
-   },
-   "claude": {
-    "veredicto": "dudoso",
-    "modelo": "Tudor Prince Oysterdate Ranger ref. 9050 (34 mm, acero, automático cal. 2834-2, esfera negra con 'RANGER' en rojo)",
-    "estado": "Vintage en buen estado visual, caja probablemente pulida, servicio desconocido, solo reloj",
-    "riesgo_autenticidad": "medio",
-    "completo": false,
-    "razones": [
-     "La esfera parece coherente con un Ranger 9050: negro mate, numerales 6-9-12, texto rojo 'RANGER', rosa Tudor y fecha sin ciclope. La pátina naranja del lume en índices, numerales y agujas es pareja. No veo señales claras de repintado, pero con fotos de este tamaño no se puede descartar.",
-     "Fondo 'Original Oyster Case by Rolex Geneva' y corona Rolex son correctos para la época. La corona podría ser de reemplazo, y no hay foto del tubo ni de la marca interna del fondo.",
-     "Falta foto del movimiento. El rotor 'Tudor-signed' y el cal. 2834-2 que dice el vendedor no se pueden comprobar. Tampoco hay foto de los números de referencia y serie entre las cuernas, que son clave para confirmar que la 9050 y la esfera Ranger son originales de ese reloj.",
-     "Los Ranger valen mucho más que un Prince Oysterdate normal, así que hay riesgo de esferas o agujas Ranger puestas sobre una caja 9050 cualquiera. El vendedor admite que 'la originalidad de cada componente no se puede garantizar'.",
-     "Caja con bisel y cuernas de aspecto suave y probablemente pulidas. Cristal con reflejos y algunas marcas. La correa de cuero es genérica y no aporta valor.",
-     "Condiciones de venta débiles: sin devoluciones, sin garantía de autenticidad, sin caja ni papeles, sin historial de servicio y con agua no garantizada. El vendedor tiene solo 13 valoraciones (dato informativo).",
-     "Precio de US$1,500 frente a un valor realista de venta cerrada de unos US$1,900-2,100. Los comparables pedidos (mediana 2,921) están inflados. El margen bruto es de unos 25 %, pero un servicio completo ($300-400) y el riesgo de piezas no originales lo reducen mucho.",
-     "Solo sería interesante si el vendedor muestra el movimiento y los números de caja, y si baja a unos US$1,250-1,350. Antes de ofertar, pedir foto del rotor y el movimiento, macro de la esfera y las agujas con lupa, y número de serie y referencia."
-    ],
-    "precio_justo_usd": 1900,
-    "precio_reventa_rd_usd": 2300
-   },
-   "ratio_justo": 0.789
-  }
- ]
+ "alertas_hoy": []
 }
