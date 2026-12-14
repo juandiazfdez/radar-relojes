@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 116506 Platinum 40mm auto watch",
-  "total": 112008.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206762127671",
-  "item_id": "v1|206762127671|0",
-  "referencia": "116506",
-  "mercado": {
-   "n": 12,
-   "p25": 109000,
-   "mediana": 113599
-  },
-  "ratio_mercado": 1.028,
-  "motivo": "precio normal (103 % del cuartil bajo de 116506)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 16013 18k & steel 36mm auto watch",
-  "total": 13548.88,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206762127626",
-  "item_id": "v1|206762127626|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4370
-  },
-  "ratio_mercado": 8.949,
-  "motivo": "precio normal (895 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 36mm Oyster Perpetual Datejust Black Iced Out 9ct Diamond Watch Ref 116200",
-  "total": 21149.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820464601371",
-  "item_id": "v1|820464601371|0",
-  "referencia": "116200",
-  "mercado": {
-   "n": 60,
-   "p25": 8025,
-   "mediana": 8679
-  },
-  "ratio_mercado": 2.636,
-  "motivo": "precio normal (264 % del cuartil bajo de 116200)"
- },
- {
-  "fecha": "2026-12-11T03:27:00.110606+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Fifty-Eight Blue 39mm 79030B 2021 Full Set",
   "total": 3695.0,
@@ -10937,5 +10886,62 @@
   },
   "ratio_mercado": 1.143,
   "motivo": "precio normal (114 % del cuartil bajo de 79030B)"
+ },
+ {
+  "fecha": "2026-12-14T14:32:27.219537+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère de Cartier WSPN0007 Medium 27mm Steel Ref 4016",
+  "total": 4925.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820480398394",
+  "item_id": "v1|820480398394|0",
+  "referencia": "WSPN0007",
+  "mercado": {
+   "n": 9,
+   "p25": 5000,
+   "mediana": 5822
+  },
+  "ratio_mercado": 0.985,
+  "motivo": "precio normal (98 % del cuartil bajo de WSPN0007)"
+ },
+ {
+  "fecha": "2026-12-14T14:32:27.219537+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Prince Oysterdate 9050 34mm 14kt Gold Filled G2U",
+  "total": 2350.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880197968007",
+  "item_id": "v1|880197968007|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate (chapado en oro, 34 mm)",
+   "referencia": "9050",
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "Reloj vintage chapado en oro (gold filled), no de oro macizo; el precio pedido de US$2350 está muy por encima de lo que se vende realmente."
+  },
+  "motivo": "triage: Reloj vintage chapado en oro (gold filled), no de oro macizo; el precio pedido de US$2350 está muy por encima de lo que se vende realmente. (justo 900)"
+ },
+ {
+  "fecha": "2026-12-14T14:32:27.219537+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor 1926 Black Gold 36mm 12/26 Ref# 91451",
+  "total": 2934.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257898141364",
+  "item_id": "v1|257898141364|0",
+  "referencia": "91451",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor 1926 bicolor (acero y oro rosa), esfera marrón",
+   "referencia": "91451 (no verificable en la imagen)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "El precio está ~25% bajo un nuevo de mercado gris, pero el título menciona 'Black Gold', que no es un nombre de modelo Tudor, y la foto no permite verificar autenticidad, así que podría ser un listado engañoso o réplica."
+  },
+  "motivo": "triage: El precio está ~25% bajo un nuevo de mercado gris, pero el título menciona 'Black Gold', que no es un nombre de modelo Tudor, y la foto no permite verificar autenticidad, así que podría ser un listado engañoso o réplica. (justo 3900)"
  }
 ]
