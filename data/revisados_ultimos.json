@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-11T03:42:00.136640+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Vintage Stainless Steel and Rose Gold Oyster Perpetual Date 6517 Warranty",
-  "total": 2990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237241211787",
-  "item_id": "v1|237241211787|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 21,
-   "p25": 3995,
-   "mediana": 4550
-  },
-  "ratio_mercado": 0.748,
-  "motivo": "descripcion: broken"
- },
- {
-  "fecha": "2026-12-11T03:42:00.136640+00:00",
-  "marca": "Rolex",
-  "titulo": "18k Gold 31mm Midsize President Rolex Datejust 31 6827",
-  "total": 19988.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920238383363",
-  "item_id": "v1|920238383363|0",
-  "referencia": "6827",
-  "mercado": {
-   "n": 17,
-   "p25": 6215,
-   "mediana": 12938
-  },
-  "ratio_mercado": 3.216,
-  "motivo": "precio normal (322 % del cuartil bajo de 6827)"
- },
- {
-  "fecha": "2026-12-11T03:42:00.136640+00:00",
   "marca": "Tudor",
   "titulo": "Vintage Tudor Oyster Prince Watch On OEM Bracelet - Serviced - Ref 74300",
   "total": 1695.0,
@@ -10937,5 +10903,39 @@
    "nota": "Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad."
   },
   "motivo": "triage: Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-14T15:02:26.821784+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 36mm 1971 Rolex Datejust Men's Mechanical Wristwatch 1556 Swiss 18k 1803",
+  "total": 9040.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147729165074",
+  "item_id": "v1|147729165074|0",
+  "triage": {
+   "modelo": "Rolex Day-Date (President) 1803, oro amarillo 18k, esfera marrón con marcadores de diamantes, correa de piel roja",
+   "referencia": "1803",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "El título dice Datejust 1556, pero la imagen muestra una Day-Date (ventana de día), así que el listado es engañoso. Con la referencia correcta el precio sería competitivo, pero la inconsistencia obliga a verificar autenticidad y esfera antes de comprar."
+  },
+  "motivo": "triage: El título dice Datejust 1556, pero la imagen muestra una Day-Date (ventana de día), así que el listado es engañoso. Con la referencia correcta el precio sería competitivo, pero la inconsistencia obliga a verificar autenticidad y esfera antes de comprar. (justo 13000)"
+ },
+ {
+  "fecha": "2026-12-14T15:02:26.821784+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Champagne Women's Watch",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168926850701",
+  "item_id": "v1|168926850701|0",
+  "triage": {
+   "modelo": "Rolex Datejust mujer, esfera champagne (tamaño y material no verificables)",
+   "referencia": null,
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "La foto muestra un certificado o tasación, no el reloj; la referencia, el tamaño y el material no se pueden verificar. Con precio de US$6,500 no hay descuento claro de al menos 15%."
+  },
+  "motivo": "triage: La foto muestra un certificado o tasación, no el reloj; la referencia, el tamaño y el material no se pueden verificar. Con precio de US$6,500 no hay descuento claro de al menos 15%. (justo 5800)"
  }
 ]
