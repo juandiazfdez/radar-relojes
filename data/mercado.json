@@ -11205,13 +11205,13 @@
   "max": 8330
  },
  "Rolex 126720VTNR|nuevo": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-14",
   "consulta": "Rolex 126720VTNR",
   "n": 65,
   "mediana": 19020,
   "p25": 18470,
   "p75": 19750,
-  "min": 16600,
+  "min": 16500,
   "max": 21925
  },
  "Omega 5241.51|usado": {
@@ -22010,9 +22010,14 @@
   "max": 36532
  },
  "Cartier WG800017|usado": {
-  "fecha": "2026-11-18",
+  "fecha": "2026-12-14",
   "consulta": "Cartier WG800017",
-  "n": 0
+  "n": 1,
+  "mediana": 12428,
+  "p25": 12428,
+  "p75": 12428,
+  "min": 12428,
+  "max": 12428
  },
  "Tudor 91450|usado": {
   "fecha": "2026-12-03",
@@ -22460,11 +22465,11 @@
   "n": 0
  },
  "Rolex 116261|usado": {
-  "fecha": "2026-11-21",
+  "fecha": "2026-12-14",
   "consulta": "Rolex 116261",
   "n": 9,
   "mediana": 10990,
-  "p25": 10496,
+  "p25": 10294,
   "p75": 10990,
   "min": 9950,
   "max": 11990
@@ -25352,6 +25357,21 @@
  "Tudor 91451|nuevo": {
   "fecha": "2026-12-14",
   "consulta": "Tudor 91451",
+  "n": 0
+ },
+ "Cartier W1013654|usado": {
+  "fecha": "2026-12-14",
+  "consulta": "Cartier W1013654",
+  "n": 0
+ },
+ "Cartier W1010644|usado": {
+  "fecha": "2026-12-14",
+  "consulta": "Cartier W1010644",
+  "n": 0
+ },
+ "Cartier W1511556|usado": {
+  "fecha": "2026-12-14",
+  "consulta": "Cartier W1511556",
   "n": 0
  }
 }
