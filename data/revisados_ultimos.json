@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-11T01:57:00.398636+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840210701059",
-  "item_id": "v1|840210701059|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée acero y oro amarillo (dial plateado con numerales romanos)",
-   "referencia": "1567 (probable, cuarzo, tamaño mediano; no verificable solo con la foto)",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,500 muy por encima del valor de mercado de este modelo de cuarzo bicolor usado; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$5,500 muy por encima del valor de mercado de este modelo de cuarzo bicolor usado; no es una oportunidad. (justo 2600)"
- },
- {
-  "fecha": "2026-12-11T01:57:00.398636+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Classic Date 21013 38mm Two Tone Auto",
   "total": 1185.0,
@@ -10919,5 +10902,22 @@
   },
   "ratio_mercado": 1.0,
   "motivo": "precio normal (100 % del cuartil bajo de 116589RBR)"
+ },
+ {
+  "fecha": "2026-12-14T08:32:13.908106+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Daytona 126500LN Panda ✨EXCELLENT Condition✨ Never Worn Outside",
+  "total": 34500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237247382679",
+  "item_id": "v1|237247382679|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 14,
+   "p25": 36090,
+   "mediana": 37870
+  },
+  "ratio_mercado": 0.956,
+  "motivo": "precio normal (96 % del cuartil bajo de 126500LN)"
  }
 ]
