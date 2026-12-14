@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-11T02:12:00.182464+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm Automatic",
-  "total": 3980.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407423217247",
-  "item_id": "v1|407423217247|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de acero, esfera plateada con números romanos y correa de piel negra",
-   "referencia": null,
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Ballon Bleu automático de acero; la referencia exacta no se distingue en la foto y el tamaño de 33 mm debe verificarse. Precio pedido US$3980 con envío, sin descuento claro frente al mercado de usados."
-  },
-  "motivo": "triage: Ballon Bleu automático de acero; la referencia exacta no se distingue en la foto y el tamaño de 33 mm debe verificarse. Precio pedido US$3980 con envío, sin descuento claro frente al mercado de usados. (justo 3700)"
- },
- {
   "fecha": "2026-12-11T02:27:00.345140+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT Master 1675 Watch",
@@ -10919,5 +10902,22 @@
    "nota": "El precio pedido (US$50,050) supera con creces el retail de este modelo; además, la referencia del título no coincide claramente con la foto."
   },
   "motivo": "triage: El precio pedido (US$50,050) supera con creces el retail de este modelo; además, la referencia del título no coincide claramente con la foto. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-14T09:47:13.969543+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo Small SM 3170 W5200013 Steel Quartz Ladies Watch w/ Papers",
+  "total": 2999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206766727125",
+  "item_id": "v1|206766727125|0",
+  "referencia": "3170",
+  "mercado": {
+   "n": 5,
+   "p25": 3145,
+   "mediana": 3165
+  },
+  "ratio_mercado": 0.954,
+  "motivo": "precio normal (95 % del cuartil bajo de 3170)"
  }
 ]
