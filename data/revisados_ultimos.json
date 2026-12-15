@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-13T13:01:25.342039+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex GMT-Master II “Bruce Wayne” – 126710GRNR Grey & Black",
-  "total": 20010.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198865488457",
-  "item_id": "v1|198865488457|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 98,
-   "p25": 21950,
-   "mediana": 23011
-  },
-  "ratio_mercado": 0.912,
-  "motivo": "precio normal (91 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-13T13:01:25.342039+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu W69007Z3",
-  "total": 4560.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198865489210",
-  "item_id": "v1|198865489210|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu (acero, cuarzo, tamaño mediano)",
-   "referencia": "W69007Z3",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de reventa estimado para esta referencia en estado Good; la foto no permite confirmar el material exacto ni el tamaño."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de reventa estimado para esta referencia en estado Good; la foto no permite confirmar el material exacto ni el tamaño. (justo 3400)"
- },
- {
   "fecha": "2026-12-13T13:31:24.952329+00:00",
   "marca": "Tudor",
   "titulo": "NEW 2026 Tudor 1926 41mm Stainless Steel M91650-0005 Full Set",
@@ -10851,5 +10817,39 @@
    "nota": "Cuarzo bicolor de caja redonda, sin caja ni papeles visibles. Precio pedido cerca del valor de mercado, sin margen de 15 %. El 'please read' sugiere posibles problemas de funcionamiento o estado."
   },
   "motivo": "triage: Cuarzo bicolor de caja redonda, sin caja ni papeles visibles. Precio pedido cerca del valor de mercado, sin margen de 15 %. El 'please read' sugiere posibles problemas de funcionamiento o estado. (justo 1100)"
+ },
+ {
+  "fecha": "2026-12-15T20:28:08.284186+00:00",
+  "marca": "Rolex",
+  "titulo": "1973 ROLEX PRECISION Vintage Mens Classic SS & Diamond Watch - Mint & Warranty",
+  "total": 4895.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307336764457",
+  "item_id": "v1|307336764457|0",
+  "triage": {
+   "modelo": "Rolex Precision de caballero con bisel de diamantes (cuerda manual, esfera negra)",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "El título dice acero, pero la caja parece de oro blanco con bisel de diamantes, lo que cambia mucho el valor. Aun así, US$4895 supera lo que suele cerrarse para una pieza así; la referencia exacta no se distingue en la foto."
+  },
+  "motivo": "triage: El título dice acero, pero la caja parece de oro blanco con bisel de diamantes, lo que cambia mucho el valor. Aun así, US$4895 supera lo que suele cerrarse para una pieza así; la referencia exacta no se distingue en la foto. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-15T20:28:08.284186+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR  -  Black Bay Chronograph \"Panda\" in Steel",
+  "total": 5250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147731096578",
+  "item_id": "v1|147731096578|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41 \"Panda\" (esfera blanca, contadores negros, acero)",
+   "referencia": "M79360N-0001",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "El pedido de US$5250 supera con holgura el precio de mercado secundario para esta referencia en estado Good, que ronda los US$4000-4400."
+  },
+  "motivo": "triage: El pedido de US$5250 supera con holgura el precio de mercado secundario para esta referencia en estado Good, que ronda los US$4000-4400. (justo 4200)"
  }
 ]
