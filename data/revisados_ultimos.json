@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-12T18:15:52.424850+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Coke 16710",
-  "total": 12275.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336939906051",
-  "item_id": "v1|336939906051|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 75,
-   "p25": 13400,
-   "mediana": 14410
-  },
-  "ratio_mercado": 0.916,
-  "motivo": "precio normal (92 % del cuartil bajo de 16710)"
- },
- {
-  "fecha": "2026-12-12T18:15:52.424850+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Precision Steel Watch",
   "total": 3727.0,
   "condicion": "Pre-owned - Good",
@@ -10960,5 +10943,28 @@
    "nota": "Precio pedido de US$11.950 por encima del mercado secundario para esta referencia nueva; el término '100th anniversary' no parece una edición real, así que conviene verificar el listado."
   },
   "motivo": "triage: Precio pedido de US$11.950 por encima del mercado secundario para esta referencia nueva; el término '100th anniversary' no parece una edición real, así que conviene verificar el listado. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-15T03:17:53.903322+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier WSSA0071",
+  "total": 6530.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920256466070",
+  "item_id": "v1|920256466070|0",
+  "referencia": "WSSA0071",
+  "mercado": {
+   "n": 4,
+   "p25": 8000,
+   "mediana": 8250
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier (Large), acero, automático",
+   "referencia": "WSSA0071 (según título, no verificable en la foto)",
+   "precio_justo_usd": 5900,
+   "interesante": false,
+   "nota": "Precio pedido US$6530 supera el valor de venta cerrada estimado para acero con caja y papeles; la foto muestra la correa separada, conviene verificar el estado y la referencia."
+  },
+  "motivo": "triage: Precio pedido US$6530 supera el valor de venta cerrada estimado para acero con caja y papeles; la foto muestra la correa separada, conviene verificar el estado y la referencia. (justo 5900)"
  }
 ]
