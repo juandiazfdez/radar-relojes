@@ -1,120 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T00:46:52.887556+00:00",
-  "marca": "Rolex",
-  "titulo": "New! Rolex Replacement OYSTER DATEJUST Watch Dial- Gold Tone with White Stones",
-  "total": 43.99,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/860228840341",
-  "item_id": "v1|860228840341|0",
-  "triage": {
-   "modelo": "Esfera de repuesto Rolex Datejust (champán con marcadores de diamante), pieza suelta",
-   "referencia": null,
-   "precio_justo_usd": 80,
-   "interesante": false,
-   "nota": "Es solo una esfera de repuesto, no un reloj, y el listado no confirma que sea original Rolex; el precio no justifica la compra como inversión."
-  },
-  "motivo": "triage: Es solo una esfera de repuesto, no un reloj, y el listado no confirma que sea original Rolex; el precio no justifica la compra como inversión. (justo 80)"
- },
- {
-  "fecha": "2026-12-14T00:46:52.887556+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Love Watch Quartz Solid 18k Rose Gold Factory Diamonds Box & Papers",
-  "total": 5395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327507097770",
-  "item_id": "v1|327507097770|0",
-  "triage": {
-   "modelo": "Cartier Love (reloj de cuarzo, oro rosa 18k con diamantes en los tornillos, esfera blanca con numerales romanos, correa negra)",
-   "referencia": null,
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido unos 10 % por debajo de una estimación conservadora; la referencia exacta no es identificable en la foto, así que conviene verificarla."
-  },
-  "motivo": "triage: Precio pedido unos 10 % por debajo de una estimación conservadora; la referencia exacta no es identificable en la foto, así que conviene verificarla. (justo 6000)"
- },
- {
-  "fecha": "2026-12-14T00:46:52.887556+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Watch Black Bay 79230B 41mm S. Steel Auto Men's Watch #1629B",
-  "total": 3800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880203948452",
-  "item_id": "v1|880203948452|0",
-  "referencia": "79230B",
-  "mercado": {
-   "n": 8,
-   "p25": 3400,
-   "mediana": 3472
-  },
-  "ratio_mercado": 1.118,
-  "motivo": "precio normal (112 % del cuartil bajo de 79230B)"
- },
- {
-  "fecha": "2026-12-14T01:01:52.528404+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Oyster Prince Big Rose Automatic",
-  "total": 1450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407431667349",
-  "item_id": "v1|407431667349|0",
-  "triage": {
-   "modelo": "Tudor Oyster Prince 'Big Rose' vintage (esfera negra, posiblemente de los años 50-60)",
-   "referencia": null,
-   "precio_justo_usd": 1750,
-   "interesante": false,
-   "nota": "La referencia no se identifica con certeza en la foto; la esfera negra es poco habitual en este modelo y el estado 'Good' exige verificar autenticidad y servicio antes de comprar."
-  },
-  "motivo": "triage: La referencia no se identifica con certeza en la foto; la esfera negra es poco habitual en este modelo y el estado 'Good' exige verificar autenticidad y servicio antes de comprar. (justo 1750)"
- },
- {
-  "fecha": "2026-12-14T01:01:52.528404+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79830RB GMT Pepsi",
-  "total": 3125.79,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336941427941",
-  "item_id": "v1|336941427941|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 54,
-   "p25": 3800,
-   "mediana": 4000
-  },
-  "ratio_mercado": 0.823,
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 3450,
-   "riesgo_autenticidad": "medio",
-   "estado": "Bueno a muy bueno: rayones finos en brazalete y cierre, caja pulida con desgaste leve, caja Tudor original incluida"
-  },
-  "ratio_justo": 0.906,
-  "motivo": "precio normal segun revision (91 % del justo 3450)"
- },
- {
-  "fecha": "2026-12-14T01:32:03.407897+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 39mm Auto Chronometer Blue Dial, Model 114300",
-  "total": 7250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128249754300",
-  "item_id": "v1|128249754300|0",
-  "referencia": "114300",
-  "mercado": {
-   "n": 21,
-   "p25": 9300,
-   "mediana": 9490
-  },
-  "ratio_mercado": 0.78,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 6200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado con desgaste visible; brazalete rayado y broche gastado, sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: A US$7,250 el precio está por encima de lo que se cierra hoy para un 114300 solo reloj en estado bueno (alrededor de US$6,000-6,500). No deja margen de reventa.; Los comparables de US$9,300-9,490 son precios pedidos y probablemente de sets completos o en mejor estado. No sirven para justificar este precio."
- },
- {
   "fecha": "2026-12-14T01:32:03.407897+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX SPEEDKING ANTIQUE WATCH STEEL CASE ORIGINAL UNISEX WORKING RARE MAKE OFFER",
@@ -10816,5 +10701,113 @@
   },
   "ratio_mercado": 1.024,
   "motivo": "precio normal (102 % del cuartil bajo de W2BB0002)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate Rolex Two Tone Oyster Perpetual Men's Automatic Watch Ref#14233",
+  "total": 7587.47,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206772087527",
+  "item_id": "v1|206772087527|0",
+  "referencia": "14233",
+  "mercado": {
+   "n": 2,
+   "p25": 5495,
+   "mediana": 6010
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm bicolor (acero y oro amarillo)",
+   "referencia": "14233",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido de US$7.587 muy por encima del valor de mercado de esta referencia bicolor de 34 mm en estado usado; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$7.587 muy por encima del valor de mercado de esta referencia bicolor de 34 mm en estado usado; no es una oportunidad. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate Rolex Datejust Automatic Watch Ref#68273",
+  "total": 10117.47,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206772087529",
+  "item_id": "v1|206772087529|0",
+  "referencia": "68273",
+  "mercado": {
+   "n": 32,
+   "p25": 7970,
+   "mediana": 8398
+  },
+  "ratio_mercado": 1.269,
+  "motivo": "precio normal (127 % del cuartil bajo de 68273)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Rolex",
+  "titulo": "RARE Rolex 36mm Datejust Turn O Graph 18k YG Steel Men's Watch 16263 ",
+  "total": 6950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267873588757",
+  "item_id": "v1|267873588757|0",
+  "referencia": "16263",
+  "mercado": {
+   "n": 23,
+   "p25": 7755,
+   "mediana": 8000
+  },
+  "ratio_mercado": 0.896,
+  "motivo": "precio normal (90 % del cuartil bajo de 16263)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41 \"2024 - MK 2 - Never Polished\" 126610LV",
+  "total": 16312.09,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237250911193",
+  "item_id": "v1|237250911193|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 76,
+   "p25": 15425,
+   "mediana": 15998
+  },
+  "ratio_mercado": 1.058,
+  "motivo": "precio normal (106 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Rolex",
+  "titulo": "$9000 Rolex Datejust Pink MOP Diamond 18k Yellow Gold SS Ladies Watch SERVICED",
+  "total": 3459.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237250919980",
+  "item_id": "v1|237250919980|0",
+  "triage": {
+   "modelo": "Rolex Datejust 26 mm dos tonos (acero y oro amarillo de 18k), esfera de nácar rosa con marcadores de diamante, versión damas",
+   "referencia": "79173 (probable; podría ser 69173 según año)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para esta versión; el descuento no llega al 15 % y el estado 'Good' y el servicio declarado no justifican una oferta clara."
+  },
+  "motivo": "triage: Precio cercano al mercado para esta versión; el descuento no llega al 15 % y el estado 'Good' y el servicio declarado no justifican una oferta clara. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-15T23:28:21.111650+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Pro Watch 2022 Full Set Model 79470",
+  "total": 3499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227663834170",
+  "item_id": "v1|227663834170|0",
+  "referencia": "79470",
+  "mercado": {
+   "n": 26,
+   "p25": 3500,
+   "mediana": 3654
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 79470)"
  }
 ]
