@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-12T16:45:52.410222+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 18K/Stainless Steel Watch 69173",
-  "total": 6000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407429294988",
-  "item_id": "v1|407429294988|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 19,
-   "p25": 4259,
-   "mediana": 4778
-  },
-  "ratio_mercado": 1.409,
-  "motivo": "precio normal (141 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-12T16:45:52.410222+00:00",
-  "marca": "Rolex",
   "titulo": "1996 Rolex GMT-Master 16700 Black Stainless Steel Date Oyster 40mm Watch Box",
   "total": 10897.87,
   "condicion": "Pre-owned - Excellent",
@@ -10948,5 +10931,22 @@
   },
   "ratio_mercado": 1.003,
   "motivo": "precio normal (100 % del cuartil bajo de 79230N)"
+ },
+ {
+  "fecha": "2026-12-15T01:32:53.690518+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Sky-Dweller 336938 42MM Green Fluted Jubilee 18K Yg Box Paper",
+  "total": 73000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880207117194",
+  "item_id": "v1|880207117194|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller 42 mm, oro amarillo 18k, bisel acanalado, esfera verde, brazalete Jubilee",
+   "referencia": "336938",
+   "precio_justo_usd": 68000,
+   "interesante": false,
+   "nota": "Precio pedido cercano al valor de mercado para esta referencia en oro amarillo con esfera verde; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido cercano al valor de mercado para esta referencia en oro amarillo con esfera verde; no hay descuento de al menos 15 %. (justo 68000)"
  }
 ]
