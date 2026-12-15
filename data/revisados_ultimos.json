@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-13T05:31:14.431304+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Hydronaut II Date Automatic Stainless Steel Watch",
-  "total": 2272.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820474173934",
-  "item_id": "v1|820474173934|0",
-  "triage": {
-   "modelo": "Tudor Hydronaut II Date (automático, acero)",
-   "referencia": "20020 (probable, confirmar caso y reverso)",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles."
-  },
-  "motivo": "triage: Precio pedido de US$2,272 con envío, cerca del valor de venta cerrada para este modelo en estado Good; no alcanza el 15 % de descuento. Confirmar referencia y caja/papeles. (justo 2400)"
- },
- {
-  "fecha": "2026-12-13T06:16:14.327580+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex Datejust 41mm White Two Tone Gold Stainless Steel - 126303 - B&Ps",
-  "total": 13500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307332744649",
-  "item_id": "v1|307332744649|0",
-  "referencia": "126303",
-  "mercado": {
-   "n": 21,
-   "p25": 14990,
-   "mediana": 15365
-  },
-  "ratio_mercado": 0.901,
-  "motivo": "precio normal (90 % del cuartil bajo de 126303)"
- },
- {
-  "fecha": "2026-12-13T06:16:14.327580+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Prince Oysterdate 72033-Authentic!",
-  "total": 1699.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206766461098",
-  "item_id": "v1|206766461098|0",
-  "referencia": "72033",
-  "mercado": {
-   "n": 3,
-   "p25": 1815,
-   "mediana": 1854
-  },
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate (acero y oro, bisel acanalado dorado, esfera champán con numerales romanos, ventana de fecha)",
-   "referencia": "72033",
-   "precio_justo_usd": 1900,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un 72033 bicolor en estado bueno con correa de cuero; no hay margen de 15 % y no se ven caja, papeles ni el reverso para verificar."
-  },
-  "motivo": "triage: Precio cercano al mercado para un 72033 bicolor en estado bueno con correa de cuero; no hay margen de 15 % y no se ven caja, papeles ni el reverso para verificar. (justo 1900)"
- },
- {
   "fecha": "2026-12-13T06:31:13.946399+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph Watch M79360N 10/26 BNIB",
@@ -10838,5 +10781,63 @@
   },
   "ratio_mercado": 0.943,
   "motivo": "precio normal (94 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-15T19:43:08.456731+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 126610LN BNIB 09/26",
+  "total": 15000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257899607079",
+  "item_id": "v1|257899607079|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 36,
+   "p25": 15650,
+   "mediana": 16150
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-15T19:43:08.456731+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31mm 278271 2021 Fullset 18k Rose gold & Stainless Steel",
+  "total": 15500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257899607081",
+  "item_id": "v1|257899607081|0",
+  "referencia": "278271",
+  "mercado": {
+   "n": 16,
+   "p25": 18940,
+   "mediana": 19550
+  },
+  "ratio_mercado": 0.818,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 14000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto de casi nuevo o sin uso (aún tiene el sello holográfico de panal en el cristal), pero la publicación dice 'Pre-owned - Excellent' y no enseña caja ni papeles"
+  },
+  "ratio_justo": 1.107,
+  "motivo": "precio normal segun revision (111 % del justo 14000)"
+ },
+ {
+  "fecha": "2026-12-15T19:43:08.456731+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yachtmaster 116680 Stainless Steel Mens Watch",
+  "total": 15649.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960316376872",
+  "item_id": "v1|960316376872|0",
+  "referencia": "116680",
+  "mercado": {
+   "n": 26,
+   "p25": 17690,
+   "mediana": 18642
+  },
+  "ratio_mercado": 0.885,
+  "motivo": "precio normal (88 % del cuartil bajo de 116680)"
  }
 ]
