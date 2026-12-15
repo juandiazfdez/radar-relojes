@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T00:31:53.080413+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ladies Oyster Perpetual Two Tone Bracelet Box & Papers SERVICED",
-  "total": 5495.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327507083056",
-  "item_id": "v1|327507083056|0",
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual bicolor (acero y oro amarillo), bisel acanalado, esfera champán, brazalete Jubilee",
-   "referencia": "67193 (probable, por la esfera y el bisel acanalado; no verificable en la foto)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Con caja y papeles se vende normalmente entre US$3.800 y 4.800; el precio pedido de US$5.496 está por encima del mercado."
-  },
-  "motivo": "triage: Con caja y papeles se vende normalmente entre US$3.800 y 4.800; el precio pedido de US$5.496 está por encima del mercado. (justo 4300)"
- },
- {
   "fecha": "2026-12-14T00:46:52.887556+00:00",
   "marca": "Rolex",
   "titulo": "New! Rolex Replacement OYSTER DATEJUST Watch Dial- Gold Tone with White Stones",
@@ -10816,5 +10799,22 @@
    "nota": "Precio pedido de US$9500 muy por encima del valor estimado para un Cartier de los años 30 en 18k, en condición Good. Sin firma ni número de caja visibles; verificar antes de cualquier oferta."
   },
   "motivo": "triage: Precio pedido de US$9500 muy por encima del valor estimado para un Cartier de los años 30 en 18k, en condición Good. Sin firma ni número de caja visibles; verificar antes de cualquier oferta. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-15T23:13:20.777057+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33 Steel Yellow Gold Ladies Watch W2BB0002 Box Card",
+  "total": 7500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257899762347",
+  "item_id": "v1|257899762347|0",
+  "referencia": "W2BB0002",
+  "mercado": {
+   "n": 9,
+   "p25": 7323,
+   "mediana": 7500
+  },
+  "ratio_mercado": 1.024,
+  "motivo": "precio normal (102 % del cuartil bajo de W2BB0002)"
  }
 ]
