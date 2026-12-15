@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T20:00:52.522388+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank American Automatic 18K Solid Gold 1990s-mid 2000's -W26031K2",
-  "total": 21900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880201148319",
-  "item_id": "v1|880201148319|0",
-  "triage": {
-   "modelo": "Cartier Tank Américaine automática en oro 18K con brazalete (generación 1990s-2000s)",
-   "referencia": "W26031K2",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$21.900 muy por encima del valor de venta cerrada estimado (~US$15.000) para oro 18K con brazalete; la referencia exacta y el estado no están verificados en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$21.900 muy por encima del valor de venta cerrada estimado (~US$15.000) para oro 18K con brazalete; la referencia exacta y el estado no están verificados en la foto. (justo 15000)"
- },
- {
-  "fecha": "2026-12-12T20:00:52.522388+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere WGPN0059",
-  "total": 24300.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840215457411",
-  "item_id": "v1|840215457411|0",
-  "referencia": "WGPN0059",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, oro amarillo con brazalete integrado, cuarzo",
-   "referencia": "WGPN0059 (según título; no verificable en la imagen)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio pedido de US$24,300 muy por encima del valor de mercado de esta Panthère en oro amarillo, incluso nueva con caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$24,300 muy por encima del valor de mercado de esta Panthère en oro amarillo, incluso nueva con caja y papeles. (justo 12000)"
- },
- {
-  "fecha": "2026-12-12T20:31:02.322428+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II Root Beer 126711CHNR 2024 Full Set Box Papers",
-  "total": 21157.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920248256990",
-  "item_id": "v1|920248256990|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 94,
-   "p25": 20499,
-   "mediana": 21589
-  },
-  "ratio_mercado": 1.032,
-  "motivo": "precio normal (103 % del cuartil bajo de 126711CHNR)"
- },
- {
   "fecha": "2026-12-12T20:31:02.322428+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner 18k Yellow Gold/Steel Serti Diamond/Sapphire 40mm Watch 16803",
@@ -10972,5 +10915,56 @@
    "nota": "Modelo de chapado de oro (vermeil) de cuarzo, que se vende usado por unos US$500-800; el precio pedido de US$4329 está muy por encima del mercado."
   },
   "motivo": "triage: Modelo de chapado de oro (vermeil) de cuarzo, que se vende usado por unos US$500-800; el precio pedido de US$4329 está muy por encima del mercado. (justo 650)"
+ },
+ {
+  "fecha": "2026-12-15T09:18:10.624712+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX MENS DATEJUST 1601 AQUA BLUE 18K WHITE GOLD STEEL BLACK LEATHER WATCH",
+  "total": 4899.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880208088800",
+  "item_id": "v1|880208088800|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm, acero con bisel de oro blanco 18k estriado, esfera azul aqua (posiblemente no original)",
+   "referencia": "1601",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Ref. 1601 de los años 70 en buen estado, pero la esfera azul y la correa de piel parecen no originales, lo que reduce el valor frente a una versión con esfera de fábrica. El precio pedido queda por encima de esa estimación."
+  },
+  "motivo": "triage: Ref. 1601 de los años 70 en buen estado, pero la esfera azul y la correa de piel parecen no originales, lo que reduce el valor frente a una versión con esfera de fábrica. El precio pedido queda por encima de esa estimación. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-15T09:18:10.624712+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Panthère Vendome Two-Tone 18k gold and Stainless Steel",
+  "total": 3500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407434735240",
+  "item_id": "v1|407434735240|0",
+  "triage": {
+   "modelo": "Cartier Panthère Vendôme (bicolor acero y oro, cuarzo, esfera blanca con números romanos)",
+   "referencia": null,
+   "precio_justo_usd": 1400,
+   "interesante": false,
+   "nota": "El precio pedido de US$3500 está muy por encima del valor de mercado para un Vendôme bicolor de cuarzo en estado Good; el título de oro 18k no se aprecia claramente en la foto y podría tratarse de chapado o vermeil."
+  },
+  "motivo": "triage: El precio pedido de US$3500 está muy por encima del valor de mercado para un Vendôme bicolor de cuarzo en estado Good; el título de oro 18k no se aprecia claramente en la foto y podría tratarse de chapado o vermeil. (justo 1400)"
+ },
+ {
+  "fecha": "2026-12-15T09:18:10.624712+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Ceramic Blue 79210CNU VCARB F1 Team Issued  100 Made ULTRA RARE",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880208089865",
+  "item_id": "v1|880208089865|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Ceramic Blue (bisel de cerámica negra, esfera azul, correa de caucho negra con costuras azules)",
+   "referencia": "79210CNU (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado. El 'F1 Team Issued, 100 made' no está verificado y no justifica el precio; las piezas de equipo rara vez salen a la venta pública."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado. El 'F1 Team Issued, 100 made' no está verificado y no justifica el precio; las piezas de equipo rara vez salen a la venta pública. (justo 3800)"
  }
 ]
