@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T16:30:51.735900+00:00",
-  "marca": "Rolex",
-  "titulo": "2000 Rolex Explorer II 16570 - Box and Papers",
-  "total": 9075.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920247730881",
-  "item_id": "v1|920247730881|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 37,
-   "p25": 8395,
-   "mediana": 8990
-  },
-  "ratio_mercado": 1.081,
-  "motivo": "precio normal (108 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-12-12T16:30:51.735900+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 40 mm 116610LN Pre-owned Box & Papers 2020",
-  "total": 12110.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138003211851",
-  "item_id": "v1|138003211851|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 61,
-   "p25": 12650,
-   "mediana": 13448
-  },
-  "ratio_mercado": 0.957,
-  "motivo": "precio normal (96 % del cuartil bajo de 116610LN)"
- },
- {
-  "fecha": "2026-12-12T16:30:51.735900+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex DATEJUST 41mm 2025 FULL SET - 18K WG Fluted Jubilee 126334 Box Papers",
-  "total": 14997.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960303793891",
-  "item_id": "v1|960303793891|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 1,
-   "p25": 10389,
-   "mediana": 10389
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 Oystersteel con bisel acanalado de oro blanco, brazalete Jubilee, esfera gris (slate)",
-   "referencia": "126334",
-   "precio_justo_usd": 14500,
-   "interesante": false,
-   "nota": "El precio pedido está en línea con el mercado secundario. El título dice 18K WG completo, pero la 126334 es acero con bisel de oro blanco, así que conviene verificar el material."
-  },
-  "motivo": "triage: El precio pedido está en línea con el mercado secundario. El título dice 18K WG completo, pero la 126334 es acero con bisel de oro blanco, así que conviene verificar el material. (justo 14500)"
- },
- {
   "fecha": "2026-12-12T16:45:52.410222+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 18K/Stainless Steel Watch 69173",
@@ -10954,5 +10897,56 @@
   },
   "ratio_mercado": 1.118,
   "motivo": "precio normal (112 % del cuartil bajo de 68278)"
+ },
+ {
+  "fecha": "2026-12-15T01:17:54.176120+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 114060 - No Date ",
+  "total": 10860.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336942715537",
+  "item_id": "v1|336942715537|0",
+  "referencia": "114060",
+  "mercado": {
+   "n": 45,
+   "p25": 11800,
+   "mediana": 12500
+  },
+  "ratio_mercado": 0.92,
+  "motivo": "precio normal (92 % del cuartil bajo de 114060)"
+ },
+ {
+  "fecha": "2026-12-15T01:17:54.176120+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Datejust 31, 68278, Yellow Gold, Champagne Dial, President Brac...",
+  "total": 21058.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206770078698",
+  "item_id": "v1|206770078698|0",
+  "referencia": "68278",
+  "mercado": {
+   "n": 39,
+   "p25": 20000,
+   "mediana": 21990
+  },
+  "ratio_mercado": 1.053,
+  "motivo": "precio normal (105 % del cuartil bajo de 68278)"
+ },
+ {
+  "fecha": "2026-12-15T01:17:54.176120+00:00",
+  "marca": "Tudor",
+  "titulo": "2019 TUDOR Heritage Black Bay 79230N Automatic Men's Watch 41MM With Full set",
+  "total": 3275.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820482530955",
+  "item_id": "v1|820482530955|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 22,
+   "p25": 3265,
+   "mediana": 3475
+  },
+  "ratio_mercado": 1.003,
+  "motivo": "precio normal (100 % del cuartil bajo de 79230N)"
  }
 ]
