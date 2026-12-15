@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T18:45:52.643563+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 Tudor Black Bay Chrono 'Carbon 25' 79377KN",
-  "total": 8195.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820472241190",
-  "item_id": "v1|820472241190|0",
-  "referencia": "79377KN",
-  "mercado": {
-   "n": 16,
-   "p25": 7760,
-   "mediana": 8270
-  },
-  "ratio_mercado": 1.056,
-  "motivo": "precio normal (106 % del cuartil bajo de 79377KN)"
- },
- {
-  "fecha": "2026-12-12T19:00:51.748145+00:00",
-  "marca": "Rolex",
-  "titulo": "1986 Rolex 36mm DateJust 18K Gold / Steel Watch with White Roman Dial. (16013)",
-  "total": 8995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287795529277",
-  "item_id": "v1|287795529277|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 15,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 5.941,
-  "motivo": "precio normal (594 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-12T19:00:51.748145+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 Steel Rainbow Diamond Iced Out Jubilee Watch +Card '17 126300",
-  "total": 19300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147726409057",
-  "item_id": "v1|147726409057|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 20,
-   "p25": 9854,
-   "mediana": 10208
-  },
-  "ratio_mercado": 1.959,
-  "motivo": "precio normal (196 % del cuartil bajo de 126300)"
- },
- {
   "fecha": "2026-12-12T19:00:51.748145+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 36mm DateJust 18K Gold / Steel Watch with Champagne Diamond Dial. (16233)",
@@ -10966,5 +10915,62 @@
   },
   "ratio_mercado": 1.062,
   "motivo": "precio normal (106 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-15T05:02:53.944096+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 14010M Blue 3-6-9 Dial, Serviced, 1 Year Warranty, 34mm",
+  "total": 4315.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227662513363",
+  "item_id": "v1|227662513363|0",
+  "referencia": "14010M",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Air-King (esfera azul, bisel engomado tipo Oyster, 34 mm)",
+   "referencia": "14010M",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio pedido de US$4315 con envío, algo por encima de la venta típica para esta referencia en condición Good. No cumple el umbral de 15 % por debajo del valor."
+  },
+  "motivo": "triage: Precio pedido de US$4315 con envío, algo por encima de la venta típica para esta referencia en condición Good. No cumple el umbral de 15 % por debajo del valor. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-15T05:02:53.944096+00:00",
+  "marca": "Rolex",
+  "titulo": "2016 Rolex GMT-Master II Batman 116710BLNR 40mm Mint Fullset",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336942899467",
+  "item_id": "v1|336942899467|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 52,
+   "p25": 15900,
+   "mediana": 16202
+  },
+  "ratio_mercado": 1.038,
+  "motivo": "precio normal (104 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-15T05:02:53.944096+00:00",
+  "marca": "Cartier",
+  "titulo": "2015 Cartier Ballon Bleu Box & Paper W6920046",
+  "total": 4005.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377734040685",
+  "item_id": "v1|377734040685|0",
+  "referencia": "W6920046",
+  "mercado": {
+   "n": 28,
+   "p25": 4285,
+   "mediana": 4624
+  },
+  "ratio_mercado": 0.935,
+  "motivo": "precio normal (93 % del cuartil bajo de W6920046)"
  }
 ]
