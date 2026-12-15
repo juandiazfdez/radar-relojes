@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-12T19:30:52.238422+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust Midsize Steel White Gold Ladies Watch 278274 Box Card",
-  "total": 11490.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336939966852",
-  "item_id": "v1|336939966852|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 26,
-   "p25": 13950,
-   "mediana": 14410
-  },
-  "ratio_mercado": 0.824,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 10200,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Excelente según el vendedor, aparentemente casi sin uso; las fotos de dealer no muestran desgaste visible"
-  },
-  "motivo": "Claude descarto: El precio pedido de US$11,490 está por encima de lo que esta referencia cierra realmente. Las ventas cerradas de la 278274 con esfera blanca romana, de 2021 y con caja y tarjeta, rondan US$9,800-10,800. No hay margen para reventa.; La mediana de comparables (14,410) son precios pedidos e inflados, y no justifican pagar 11,490. Las ventas reales están bastante por debajo."
- },
- {
-  "fecha": "2026-12-12T19:30:52.238422+00:00",
-  "marca": "Rolex",
   "titulo": "2000 Rolex Lady-Datejust  79173 Champagne Stick Two-Tone Jubilee Box & Papers",
   "total": 7299.0,
   "condicion": "Pre-owned - Good",
@@ -10978,5 +10955,22 @@
    "nota": "La foto muestra solo la caja vacía, no un President 69188; el reloj no está incluido. Como caja suelta, US$180 está muy por encima de su valor."
   },
   "motivo": "triage: La foto muestra solo la caja vacía, no un President 69188; el reloj no está incluido. Como caja suelta, US$180 está muy por encima de su valor. (justo 70)"
+ },
+ {
+  "fecha": "2026-12-15T06:18:10.610498+00:00",
+  "marca": "Tudor",
+  "titulo": "Super Rare Limited! Meta X Tudor Black Bay Chrono M79360N 2026",
+  "total": 14625.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267872951536",
+  "item_id": "v1|267872951536|0",
+  "referencia": "M79360N",
+  "mercado": {
+   "n": 29,
+   "p25": 4894,
+   "mediana": 5595
+  },
+  "ratio_mercado": 2.988,
+  "motivo": "precio normal (299 % del cuartil bajo de M79360N)"
  }
 ]
