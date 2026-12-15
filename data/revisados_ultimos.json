@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-12T18:15:52.424850+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Precision Steel Watch",
-  "total": 3727.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820472177889",
-  "item_id": "v1|820472177889|0",
-  "triage": {
-   "modelo": "Rolex Oyster Precision (acero, esfera plateada, indices de bastón, bisel liso, correa de piel)",
-   "referencia": "Probablemente 6426 o similar de la era 1960-70 (no verificable en la foto)",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Vintage hand-wound de acero, sin caja ni papeles visibles y con estado 'Good'; el precio pedido de US$3727 queda muy por encima del valor de venta real."
-  },
-  "motivo": "triage: Vintage hand-wound de acero, sin caja ni papeles visibles y con estado 'Good'; el precio pedido de US$3727 queda muy por encima del valor de venta real. (justo 2000)"
- },
- {
-  "fecha": "2026-12-12T18:15:52.424850+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 Steel Watch",
-  "total": 6226.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820472177350",
-  "item_id": "v1|820472177350|0",
-  "triage": {
-   "modelo": "Rolex Datejust Turn-O-Graph (vintage, 36 mm, acero, brazalete jubilee, esfera plateada)",
-   "referencia": "1625 (probable; verificar número de serie y bisel)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido cerca del valor de mercado para un 1625 en buen estado; sin descuento claro de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cerca del valor de mercado para un 1625 en buen estado; sin descuento claro de al menos 15 %. (justo 6000)"
- },
- {
-  "fecha": "2026-12-12T18:15:52.424850+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller 336934 Stainless Steel / 18K White Gold 42mm",
-  "total": 25600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336939897018",
-  "item_id": "v1|336939897018|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller (acero y oro blanco 18K, brazalete Jubilee, esfera oscura)",
-   "referencia": "336934",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de venta cerrada para esta referencia en condición usada; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de venta cerrada para esta referencia en condición usada; no hay descuento de al menos 15 %. (justo 26000)"
- },
- {
-  "fecha": "2026-12-12T18:15:52.424850+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Chronograph 18K gold & SS 41mm Full Set M79363N-0001",
   "total": 5100.0,
@@ -10966,5 +10915,62 @@
    "nota": "Precio pedido US$6530 supera el valor de venta cerrada estimado para acero con caja y papeles; la foto muestra la correa separada, conviene verificar el estado y la referencia."
   },
   "motivo": "triage: Precio pedido US$6530 supera el valor de venta cerrada estimado para acero con caja y papeles; la foto muestra la correa separada, conviene verificar el estado y la referencia. (justo 5900)"
+ },
+ {
+  "fecha": "2026-12-15T03:32:53.561969+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Diver Black ADLC 42mm WSCA0006 3729 Rubber Automatic",
+  "total": 4364.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960313709362",
+  "item_id": "v1|960313709362|0",
+  "referencia": "WSCA0006",
+  "mercado": {
+   "n": 1,
+   "p25": 4583,
+   "mediana": 4583
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver Black DLC 42 mm (automático, correa de caucho)",
+   "referencia": "WSCA0006",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio ~27 % bajo el mercado de referencia, un descuento tan grande en un modelo muy falsificado exige verificar autenticidad, caja y papeles antes de considerarlo."
+  },
+  "motivo": "triage: Precio ~27 % bajo el mercado de referencia, un descuento tan grande en un modelo muy falsificado exige verificar autenticidad, caja y papeles antes de considerarlo. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-15T03:32:53.561969+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 37mm 79000N-0001 | November 2026 Full Set",
+  "total": 4450.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/900171243714",
+  "item_id": "v1|900171243714|0",
+  "referencia": "79000N-0001",
+  "mercado": {
+   "n": 6,
+   "p25": 4080,
+   "mediana": 4349
+  },
+  "ratio_mercado": 1.091,
+  "motivo": "precio normal (109 % del cuartil bajo de 79000N-0001)"
+ },
+ {
+  "fecha": "2026-12-15T03:32:53.561969+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 39mm 79030N | February 2019 Complete Set",
+  "total": 4120.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900171241214",
+  "item_id": "v1|900171241214|0",
+  "referencia": "79030N",
+  "mercado": {
+   "n": 8,
+   "p25": 3995,
+   "mediana": 4013
+  },
+  "ratio_mercado": 1.031,
+  "motivo": "precio normal (103 % del cuartil bajo de 79030N)"
  }
 ]
