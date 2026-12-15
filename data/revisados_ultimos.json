@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T19:30:52.238422+00:00",
-  "marca": "Tudor",
-  "titulo": "New 2026 Tudor 1926 Black 12/26 Ref# 91450",
-  "total": 2348.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257895938154",
-  "item_id": "v1|257895938154|0",
-  "referencia": "91450",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor 1926 36 mm, esfera negra, brazalete Jubilee, nuevo con caja y papeles",
-   "referencia": "M91450 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "Precio pedido de US$2348 es solo ~6 % bajo mi estimación de mercado gris para nuevo con papeles; no cumple el umbral del 15 %. Verificar la referencia y la fecha de los papeles (12/26)."
-  },
-  "motivo": "triage: Precio pedido de US$2348 es solo ~6 % bajo mi estimación de mercado gris para nuevo con papeles; no cumple el umbral del 15 %. Verificar la referencia y la fecha de los papeles (12/26). (justo 2500)"
- },
- {
-  "fecha": "2026-12-12T19:45:52.657044+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 18k Yellow Gold Silver Diamond/Ruby Ladies 26mm Watch L 69178",
-  "total": 13400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117566811831",
-  "item_id": "v1|117566811831|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 6000
-  },
-  "ratio_mercado": 2.459,
-  "motivo": "precio normal (246 % del cuartil bajo de 69178)"
- },
- {
   "fecha": "2026-12-12T19:45:52.657044+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust President 18k Yellow Gold Blue Diamond Ladies 26mm Watch R 69178",
@@ -10972,5 +10932,39 @@
    "nota": "El precio pedido supera la estimación de venta cerrada para esta referencia; en la foto la esfera parece lisa, así que conviene verificar el dial hobnail y el set completo."
   },
   "motivo": "triage: El precio pedido supera la estimación de venta cerrada para esta referencia; en la foto la esfera parece lisa, así que conviene verificar el dial hobnail y el set completo. (justo 8500)"
+ },
+ {
+  "fecha": "2026-12-15T08:03:11.020841+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Mossanite Diamond Watch",
+  "total": 1000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407434603763",
+  "item_id": "v1|407434603763|0",
+  "triage": {
+   "modelo": "Cartier Santos (estilo cuadrado) con bisel y brazalete de moissanita, personalizado (posible modificación de terceros)",
+   "referencia": null,
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "Aspecto de Santos con pavé de moissanita, no de diamante original de fábrica; el título es impreciso, no indica referencia ni autenticidad, y el precio no muestra un descuento claro frente a su valor real."
+  },
+  "motivo": "triage: Aspecto de Santos con pavé de moissanita, no de diamante original de fábrica; el título es impreciso, no indica referencia ni autenticidad, y el precio no muestra un descuento claro frente a su valor real. (justo 900)"
+ },
+ {
+  "fecha": "2026-12-15T08:03:11.020841+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos FXD Chronograph Alinghi Red Bull 25807KN Box + Papers",
+  "total": 3850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138009385196",
+  "item_id": "v1|138009385196|0",
+  "referencia": "25807KN",
+  "mercado": {
+   "n": 7,
+   "p25": 3595,
+   "mediana": 4000
+  },
+  "ratio_mercado": 1.071,
+  "motivo": "precio normal (107 % del cuartil bajo de 25807KN)"
  }
 ]
