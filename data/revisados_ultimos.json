@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T16:15:52.304086+00:00",
-  "marca": "Rolex",
-  "titulo": "2009 Rolex Cosmograph Daytona 116520 - Box and Papers - 888 Serial",
-  "total": 25950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920247693623",
-  "item_id": "v1|920247693623|0",
-  "referencia": "116520",
-  "mercado": {
-   "n": 22,
-   "p25": 21413,
-   "mediana": 22883
-  },
-  "ratio_mercado": 1.212,
-  "motivo": "precio normal (121 % del cuartil bajo de 116520)"
- },
- {
-  "fecha": "2026-12-12T16:15:52.304086+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust 279160",
-  "total": 8400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407427135873",
-  "item_id": "v1|407427135873|0",
-  "referencia": "279160",
-  "mercado": {
-   "n": 1,
-   "p25": 8995,
-   "mediana": 8995
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 28 mm, acero Oystersteel con brazalete Jubilee",
-   "referencia": "279160",
-   "precio_justo_usd": 7000,
-   "interesante": false,
-   "nota": "Precio pedido de US$8.400 por encima del mercado secundario para esta referencia en estado Good; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$8.400 por encima del mercado secundario para esta referencia en estado Good; no es una oportunidad. (justo 7000)"
- },
- {
-  "fecha": "2026-12-12T16:15:52.304086+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840215094534",
-  "item_id": "v1|840215094534|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée bicolor (acero y oro amarillo)",
-   "referencia": null,
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5500 muy por encima del valor de venta real de un Santos Galbée bicolor usado en buen estado; la referencia no es verificable en la imagen."
-  },
-  "motivo": "triage: Precio pedido de US$5500 muy por encima del valor de venta real de un Santos Galbée bicolor usado en buen estado; la referencia no es verificable en la imagen. (justo 3000)"
- },
- {
   "fecha": "2026-12-12T16:30:51.735900+00:00",
   "marca": "Rolex",
   "titulo": "Vintage Rolex 14k Yellow Gold 33mm Mechanical Hand Winding Dress Wrist Watch",
@@ -10960,5 +10903,56 @@
   },
   "ratio_mercado": 1.132,
   "motivo": "precio normal (113 % del cuartil bajo de 16610T)"
+ },
+ {
+  "fecha": "2026-12-15T00:32:54.027474+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Rootbeer Mint Complete Set 18k Everrose Gold 126715CHNR",
+  "total": 42750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960313221649",
+  "item_id": "v1|960313221649|0",
+  "referencia": "126715CHNR",
+  "mercado": {
+   "n": 32,
+   "p25": 44065,
+   "mediana": 45950
+  },
+  "ratio_mercado": 0.97,
+  "motivo": "precio normal (97 % del cuartil bajo de 126715CHNR)"
+ },
+ {
+  "fecha": "2026-12-15T00:32:54.027474+00:00",
+  "marca": "Rolex",
+  "titulo": "Coming! - Rolex Datejust 31, Mother of Pearl Roman Dial, Steel & Gold, 68273",
+  "total": 12123.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/366882237088",
+  "item_id": "v1|366882237088|0",
+  "referencia": "68273",
+  "mercado": {
+   "n": 32,
+   "p25": 7970,
+   "mediana": 8398
+  },
+  "ratio_mercado": 1.521,
+  "motivo": "precio normal (152 % del cuartil bajo de 68273)"
+ },
+ {
+  "fecha": "2026-12-15T00:32:54.027474+00:00",
+  "marca": "Tudor",
+  "titulo": "Complete Set BB 58 Tudor Black Bay Fifty-Eight 79030N",
+  "total": 3850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960313212758",
+  "item_id": "v1|960313212758|0",
+  "referencia": "79030N",
+  "mercado": {
+   "n": 8,
+   "p25": 3995,
+   "mediana": 4013
+  },
+  "ratio_mercado": 0.964,
+  "motivo": "precio normal (96 % del cuartil bajo de 79030N)"
  }
 ]
