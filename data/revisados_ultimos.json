@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T00:01:53.329312+00:00",
-  "marca": "Rolex",
-  "titulo": "*1989 Men's Rolex 34mm Date Two Tone 18K Yellow Gold / Stainless Steel Watch wit",
-  "total": 7500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287797285610",
-  "item_id": "v1|287797285610|0",
-  "triage": {
-   "modelo": "Rolex Datejust bicolor (acero y oro amarillo 18k), bisel acanalado, esfera champán, brazalete Jubilee",
-   "referencia": "16013 (probable; podría ser 16233 según la fecha)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "El precio pedido de US$7,500 supera con holgura lo que se vende un Datejust bicolor de esta generación en condición buena; no hay descuento para la compra."
-  },
-  "motivo": "triage: El precio pedido de US$7,500 supera con holgura lo que se vende un Datejust bicolor de esta generación en condición buena; no hay descuento para la compra. (justo 4500)"
- },
- {
-  "fecha": "2026-12-14T00:16:53.191702+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Date 34mm Silver On Silver Stainless Steel W/ Papers",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147728254108",
-  "item_id": "v1|147728254108|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date 34 mm (acero, esfera plateada, brazalete Jubilee)",
-   "referencia": "15200 (probable, no verificable en la foto)",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio 13 % por debajo de un estimado conservador; no alcanza el umbral del 15 %. Referencia y generación no confirmadas con la imagen; requiere verificar autenticidad y papeles."
-  },
-  "motivo": "triage: Precio 13 % por debajo de un estimado conservador; no alcanza el umbral del 15 %. Referencia y generación no confirmadas con la imagen; requiere verificar autenticidad y papeles. (justo 6000)"
- },
- {
   "fecha": "2026-12-14T00:31:53.080413+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Ladies Oyster Perpetual Two Tone Bracelet Box & Papers SERVICED",
@@ -10816,5 +10782,39 @@
    "nota": "Precio pedido de US$4100 queda por encima del valor de venta cerrada estimado para un usado en buen estado con caja y papeles; no cumple el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido de US$4100 queda por encima del valor de venta cerrada estimado para un usado en buen estado con caja y papeles; no cumple el umbral del 15 %. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-15T22:58:21.226311+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 28mm 18K Rose Gold Watch Ref. 3007 W6900256 Quartz Leather",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336943932147",
+  "item_id": "v1|336943932147|0",
+  "referencia": "3007",
+  "mercado": {
+   "n": 6,
+   "p25": 6900,
+   "mediana": 16794
+  },
+  "ratio_mercado": 0.87,
+  "motivo": "precio normal (87 % del cuartil bajo de 3007)"
+ },
+ {
+  "fecha": "2026-12-15T22:58:21.226311+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier vintage 1930s 18k bracelet watch with original expandable bracelet",
+  "total": 9500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327510253324",
+  "item_id": "v1|327510253324|0",
+  "triage": {
+   "modelo": "Reloj de pulsera vintage de oro amarillo, años 1930, estilo Cartier (cuerpo redondo, esfera blanca con numerales romanos, brazalete flexible de eslabones). Autenticidad y firma no verificables en la foto",
+   "referencia": null,
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Precio pedido de US$9500 muy por encima del valor estimado para un Cartier de los años 30 en 18k, en condición Good. Sin firma ni número de caja visibles; verificar antes de cualquier oferta."
+  },
+  "motivo": "triage: Precio pedido de US$9500 muy por encima del valor estimado para un Cartier de los años 30 en 18k, en condición Good. Sin firma ni número de caja visibles; verificar antes de cualquier oferta. (justo 5500)"
  }
 ]
