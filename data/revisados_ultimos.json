@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T17:15:52.458638+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date President 228235 Chocolate Baguette Diamond 18K 40mm Box Papers",
-  "total": 51188.82,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267870825652",
-  "item_id": "v1|267870825652|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 47,
-   "p25": 52999,
-   "mediana": 56900
-  },
-  "ratio_mercado": 0.966,
-  "motivo": "precio normal (97 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-12T17:15:52.458638+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust President 18k Yellow Gold MOP Diamond Ladies 31mm Watch '81 6827",
-  "total": 21650.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366877436153",
-  "item_id": "v1|366877436153|0",
-  "referencia": "6827",
-  "mercado": {
-   "n": 17,
-   "p25": 6215,
-   "mediana": 12938
-  },
-  "ratio_mercado": 3.484,
-  "motivo": "precio normal (348 % del cuartil bajo de 6827)"
- },
- {
-  "fecha": "2026-12-12T17:15:52.458638+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos LHD 25610TNL 42mm Titanium Automatic Jubilee Bracelet Included",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960303923796",
-  "item_id": "v1|960303923796|0",
-  "triage": {
-   "modelo": "Tudor Pelagos LHD (corona a la izquierda), caja de titanio",
-   "referencia": "25610TNL",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra."
-  },
-  "motivo": "triage: Precio cercano al mercado para esta referencia con caja y papeles; el brazalete Jubilee no es el original de la 25610TNL, así que verificar la pieza antes de considerar la compra. (justo 3900)"
- },
- {
   "fecha": "2026-12-12T17:45:51.814742+00:00",
   "marca": "Rolex",
   "titulo": "Naked 1966 1601 Rolex Oyster Perpetual two-tone Datejust 36mm",
@@ -10948,5 +10897,56 @@
    "nota": "Reloj de producción actual que se vende usado por US$4,350, por encima del retail (~US$3,800-4,000) y muy por encima del mercado gris para un Tudor con caja y papeles."
   },
   "motivo": "triage: Reloj de producción actual que se vende usado por US$4,350, por encima del retail (~US$3,800-4,000) y muy por encima del mercado gris para un Tudor con caja y papeles. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-15T02:17:53.849579+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Sea-Dweller 126600 Box & Papers",
+  "total": 13999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940169989983",
+  "item_id": "v1|940169989983|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 56,
+   "p25": 12775,
+   "mediana": 13891
+  },
+  "ratio_mercado": 1.096,
+  "motivo": "precio normal (110 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-15T02:17:53.849579+00:00",
+  "marca": "Cartier",
+  "titulo": "Authentic Santos De Cartier Red Watch Box Cloth Fitting White",
+  "total": 207.98,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117568311714",
+  "item_id": "v1|117568311714|0",
+  "triage": {
+   "modelo": "Caja vacía Cartier (estuche de reloj Santos de Cartier, piel roja con repujado dorado)",
+   "referencia": null,
+   "precio_justo_usd": 80,
+   "interesante": false,
+   "nota": "Solo es la caja vacía, sin reloj. Usada, con forro blanco, se vende por unos 50-100 USD, así que 208 USD está muy por encima."
+  },
+  "motivo": "triage: Solo es la caja vacía, sin reloj. Usada, con forro blanco, se vende por unos 50-100 USD, así que 208 USD está muy por encima. (justo 80)"
+ },
+ {
+  "fecha": "2026-12-15T02:17:53.849579+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay S&G 79733N 41mm Automatic – Steel & Gold – Box & Card",
+  "total": 3820.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820482714044",
+  "item_id": "v1|820482714044|0",
+  "referencia": "79733N",
+  "mercado": {
+   "n": 5,
+   "p25": 4097,
+   "mediana": 4500
+  },
+  "ratio_mercado": 0.932,
+  "motivo": "precio normal (93 % del cuartil bajo de 79733N)"
  }
 ]
