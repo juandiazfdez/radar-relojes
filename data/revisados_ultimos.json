@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-13T11:16:25.390064+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Men's Rolex Oyster Date 1500, 1969, Tropical Patina Dial, Caliber 1560, ",
-  "total": 4095.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227660043088",
-  "item_id": "v1|227660043088|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (34 mm, acero, esfera tropical)",
-   "referencia": "1500",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Ref. 1500 de finales de los 60 con esfera tropical; el precio pedido de US$4095 está por encima del valor de venta cerrada, y el calibre 1560 del título conviene verificarlo."
-  },
-  "motivo": "triage: Ref. 1500 de finales de los 60 con esfera tropical; el precio pedido de US$4095 está por encima del valor de venta cerrada, y el calibre 1560 del título conviene verificarlo. (justo 3400)"
- },
- {
-  "fecha": "2026-12-13T11:46:25.033186+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oysterdate 6694, Silver Linen Dial, Caliber 1225, Oyster Bracelet, 34mm",
-  "total": 3525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227660125233",
-  "item_id": "v1|227660125233|0",
-  "referencia": "6694",
-  "mercado": {
-   "n": 14,
-   "p25": 3499,
-   "mediana": 3950
-  },
-  "ratio_mercado": 1.007,
-  "motivo": "precio normal (101 % del cuartil bajo de 6694)"
- },
- {
   "fecha": "2026-12-13T13:01:25.342039+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex GMT-Master II “Bruce Wayne” – 126710GRNR Grey & Black",
@@ -10845,5 +10811,45 @@
   },
   "ratio_mercado": 1.146,
   "motivo": "precio normal (115 % del cuartil bajo de 79833MN)"
+ },
+ {
+  "fecha": "2026-12-15T20:13:08.150199+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthère Jumbo 183957 29mm Steel 18K Yellow Gold Quartz Date Two-Tone",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880206489358",
+  "item_id": "v1|880206489358|0",
+  "triage": {
+   "modelo": "Cartier Panthère Jumbo (quartz, bisel cuadrado, esfera plateada)",
+   "referencia": "183957 (según el título; la foto muestra acero, no bicolor)",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "El título dice bicolor acero/oro 18K, pero la foto muestra caja y brazalete de acero; el bicolor valdría más, así que hay que verificar el material. Aun así, US$6,500 no está al menos 15% bajo el valor de venta real."
+  },
+  "motivo": "triage: El título dice bicolor acero/oro 18K, pero la foto muestra caja y brazalete de acero; el bicolor valdría más, así que hay que verificar el material. Aun así, US$6,500 no está al menos 15% bajo el valor de venta real. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-15T20:13:08.150199+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Cougar 1180 Round Two Tone 33mm Quartz Watch w/New Battery Please read",
+  "total": 999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227662043137",
+  "item_id": "v1|227662043137|0",
+  "referencia": "1180",
+  "mercado": {
+   "n": 1,
+   "p25": 2850,
+   "mediana": 2850
+  },
+  "triage": {
+   "modelo": "Cartier Cougar, cuarzo bicolor (acero y oro) 33 mm",
+   "referencia": "1180 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 1100,
+   "interesante": false,
+   "nota": "Cuarzo bicolor de caja redonda, sin caja ni papeles visibles. Precio pedido cerca del valor de mercado, sin margen de 15 %. El 'please read' sugiere posibles problemas de funcionamiento o estado."
+  },
+  "motivo": "triage: Cuarzo bicolor de caja redonda, sin caja ni papeles visibles. Precio pedido cerca del valor de mercado, sin margen de 15 %. El 'please read' sugiere posibles problemas de funcionamiento o estado. (justo 1100)"
  }
 ]
