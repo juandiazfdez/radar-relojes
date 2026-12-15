@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T15:30:52.058972+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR 1926 w/ Box and COA (Papers)",
-  "total": 2520.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920247605999",
-  "item_id": "v1|920247605999|0",
-  "triage": {
-   "modelo": "Tudor 1926 acero, esfera plateada, brazalete de acero, con caja y papeles",
-   "referencia": "91650 (probable, verificar tamaño y número en el reverso)",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado secundario con caja y papeles; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado secundario con caja y papeles; no hay descuento de al menos 15 %. (justo 2600)"
- },
- {
-  "fecha": "2026-12-12T15:45:52.517354+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER Tank Américaine Large | WSTA0045 | Box & 1-Year Seller Warranty",
-  "total": 6295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257895665159",
-  "item_id": "v1|257895665159|0",
-  "referencia": "WSTA0045",
-  "mercado": {
-   "n": 1,
-   "p25": 6000,
-   "mediana": 6000
-  },
-  "triage": {
-   "modelo": "Cartier Tank Américaine Large (esfera plateada, numerales romanos, correa de cuero azul, caja de acero)",
-   "referencia": "WSTA0045",
-   "precio_justo_usd": 5600,
-   "interesante": false,
-   "nota": "Precio pedido de US$6295 con envío queda por encima de lo que este modelo de acero con caja y papeles suele cerrar en el mercado secundario de EE. UU."
-  },
-  "motivo": "triage: Precio pedido de US$6295 con envío queda por encima de lo que este modelo de acero con caja y papeles suele cerrar en el mercado secundario de EE. UU. (justo 5600)"
- },
- {
-  "fecha": "2026-12-12T16:00:51.686614+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 116610 LN Black Ceramic Stainless Steel 40mm Oyster Watch",
-  "total": 11407.87,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960303731370",
-  "item_id": "v1|960303731370|0",
-  "referencia": "116610",
-  "mercado": {
-   "n": 44,
-   "p25": 12300,
-   "mediana": 12610
-  },
-  "ratio_mercado": 0.927,
-  "motivo": "precio normal (93 % del cuartil bajo de 116610)"
- },
- {
   "fecha": "2026-12-12T16:00:51.686614+00:00",
   "marca": "Rolex",
   "titulo": "Rolex DateJust 78273 Champagne Diamond Jubilee 18K Steel 31mm Watch Box Papers",
@@ -10966,5 +10909,56 @@
    "nota": "El precio pedido supera con creces el valor de mercado para esta referencia. La denominación '100 Years Anniversary' no corresponde a una edición oficial de Rolex, así que el listado es engañoso."
   },
   "motivo": "triage: El precio pedido supera con creces el valor de mercado para esta referencia. La denominación '100 Years Anniversary' no corresponde a una edición oficial de Rolex, así que el listado es engañoso. (justo 8200)"
+ },
+ {
+  "fecha": "2026-12-15T00:02:39.089817+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller Deepsea D-Blue 44mm James Cameron Ceramic 136660 Complete Set",
+  "total": 14500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407433943916",
+  "item_id": "v1|407433943916|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 59,
+   "p25": 15000,
+   "mediana": 15997
+  },
+  "ratio_mercado": 0.967,
+  "motivo": "precio normal (97 % del cuartil bajo de 136660)"
+ },
+ {
+  "fecha": "2026-12-15T00:02:39.089817+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Datejust 31, 68273, Steel & Yellow Gold, White Roman Dial, Jubi...",
+  "total": 10776.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206770002648",
+  "item_id": "v1|206770002648|0",
+  "referencia": "68273",
+  "mercado": {
+   "n": 32,
+   "p25": 7970,
+   "mediana": 8398
+  },
+  "ratio_mercado": 1.352,
+  "motivo": "precio normal (135 % del cuartil bajo de 68273)"
+ },
+ {
+  "fecha": "2026-12-15T00:02:39.089817+00:00",
+  "marca": "Rolex",
+  "titulo": "1952 Rolex Oyster Perpetual 6084 Red Officially Chronometer Two-Tone Vintage",
+  "total": 8004.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940169740712",
+  "item_id": "v1|940169740712|0",
+  "referencia": "6084",
+  "mercado": {
+   "n": 9,
+   "p25": 3500,
+   "mediana": 3955
+  },
+  "ratio_mercado": 2.287,
+  "motivo": "precio normal (229 % del cuartil bajo de 6084)"
  }
 ]
