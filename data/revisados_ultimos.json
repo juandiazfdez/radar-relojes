@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-12T16:30:51.735900+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage Rolex 14k Yellow Gold 33mm Mechanical Hand Winding Dress Wrist Watch",
-  "total": 7998.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168922817238",
-  "item_id": "v1|168922817238|0",
-  "triage": {
-   "modelo": "Rolex vintage de oro amarillo 14k, esfera plateada y caja de 33 mm, cuerda manual (posible Precision o Cellini de la época)",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "El precio pedido de US$7.998 está muy por encima de lo que se vende este tipo de reloj vintage de oro 14k, sin caja ni papeles visibles. La referencia exacta no se puede confirmar solo con la foto."
-  },
-  "motivo": "triage: El precio pedido de US$7.998 está muy por encima de lo que se vende este tipo de reloj vintage de oro 14k, sin caja ni papeles visibles. La referencia exacta no se puede confirmar solo con la foto. (justo 2800)"
- },
- {
-  "fecha": "2026-12-12T16:30:51.735900+00:00",
-  "marca": "Rolex",
   "titulo": "2000 Rolex Explorer II 16570 - Box and Papers",
   "total": 9075.0,
   "condicion": "Pre-owned - Good",
@@ -10954,5 +10937,22 @@
   },
   "ratio_mercado": 0.964,
   "motivo": "precio normal (96 % del cuartil bajo de 79030N)"
+ },
+ {
+  "fecha": "2026-12-15T00:47:54.160006+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Datejust 31 68278, President Bracelet, Yellow Gold, Silver Dial...",
+  "total": 22356.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/366882255547",
+  "item_id": "v1|366882255547|0",
+  "referencia": "68278",
+  "mercado": {
+   "n": 39,
+   "p25": 20000,
+   "mediana": 21990
+  },
+  "ratio_mercado": 1.118,
+  "motivo": "precio normal (112 % del cuartil bajo de 68278)"
  }
 ]
