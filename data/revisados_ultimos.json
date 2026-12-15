@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-12T17:45:51.814742+00:00",
-  "marca": "Rolex",
-  "titulo": "Naked 1966 1601 Rolex Oyster Perpetual two-tone Datejust 36mm",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407429369144",
-  "item_id": "v1|407429369144|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Datejust 36mm dos tonos (oro y acero), 1966",
-   "referencia": "1601",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "El precio está cerca del valor de mercado; además, la foto muestra un reloj con correa de cuero y caja Rolex, no el brazalete del título, así que hay que verificar qué se vende realmente."
-  },
-  "motivo": "triage: El precio está cerca del valor de mercado; además, la foto muestra un reloj con correa de cuero y caja Rolex, no el brazalete del título, así que hay que verificar qué se vende realmente. (justo 3900)"
- },
- {
-  "fecha": "2026-12-12T17:45:51.814742+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oysterdate Precision 6694 + 34 mm Circa 1969",
-  "total": 4470.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198864062988",
-  "item_id": "v1|198864062988|0",
-  "referencia": "6694",
-  "mercado": {
-   "n": 13,
-   "p25": 3299,
-   "mediana": 3950
-  },
-  "ratio_mercado": 1.355,
-  "motivo": "precio normal (135 % del cuartil bajo de 6694)"
- },
- {
   "fecha": "2026-12-12T18:00:51.915898+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Louis Cartier | Ref. 78087 | Solid 18K Yellow Gold | Serviced 2026",
@@ -10948,5 +10914,45 @@
   },
   "ratio_mercado": 0.932,
   "motivo": "precio normal (93 % del cuartil bajo de 79733N)"
+ },
+ {
+  "fecha": "2026-12-15T02:32:54.163261+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date President – Gold – Box & Papers Included",
+  "total": 10000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920256315823",
+  "item_id": "v1|920256315823|0",
+  "triage": {
+   "modelo": "Rolex Day-Date President en oro amarillo (brazalete President)",
+   "referencia": null,
+   "precio_justo_usd": 20000,
+   "interesante": false,
+   "nota": "Peso de 136,2 g compatible con oro macizo, pero el precio de US$10.000 está muy por debajo del mercado para esta pieza; verificar autenticidad, referencia y papeles antes de considerarla."
+  },
+  "motivo": "triage: Peso de 136,2 g compatible con oro macizo, pero el precio de US$10.000 está muy por debajo del mercado para esta pieza; verificar autenticidad, referencia y papeles antes de considerarla. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-15T02:32:54.163261+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier WSSA0055 Santos de Cartier Large Model Middle East Edition Green Arabic",
+  "total": 11750.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/327508735386",
+  "item_id": "v1|327508735386|0",
+  "referencia": "WSSA0055",
+  "mercado": {
+   "n": 1,
+   "p25": 12995,
+   "mediana": 12995
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large Model, Middle East Edition, esfera verde con numeración arábiga, correa de caucho",
+   "referencia": "WSSA0055",
+   "precio_justo_usd": 7800,
+   "interesante": false,
+   "nota": "Precio pedido de US$11,750 muy por encima del mercado secundario para un Santos Large de acero nuevo con caja y papeles; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$11,750 muy por encima del mercado secundario para un Santos Large de acero nuevo con caja y papeles; no hay descuento. (justo 7800)"
  }
 ]
