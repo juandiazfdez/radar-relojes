@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T14:47:27.592813+00:00",
-  "marca": "Rolex",
-  "titulo": "2024  Rolex Submariner Date Black 41mm Watch 126610LN",
-  "total": 14300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168926844500",
-  "item_id": "v1|168926844500|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 81,
-   "p25": 14499,
-   "mediana": 14995
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-12-14T14:47:27.592813+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos 42 blue",
-  "total": 4360.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168926846502",
-  "item_id": "v1|168926846502|0",
-  "triage": {
-   "modelo": "Tudor Pelagos 42 (titanio, esfera azul, bisel azul)",
-   "referencia": "25500TB",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta real para estado Good; no hay descuento suficiente para considerarlo oportunidad. (justo 3400)"
- },
- {
-  "fecha": "2026-12-14T15:02:26.821784+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 36mm 1971 Rolex Datejust Men's Mechanical Wristwatch 1556 Swiss 18k 1803",
-  "total": 9040.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147729165074",
-  "item_id": "v1|147729165074|0",
-  "triage": {
-   "modelo": "Rolex Day-Date (President) 1803, oro amarillo 18k, esfera marrón con marcadores de diamantes, correa de piel roja",
-   "referencia": "1803",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "El título dice Datejust 1556, pero la imagen muestra una Day-Date (ventana de día), así que el listado es engañoso. Con la referencia correcta el precio sería competitivo, pero la inconsistencia obliga a verificar autenticidad y esfera antes de comprar."
-  },
-  "motivo": "triage: El título dice Datejust 1556, pero la imagen muestra una Day-Date (ventana de día), así que el listado es engañoso. Con la referencia correcta el precio sería competitivo, pero la inconsistencia obliga a verificar autenticidad y esfera antes de comprar. (justo 13000)"
- },
- {
-  "fecha": "2026-12-14T15:02:26.821784+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Champagne Women's Watch",
-  "total": 6500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168926850701",
-  "item_id": "v1|168926850701|0",
-  "triage": {
-   "modelo": "Rolex Datejust mujer, esfera champagne (tamaño y material no verificables)",
-   "referencia": null,
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "La foto muestra un certificado o tasación, no el reloj; la referencia, el tamaño y el material no se pueden verificar. Con precio de US$6,500 no hay descuento claro de al menos 15%."
-  },
-  "motivo": "triage: La foto muestra un certificado o tasación, no el reloj; la referencia, el tamaño y el material no se pueden verificar. Con precio de US$6,500 no hay descuento claro de al menos 15%. (justo 5800)"
- },
- {
   "fecha": "2026-12-14T15:17:26.787382+00:00",
   "marca": "Rolex",
   "titulo": "Vintage 26mm 1986 Rolex Oyster Perpetual Datejust Automatic Wristwatch 18k 69178",
@@ -10766,5 +10698,79 @@
    "nota": "El título y la foto no coinciden en el modelo, el precio total de US$4400 supera el valor de reventa de un Black Bay 58 azul usado en excelente estado, y no hay confirmación de caja ni papeles."
   },
   "motivo": "triage: El título y la foto no coinciden en el modelo, el precio total de US$4400 supera el valor de reventa de un Black Bay 58 azul usado en excelente estado, y no hay confirmación de caja ni papeles. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-16T01:28:21.077105+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex GMT-Master II 126710BLNR Batgirl 40mm Jubilee Full Set Box & Papers",
+  "total": 17995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168929941204",
+  "item_id": "v1|168929941204|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 66,
+   "p25": 17990,
+   "mediana": 18799
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-16T01:28:21.077105+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex Submariner No Date Ceramic Stainless Steel 41mm 124060",
+  "total": 13899.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/168929932196",
+  "item_id": "v1|168929932196|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 22,
+   "p25": 14375,
+   "mediana": 14525
+  },
+  "ratio_mercado": 0.967,
+  "motivo": "precio normal (97 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-16T01:28:21.077105+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Stainless Steel 18K Yellow Gold 33mm Cougar Quartz Watch",
+  "total": 4312.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257899864734",
+  "item_id": "v1|257899864734|0",
+  "triage": {
+   "modelo": "Cartier Cougar de acero y oro amarillo 18K, cuarzo, 33 mm (aspecto de la serie Cougar/Panthère ronda)",
+   "referencia": null,
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,312 muy por encima de lo que se vende realmente este reloj de cuarzo bicolor usado; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4,312 muy por encima de lo que se vende realmente este reloj de cuarzo bicolor usado; no es una oportunidad. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-16T01:28:21.077105+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Diver W7100057 42mm Automatic Box Paper Near Mint",
+  "total": 4899.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920260121152",
+  "item_id": "v1|920260121152|0",
+  "referencia": "W7100057",
+  "mercado": {
+   "n": 1,
+   "p25": 5242,
+   "mediana": 5242
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver 42 mm, esfera azul, acero, correa de caucho",
+   "referencia": "W7100057",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado (~2 % bajo estimado), no llega al 15 % de descuento. El título dice Near Mint pero la condición eBay es Good; verificar estado y papeles."
+  },
+  "motivo": "triage: Precio cercano al mercado (~2 % bajo estimado), no llega al 15 % de descuento. El título dice Near Mint pero la condición eBay es Good; verificar estado y papeles. (justo 5000)"
  }
 ]
