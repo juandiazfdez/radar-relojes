@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-15T05:02:53.944096+00:00",
-  "marca": "Cartier",
-  "titulo": "2015 Cartier Ballon Bleu Box & Paper W6920046",
-  "total": 4005.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377734040685",
-  "item_id": "v1|377734040685|0",
-  "referencia": "W6920046",
-  "mercado": {
-   "n": 28,
-   "p25": 4285,
-   "mediana": 4624
-  },
-  "ratio_mercado": 0.935,
-  "motivo": "precio normal (93 % del cuartil bajo de W6920046)"
- },
- {
-  "fecha": "2026-12-15T05:17:54.152619+00:00",
-  "marca": "Rolex",
-  "titulo": "Tudor Prince Date 75203 34mm Two Tone Auto Swiss Watch Vintage Rolex Heritage",
-  "total": 2999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227662516459",
-  "item_id": "v1|227662516459|0",
-  "triage": {
-   "modelo": "Tudor Prince Date bicolor (acero y oro amarillo, esfera champán, bisel estriado)",
-   "referencia": "75203",
-   "precio_justo_usd": 1800,
-   "interesante": false,
-   "nota": "Es un Tudor, no Rolex; el título menciona Rolex de forma engañosa. US$3000 supera el valor de venta de esta referencia, que ronda US$1,500-2,000 según estado."
-  },
-  "motivo": "triage: Es un Tudor, no Rolex; el título menciona Rolex de forma engañosa. US$3000 supera el valor de venta de esta referencia, que ronda US$1,500-2,000 según estado. (justo 1800)"
- },
- {
-  "fecha": "2026-12-15T05:32:54.062512+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex President 69188 Red Watch Box Embroidered Tapestry Top Authentic",
-  "total": 179.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407434396245",
-  "item_id": "v1|407434396245|0",
-  "referencia": "69188",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Estuche vacío de reloj Rolex (caja roja de tapicería, sin reloj)",
-   "referencia": null,
-   "precio_justo_usd": 70,
-   "interesante": false,
-   "nota": "La foto muestra solo la caja vacía, no un President 69188; el reloj no está incluido. Como caja suelta, US$180 está muy por encima de su valor."
-  },
-  "motivo": "triage: La foto muestra solo la caja vacía, no un President 69188; el reloj no está incluido. Como caja suelta, US$180 está muy por encima de su valor. (justo 70)"
- },
- {
   "fecha": "2026-12-15T06:18:10.610498+00:00",
   "marca": "Tudor",
   "titulo": "Super Rare Limited! Meta X Tudor Black Bay Chrono M79360N 2026",
@@ -10767,5 +10710,62 @@
   },
   "ratio_mercado": 1.342,
   "motivo": "precio normal (134 % del cuartil bajo de 79000)"
+ },
+ {
+  "fecha": "2026-12-16T23:29:02.526610+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II Black 216570 2021 Full Set Excellent Condition",
+  "total": 10590.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287802303401",
+  "item_id": "v1|287802303401|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 6,
+   "p25": 9345,
+   "mediana": 9720
+  },
+  "ratio_mercado": 1.133,
+  "motivo": "precio normal (113 % del cuartil bajo de 216570)"
+ },
+ {
+  "fecha": "2026-12-16T23:29:02.526610+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 GMT 39mm Stainless Steel M7939G1A0NRU-0001",
+  "total": 4795.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880212843588",
+  "item_id": "v1|880212843588|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 39 mm (bisel rojo/negro, bracelet de acero)",
+   "referencia": "M7939G1A0NRU-0001",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Precio pedido por encima del retail aproximado; el mercado gris de Tudor nuevo suele estar 15-35 % bajo tienda, así que no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido por encima del retail aproximado; el mercado gris de Tudor nuevo suele estar 15-35 % bajo tienda, así que no hay descuento claro. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-16T23:29:02.526610+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 37mm Stainless Steel M79000B-0001",
+  "total": 3795.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880212842752",
+  "item_id": "v1|880212842752|0",
+  "referencia": "M79000B-0001",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay (bisel y esfera azul, brazalete de acero; la foto parece una Black Bay 58 Navy Blue, no una Black Bay 54 de 37 mm)",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "El título indica Black Bay 54 37 mm, pero la foto sugiere otro modelo; la referencia no es verificable con certeza. Aun así, US$3795 no supera el umbral del 15% por debajo del mercado."
+  },
+  "motivo": "triage: El título indica Black Bay 54 37 mm, pero la foto sugiere otro modelo; la referencia no es verificable con certeza. Aun así, US$3795 no supera el umbral del 15% por debajo del mercado. (justo 3500)"
  }
 ]
