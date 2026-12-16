@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-14T17:17:27.224782+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 126331 Factory Pink Diamond Rose Gold/Steel Jubilee Box/Papers",
-  "total": 17360.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257898307796",
-  "item_id": "v1|257898307796|0",
-  "referencia": "126331",
-  "mercado": {
-   "n": 46,
-   "p25": 15950,
-   "mediana": 16504
-  },
-  "ratio_mercado": 1.088,
-  "motivo": "precio normal (109 % del cuartil bajo de 126331)"
- },
- {
-  "fecha": "2026-12-14T17:17:27.224782+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW UNWORN 2026 John Mayer 2.0 Rolex Daytona 126508 40mm Yellow Gold Green B&P",
-  "total": 82045.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138008112138",
-  "item_id": "v1|138008112138|0",
-  "referencia": "126508",
-  "mercado": {
-   "n": 16,
-   "p25": 73495,
-   "mediana": 82250
-  },
-  "ratio_mercado": 1.116,
-  "motivo": "precio normal (112 % del cuartil bajo de 126508)"
- },
- {
-  "fecha": "2026-12-14T17:17:27.224782+00:00",
-  "marca": "Rolex",
   "titulo": "Rare Vintage Rolex 1630 Men's 36mm Stainless Steel & Yellow Gold Rare Bird Origi",
   "total": 8525.0,
   "condicion": "Pre-owned - Good",
@@ -10777,5 +10743,39 @@
    "nota": "El título dice esfera azul y 5 ct de diamantes, pero la foto muestra esfera clara y correa azul sin diamantes visibles; 5 ct es implausible para este modelo. Listado inconsistente, verificar autenticidad y certificado antes de considerar."
   },
   "motivo": "triage: El título dice esfera azul y 5 ct de diamantes, pero la foto muestra esfera clara y correa azul sin diamantes visibles; 5 ct es implausible para este modelo. Listado inconsistente, verificar autenticidad y certificado antes de considerar. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-16T05:28:30.293861+00:00",
+  "marca": "Cartier",
+  "titulo": "Two-Tone Cartier Santos Carreé 0902 Small Model Watch",
+  "total": 4945.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407434399106",
+  "item_id": "v1|407434399106|0",
+  "triage": {
+   "modelo": "Cartier Santos Carré bicolor (acero y oro amarillo), modelo pequeño, cuarzo",
+   "referencia": "0902",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,945 está muy por encima del valor de venta cerrada estimado (~US$2,800-3,300) para esta referencia de cuarzo en estado usado."
+  },
+  "motivo": "triage: Precio pedido de US$4,945 está muy por encima del valor de venta cerrada estimado (~US$2,800-3,300) para esta referencia de cuarzo en estado usado. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-16T05:28:30.293861+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier. 40mm. Purple Dial. 3ct Natural Diamonds.",
+  "total": 5500.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/227664181462",
+  "item_id": "v1|227664181462|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier, versión con bisel de diamantes y esfera morada (posible personalización)",
+   "referencia": null,
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado."
+  },
+  "motivo": "triage: No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado. (justo 6000)"
  }
 ]
