@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-14T21:02:39.336430+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Sky-Dweller 42mm 326934 Stainless Steel Men's Watch",
-  "total": 21930.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168927438516",
-  "item_id": "v1|168927438516|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm, Oystersteel y oro blanco, esfera azul",
-   "referencia": "326934",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "La imagen corresponde a la 326934 bicolor (bisel de oro blanco), pero el título dice solo acero. El precio está cerca del 15% bajo mercado, aunque el descuento es demasiado grande para fiarse sin verificar autenticidad, estado, caja y papeles."
-  },
-  "motivo": "triage: La imagen corresponde a la 326934 bicolor (bisel de oro blanco), pero el título dice solo acero. El precio está cerca del 15% bajo mercado, aunque el descuento es demasiado grande para fiarse sin verificar autenticidad, estado, caja y papeles. (justo 26000)"
- },
- {
-  "fecha": "2026-12-14T21:02:39.336430+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual No Date 41mm 124300 Stainless Steel Men's Watch",
-  "total": 10085.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168927438520",
-  "item_id": "v1|168927438520|0",
-  "referencia": "124300",
-  "mercado": {
-   "n": 26,
-   "p25": 10295,
-   "mediana": 11012
-  },
-  "ratio_mercado": 0.98,
-  "motivo": "precio normal (98 % del cuartil bajo de 124300)"
- },
- {
-  "fecha": "2026-12-14T21:02:39.336430+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 36mm 126284 Stainless Steel Men's Watch",
   "total": 17295.0,
   "condicion": "Pre-owned - Good",
@@ -10717,5 +10683,39 @@
   },
   "ratio_mercado": 3.278,
   "motivo": "precio normal (328 % del cuartil bajo de 1840)"
+ },
+ {
+  "fecha": "2026-12-16T18:13:51.814164+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 16613 LB Blue No-Holes Yellow Gold Two-Tone 40mm Watch2005",
+  "total": 11995.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/880212070382",
+  "item_id": "v1|880212070382|0",
+  "referencia": "16613",
+  "mercado": {
+   "n": 88,
+   "p25": 11500,
+   "mediana": 11997
+  },
+  "ratio_mercado": 1.043,
+  "motivo": "precio normal (104 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-16T18:13:51.814164+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage 1960’s TUDOR Oyster 7934 Small Rose 21J Men’s 34mm Watch SERVICED! RUNS!",
+  "total": 1732.76,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138012321608",
+  "item_id": "v1|138012321608|0",
+  "triage": {
+   "modelo": "Tudor Oyster Prince (vintage, años 1960)",
+   "referencia": "7934",
+   "precio_justo_usd": 1400,
+   "interesante": false,
+   "nota": "Ref. 7934 de acero con roseta pequeña, estado 'Good' y servicio no verificado; el precio pedido de US$1733 queda por encima del rango de venta cerrada."
+  },
+  "motivo": "triage: Ref. 7934 de acero con roseta pequeña, estado 'Good' y servicio no verificado; el precio pedido de US$1733 queda por encima del rango de venta cerrada. (justo 1400)"
  }
 ]
