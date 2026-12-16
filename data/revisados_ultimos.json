@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-14T20:17:39.656721+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner",
-  "total": 14950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336942423268",
-  "item_id": "v1|336942423268|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date bicolor (acero y oro amarillo), esfera y bisel negros, con caja y papeles",
-   "referencia": "116613LN (probable; confirmar en el reverso de la caja/cierre)",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado (~9 % bajo). Los bicolor Submariner son muy falsificados: verificar autenticidad y número de serie antes de comprar."
-  },
-  "motivo": "triage: Precio cercano al mercado (~9 % bajo). Los bicolor Submariner son muy falsificados: verificar autenticidad y número de serie antes de comprar. (justo 16500)"
- },
- {
-  "fecha": "2026-12-14T20:17:39.656721+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master",
-  "total": 15995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336942422762",
-  "item_id": "v1|336942422762|0",
-  "triage": {
-   "modelo": "Rolex Yacht-Master 40 (acero Oystersteel y Everose, esfera azul, con caja y papeles)",
-   "referencia": "126621",
-   "precio_justo_usd": 20000,
-   "interesante": false,
-   "nota": "Precio unos 20 % bajo el mercado para esta referencia, lo que levanta sospecha de replica o pieza incompleta. Exigir autenticacion, fotos del numero de serie, caja y papeles antes de comprar."
-  },
-  "motivo": "triage: Precio unos 20 % bajo el mercado para esta referencia, lo que levanta sospecha de replica o pieza incompleta. Exigir autenticacion, fotos del numero de serie, caja y papeles antes de comprar. (justo 20000)"
- },
- {
-  "fecha": "2026-12-14T20:17:39.656721+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date",
-  "total": 16800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336942422533",
-  "item_id": "v1|336942422533|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 36 oro amarillo con bisel de diamantes, esfera negra y brazalete President",
-   "referencia": "18038 (probable, sin confirmar)",
-   "precio_justo_usd": 18500,
-   "interesante": false,
-   "nota": "Título genérico sin referencia ni número de serie; el bisel podría ser de diamantes añadido. Descuento de solo ~9 % frente al estimado, por debajo del umbral del 15 %."
-  },
-  "motivo": "triage: Título genérico sin referencia ni número de serie; el bisel podría ser de diamantes añadido. Descuento de solo ~9 % frente al estimado, por debajo del umbral del 15 %. (justo 18500)"
- },
- {
-  "fecha": "2026-12-14T20:17:39.656721+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust",
   "total": 9995.0,
   "condicion": "Pre-owned - Good",
@@ -10710,5 +10659,56 @@
   },
   "ratio_mercado": 0.875,
   "motivo": "precio normal (88 % del cuartil bajo de 116506)"
+ },
+ {
+  "fecha": "2026-12-16T16:28:52.010076+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster perpetual",
+  "total": 8195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336945007496",
+  "item_id": "v1|336945007496|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (acero, esfera plateada, índices de barra)",
+   "referencia": "null",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Bisel liso y pulsera Oyster; probablemente 114200 o 124200 de 34 mm, sin referencia en el listado. Precio pedido por encima de la estimación de venta real; no es oportunidad."
+  },
+  "motivo": "triage: Bisel liso y pulsera Oyster; probablemente 114200 o 124200 de 34 mm, sin referencia en el listado. Precio pedido por encima de la estimación de venta real; no es oportunidad. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-16T16:28:52.010076+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona",
+  "total": 17995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237252592687",
+  "item_id": "v1|237252592687|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona bicolor (acero y oro amarillo), esfera plateada",
+   "referencia": "16523 (probable, por verificar)",
+   "precio_justo_usd": 21000,
+   "interesante": false,
+   "nota": "Precio pedido solo ~14% bajo estimación conservadora; título escaso y fotos insuficientes para confirmar autenticidad, referencia y estado."
+  },
+  "motivo": "triage: Precio pedido solo ~14% bajo estimación conservadora; título escaso y fotos insuficientes para confirmar autenticidad, referencia y estado. (justo 21000)"
+ },
+ {
+  "fecha": "2026-12-16T16:28:52.010076+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate Rolex 18K Yellow Gold Women's Automatic Datejust Ref#69178",
+  "total": 12499.98,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198872895149",
+  "item_id": "v1|198872895149|0",
+  "referencia": "69178",
+  "mercado": {
+   "n": 6,
+   "p25": 5450,
+   "mediana": 5969
+  },
+  "ratio_mercado": 2.294,
+  "motivo": "precio normal (229 % del cuartil bajo de 69178)"
  }
 ]
