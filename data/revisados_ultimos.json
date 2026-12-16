@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T19:02:38.964963+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm Two Tone Jubilee Matte Cream Automatic Watch 1601 Circa 1971",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147729495220",
-  "item_id": "v1|147729495220|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm acero y oro amarillo de 14k, bisel acanalado, bracelete Jubilee, esfera crema",
-   "referencia": "1601",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Ref. 1601 de c. 1971 en bicolor con esfera crema y bisel acanalado de oro; el precio pedido de US$5500 está bastante por encima de lo que se cierra hoy para este estado."
-  },
-  "motivo": "triage: Ref. 1601 de c. 1971 en bicolor con esfera crema y bisel acanalado de oro; el precio pedido de US$5500 está bastante por encima de lo que se cierra hoy para este estado. (justo 4200)"
- },
- {
-  "fecha": "2026-12-14T19:02:38.964963+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Ladies Small Model 20 x 25 mm Two Tone Quartz Watch 2384",
-  "total": 5450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801042664501",
-  "item_id": "v1|801042664501|0",
-  "referencia": "2384",
-  "mercado": {
-   "n": 34,
-   "p25": 3884,
-   "mediana": 4138
-  },
-  "ratio_mercado": 1.403,
-  "motivo": "precio normal (140 % del cuartil bajo de 2384)"
- },
- {
   "fecha": "2026-12-14T19:17:39.381842+00:00",
   "marca": "Rolex",
   "titulo": "1975 Rolex Explorer II Ref. 1655 Steve McQueen/Freccione MK4 RSC Serviced",
@@ -10740,5 +10706,39 @@
    "nota": "Precio pedido de US$7950 muy por encima del mercado secundario de esta referencia de 36 mm en acero y oro, que ronda los US$4.500-5.200 con caja y papeles."
   },
   "motivo": "triage: Precio pedido de US$7950 muy por encima del mercado secundario de esta referencia de 36 mm en acero y oro, que ronda los US$4.500-5.200 con caja y papeles. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-16T14:13:40.739359+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller",
+  "total": 14495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237252346706",
+  "item_id": "v1|237252346706|0",
+  "triage": {
+   "modelo": "Rolex Deepsea (esfera D-Blue degradada, bisel Cerachrom negro/azul), no Sea-Dweller como indica el título",
+   "referencia": "126660 (probable)",
+   "precio_justo_usd": 17000,
+   "interesante": false,
+   "nota": "El título dice Sea-Dweller, pero la esfera y el bisel corresponden a un Deepsea D-Blue. El precio ya está cerca del mercado, y un 126660 a este precio con título erróneo exige verificar autenticidad y papeles."
+  },
+  "motivo": "triage: El título dice Sea-Dweller, pero la esfera y el bisel corresponden a un Deepsea D-Blue. El precio ya está cerca del mercado, y un 126660 a este precio con título erróneo exige verificar autenticidad y papeles. (justo 17000)"
+ },
+ {
+  "fecha": "2026-12-16T14:13:40.739359+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Argent .925 Silver Watch Vintage Quartz XL",
+  "total": 3000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227664750924",
+  "item_id": "v1|227664750924|0",
+  "triage": {
+   "modelo": "Cartier Tank Argent .925 (Must de Cartier, cuarzo vintage, plata)",
+   "referencia": null,
+   "precio_justo_usd": 1000,
+   "interesante": false,
+   "nota": "Tank de plata 925 de cuarzo, caja pequeña en la foto y no XL. Se vende en torno a US$800-1,200 según estado; el precio pedido de US$3,000 está muy por encima."
+  },
+  "motivo": "triage: Tank de plata 925 de cuarzo, caja pequeña en la foto y no XL. Se vende en torno a US$800-1,200 según estado; el precio pedido de US$3,000 está muy por encima. (justo 1000)"
  }
 ]
