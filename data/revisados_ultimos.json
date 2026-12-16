@@ -1,85 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T17:32:27.434538+00:00",
-  "marca": "Cartier",
-  "titulo": "2026 Cartier WSSA0055 Santos Large Model Middle East Green Arabic",
-  "total": 12995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147729418897",
-  "item_id": "v1|147729418897|0",
-  "referencia": "WSSA0055",
-  "mercado": {
-   "n": 1,
-   "p25": 10985,
-   "mediana": 10985
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Large (gran modelo), esfera verde degradada, caja de acero, correa de caucho",
-   "referencia": "WSSA0055",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "Precio pedido de US$12,995 está por encima de lo estimado para una edición Middle East verde nueva con caja y papeles; no cumple el umbral del 15 % de descuento."
-  },
-  "motivo": "triage: Precio pedido de US$12,995 está por encima de lo estimado para una edición Middle East verde nueva con caja y papeles; no cumple el umbral del 15 % de descuento. (justo 11000)"
- },
- {
-  "fecha": "2026-12-14T17:32:27.434538+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 XL Large Automatic Stainless Steel Black Rubber Watch W20121U",
-  "total": 4800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227661883989",
-  "item_id": "v1|227661883989|0",
-  "referencia": "W20121U",
-  "mercado": {
-   "n": 3,
-   "p25": 4945,
-   "mediana": 6110
-  },
-  "triage": {
-   "modelo": "Cartier Santos 100 XL (acero con bisel negro y correa de caucho negra)",
-   "referencia": "W20121U2 (el título dice W20121U)",
-   "precio_justo_usd": 5300,
-   "interesante": false,
-   "nota": "Precio pedido de 4800 USD solo unos 9 % por debajo de lo que este modelo se vende hoy de segunda mano; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de 4800 USD solo unos 9 % por debajo de lo que este modelo se vende hoy de segunda mano; no cumple el umbral del 15 %. (justo 5300)"
- },
- {
-  "fecha": "2026-12-14T17:32:27.434538+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu Automatic - Steel Bracelet - 42mm",
-  "total": 4499.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147727856452",
-  "item_id": "v1|147727856452|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier Automatic 42 mm, acero, esfera plateada con números romanos",
-   "referencia": "W69012Z2 (probable; la generación anterior de 42 mm usa W6920003)",
-   "precio_justo_usd": 4700,
-   "interesante": false,
-   "nota": "Precio cercano al mercado de segunda mano para este modelo en buen estado; no hay un descuento de al menos 15 %. Sin caja ni papeles visibles, lo que limita el valor."
-  },
-  "motivo": "triage: Precio cercano al mercado de segunda mano para este modelo en buen estado; no hay un descuento de al menos 15 %. Sin caja ni papeles visibles, lo que limita el valor. (justo 4700)"
- },
- {
-  "fecha": "2026-12-14T17:47:27.102434+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Original 50.00.09 Cellini Black Lacquered Wood Case with Outer Box",
-  "total": 550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327508232128",
-  "item_id": "v1|327508232128|0",
-  "triage": {
-   "modelo": "Estuche Rolex de madera lacada negra con caja exterior (solo caja, sin reloj)",
-   "referencia": "50.00.09",
-   "precio_justo_usd": 80,
-   "interesante": false,
-   "nota": "El listado es solo el estuche, no un reloj. La foto muestra la caja vacía con su cojín interior; no incluye movimiento ni reloj, así que no es comparable con precios de relojes."
-  },
-  "motivo": "triage: El listado es solo el estuche, no un reloj. La foto muestra la caja vacía con su cojín interior; no incluye movimiento ni reloj, así que no es comparable con precios de relojes. (justo 80)"
- },
- {
   "fecha": "2026-12-14T17:47:27.102434+00:00",
   "marca": "Rolex",
   "titulo": "Renewed Rolex Lady-Datejust 26, 179158, Yellow Gold, Silver Jubilee Diamond D...",
@@ -10777,5 +10697,73 @@
    "nota": "Reloj actual de producción, que en el mercado secundario se vende cerca o algo por debajo de retail; el precio pedido de US$4676 está por encima del valor de mercado."
   },
   "motivo": "triage: Reloj actual de producción, que en el mercado secundario se vende cerca o algo por debajo de retail; el precio pedido de US$4676 está por encima del valor de mercado. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-16T06:43:30.556873+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day Date \"2003 - Meteorite Diamond Dial\" 118238",
+  "total": 42159.94,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237251498181",
+  "item_id": "v1|237251498181|0",
+  "referencia": "118238",
+  "mercado": {
+   "n": 56,
+   "p25": 28046,
+   "mediana": 28990
+  },
+  "ratio_mercado": 1.503,
+  "motivo": "precio normal (150 % del cuartil bajo de 118238)"
+ },
+ {
+  "fecha": "2026-12-16T06:43:30.556873+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41 \"2024\" 126610LV",
+  "total": 15771.34,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237251498037",
+  "item_id": "v1|237251498037|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 77,
+   "p25": 15375,
+   "mediana": 15999
+  },
+  "ratio_mercado": 1.026,
+  "motivo": "precio normal (103 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-16T06:43:30.556873+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II \"2009 - First Gen. Black Ceramic\" 116710LN",
+  "total": 13500.19,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237251497939",
+  "item_id": "v1|237251497939|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 39,
+   "p25": 13895,
+   "mediana": 14995
+  },
+  "ratio_mercado": 0.972,
+  "motivo": "precio normal (97 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-16T06:43:30.556873+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 40 \"2025\" 224270",
+  "total": 10039.39,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237251497622",
+  "item_id": "v1|237251497622|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 15,
+   "p25": 9475,
+   "mediana": 9995
+  },
+  "ratio_mercado": 1.06,
+  "motivo": "precio normal (106 % del cuartil bajo de 224270)"
  }
 ]
