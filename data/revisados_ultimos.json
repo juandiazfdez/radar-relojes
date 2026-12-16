@@ -2,74 +2,6 @@
  {
   "fecha": "2026-12-14T16:17:27.081502+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Panthère de Cartier Watch W25022B9 - WGACA",
-  "total": 26512.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820480759058",
-  "item_id": "v1|820480759058|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier (oro amarillo 18k, cuarzo, esfera blanca con números romanos)",
-   "referencia": "W25022B9",
-   "precio_justo_usd": 19000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta real estimado para esta referencia en estado Good, aunque sea de oro amarillo con autenticación WGACA."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta real estimado para esta referencia en estado Good, aunque sea de oro amarillo con autenticación WGACA. (justo 19000)"
- },
- {
-  "fecha": "2026-12-14T16:17:27.081502+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Gold Diamond Cougar Classique Watch Small WF8003B9 26mm - WGACA",
-  "total": 22762.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820480759060",
-  "item_id": "v1|820480759060|0",
-  "triage": {
-   "modelo": "Cartier Cougar Classique pequeño, oro amarillo 18k con bisel de diamantes (cuarzo)",
-   "referencia": "WF8003B9",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido bastante por encima de la venta real estimada para oro 18k con diamantes en estado usado; el valor del oro y los diamantes no justifica US$22.763."
-  },
-  "motivo": "triage: Precio pedido bastante por encima de la venta real estimada para oro 18k con diamantes en estado usado; el valor del oro y los diamantes no justifica US$22.763. (justo 15000)"
- },
- {
-  "fecha": "2026-12-14T16:17:27.081502+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Diamond Panthère de Cartier Mini Watch WF3141B9 17mm - WGACA",
-  "total": 32512.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820480759063",
-  "item_id": "v1|820480759063|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier Mini, oro amarillo con bisel de diamantes (cuarzo)",
-   "referencia": "WF3141B9",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario estimado para esta referencia de oro con diamantes en estado usado; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario estimado para esta referencia de oro con diamantes en estado usado; no es una oportunidad. (justo 15000)"
- },
- {
-  "fecha": "2026-12-14T16:17:27.081502+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Gold Pre Ronde Must Vermeil Small - WGACA",
-  "total": 8362.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820480759072",
-  "item_id": "v1|820480759072|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier Vermeil (esfera Roman, corona con cabujón de zafiro, quartz, pequeño)",
-   "referencia": null,
-   "precio_justo_usd": 1100,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado de un Must Vermeil de este tamaño; el título es confuso (menciona 'Pre Ronde') y no justifica US$8.363."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado de un Must Vermeil de este tamaño; el título es confuso (menciona 'Pre Ronde') y no justifica US$8.363. (justo 1100)"
- },
- {
-  "fecha": "2026-12-14T16:17:27.081502+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Must Trinity Vermeil W1010644 27mm - WGACA",
   "total": 6512.99,
   "condicion": "Pre-owned - Good",
@@ -10771,5 +10703,79 @@
   },
   "ratio_mercado": 0.963,
   "motivo": "precio normal (96 % del cuartil bajo de 6719)"
+ },
+ {
+  "fecha": "2026-12-16T03:28:21.475361+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust, Slate Gray Sunburst Stick Dial, Jubilee (Ref. 16220)",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287800925088",
+  "item_id": "v1|287800925088|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 37,
+   "p25": 5999,
+   "mediana": 6525
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 16220)"
+ },
+ {
+  "fecha": "2026-12-16T03:28:21.475361+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona Oyster-Flex in 18k rose gold",
+  "total": 44116.5,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227664056055",
+  "item_id": "v1|227664056055|0",
+  "triage": {
+   "modelo": "Rolex Daytona (Cosmograph) en oro Everose de 18k, esfera negra, bisel cerámico negro, pulsera Oysterflex",
+   "referencia": "126515LN (probable, verificar número de serie y papeles)",
+   "precio_justo_usd": 50000,
+   "interesante": false,
+   "nota": "Precio pedido ~12% bajo la estimación, sin alcanzar el umbral del 15%. Esta referencia tiene alta demanda y es muy falsificada, así que el precio tan bajo exige verificación de autenticidad antes de cualquier compra."
+  },
+  "motivo": "triage: Precio pedido ~12% bajo la estimación, sin alcanzar el umbral del 15%. Esta referencia tiene alta demanda y es muy falsificada, así que el precio tan bajo exige verificación de autenticidad antes de cualquier compra. (justo 50000)"
+ },
+ {
+  "fecha": "2026-12-16T03:28:21.475361+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 XL in Palladium",
+  "total": 31865.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227664056043",
+  "item_id": "v1|227664056043|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 XL Skeleton (caja de acero/paladio, correa de piel negra)",
+   "referencia": "WSSA0030 (probable; verificar)",
+   "precio_justo_usd": 9000,
+   "interesante": false,
+   "nota": "El listado pide casi 3-4 veces el valor de mercado de esta referencia; el título menciona paladio, que no coincide con la referencia habitual en acero, así que conviene verificar el material."
+  },
+  "motivo": "triage: El listado pide casi 3-4 veces el valor de mercado de esta referencia; el título menciona paladio, que no coincide con la referencia habitual en acero, así que conviene verificar el material. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-16T03:28:21.475361+00:00",
+  "marca": "Cartier",
+  "titulo": "2025 Cartier Santos de Cartier Large Titanium WSSA0089 39.8mm Full Set",
+  "total": 10299.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168930108275",
+  "item_id": "v1|168930108275|0",
+  "referencia": "WSSA0089",
+  "mercado": {
+   "n": 4,
+   "p25": 10995,
+   "mediana": 11201
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (esfera plateada, numerales romanos, caja de 39,8 mm)",
+   "referencia": "WSSA0089 (según el título; verificar si es acero o titanio)",
+   "precio_justo_usd": 6900,
+   "interesante": false,
+   "nota": "Precio pedido de US$10.299 muy por encima del mercado; el Santos Large de acero usado con caja y papeles se vende alrededor de US$6.500-7.500, y el título dice titanio cuando la imagen parece acero."
+  },
+  "motivo": "triage: Precio pedido de US$10.299 muy por encima del mercado; el Santos Large de acero usado con caja y papeles se vende alrededor de US$6.500-7.500, y el título dice titanio cuando la imagen parece acero. (justo 6900)"
  }
 ]
