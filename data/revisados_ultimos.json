@@ -1,64 +1,6 @@
 [
  {
   "fecha": "2026-12-14T15:17:26.787382+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 26mm 1986 Rolex Oyster Perpetual Datejust Automatic Wristwatch 18k 69178",
-  "total": 5989.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138007894105",
-  "item_id": "v1|138007894105|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 5,
-   "p25": 5450,
-   "mediana": 6000
-  },
-  "ratio_mercado": 1.099,
-  "motivo": "precio normal (110 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-14T15:17:26.787382+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex SeaDweller 43mm 126600 Red Letter Black Complete Set",
-  "total": 12500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880205598240",
-  "item_id": "v1|880205598240|0",
-  "referencia": "126600",
-  "mercado": {
-   "n": 55,
-   "p25": 12775,
-   "mediana": 13856
-  },
-  "ratio_mercado": 0.978,
-  "motivo": "precio normal (98 % del cuartil bajo de 126600)"
- },
- {
-  "fecha": "2026-12-14T15:17:26.787382+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona Cosmograph IVORY PANDA 18K Yellow Gold Brown Leather 116518 Watch",
-  "total": 26708.39,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267872429229",
-  "item_id": "v1|267872429229|0",
-  "referencia": "116518",
-  "mercado": {
-   "n": 39,
-   "p25": 38949,
-   "mediana": 46499
-  },
-  "ratio_mercado": 0.686,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 25000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, buen estado general; el vendedor admite marcas en la esfera; sin caja ni papeles originales"
-  },
-  "ratio_justo": 1.068,
-  "motivo": "precio normal segun revision (107 % del justo 25000)"
- },
- {
-  "fecha": "2026-12-14T15:17:26.787382+00:00",
   "marca": "Tudor",
   "titulo": "Vintage 34mm 1965 Tudor Oysterdate 21J Mens Wristwatch ETA 2403 Swiss Steel 7962",
   "total": 2825.0,
@@ -10772,5 +10714,62 @@
    "nota": "Precio cercano al mercado (~2 % bajo estimado), no llega al 15 % de descuento. El título dice Near Mint pero la condición eBay es Good; verificar estado y papeles."
   },
   "motivo": "triage: Precio cercano al mercado (~2 % bajo estimado), no llega al 15 % de descuento. El título dice Near Mint pero la condición eBay es Good; verificar estado y papeles. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-16T01:58:21.220405+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126720VTNR Sprite 2026 Jubilee Full Set",
+  "total": 18656.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840224442486",
+  "item_id": "v1|840224442486|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 91,
+   "p25": 17990,
+   "mediana": 18499
+  },
+  "ratio_mercado": 1.037,
+  "motivo": "precio normal (104 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-16T01:58:21.220405+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Precision 18K Yellow Gold and Stainless Steel Watch Ref 6525 NICE",
+  "total": 2850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227663969655",
+  "item_id": "v1|227663969655|0",
+  "referencia": "6525",
+  "mercado": {
+   "n": 1,
+   "p25": 2223,
+   "mediana": 2223
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Precision (vintage, acero con bisel/detalles de oro amarillo de 18k, esfera champán)",
+   "referencia": "6525",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Ref. 6525 vintage de cuerda manual; las versiones bimetal se venden por debajo de US$2.850 salvo estado excepcional. El precio pedido está por encima del valor de mercado estimado."
+  },
+  "motivo": "triage: Ref. 6525 vintage de cuerda manual; las versiones bimetal se venden por debajo de US$2.850 salvo estado excepcional. El precio pedido está por encima del valor de mercado estimado. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-16T01:58:21.220405+00:00",
+  "marca": "Rolex",
+  "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
+  "total": 1003.95,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/198871458195",
+  "item_id": "v1|198871458195|0",
+  "triage": {
+   "modelo": "Reloj de pulsera antiguo de dama en oro 9 quilates, caja tipo cojín, c. 1920, sin funcionar (para piezas); no se ve el logotipo Rolex en la foto",
+   "referencia": null,
+   "precio_justo_usd": 450,
+   "interesante": false,
+   "nota": "Sin corona Rolex visible y no funciona; como pieza para reparar o chatarra de oro vale mucho menos que los US$1,004 pedidos."
+  },
+  "motivo": "triage: Sin corona Rolex visible y no funciona; como pieza para reparar o chatarra de oro vale mucho menos que los US$1,004 pedidos. (justo 450)"
  }
 ]
