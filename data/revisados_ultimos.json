@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-14T18:17:27.376504+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Original 54.00.08 Black Leather Box with Outer Box",
-  "total": 550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327508253875",
-  "item_id": "v1|327508253875|0",
-  "triage": {
-   "modelo": "Estuche de cuero negro Rolex con caja exterior (sin reloj)",
-   "referencia": "54.00.08 (según el título, no verificable en la imagen)",
-   "precio_justo_usd": 120,
-   "interesante": false,
-   "nota": "Solo es el estuche, no incluye reloj; el precio pedido de US$550 está muy por encima del valor de mercado de una caja usada."
-  },
-  "motivo": "triage: Solo es el estuche, no incluye reloj; el precio pedido de US$550 está muy por encima del valor de mercado de una caja usada. (justo 120)"
- },
- {
-  "fecha": "2026-12-14T18:17:27.376504+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise 20mm Quartz Women’s Watch 2403",
   "total": 19995.0,
@@ -10759,5 +10742,22 @@
   },
   "ratio_mercado": 1.407,
   "motivo": "precio normal (141 % del cuartil bajo de 277200)"
+ },
+ {
+  "fecha": "2026-12-16T09:43:30.203826+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos FXD GMT 2026               Box/Papers",
+  "total": 5475.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880211194266",
+  "item_id": "v1|880211194266|0",
+  "triage": {
+   "modelo": "Tudor Pelagos FXD GMT (caja de titanio, correa de tela verde oliva)",
+   "referencia": "M25707KN (probable, sin confirmar en la foto)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "El precio pedido de US$5,475 supera con creces el mercado secundario para este modelo, incluso con caja y papeles; no hay descuento."
+  },
+  "motivo": "triage: El precio pedido de US$5,475 supera con creces el mercado secundario para este modelo, incluso con caja y papeles; no hay descuento. (justo 3400)"
  }
 ]
