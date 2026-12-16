@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-14T17:17:27.224782+00:00",
-  "marca": "Rolex",
-  "titulo": "Rare Vintage Rolex 1630 Men's 36mm Stainless Steel & Yellow Gold Rare Bird Origi",
-  "total": 8525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366881578735",
-  "item_id": "v1|366881578735|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm acero y oro amarillo (esfera champán)",
-   "referencia": "1630",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta real de un 1630 bicolor en estado Good; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta real de un 1630 bicolor en estado Good; no hay descuento. (justo 4500)"
- },
- {
-  "fecha": "2026-12-14T17:17:27.224782+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 BOX PAPERS Rolex Oyster Perpetual 34mm Silver Oyster Watch 124200 Watch",
-  "total": 6978.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940169042057",
-  "item_id": "v1|940169042057|0",
-  "referencia": "124200",
-  "mercado": {
-   "n": 6,
-   "p25": 7500,
-   "mediana": 7964
-  },
-  "ratio_mercado": 0.93,
-  "motivo": "precio normal (93 % del cuartil bajo de 124200)"
- },
- {
-  "fecha": "2026-12-14T17:17:27.224782+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthere Jumbo Quartz 30mm 18k Yellow Gold/Stainless Steel Unisex 187957",
   "total": 7800.0,
@@ -10777,5 +10743,39 @@
    "nota": "No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado."
   },
   "motivo": "triage: No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-16T05:43:30.599333+00:00",
+  "marca": "Rolex",
+  "titulo": "2005 Rolex Datejust Turn-O-Graph Ref. 116264",
+  "total": 7950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147731593659",
+  "item_id": "v1|147731593659|0",
+  "referencia": "116264",
+  "mercado": {
+   "n": 9,
+   "p25": 8334,
+   "mediana": 9120
+  },
+  "ratio_mercado": 0.954,
+  "motivo": "precio normal (95 % del cuartil bajo de 116264)"
+ },
+ {
+  "fecha": "2026-12-16T05:43:30.599333+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Master Chronometer 39mm M7939A1A0NU-0002 – 2026 Full Set",
+  "total": 4615.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138011235134",
+  "item_id": "v1|138011235134|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Master Chronometer 39mm (acero, bisel negro)",
+   "referencia": "M7939A1A0NU-0002",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Precio pedido de US$4615 con envío, por encima del valor de mercado gris para este modelo nuevo o casi nuevo con caja y papeles; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$4615 con envío, por encima del valor de mercado gris para este modelo nuevo o casi nuevo con caja y papeles; no hay descuento claro. (justo 3700)"
  }
 ]
