@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T18:17:27.376504+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise 20mm Quartz Women’s Watch 2300",
-  "total": 6995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138008209352",
-  "item_id": "v1|138008209352|0",
-  "referencia": "2300",
-  "mercado": {
-   "n": 3,
-   "p25": 3500,
-   "mediana": 4025
-  },
-  "triage": {
-   "modelo": "Cartier Tank Française (acero y oro amarillo, cuarzo, tamaño pequeño de 20 mm)",
-   "referencia": "2300",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación."
-  },
-  "motivo": "triage: Reloj de dama bicolor de cuarzo, con precio pedido muy por encima del valor de venta cerrada en EE. UU. para su estado y generación. (justo 2400)"
- },
- {
   "fecha": "2026-12-14T18:32:39.250739+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 126719BLRO 2022 Box and Papers",
@@ -10759,5 +10736,22 @@
    "nota": "Must 21 de cuarzo usado; el precio pedido de US$1240 está muy por encima del valor de venta cerrada habitual para esta referencia."
   },
   "motivo": "triage: Must 21 de cuarzo usado; el precio pedido de US$1240 está muy por encima del valor de venta cerrada habitual para esta referencia. (justo 650)"
+ },
+ {
+  "fecha": "2026-12-16T11:43:39.996574+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Oyster Perpetual Women's  - 69173  26 mm   Two Tone Champagne",
+  "total": 4921.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138011702204",
+  "item_id": "v1|138011702204|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 83,
+   "p25": 160,
+   "mediana": 160
+  },
+  "ratio_mercado": 30.756,
+  "motivo": "precio normal (3076 % del cuartil bajo de 69173)"
  }
 ]
