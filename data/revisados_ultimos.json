@@ -1,154 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T21:47:38.914226+00:00",
-  "marca": "Cartier",
-  "titulo": "Ladies Cartier Ballon  Bleu 28mm   732675ZX",
-  "total": 2955.77,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336942515164",
-  "item_id": "v1|336942515164|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 28mm cuarzo, acero, esfera plateada con numerales romanos",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "La referencia 732675ZX no corresponde al formato de Cartier; el modelo visible parece ser el 28mm de cuarzo (p. ej. W69010Z4). Precio cercano al mercado, no claramente por debajo. Verificar autenticidad y referencia grabada antes de comprar."
-  },
-  "motivo": "triage: La referencia 732675ZX no corresponde al formato de Cartier; el modelo visible parece ser el 28mm de cuarzo (p. ej. W69010Z4). Precio cercano al mercado, no claramente por debajo. Verificar autenticidad y referencia grabada antes de comprar. (justo 2800)"
- },
- {
-  "fecha": "2026-12-14T21:47:38.914226+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 Fifty-Eight Navy Blue 39mm M79030B Full Set B&P",
-  "total": 3595.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168927485444",
-  "item_id": "v1|168927485444|0",
-  "referencia": "M79030B",
-  "mercado": {
-   "n": 2,
-   "p25": 3549,
-   "mediana": 3624
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Navy Blue 39mm",
-   "referencia": "M79030B",
-   "precio_justo_usd": 3250,
-   "interesante": false,
-   "nota": "Referencia correcta según el listado. Usado con caja y papeles se vende en torno a US$3.100-3.400, así que el precio pedido está por encima del mercado."
-  },
-  "motivo": "triage: Referencia correcta según el listado. Usado con caja y papeles se vende en torno a US$3.100-3.400, así que el precio pedido está por encima del mercado. (justo 3250)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 40mm 126720VTNR Sprite On Oyster 2024",
-  "total": 16750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147729670334",
-  "item_id": "v1|147729670334|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 87,
-   "p25": 17890,
-   "mediana": 18499
-  },
-  "ratio_mercado": 0.936,
-  "motivo": "precio normal (94 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Datejust 36 116233, Steel & Gold, Black Jubilee Roman Dial, Lea...",
-  "total": 8579.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/366882023913",
-  "item_id": "v1|366882023913|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 62,
-   "p25": 10890,
-   "mediana": 11238
-  },
-  "ratio_mercado": 0.788,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 7800,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Caja pulida ligeramente (refinished), buen aspecto, pero sin brazalete original: lleva correa de cuero aftermarket"
-  },
-  "ratio_justo": 1.1,
-  "motivo": "precio normal segun revision (110 % del justo 7800)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "2015 MINT Rolex Daytona 116520 Glacier Blue Diamond Steel Platona Ceramic 40mm",
-  "total": 24232.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287798718808",
-  "item_id": "v1|287798718808|0",
-  "referencia": "116520",
-  "mercado": {
-   "n": 22,
-   "p25": 21413,
-   "mediana": 22628
-  },
-  "ratio_mercado": 1.132,
-  "motivo": "precio normal (113 % del cuartil bajo de 116520)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "2023 NEW PAPERS Rolex 126710BLRO GMT Master II PEPSI Blue Ceramic Oyster Watch",
-  "total": 23727.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307335344111",
-  "item_id": "v1|307335344111|0",
-  "referencia": "126710BLRO",
-  "mercado": {
-   "n": 14,
-   "p25": 23500,
-   "mediana": 23825
-  },
-  "ratio_mercado": 1.01,
-  "motivo": "precio normal (101 % del cuartil bajo de 126710BLRO)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "2015 MINT Rolex 116234 DateJust Steel White Gold Silver Diamond Jubilee Watch",
-  "total": 9082.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940169512360",
-  "item_id": "v1|940169512360|0",
-  "referencia": "116234",
-  "mercado": {
-   "n": 58,
-   "p25": 9000,
-   "mediana": 9696
-  },
-  "ratio_mercado": 1.009,
-  "motivo": "precio normal (101 % del cuartil bajo de 116234)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "RSC PAPERS MINT Rolex GMT-Master Pepsi Blue Red 40mm Steel 16750 Jubilee Watch",
-  "total": 15142.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287798718284",
-  "item_id": "v1|287798718284|0",
-  "referencia": "16750",
-  "mercado": {
-   "n": 12,
-   "p25": 11865,
-   "mediana": 14112
-  },
-  "ratio_mercado": 1.276,
-  "motivo": "precio normal (128 % del cuartil bajo de 16750)"
- },
- {
   "fecha": "2026-12-14T22:02:38.928211+00:00",
   "marca": "Rolex",
   "titulo": "2023 NEW PAPERS 136660 Rolex Sea-Dweller Deepsea Black Ceramic 44mm Watch Box",
@@ -10699,5 +10550,178 @@
   },
   "ratio_mercado": 1.067,
   "motivo": "precio normal (107 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 16030 30mm Black Mother of Pearl w/ Diamonds Steel Auto Watch",
+  "total": 6995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117571394056",
+  "item_id": "v1|117571394056|0",
+  "referencia": "16030",
+  "mercado": {
+   "n": 4,
+   "p25": 710,
+   "mediana": 2445
+  },
+  "triage": {
+   "modelo": "Rolex Datejust con esfera de madre perla azul, índices de diamante y bisel personalizado con zafiros",
+   "referencia": "16030 (probable, según el título; la medida de 30 mm no coincide con esta referencia, que es de 36 mm)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Bisel de zafiros y esfera con diamantes parecen personalizaciones, que reducen la liquidez frente a un 16030 original. El título contradice la referencia y el tamaño. Precio pedido por encima del valor estimado."
+  },
+  "motivo": "triage: Bisel de zafiros y esfera con diamantes parecen personalizaciones, que reducen la liquidez frente a un 16030 original. El título contradice la referencia y el tamaño. Precio pedido por encima del valor estimado. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "Mint Cartier Men 18K Yellow Gold Tank American 1740 Automatic Box Serviced ",
+  "total": 10099.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267874420033",
+  "item_id": "v1|267874420033|0",
+  "referencia": "W2603156 - 1740, W2603156-1740",
+  "mercado": {
+   "n": 3,
+   "p25": 9000,
+   "mediana": 9990
+  },
+  "triage": {
+   "modelo": "Cartier Tank Américaine automático 1740, oro amarillo 18K, esfera blanca con números romanos, correa de cocodrilo verde",
+   "referencia": "W2603156 (probable)",
+   "precio_justo_usd": 12000,
+   "interesante": true,
+   "nota": "Precio ~16 % bajo estimación conservadora de venta cerrada; verificar autenticidad, caja/papeles y certificado de servicio, ya que la foto parece de catálogo o dealer."
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 9200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto excelente, caja interior vieja y manchada, sin papeles ni fondo de caja a la vista"
+  },
+  "ratio_justo": 1.098,
+  "motivo": "precio normal segun revision (110 % del justo 9200)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu Midsize 36 Steel Rose Gold Mens Watch W2BB0003 Box Card",
+  "total": 10330.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336945164628",
+  "item_id": "v1|336945164628|0",
+  "referencia": "W2BB0003",
+  "mercado": {
+   "n": 4,
+   "p25": 8200,
+   "mediana": 8240
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 36 mm automático, acero y oro rosa",
+   "referencia": "W2BB0003",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido de US$10.330 está muy por encima de lo que este modelo se vende usado con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$10.330 está muy por encima de lo que este modelo se vende usado con caja y papeles; no es una oportunidad. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "New 2026 Cartier Tortue WHTO0007 Rose Gold Box Papers",
+  "total": 74888.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/128255159202",
+  "item_id": "v1|128255159202|0",
+  "referencia": "WHTO0007",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tortue (caja tonneau en oro amarillo, esfera crema con numerales romanos y subesfera)",
+   "referencia": "WHTO0007 (según título, no verificable en la foto)",
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado; la foto muestra oro amarillo y el título dice oro rosa, lo que sugiere un listado inexacto."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado; la foto muestra oro amarillo y el título dice oro rosa, lo que sugiere un listado inexacto. (justo 19000)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier Diver Steel Watch WSCA0010",
+  "total": 5890.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820489883044",
+  "item_id": "v1|820489883044|0",
+  "referencia": "WSCA0010",
+  "mercado": {
+   "n": 1,
+   "p25": 6990,
+   "mediana": 6990
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver (42 mm, acero, esfera azul, bisel de cerámica azul, correa de caucho azul)",
+   "referencia": "WSCA0010",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario para esta referencia; no hay descuento suficiente (>=15%) para considerarlo oportunidad."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario para esta referencia; no hay descuento suficiente (>=15%) para considerarlo oportunidad. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu Mother of Pearl 18k Steel  Watch 3284",
+  "total": 5890.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287802023156",
+  "item_id": "v1|287802023156|0",
+  "referencia": "3284",
+  "mercado": {
+   "n": 19,
+   "p25": 4120,
+   "mediana": 5500
+  },
+  "ratio_mercado": 1.43,
+  "motivo": "precio normal (143 % del cuartil bajo de 3284)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis 21 mm 18K Watch",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287800358131",
+  "item_id": "v1|287800358131|0",
+  "triage": {
+   "modelo": "Cartier Tank Louis (Tank Louis de 21 mm, oro 18K, cuarzo)",
+   "referencia": null,
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido US$4000 por encima del valor de mercado estimado para este modelo en 18K y estado Good; la referencia exacta no es legible en la foto."
+  },
+  "motivo": "triage: Precio pedido US$4000 por encima del valor de mercado estimado para este modelo en 18K y estado Good; la referencia exacta no es legible en la foto. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-16T19:28:52.190029+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos Ultra 2543C1A7NU LNIB 11/2026",
+  "total": 5450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377739176422",
+  "item_id": "v1|377739176422|0",
+  "triage": {
+   "modelo": "Tudor Pelagos (titanio, esfera negra, bisel unidireccional, brazalete de titanio)",
+   "referencia": null,
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "El código 2543C1A7NU no coincide con el formato de referencia Tudor conocido y el título menciona 'Ultra', que no es un nombre de modelo Tudor. Pedir verificación de referencia y papeles; aun si fuera un Pelagos auténtico, US$5450 está por encima del mercado."
+  },
+  "motivo": "triage: El código 2543C1A7NU no coincide con el formato de referencia Tudor conocido y el título menciona 'Ultra', que no es un nombre de modelo Tudor. Pedir verificación de referencia y papeles; aun si fuera un Pelagos auténtico, US$5450 está por encima del mercado. (justo 4000)"
  }
 ]

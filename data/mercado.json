@@ -10,14 +10,14 @@
   "max": 18900
  },
  "Cartier 3284|usado": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-16",
   "consulta": "Cartier 3284",
   "n": 19,
   "mediana": 5500,
   "p25": 4120,
-  "p75": 5990,
-  "min": 3430,
-  "max": 7890
+  "p75": 5943,
+  "min": 3665,
+  "max": 7850
  },
  "TAG Heuer WBP1113.BA0000|usado": {
   "fecha": "2026-10-20",
@@ -1395,12 +1395,12 @@
   "max": 4510
  },
  "Rolex 16030|usado": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-16",
   "consulta": "Rolex 16030",
-  "n": 6,
-  "mediana": 3731,
+  "n": 4,
+  "mediana": 2445,
   "p25": 710,
-  "p75": 4500,
+  "p75": 4800,
   "min": 660,
   "max": 4800
  },
@@ -19650,14 +19650,14 @@
   "max": 9650
  },
  "Cartier W2BB0003|usado": {
-  "fecha": "2026-11-06",
+  "fecha": "2026-12-16",
   "consulta": "Cartier W2BB0003",
-  "n": 3,
-  "mediana": 8200,
-  "p25": 8025,
-  "p75": 8281,
+  "n": 4,
+  "mediana": 8240,
+  "p25": 8200,
+  "p75": 10250,
   "min": 8025,
-  "max": 8281
+  "max": 10250
  },
  "Cartier W6920031|usado": {
   "fecha": "2026-11-06",
@@ -19980,14 +19980,14 @@
   "max": 19374
  },
  "Cartier 1740|usado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-16",
   "consulta": "Cartier 1740",
   "n": 3,
-  "mediana": 9000,
-  "p25": 7065,
-  "p75": 9990,
-  "min": 7065,
-  "max": 9990
+  "mediana": 9990,
+  "p25": 9000,
+  "p75": 18790,
+  "min": 9000,
+  "max": 18790
  },
  "Tudor 25407|usado": {
   "fecha": "2026-11-07",
@@ -25638,5 +25638,20 @@
   "fecha": "2026-12-16",
   "consulta": "Cartier W3104055",
   "n": 0
+ },
+ "Cartier WHTO0007|nuevo": {
+  "fecha": "2026-12-16",
+  "consulta": "Cartier WHTO0007",
+  "n": 0
+ },
+ "Cartier WSCA0010|usado": {
+  "fecha": "2026-12-16",
+  "consulta": "Cartier WSCA0010",
+  "n": 1,
+  "mediana": 6990,
+  "p25": 6990,
+  "p75": 6990,
+  "min": 6990,
+  "max": 6990
  }
 }
