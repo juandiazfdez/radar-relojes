@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-14T21:02:39.336430+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 2026 DECEMBER UNWORN 126334 Green Ombre Jubilee Steel",
-  "total": 19900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840221149978",
-  "item_id": "v1|840221149978|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (bisel acanalado de oro blanco, esfera verde sunburst, brazalete Jubilee de acero)",
-   "referencia": "126334",
-   "precio_justo_usd": 15500,
-   "interesante": false,
-   "nota": "Precio pedido de US$19,900 está muy por encima del valor de venta real de esta referencia con esfera verde, aunque sea nueva con caja y papeles. La fecha 'DECEMBER 2026' del título no es verificable desde la foto."
-  },
-  "motivo": "triage: Precio pedido de US$19,900 está muy por encima del valor de venta real de esta referencia con esfera verde, aunque sea nueva con caja y papeles. La fecha 'DECEMBER 2026' del título no es verificable desde la foto. (justo 15500)"
- },
- {
-  "fecha": "2026-12-14T21:02:39.336430+00:00",
-  "marca": "Rolex",
   "titulo": "2025 Rolex Daytona Cosmograph Panda White Stainless 40mm 126500 LN Box Papers",
   "total": 36908.4,
   "condicion": "Pre-owned - Excellent",
@@ -10717,5 +10694,28 @@
    "nota": "Precio pedido de US$8,700 muy por encima del mercado secundario de esta variante usada; no parece una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$8,700 muy por encima del mercado secundario de esta variante usada; no parece una oportunidad. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-16T17:43:52.250553+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Oyster Date 6466 vintage Cal.1225 Hand Winding Unisex Watch",
+  "total": 1715.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/307336982664",
+  "item_id": "v1|307336982664|0",
+  "referencia": "6466",
+  "mercado": {
+   "n": 7,
+   "p25": 2373,
+   "mediana": 4200
+  },
+  "ratio_mercado": 0.723,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 950,
+   "riesgo_autenticidad": "medio",
+   "estado": "Solo cabeza de reloj, esfera muy manchada y con letras gastadas, cristal acrílico rayado con lupa del fecha dañada, cajas con desgaste fuerte, sin brazalete"
+  },
+  "motivo": "Claude descarto: Precio de US$1715 demasiado alto para una pieza en estado 'Fair' que se vende solo como cabeza. Los comparables de 2373 a 4200 son precios pedidos, y los 6466 en buen estado cierran en torno a 1500-2200.; Esfera con manchas, corrosión y puntos de humedad en toda la superficie. El logo 'ROLEX / OYSTERDATE' está desvanecido, y la línea inferior 'Precision' casi no se lee. Podría ser una esfera redibujada o una esfera de otra pieza. Una esfera mala resta mucho valor a un vintage."
  }
 ]
