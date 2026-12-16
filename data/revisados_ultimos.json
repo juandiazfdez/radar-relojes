@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-14T16:17:27.081502+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Automatic Watch Stainless Steel 28",
-  "total": 4810.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128251016154",
-  "item_id": "v1|128251016154|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (acero, esfera plateada, numerales romanos, ventana de fecha)",
-   "referencia": null,
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido de US$4810 está muy por encima del valor de mercado usado para este modelo de acero; la referencia exacta no se distingue en la foto y el valor depende de si es automático o cuarzo."
-  },
-  "motivo": "triage: Precio pedido de US$4810 está muy por encima del valor de mercado usado para este modelo de acero; la referencia exacta no se distingue en la foto y el valor depende de si es automático o cuarzo. (justo 3500)"
- },
- {
-  "fecha": "2026-12-14T16:32:27.370991+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 41 Beige | 134300",
-  "total": 10495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377732273249",
-  "item_id": "v1|377732273249|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 19,
-   "p25": 11900,
-   "mediana": 12745
-  },
-  "ratio_mercado": 0.882,
-  "motivo": "precio normal (88 % del cuartil bajo de 134300)"
- },
- {
   "fecha": "2026-12-14T16:32:27.370991+00:00",
   "marca": "Rolex",
   "titulo": "New 2026 Rolex GMT-Master II 126711 CHNR Root Beer Two-Tone 18K 40mm Box Papers",
@@ -10765,5 +10731,39 @@
   },
   "ratio_mercado": 1.001,
   "motivo": "precio normal (100 % del cuartil bajo de W6920046)"
+ },
+ {
+  "fecha": "2026-12-16T03:58:21.015998+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 GMT M7939G1A0NRU Coke 39mm BNIB Full Set",
+  "total": 5150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860237572791",
+  "item_id": "v1|860237572791|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT \"Coke\" (bisel rojo/negro, brazalete Jubilee)",
+   "referencia": "M7939G1A0NRU",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido US$5150 está por encima del valor de venta cerrada estimado (~US$4000); además hay contradicción entre 'BNIB' y 'Pre-owned'."
+  },
+  "motivo": "triage: Precio pedido US$5150 está por encima del valor de venta cerrada estimado (~US$4000); además hay contradicción entre 'BNIB' y 'Pre-owned'. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-16T03:58:21.015998+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 TUDOR NORTHFLAG M9140G1A0U-0001 FULL SET *PRISTINE*",
+  "total": 6950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900173606924",
+  "item_id": "v1|900173606924|0",
+  "triage": {
+   "modelo": "Tudor Northflag (dial negro, brazalete de acero, 40 mm aprox.)",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "El precio pedido de US$6950 está muy por encima del mercado para un Northflag de acero actual, incluso con caja y papeles. La referencia del título no la puedo confirmar con la foto."
+  },
+  "motivo": "triage: El precio pedido de US$6950 está muy por encima del mercado para un Northflag de acero actual, incluso con caja y papeles. La referencia del título no la puedo confirmar con la foto. (justo 3500)"
  }
 ]
