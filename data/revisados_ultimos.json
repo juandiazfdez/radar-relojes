@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-14T22:02:38.928211+00:00",
   "marca": "Rolex",
-  "titulo": "MINT 2001 Rolex 16710 GMT-Master II Pepsi Blue Red Steel Watch Black Watch Box",
-  "total": 13425.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307335342786",
-  "item_id": "v1|307335342786|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 74,
-   "p25": 13448,
-   "mediana": 14447
-  },
-  "ratio_mercado": 0.998,
-  "motivo": "precio normal (100 % del cuartil bajo de 16710)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
-  "titulo": "1985 MINT Rolex 16750 GMT-Master Pepsi Blue Red 40mm Steel Watch Box",
-  "total": 14536.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307335342799",
-  "item_id": "v1|307335342799|0",
-  "referencia": "16750",
-  "mercado": {
-   "n": 12,
-   "p25": 11865,
-   "mediana": 14112
-  },
-  "ratio_mercado": 1.225,
-  "motivo": "precio normal (123 % del cuartil bajo de 16750)"
- },
- {
-  "fecha": "2026-12-14T22:02:38.928211+00:00",
-  "marca": "Rolex",
   "titulo": "2023 NEW PAPERS Rolex Submariner 41mm Black Ceramic 124060LN No Date Watch Box",
   "total": 13425.05,
   "condicion": "Pre-owned - Excellent",
@@ -10717,5 +10683,45 @@
    "nota": "Precio pedido de US$4650 está por encima del valor de mercado de un 58 GMT de 39 mm usado con caja y papeles; no hay descuento significativo."
   },
   "motivo": "triage: Precio pedido de US$4650 está por encima del valor de mercado de un 58 GMT de 39 mm usado con caja y papeles; no hay descuento significativo. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-16T19:58:52.408888+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 TUDOR Black Bay 54 with Box and Papers - 5 YEARS WARRANTY",
+  "total": 4150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407438077500",
+  "item_id": "v1|407438077500|0",
+  "triage": {
+   "modelo": "TUDOR Black Bay 54 (acero, probable)",
+   "referencia": "M79000N (probable)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado gris para un BB54 de acero nuevo o casi nuevo con caja y papeles. Verificar modelo real en las fotos, ya que el año 2026 del título no es verosímil."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado gris para un BB54 de acero nuevo o casi nuevo con caja y papeles. Verificar modelo real en las fotos, ya que el año 2026 del título no es verosímil. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-16T19:58:52.408888+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Fifty-Eight Navy Blue 39mm M79030B Full Set B&P",
+  "total": 3950.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840226555459",
+  "item_id": "v1|840226555459|0",
+  "referencia": "M79030B",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Navy Blue 39mm",
+   "referencia": "M79030B",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles, pero US$3950 está por encima del precio de mercado gris para esta referencia (aprox. US$3300-3500)."
+  },
+  "motivo": "triage: Nuevo con caja y papeles, pero US$3950 está por encima del precio de mercado gris para esta referencia (aprox. US$3300-3500). (justo 3300)"
  }
 ]
