@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos LHD 42mm 25610TNL-0001 w/ B&P Titanium",
-  "total": 4250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840223952819",
-  "item_id": "v1|840223952819|0",
-  "triage": {
-   "modelo": "Tudor Pelagos LHD 42mm titanio (corona a la izquierda), esfera negra",
-   "referencia": "25610TNL-0001",
-   "precio_justo_usd": 4100,
-   "interesante": false,
-   "nota": "Precio pedido ~4 % por encima del valor estimado de venta cerrada; con caja y papeles, pero estado 'Good' en eBay."
-  },
-  "motivo": "triage: Precio pedido ~4 % por encima del valor estimado de venta cerrada; con caja y papeles, pero estado 'Good' en eBay. (justo 4100)"
- },
- {
-  "fecha": "2026-12-15T21:13:08.345331+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1970s Dual-Signed Rolex/Tudor Prince Oyster Date 34mm Automatic Watch",
-  "total": 1525.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/267873504291",
-  "item_id": "v1|267873504291|0",
-  "triage": {
-   "modelo": "Tudor Prince Oyster Date (firmado Rolex/Tudor) o Rolex Datejust en oro amarillo con esfera de diamantes; la foto no coincide con el título",
-   "referencia": null,
-   "precio_justo_usd": 1200,
-   "interesante": false,
-   "nota": "El título describe un Tudor Prince de los 70 en 34 mm, pero la foto muestra un Datejust de oro con marcadores de diamante; el listado es inconsistente y el precio no está claramente por debajo del mercado."
-  },
-  "motivo": "triage: El título describe un Tudor Prince de los 70 en 34 mm, pero la foto muestra un Datejust de oro con marcadores de diamante; el listado es inconsistente y el precio no está claramente por debajo del mercado. (justo 1200)"
- },
- {
   "fecha": "2026-12-15T21:13:08.345331+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Sea Dweller Stainless Steel Watch 16600",
@@ -10794,5 +10760,45 @@
   },
   "ratio_mercado": 1.089,
   "motivo": "precio normal (109 % del cuartil bajo de WSSA0046)"
+ },
+ {
+  "fecha": "2026-12-17T17:14:30.144469+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Stainless Steel 41mm Datejust 126300 Box Warranty 2018",
+  "total": 11390.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267875183997",
+  "item_id": "v1|267875183997|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 23,
+   "p25": 9587,
+   "mediana": 10250
+  },
+  "ratio_mercado": 1.188,
+  "motivo": "precio normal (119 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-17T17:14:30.144469+00:00",
+  "marca": "Tudor",
+  "titulo": "Pre-Owned Modern 35mm Tudor Prince Date Day Wristwatch 2834-2 Swiss 76213",
+  "total": 2259.7,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147733714785",
+  "item_id": "v1|147733714785|0",
+  "referencia": "76213",
+  "mercado": {
+   "n": 4,
+   "p25": 3039,
+   "mediana": 3090
+  },
+  "triage": {
+   "modelo": "Tudor Prince Date Day (acero y oro amarillo, bisel acanalado, esfera texturizada plateada, brazalete jubilee)",
+   "referencia": "76213",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio ~25% bajo mercado, pero el título genérico y sin caja, papeles ni fotos del movimiento o del reverso exige verificar autenticidad y el tamaño (el título dice 35 mm) antes de considerarlo una oportunidad."
+  },
+  "motivo": "triage: Precio ~25% bajo mercado, pero el título genérico y sin caja, papeles ni fotos del movimiento o del reverso exige verificar autenticidad y el tamaño (el título dice 35 mm) antes de considerarlo una oportunidad. (justo 3000)"
  }
 ]
