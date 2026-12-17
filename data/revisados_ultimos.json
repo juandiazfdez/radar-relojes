@@ -1,80 +1,6 @@
 [
  {
   "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master 268621 2025",
-  "total": 15800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407433716060",
-  "item_id": "v1|407433716060|0",
-  "referencia": "268621",
-  "mercado": {
-   "n": 9,
-   "p25": 14290,
-   "mediana": 15495
-  },
-  "ratio_mercado": 1.106,
-  "motivo": "precio normal (111 % del cuartil bajo de 268621)"
- },
- {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea - 126660",
-  "total": 12000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407433716069",
-  "item_id": "v1|407433716069|0",
-  "referencia": "126660",
-  "mercado": {
-   "n": 67,
-   "p25": 12783,
-   "mediana": 13999
-  },
-  "ratio_mercado": 0.939,
-  "motivo": "precio normal (94 % del cuartil bajo de 126660)"
- },
- {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust - 126300 2022",
-  "total": 12000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407433715948",
-  "item_id": "v1|407433715948|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 22,
-   "p25": 9587,
-   "mediana": 10075
-  },
-  "ratio_mercado": 1.252,
-  "motivo": "precio normal (125 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Dumont 2788 18k Rose Gold 30.5mm Quartz Watch Only",
-  "total": 8995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840224001411",
-  "item_id": "v1|840224001411|0",
-  "referencia": "2788",
-  "mercado": {
-   "n": 2,
-   "p25": 8999,
-   "mediana": 11494
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont (mediano, cuarzo)",
-   "referencia": "2788",
-   "precio_justo_usd": 7000,
-   "interesante": false,
-   "nota": "La foto muestra una caja que parece de acero con detalles dorados, no oro rosa macizo como dice el título; verificar material antes de comprar. Con oro rosa 18k, el precio pedido no está 15 % por debajo del mercado."
-  },
-  "motivo": "triage: La foto muestra una caja que parece de acero con detalles dorados, no oro rosa macizo como dice el título; verificar material antes de comprar. Con oro rosa 18k, el precio pedido no está 15 % por debajo del mercado. (justo 7000)"
- },
- {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Bracelet Watch: Stainless Steel & Yellow Gold-Tone and Diamonds",
   "total": 8950.0,
@@ -10813,5 +10739,86 @@
    "nota": "Precio pedido de US$4.115 con envío, unos 8 % sobre la estimación de venta cerrada con caja y papeles en estado usado bueno. No cumple el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido de US$4.115 con envío, unos 8 % sobre la estimación de venta cerrada con caja y papeles en estado usado bueno. No cumple el umbral del 15 %. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-17T17:59:30.131053+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 124060 Submariner Automatic Watch 41mm No-Date",
+  "total": 10800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147733759548",
+  "item_id": "v1|147733759548|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 58,
+   "p25": 13855,
+   "mediana": 14000
+  },
+  "ratio_mercado": 0.78,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 11800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aparenta buen estado general, pero hay marcas visibles en el bisel y faltan fotos clave"
+  },
+  "ratio_justo": 0.915,
+  "motivo": "precio normal segun revision (92 % del justo 11800)"
+ },
+ {
+  "fecha": "2026-12-17T17:59:30.131053+00:00",
+  "marca": "Rolex",
+  "titulo": "FACTORY SERVICE THE CARE OF YOUR ROLEX",
+  "total": 32.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168931460677",
+  "item_id": "v1|168931460677|0",
+  "triage": {
+   "modelo": "Folleto de servicio de fábrica 'The Care of Your Rolex' (no es un reloj)",
+   "referencia": null,
+   "precio_justo_usd": 20,
+   "interesante": false,
+   "nota": "La imagen muestra un folleto impreso de cuidados, no un reloj. Su valor es bajo y no es una compra de reventa."
+  },
+  "motivo": "triage: La imagen muestra un folleto impreso de cuidados, no un reloj. Su valor es bajo y no es una compra de reventa. (justo 20)"
+ },
+ {
+  "fecha": "2026-12-17T17:59:30.131053+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Ellipse 18K Yellow Gold Ladies 25mm Ref 1480 Leather Swiss",
+  "total": 5400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820493656730",
+  "item_id": "v1|820493656730|0",
+  "referencia": "1480",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ellipse de oro amarillo 18K (no confirmado; la foto no muestra claramente una caja elíptica)",
+   "referencia": "1480 (según título, no verificable)",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "La correa de motivo griego se parece al estilo Versace y la caja parece redonda, no elíptica; posible listado engañoso. Hay que verificar la marca y la autenticidad antes de comprar."
+  },
+  "motivo": "triage: La correa de motivo griego se parece al estilo Versace y la caja parece redonda, no elíptica; posible listado engañoso. Hay que verificar la marca y la autenticidad antes de comprar. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-17T17:59:30.131053+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 79030N Box & Papers 39mm Warranty til 2/27 - 2 OEM Bracelets!",
+  "total": 4262.01,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168933755752",
+  "item_id": "v1|168933755752|0",
+  "referencia": "79030N",
+  "mercado": {
+   "n": 10,
+   "p25": 3899,
+   "mediana": 4010
+  },
+  "ratio_mercado": 1.093,
+  "motivo": "precio normal (109 % del cuartil bajo de 79030N)"
  }
 ]
