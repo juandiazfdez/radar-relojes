@@ -1595,13 +1595,13 @@
   "max": 6500
  },
  "Tudor 79250BA|usado": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "consulta": "Tudor 79250BA",
-  "n": 6,
-  "mediana": 3946,
-  "p25": 3850,
+  "n": 7,
+  "mediana": 3893,
+  "p25": 3400,
   "p75": 5195,
-  "min": 3400,
+  "min": 3195,
   "max": 6500
  },
  "Tudor 79250BB|usado": {
@@ -3710,12 +3710,12 @@
   "max": 31495
  },
  "Rolex 16610LN|usado": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-17",
   "consulta": "Rolex 16610LN",
   "n": 8,
   "mediana": 11153,
   "p25": 10500,
-  "p75": 13488,
+  "p75": 11743,
   "min": 8965,
   "max": 14025
  },
@@ -6190,7 +6190,7 @@
   "max": 17500
  },
  "Rolex 126613LB|usado": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "consulta": "Rolex 126613LB",
   "n": 1,
   "mediana": 19556,
@@ -6250,14 +6250,14 @@
   "max": 26995
  },
  "Rolex 126713GRNR|nuevo": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-17",
   "consulta": "Rolex 126713GRNR",
-  "n": 27,
-  "mediana": 24888,
-  "p25": 23500,
-  "p75": 25900,
+  "n": 28,
+  "mediana": 24134,
+  "p25": 23499,
+  "p75": 25595,
   "min": 22628,
-  "max": 27900
+  "max": 28015
  },
  "Rolex 18238|nuevo": {
   "fecha": "2026-10-26",
@@ -11245,13 +11245,13 @@
   "max": 45276
  },
  "Rolex 126655|usado": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "consulta": "Rolex 126655",
-  "n": 21,
-  "mediana": 34186,
-  "p25": 32950,
+  "n": 22,
+  "mediana": 33778,
+  "p25": 32590,
   "p75": 36575,
-  "min": 29999,
+  "min": 29282,
   "max": 72500
  },
  "Rolex 226570|usado": {
@@ -25702,6 +25702,16 @@
  "Cartier WB520019|usado": {
   "fecha": "2026-12-17",
   "consulta": "Cartier WB520019",
+  "n": 0
+ },
+ "Rolex 18138|usado": {
+  "fecha": "2026-12-17",
+  "consulta": "Rolex 18138",
+  "n": 0
+ },
+ "Cartier W2020057|usado": {
+  "fecha": "2026-12-17",
+  "consulta": "Cartier W2020057",
   "n": 0
  }
 }
