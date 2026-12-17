@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-15T22:43:20.690037+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 36 mm 2026 NOVEMBER UNWORN STICKERS 127234 White Steel",
-  "total": 18350.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840224109659",
-  "item_id": "v1|840224109659|0",
-  "referencia": "127234",
-  "mercado": {
-   "n": 10,
-   "p25": 18999,
-   "mediana": 19745
-  },
-  "ratio_mercado": 0.966,
-  "motivo": "precio normal (97 % del cuartil bajo de 127234)"
- },
- {
-  "fecha": "2026-12-15T22:43:20.690037+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 mm 2026 DECEMBER UNWORN 278274 Silver Jubilee Steel",
-  "total": 13350.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840224109660",
-  "item_id": "v1|840224109660|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 44,
-   "p25": 14495,
-   "mediana": 15386
-  },
-  "ratio_mercado": 0.921,
-  "motivo": "precio normal (92 % del cuartil bajo de 278274)"
- },
- {
-  "fecha": "2026-12-15T22:43:20.690037+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 mm 2026 OCTOBER UNWORN 126234 Aubergine Jubilee Steel",
-  "total": 16750.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840224105478",
-  "item_id": "v1|840224105478|0",
-  "referencia": "126234",
-  "mercado": {
-   "n": 40,
-   "p25": 14569,
-   "mediana": 15307
-  },
-  "ratio_mercado": 1.15,
-  "motivo": "precio normal (115 % del cuartil bajo de 126234)"
- },
- {
-  "fecha": "2026-12-15T22:43:20.690037+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16610 Automatic SEL Bracelet Wristwatch w/ Box",
   "total": 10000.0,
   "condicion": "Pre-owned - Good",
@@ -10800,5 +10749,62 @@
    "nota": "Precio pedido cercano al valor de mercado para un 1680 vintage en estado Good; no cumple el umbral del 15 % de descuento. Verificar dial, bisel y autenticidad en persona."
   },
   "motivo": "triage: Precio pedido cercano al valor de mercado para un 1680 vintage en estado Good; no cumple el umbral del 15 % de descuento. Verificar dial, bisel y autenticidad en persona. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-17T20:44:40.527046+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller Deepsea 116660 44mm Black Steel Oyster Automatic Mens Watch",
+  "total": 10325.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267875311439",
+  "item_id": "v1|267875311439|0",
+  "referencia": "116660",
+  "mercado": {
+   "n": 49,
+   "p25": 10185,
+   "mediana": 11995
+  },
+  "ratio_mercado": 1.014,
+  "motivo": "precio normal (101 % del cuartil bajo de 116660)"
+ },
+ {
+  "fecha": "2026-12-17T20:44:40.527046+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 16610LV 40mm Black Green Steel Oyster Mens Watch Papers",
+  "total": 15025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257902415432",
+  "item_id": "v1|257902415432|0",
+  "referencia": "16610LV",
+  "mercado": {
+   "n": 25,
+   "p25": 14500,
+   "mediana": 16329
+  },
+  "ratio_mercado": 1.036,
+  "motivo": "precio normal (104 % del cuartil bajo de 16610LV)"
+ },
+ {
+  "fecha": "2026-12-17T20:44:40.527046+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33mm W6920071 3489 Silver Roman Steel Ladies Watch",
+  "total": 4625.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267875309861",
+  "item_id": "v1|267875309861|0",
+  "referencia": "W6920071",
+  "mercado": {
+   "n": 4,
+   "p25": 4405,
+   "mediana": 4700
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu acero, esfera plateada con numerales romanos, bisel liso y corona con cabujón azul (automático)",
+   "referencia": "W6920071 (la referencia del título; el tamaño de 33 mm no coincide con mi lectura de esa referencia, así que conviene verificarlo)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4625 con envío, por encima de un estimado de venta cerrada de ~US$4000-4500 para este modelo de acero de uso; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$4625 con envío, por encima de un estimado de venta cerrada de ~US$4000-4500 para este modelo de acero de uso; no hay descuento claro. (justo 4300)"
  }
 ]
