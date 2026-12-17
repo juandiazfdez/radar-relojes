@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Tudor",
-  "titulo": "2026 TUDOR Black Bay 54 Blue Dial/Bezel Automatic 37 mm Box & Papers",
-  "total": 3915.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880209036264",
-  "item_id": "v1|880209036264|0",
-  "triage": {
-   "modelo": "TUDOR Black Bay 54 Blue (acero, esfera azul, 37 mm)",
-   "referencia": "M79000N (verificar)",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio cercano al retail actual (~US$3,975) y sin descuento de mercado gris; pagar US$3,915 no ofrece margen de compra."
-  },
-  "motivo": "triage: Precio cercano al retail actual (~US$3,975) y sin descuento de mercado gris; pagar US$3,915 no ofrece margen de compra. (justo 3200)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Tudor",
   "titulo": "2020 Tudor Black Bay 58 79030B Blue Stainless Automatic 39mm Watch Box Papers",
   "total": 3554.09,
   "condicion": "Pre-owned - Excellent",
@@ -10811,5 +10794,22 @@
    "nota": "Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente."
   },
   "motivo": "triage: Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-17T07:14:11.826017+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 126300 41mm Watch with original box and papers 2026",
+  "total": 11948.5,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147733110631",
+  "item_id": "v1|147733110631|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 23,
+   "p25": 9587,
+   "mediana": 10250
+  },
+  "ratio_mercado": 1.246,
+  "motivo": "precio normal (125 % del cuartil bajo de 126300)"
  }
 ]
