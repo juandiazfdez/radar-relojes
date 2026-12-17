@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-16T01:13:20.787074+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Panthere 8057917 Ladies 18k Gold Watch w/ Box & Papers",
-  "total": 19399.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940172277967",
-  "item_id": "v1|940172277967|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier (dama, cuarzo, oro amarillo 18k)",
-   "referencia": "8057917",
-   "precio_justo_usd": 14500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para esta referencia en oro 18k con caja y papeles; no hay descuento significativo."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para esta referencia en oro 18k con caja y papeles; no hay descuento significativo. (justo 14500)"
- },
- {
-  "fecha": "2026-12-16T01:13:20.787074+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 2025 Ronde Croisière WSRN0034 Unworn 36mm Quartz Watch",
-  "total": 4099.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940172277849",
-  "item_id": "v1|940172277849|0",
-  "referencia": "WSRN0034",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Croisière 36 mm cuarzo (acero), producción 2025",
-   "referencia": "WSRN0034",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles; el precio pedido (US$4099) está en o cerca del retail y por encima del precio de mercado gris, que ronda 15-35 % bajo retail."
-  },
-  "motivo": "triage: Nuevo con caja y papeles; el precio pedido (US$4099) está en o cerca del retail y por encima del precio de mercado gris, que ronda 15-35 % bajo retail. (justo 3300)"
- },
- {
-  "fecha": "2026-12-16T01:13:20.787074+00:00",
-  "marca": "Cartier",
   "titulo": "Vintage Cartier 1960 Platinum 5.50ct Diamond Backwinding Cocktail Bracelet Watch",
   "total": 26000.0,
   "condicion": "Pre-owned - Good",
@@ -10882,5 +10842,39 @@
   },
   "ratio_mercado": 1.084,
   "motivo": "precio normal (108 % del cuartil bajo de WSSA0039)"
+ },
+ {
+  "fecha": "2026-12-17T23:44:39.755072+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 18k Yellow Gold 6916",
+  "total": 12800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820494618489",
+  "item_id": "v1|820494618489|0",
+  "referencia": "6916",
+  "mercado": {
+   "n": 48,
+   "p25": 3030,
+   "mediana": 3625
+  },
+  "ratio_mercado": 4.224,
+  "motivo": "precio normal (422 % del cuartil bajo de 6916)"
+ },
+ {
+  "fecha": "2026-12-17T23:44:39.755072+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126718GRNR Yellow Gold Black Gray Jubilee Box & Card 2026",
+  "total": 45999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168934249894",
+  "item_id": "v1|168934249894|0",
+  "referencia": "126718GRNR",
+  "mercado": {
+   "n": 16,
+   "p25": 47995,
+   "mediana": 49248
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 126718GRNR)"
  }
 ]
