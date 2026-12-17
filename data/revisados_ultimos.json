@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-16T01:13:20.787074+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm 2017 Pink Roman Smooth Oyster 178240",
-  "total": 7795.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198871390249",
-  "item_id": "v1|198871390249|0",
-  "referencia": "178240",
-  "mercado": {
-   "n": 49,
-   "p25": 360,
-   "mediana": 6895
-  },
-  "ratio_mercado": 21.653,
-  "motivo": "precio normal (2165 % del cuartil bajo de 178240)"
- },
- {
-  "fecha": "2026-12-16T01:13:20.787074+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 31mm 2017 Red Grape Roman Smooth Oyster 177200",
-  "total": 7295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198871390251",
-  "item_id": "v1|198871390251|0",
-  "referencia": "177200",
-  "mercado": {
-   "n": 12,
-   "p25": 7290,
-   "mediana": 8499
-  },
-  "ratio_mercado": 1.001,
-  "motivo": "precio normal (100 % del cuartil bajo de 177200)"
- },
- {
-  "fecha": "2026-12-16T01:13:20.787074+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 36mm 2020 Champagne Diamond Fluted Oyster 126233",
   "total": 15695.0,
   "condicion": "Pre-owned - Excellent",
@@ -10843,5 +10809,45 @@
    "nota": "Precio pedido ~14 % por encima de la estimación de venta cerrada con caja y papeles; la referencia debe verificarse por autenticidad, ya que los Ballon Bleu con diamantes son muy replicados."
   },
   "motivo": "triage: Precio pedido ~14 % por encima de la estimación de venta cerrada con caja y papeles; la referencia debe verificarse por autenticidad, ya que los Ballon Bleu con diamantes son muy replicados. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-17T22:44:39.759415+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Galbée Chronoflex Ref. 2425 Circa 2001",
+  "total": 5990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287802247167",
+  "item_id": "v1|287802247167|0",
+  "referencia": "2425",
+  "mercado": {
+   "n": 3,
+   "p25": 6249,
+   "mediana": 6495
+  },
+  "triage": {
+   "modelo": "Cartier Santos Galbée cronógrafo, acero y oro amarillo, cuarzo",
+   "referencia": "2425",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "El precio pedido duplica con creces el valor de venta estimado. El título dice Chronoflex (correa de caucho), pero la foto muestra brazalete metálico bicolor, así que el listado es inconsistente."
+  },
+  "motivo": "triage: El precio pedido duplica con creces el valor de venta estimado. El título dice Chronoflex (correa de caucho), pero la foto muestra brazalete metálico bicolor, así que el listado es inconsistente. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-17T22:44:39.759415+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 41mm Monochrome Jubilee Black Watch M7941A1A0NU-0003 NEW",
+  "total": 3745.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168934192670",
+  "item_id": "v1|168934192670|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Monochrome con brazalete Jubilee (esfera negra, acero)",
+   "referencia": "M7941A1A0NU-0003",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "El precio pedido (US$3745 con envío) supera la estimación de mercado gris para un modelo de producción actual; el listado es contradictorio (título 'NEW' vs. condición 'Pre-owned'), y la referencia debe verificarse con el número de serie y los papeles."
+  },
+  "motivo": "triage: El precio pedido (US$3745 con envío) supera la estimación de mercado gris para un modelo de producción actual; el listado es contradictorio (título 'NEW' vs. condición 'Pre-owned'), y la referencia debe verificarse con el número de serie y los papeles. (justo 3400)"
  }
 ]
