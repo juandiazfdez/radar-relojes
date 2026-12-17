@@ -1,120 +1,5 @@
 [
  {
-  "fecha": "2026-12-15T19:43:08.456731+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm 278271 2021 Fullset 18k Rose gold & Stainless Steel",
-  "total": 15500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257899607081",
-  "item_id": "v1|257899607081|0",
-  "referencia": "278271",
-  "mercado": {
-   "n": 16,
-   "p25": 18940,
-   "mediana": 19550
-  },
-  "ratio_mercado": 0.818,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 14000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto de casi nuevo o sin uso (aún tiene el sello holográfico de panal en el cristal), pero la publicación dice 'Pre-owned - Excellent' y no enseña caja ni papeles"
-  },
-  "ratio_justo": 1.107,
-  "motivo": "precio normal segun revision (111 % del justo 14000)"
- },
- {
-  "fecha": "2026-12-15T19:43:08.456731+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yachtmaster 116680 Stainless Steel Mens Watch",
-  "total": 15649.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960316376872",
-  "item_id": "v1|960316376872|0",
-  "referencia": "116680",
-  "mercado": {
-   "n": 26,
-   "p25": 17690,
-   "mediana": 18642
-  },
-  "ratio_mercado": 0.885,
-  "motivo": "precio normal (88 % del cuartil bajo de 116680)"
- },
- {
-  "fecha": "2026-12-15T19:58:07.532353+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm | Two Tone 18kt Gold Jubilee | Men's Steel Watch | 16233",
-  "total": 5970.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801046673897",
-  "item_id": "v1|801046673897|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 23,
-   "p25": 5399,
-   "mediana": 6000
-  },
-  "ratio_mercado": 1.106,
-  "motivo": "precio normal (111 % del cuartil bajo de 16233)"
- },
- {
-  "fecha": "2026-12-15T19:58:07.532353+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha 41mm WSPA0018 Chronograph date 2023",
-  "total": 7599.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147731080593",
-  "item_id": "v1|147731080593|0",
-  "referencia": "WSPA0018",
-  "mercado": {
-   "n": 2,
-   "p25": 6895,
-   "mediana": 7618
-  },
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier Chronograph 41 mm (acero, esfera plateada)",
-   "referencia": "WSPA0018",
-   "precio_justo_usd": 6900,
-   "interesante": false,
-   "nota": "Precio pedido cercano al valor de mercado para 2023 con estado excelente; el descuento frente a retail es normal, no una oportunidad clara."
-  },
-  "motivo": "triage: Precio pedido cercano al valor de mercado para 2023 con estado excelente; el descuento frente a retail es normal, no una oportunidad clara. (justo 6900)"
- },
- {
-  "fecha": "2026-12-15T19:58:07.532353+00:00",
-  "marca": "Tudor",
-  "titulo": "2024 Tudor Black Bay GMT S&G Steel & Gold 41mm Root Beer 79833MN Full Set",
-  "total": 4699.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257899618454",
-  "item_id": "v1|257899618454|0",
-  "referencia": "79833MN",
-  "mercado": {
-   "n": 13,
-   "p25": 4100,
-   "mediana": 4900
-  },
-  "ratio_mercado": 1.146,
-  "motivo": "precio normal (115 % del cuartil bajo de 79833MN)"
- },
- {
-  "fecha": "2026-12-15T20:13:08.150199+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthère Jumbo 183957 29mm Steel 18K Yellow Gold Quartz Date Two-Tone",
-  "total": 6500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880206489358",
-  "item_id": "v1|880206489358|0",
-  "triage": {
-   "modelo": "Cartier Panthère Jumbo (quartz, bisel cuadrado, esfera plateada)",
-   "referencia": "183957 (según el título; la foto muestra acero, no bicolor)",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "El título dice bicolor acero/oro 18K, pero la foto muestra caja y brazalete de acero; el bicolor valdría más, así que hay que verificar el material. Aun así, US$6,500 no está al menos 15% bajo el valor de venta real."
-  },
-  "motivo": "triage: El título dice bicolor acero/oro 18K, pero la foto muestra caja y brazalete de acero; el bicolor valdría más, así que hay que verificar el material. Aun así, US$6,500 no está al menos 15% bajo el valor de venta real. (justo 5800)"
- },
- {
   "fecha": "2026-12-15T20:13:08.150199+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Cougar 1180 Round Two Tone 33mm Quartz Watch w/New Battery Please read",
@@ -10806,5 +10691,120 @@
   },
   "ratio_mercado": 0.964,
   "motivo": "precio normal (96 % del cuartil bajo de 70330N)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 34 15200 Silver Index Steel Mens Watch",
+  "total": 5625.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267875160574",
+  "item_id": "v1|267875160574|0",
+  "referencia": "15200",
+  "mercado": {
+   "n": 16,
+   "p25": 5250,
+   "mediana": 5662
+  },
+  "ratio_mercado": 1.071,
+  "motivo": "precio normal (107 % del cuartil bajo de 15200)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex President Datejust 31 Rose Gold Diamond Ladies Watch 278285 Box Card",
+  "total": 52330.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940176094754",
+  "item_id": "v1|940176094754|0",
+  "referencia": "278285",
+  "mercado": {
+   "n": 3,
+   "p25": 45945,
+   "mediana": 52330
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 Everose, bisel de diamantes, esfera nácar con diamantes, brazalete President",
+   "referencia": "278285 (RBR)",
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado para esta referencia; no es una oportunidad de compra."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado para esta referencia; no es una oportunidad de compra. (justo 19000)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26, 179384, Steel & White Gold, Mother of Pearl D...",
+  "total": 17065.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206775557401",
+  "item_id": "v1|206775557401|0",
+  "referencia": "179384",
+  "mercado": {
+   "n": 9,
+   "p25": 12495,
+   "mediana": 13072
+  },
+  "ratio_mercado": 1.366,
+  "motivo": "precio normal (137 % del cuartil bajo de 179384)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "116234 Rolex Datejust",
+  "total": 11450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801053813172",
+  "item_id": "v1|801053813172|0",
+  "referencia": "116234",
+  "mercado": {
+   "n": 54,
+   "p25": 9000,
+   "mediana": 9586
+  },
+  "ratio_mercado": 1.272,
+  "motivo": "precio normal (127 % del cuartil bajo de 116234)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust 26, 179384, Steel & White Gold, Silver Jubilee Diamond Di...",
+  "total": 13471.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206775564337",
+  "item_id": "v1|206775564337|0",
+  "referencia": "179384",
+  "mercado": {
+   "n": 9,
+   "p25": 12495,
+   "mediana": 13072
+  },
+  "ratio_mercado": 1.078,
+  "motivo": "precio normal (108 % del cuartil bajo de 179384)"
+ },
+ {
+  "fecha": "2026-12-17T16:29:29.701469+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust Black Steel Date 116200 36mm Oyster Smooth Red Roulette Watch",
+  "total": 6699.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267875155344",
+  "item_id": "v1|267875155344|0",
+  "referencia": "116200",
+  "mercado": {
+   "n": 55,
+   "p25": 8000,
+   "mediana": 8679
+  },
+  "ratio_mercado": 0.837,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 6500,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Muy buen estado, desgaste leve. Caja posiblemente pulida alguna vez. Sin caja ni papeles."
+  },
+  "ratio_justo": 1.031,
+  "motivo": "precio normal segun revision (103 % del justo 6500)"
  }
 ]
