@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER TANK MUST Photovoltaic Solarbeat WSTA0060 29x22mm Stainless Steel Watch",
-  "total": 3899.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128252805393",
-  "item_id": "v1|128252805393|0",
-  "referencia": "WSTA0060",
-  "mercado": {
-   "n": 2,
-   "p25": 3400,
-   "mediana": 3475
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must Solarbeat (cuarzo fotovoltaico), acero, esfera blanca, numerales romanos, correa de piel negra",
-   "referencia": "WSTA0060",
-   "precio_justo_usd": 1900,
-   "interesante": false,
-   "nota": "El precio pedido de US$3,899 está muy por encima de lo que se vende un Tank Must Solarbeat de acero de segunda mano, incluso con caja y papeles."
-  },
-  "motivo": "triage: El precio pedido de US$3,899 está muy por encima de lo que se vende un Tank Must Solarbeat de acero de segunda mano, incluso con caja y papeles. (justo 1900)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR 1926 M91550-0001",
   "total": 1975.0,
@@ -10817,5 +10794,22 @@
    "estado": "Usado con desgaste. Bisel, esfera y brazalete con diamantes aftermarket, caja con marcas de uso. Sin caja ni papeles"
   },
   "motivo": "Claude descarto: La referencia del anuncio (116233, 2000s) no coincide con el fondo de caja, que dice 16200 (acero, circa 1988-1999). El anuncio dice 1980-1989, y el 16200 no corresponde a ese rango. Esto indica un anuncio mal descrito.; El movimiento calibre 3135 y el fondo de caja de Montres Rolex SA parecen genuinos. Entonces el reloj base probablemente es un Rolex real, pero con una transformación pesada."
+ },
+ {
+  "fecha": "2026-12-17T06:44:12.008737+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona \"2026\" 126508",
+  "total": 86609.59,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336945805854",
+  "item_id": "v1|336945805854|0",
+  "referencia": "126508",
+  "mercado": {
+   "n": 18,
+   "p25": 78772,
+   "mediana": 81524
+  },
+  "ratio_mercado": 1.099,
+  "motivo": "precio normal (110 % del cuartil bajo de 126508)"
  }
 ]
