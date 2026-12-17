@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-15T17:13:08.449573+00:00",
   "marca": "Rolex",
-  "titulo": "ROLEX MENS DATEJUST 16013 CHAMPAGNE ROMAN 18K YELLOW GOLD STEEL QUICKSET WATCH",
-  "total": 5230.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960316037663",
-  "item_id": "v1|960316037663|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 15,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 3.454,
-  "motivo": "precio normal (345 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-15T17:13:08.449573+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX SPEEDKING 1957 PRECISION \"6418\" WRIST WATCH L@@K",
-  "total": 1450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117569063687",
-  "item_id": "v1|117569063687|0",
-  "referencia": "6418",
-  "mercado": {
-   "n": 2,
-   "p25": 3040,
-   "mediana": 7145
-  },
-  "triage": {
-   "modelo": "Rolex Precision (Speedking) de cuerda manual, caja chapada en oro, años 1950",
-   "referencia": "6418 (según título; no verificable en la foto)",
-   "precio_justo_usd": 950,
-   "interesante": false,
-   "nota": "El precio pedido de US$1450 supera el valor estimado. La caja parece chapada en oro, no sólida, y la esfera dice 'Precision' en vez de Speedking, así que el título puede no coincidir con el reloj."
-  },
-  "motivo": "triage: El precio pedido de US$1450 supera el valor estimado. La caja parece chapada en oro, no sólida, y la esfera dice 'Precision' en vez de Speedking, así que el título puede no coincidir con el reloj. (justo 950)"
- },
- {
-  "fecha": "2026-12-15T17:13:08.449573+00:00",
-  "marca": "Rolex",
   "titulo": "12/2022 Rolex Sea-Dweller 43mm 126603 - Two Tone Yellow Gold - Full Set Watch",
   "total": 16999.95,
   "condicion": "Pre-owned - Good",
@@ -10805,5 +10765,39 @@
    "nota": "Precio pedido unos 9 % por debajo de un estimado conservador; el título genérico 'Rolex Date' y la falta de datos de papeles o caja exigen verificar autenticidad antes de comprar."
   },
   "motivo": "triage: Precio pedido unos 9 % por debajo de un estimado conservador; el título genérico 'Rolex Date' y la falta de datos de papeles o caja exigen verificar autenticidad antes de comprar. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-17T10:14:19.879718+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Prince Date",
+  "total": 9995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237254147724",
+  "item_id": "v1|237254147724|0",
+  "triage": {
+   "modelo": "Tudor Prince Date",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Prince Date de acero en estado Good se vende en torno a US$3,000-3,800; el precio pedido de US$9,995 está muy por encima y solo sería razonable si fuera oro o una variante muy rara, algo que el título no indica."
+  },
+  "motivo": "triage: Prince Date de acero en estado Good se vende en torno a US$3,000-3,800; el precio pedido de US$9,995 está muy por encima y solo sería razonable si fuera oro o una variante muy rara, algo que el título no indica. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-17T10:14:19.879718+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Fifty-Eight 18K",
+  "total": 12000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237254135783",
+  "item_id": "v1|237254135783|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Fifty-Eight 18K (caja de oro amarillo, esfera verde oliva, bisel dorado, correa textil verde)",
+   "referencia": "M79018V (probable, no verificable en la imagen)",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para una pieza de oro de 18K en estado Good; el margen no llega al 15% y faltan datos sobre caja, papeles y modelo exacto."
+  },
+  "motivo": "triage: Precio cercano al mercado para una pieza de oro de 18K en estado Good; el margen no llega al 15% y faltan datos sobre caja, papeles y modelo exacto. (justo 13000)"
  }
 ]
