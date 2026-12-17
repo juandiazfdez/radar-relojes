@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier 24mm Santos Galbee Steel Cream Roman Numeral 9057930 - No Papers",
-  "total": 4200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366883868214",
-  "item_id": "v1|366883868214|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée 24 mm cuarzo, acero, esfera crema con números romanos",
-   "referencia": "W20055D6 (probable; el 9057930 del título parece un número interno)",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4200 muy por encima del valor de venta real de este cuarzo de acero sin papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4200 muy por encima del valor de venta real de este cuarzo de acero sin papeles; no es una oportunidad. (justo 2300)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu Midsize Steel Yellow Gold Ladies Watch W6920047 Box Papers",
-  "total": 7500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336943535682",
-  "item_id": "v1|336943535682|0",
-  "referencia": "W6920047",
-  "mercado": {
-   "n": 6,
-   "p25": 5755,
-   "mediana": 7079
-  },
-  "ratio_mercado": 1.303,
-  "motivo": "precio normal (130 % del cuartil bajo de W6920047)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos 40mm Stainless Steel VS1 Diamond Set",
   "total": 10000.0,
   "condicion": "Pre-owned - Excellent",
@@ -10811,5 +10777,39 @@
    "nota": "Precio pedido de US$2750 muy por encima de lo que se vende este modelo de cuarzo bitono en estado Good; la referencia y el tipo de movimiento deben verificarse."
   },
   "motivo": "triage: Precio pedido de US$2750 muy por encima de lo que se vende este modelo de cuarzo bitono en estado Good; la referencia y el tipo de movimiento deben verificarse. (justo 1400)"
+ },
+ {
+  "fecha": "2026-12-17T04:59:11.771227+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II Bruce Wayne Oyster 126710GRNR Complete Set",
+  "total": 20591.33,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287802711236",
+  "item_id": "v1|287802711236|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 68,
+   "p25": 20995,
+   "mediana": 22372
+  },
+  "ratio_mercado": 0.981,
+  "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-17T04:59:11.771227+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu Automatic 42mm | W69016Z4 | 2021 | Full Set",
+  "total": 3740.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267874779434",
+  "item_id": "v1|267874779434|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu Automatic 42mm, acero, esfera plateada, numerales romanos, con fecha",
+   "referencia": "W69016Z4",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Precio de venta cerrada estimado para 2021 con caja y papeles; el listado está ~17% por debajo, pero ese descuento en un Ballon Bleu full set es sospechosamente bajo y exige verificar autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio de venta cerrada estimado para 2021 con caja y papeles; el listado está ~17% por debajo, pero ese descuento en un Ballon Bleu full set es sospechosamente bajo y exige verificar autenticidad antes de comprar. (justo 4500)"
  }
 ]
