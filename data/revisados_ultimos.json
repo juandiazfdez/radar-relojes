@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 40mm Daytona Black Diamond 18KWG Ceramic OysterFlex 116519LN - No Card",
-  "total": 43550.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366883858625",
-  "item_id": "v1|366883858625|0",
-  "referencia": "116519LN",
-  "mercado": {
-   "n": 20,
-   "p25": 46500,
-   "mediana": 48950
-  },
-  "ratio_mercado": 0.937,
-  "motivo": "precio normal (94 % del cuartil bajo de 116519LN)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 26mm Datejust TTYG Champagne Stick Fluted Jubilee - No Papers",
-  "total": 5600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366883858568",
-  "item_id": "v1|366883858568|0",
-  "triage": {
-   "modelo": "Rolex Datejust 26 mm acero y oro amarillo (TTYG), esfera champagne con indices de barra, bisel acanalado, brazalete Jubilee",
-   "referencia": "179173 (probable, confirmar en fotos del numero de serie y el grabado en el bisel)",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Sin papeles y con precio pedido de US$5600, por encima de lo que se vende realmente esta referencia en EE. UU., que ronda US$4300-5300 segun generacion y estado."
-  },
-  "motivo": "triage: Sin papeles y con precio pedido de US$5600, por encima de lo que se vende realmente esta referencia en EE. UU., que ronda US$4300-5300 segun generacion y estado. (justo 4800)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Rolex",
   "titulo": "2023 Rolex Submariner Date 41 126619 LB Blueberry 18K White Gold Blue Box Papers",
   "total": 35888.3,
   "condicion": "Pre-owned - Excellent",
@@ -10781,5 +10747,45 @@
    "nota": "Precio pedido de US$6.900 muy por encima del valor de venta real de un Cellini 4170 de oro en buen estado; no hay señal de compra."
   },
   "motivo": "triage: Precio pedido de US$6.900 muy por encima del valor de venta real de un Cellini 4170 de oro en buen estado; no hay señal de compra. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-17T02:29:01.601913+00:00",
+  "marca": "Rolex",
+  "titulo": "VINTAGE Rolex 14K YG Lady Oyster Perpetual Tiffany & Co circa 1963",
+  "total": 6014.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336945584174",
+  "item_id": "v1|336945584174|0",
+  "triage": {
+   "modelo": "Rolex Lady Oyster Perpetual, esfera Tiffany & Co. (vintage c. 1963), oro amarillo 14K",
+   "referencia": "6718/6719 (probable, no verificable con la foto)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "La foto es poco nítida; el precio pedido supera el valor de venta cerrada estimado para esta referencia en 14K con esfera Tiffany y estado excelente."
+  },
+  "motivo": "triage: La foto es poco nítida; el precio pedido supera el valor de venta cerrada estimado para esta referencia en 14K con esfera Tiffany y estado excelente. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-17T02:29:01.601913+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DATEJUST 41mm 2025 FULL SET - 18K WG Fluted Jubilee 126334 Box Papers",
+  "total": 17940.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960321126447",
+  "item_id": "v1|960321126447|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10083,
+   "mediana": 10236
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero Oystersteel con bisel estriado de oro blanco de 18 k, esfera pizarra, brazalete Jubilee)",
+   "referencia": "126334",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "Precio pedido de US$17.940 con envío, claramente por encima del valor de venta cerrada de esta referencia completa en EE. UU. (aprox. US$14.000-16.000). No hay descuento significativo."
+  },
+  "motivo": "triage: Precio pedido de US$17.940 con envío, claramente por encima del valor de venta cerrada de esta referencia completa en EE. UU. (aprox. US$14.000-16.000). No hay descuento significativo. (justo 15000)"
  }
 ]
