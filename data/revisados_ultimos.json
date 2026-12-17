@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 41mm 126234 Purple Diamond Roman Jubilee Fluted Steel - 2023 Card",
-  "total": 19575.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/366883859828",
-  "item_id": "v1|366883859828|0",
-  "referencia": "126234",
-  "mercado": {
-   "n": 40,
-   "p25": 14569,
-   "mediana": 15307
-  },
-  "ratio_mercado": 1.344,
-  "motivo": "precio normal (134 % del cuartil bajo de 126234)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 42mm Sky-Dweller 18KRG White Stick Oysterflex 326935 - 2022 Card",
-  "total": 48750.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287800127991",
-  "item_id": "v1|287800127991|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm oro blanco 18k, esfera blanca, correa Oysterflex",
-   "referencia": "326935",
-   "precio_justo_usd": 41000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para esta referencia en estado bueno; la tarjeta de garantía de 2022 no añade valor relevante."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para esta referencia en estado bueno; la tarjeta de garantía de 2022 no añade valor relevante. (justo 41000)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex 40mm Daytona Black Diamond 18KWG Ceramic OysterFlex 116519LN - No Card",
   "total": 43550.0,
   "condicion": "Pre-owned - Excellent",
@@ -10781,5 +10747,39 @@
    "nota": "Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel."
   },
   "motivo": "triage: Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-17T02:14:02.119412+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 126610LN Box & Paper",
+  "total": 13550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377739897804",
+  "item_id": "v1|377739897804|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 81,
+   "p25": 14264,
+   "mediana": 14931
+  },
+  "ratio_mercado": 0.95,
+  "motivo": "precio normal (95 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-17T02:14:02.119412+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cellini 4170",
+  "total": 6900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920263669716",
+  "item_id": "v1|920263669716|0",
+  "triage": {
+   "modelo": "Rolex Cellini (quartz, caja de oro amarillo, dial dorado)",
+   "referencia": "4170",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido de US$6.900 muy por encima del valor de venta real de un Cellini 4170 de oro en buen estado; no hay señal de compra."
+  },
+  "motivo": "triage: Precio pedido de US$6.900 muy por encima del valor de venta real de un Cellini 4170 de oro en buen estado; no hay señal de compra. (justo 3800)"
  }
 ]
