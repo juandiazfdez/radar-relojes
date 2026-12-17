@@ -1,110 +1,6 @@
 [
  {
   "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 128238, 2021,Pre-Owned Excellent Watch and Card",
-  "total": 50000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147729598923",
-  "item_id": "v1|147729598923|0",
-  "referencia": "128238",
-  "mercado": {
-   "n": 8,
-   "p25": 53488,
-   "mediana": 57773
-  },
-  "ratio_mercado": 0.935,
-  "motivo": "precio normal (93 % del cuartil bajo de 128238)"
- },
- {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126720VTNR-0002 2025 Pre-Owned Excellent Watch and Card",
-  "total": 21500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147729598872",
-  "item_id": "v1|147729598872|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 88,
-   "p25": 17890,
-   "mediana": 18499
-  },
-  "ratio_mercado": 1.202,
-  "motivo": "precio normal (120 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 41",
-  "total": 13480.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128253217565",
-  "item_id": "v1|128253217565|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 41 (la imagen no muestra ventana de fecha, por lo que no corresponde a un Datejust)",
-   "referencia": "124300 (probable, por esfera plateada y lunetas lisas de 41 mm)",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "El título dice Datejust pero la foto muestra un Oyster Perpetual sin fecha; el precio de US$13,480 está muy por encima del valor de venta real de esta referencia."
-  },
-  "motivo": "triage: El título dice Datejust pero la foto muestra un Oyster Perpetual sin fecha; el precio de US$13,480 está muy por encima del valor de venta real de esta referencia. (justo 8000)"
- },
- {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis XL Power Reserve Rose Gold Mens Watch W1560003",
-  "total": 14530.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940171908817",
-  "item_id": "v1|940171908817|0",
-  "referencia": "W1560003",
-  "mercado": {
-   "n": 1,
-   "p25": 12900,
-   "mediana": 12900
-  },
-  "triage": {
-   "modelo": "Cartier Tank Louis Cartier XL Power Reserve (oro rosa 18k, esfera plateada, correa de cocodrilo azul)",
-   "referencia": "W1560003",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido de US$14,530 con envío queda aprox. 38 % por encima del valor de venta cerrada estimado para este modelo en oro rosa usado, por lo que no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$14,530 con envío queda aprox. 38 % por encima del valor de venta cerrada estimado para este modelo en oro rosa usado, por lo que no es una oportunidad. (justo 10500)"
- },
- {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Americaine Large Rose Gold WGTA0134",
-  "total": 9110.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128253219268",
-  "item_id": "v1|128253219268|0",
-  "referencia": "WGTA0134",
-  "mercado": {
-   "n": 1,
-   "p25": 13770,
-   "mediana": 13770
-  },
-  "triage": {
-   "modelo": "Cartier Tank Américaine Large, oro rosa, esfera plateada con números romanos, correa de cocodrilo negra",
-   "referencia": "WGTA0134",
-   "precio_justo_usd": 11500,
-   "interesante": true,
-   "nota": "Precio pedido ~20% bajo el valor estimado de venta cerrada; verificar autenticidad, papeles y estado del oro antes de comprar."
-  },
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 10800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Excelente, con rayones leves; caja pulida y bien formada, sin caja ni papeles"
-  },
-  "ratio_justo": 0.844,
-  "motivo": "ALERTA"
- },
- {
-  "fecha": "2026-12-15T20:58:08.351808+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Pelagos LHD 42mm 25610TNL-0001 w/ B&P Titanium",
   "total": 4250.0,
@@ -10806,5 +10702,97 @@
   },
   "ratio_mercado": 1.154,
   "motivo": "precio normal (115 % del cuartil bajo de 79250BA)"
+ },
+ {
+  "fecha": "2026-12-17T16:59:30.586841+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Oyster Perpetual Date 6917 Two-Tone Automatic 25mm Watch LW-309",
+  "total": 2717.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237254905136",
+  "item_id": "v1|237254905136|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 42,
+   "p25": 3965,
+   "mediana": 3997
+  },
+  "ratio_mercado": 0.685,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado bueno: rayones en caja, cristal y brazalete, brazalete estirado, sin caja ni papeles"
+  },
+  "ratio_justo": 0.906,
+  "motivo": "precio normal segun revision (91 % del justo 3000)"
+ },
+ {
+  "fecha": "2026-12-17T16:59:30.586841+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126710BLNR GMT Master II on Jubilee",
+  "total": 20725.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920265998554",
+  "item_id": "v1|920265998554|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 69,
+   "p25": 17970,
+   "mediana": 18650
+  },
+  "ratio_mercado": 1.153,
+  "motivo": "precio normal (115 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-17T16:59:30.586841+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126900 Air King",
+  "total": 9925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920265998223",
+  "item_id": "v1|920265998223|0",
+  "referencia": "126900",
+  "mercado": {
+   "n": 30,
+   "p25": 9290,
+   "mediana": 9888
+  },
+  "ratio_mercado": 1.068,
+  "motivo": "precio normal (107 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-12-17T16:59:30.586841+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 116713LN GMT Master II 18K/SS",
+  "total": 15925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920265985792",
+  "item_id": "v1|920265985792|0",
+  "referencia": "116713LN",
+  "mercado": {
+   "n": 37,
+   "p25": 14250,
+   "mediana": 14990
+  },
+  "ratio_mercado": 1.118,
+  "motivo": "precio normal (112 % del cuartil bajo de 116713LN)"
+ },
+ {
+  "fecha": "2026-12-17T16:59:30.586841+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont - Ref. WSSA0046 - 43.5mm * 31.4mm Stainless Steel",
+  "total": 8595.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/287803529184",
+  "item_id": "v1|287803529184|0",
+  "referencia": "WSSA0046",
+  "mercado": {
+   "n": 8,
+   "p25": 7895,
+   "mediana": 8162
+  },
+  "ratio_mercado": 1.089,
+  "motivo": "precio normal (109 % del cuartil bajo de WSSA0046)"
  }
 ]
