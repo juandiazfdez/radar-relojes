@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-15T21:43:08.130304+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust President Silver Diamond White Gold Ladies Watch 179159 Box Card",
-  "total": 25980.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336943854520",
-  "item_id": "v1|336943854520|0",
-  "referencia": "179159",
-  "mercado": {
-   "n": 2,
-   "p25": 24000,
-   "mediana": 25200
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 (Lady-Datejust de oro blanco) con bisel y esfera de diamantes, brazalete President",
-   "referencia": "179159 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido US$25,980 muy por encima de lo que se vende realmente este modelo con diamantes en oro blanco; no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido US$25,980 muy por encima de lo que se vende realmente este modelo con diamantes en oro blanco; no es oportunidad. (justo 15000)"
- },
- {
-  "fecha": "2026-12-15T21:43:08.130304+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha GMT Power Reserve 38mm 1990's Approximate in Very Good Condition",
-  "total": 4100.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960316700686",
-  "item_id": "v1|960316700686|0",
-  "triage": {
-   "modelo": "Cartier Pasha (acero, esfera plateada, posible variante GMT/Power Reserve o Seatimer, 38 mm, años 1990)",
-   "referencia": null,
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "La referencia exacta no se distingue en la foto y el título dice 'Approximate'; con esa incertidumbre, el precio de US$4100 no queda 15 % por debajo del valor de venta real."
-  },
-  "motivo": "triage: La referencia exacta no se distingue en la foto y el título dice 'Approximate'; con esa incertidumbre, el precio de US$4100 no queda 15 % por debajo del valor de venta real. (justo 3200)"
- },
- {
-  "fecha": "2026-12-15T21:43:08.130304+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise Chronoreflex 2303 Watch Piaget 212P Perpetual Calendar",
   "total": 4195.0,
@@ -10837,5 +10797,39 @@
   },
   "ratio_mercado": 0.944,
   "motivo": "precio normal (94 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-17T19:29:30.375883+00:00",
+  "marca": "Rolex",
+  "titulo": "**VINTAGE ROLEX 1601 DATEJUST STEEL/ ROSE GOLD *SIGMA DIAL* JUBILEE MENS WATCH**",
+  "total": 6850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940176397342",
+  "item_id": "v1|940176397342|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm bicolor acero/oro rosa, bisel acanalado, esfera plateada (sigma dial), brazalete jubilee",
+   "referencia": "1601",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Ref. 1601 de los años 70 en bicolor con esfera sigma; precio pedido de 6850 USD supera el valor de venta cerrada, aunque la esfera sigma puede justificar una prima."
+  },
+  "motivo": "triage: Ref. 1601 de los años 70 en bicolor con esfera sigma; precio pedido de 6850 USD supera el valor de venta cerrada, aunque la esfera sigma puede justificar una prima. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-17T19:29:30.375883+00:00",
+  "marca": "Rolex",
+  "titulo": "1985 Rolex Lady-Datejust President 18K Yellow Gold, Blue Vignette Diamond 69178",
+  "total": 15100.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257902339261",
+  "item_id": "v1|257902339261|0",
+  "referencia": "69178",
+  "mercado": {
+   "n": 6,
+   "p25": 5450,
+   "mediana": 5969
+  },
+  "ratio_mercado": 2.771,
+  "motivo": "precio normal (277 % del cuartil bajo de 69178)"
  }
 ]
