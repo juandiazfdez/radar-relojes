@@ -1,74 +1,6 @@
 [
  {
   "fecha": "2026-12-15T18:43:07.752930+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner No-Date 114060",
-  "total": 12000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168929436147",
-  "item_id": "v1|168929436147|0",
-  "referencia": "114060",
-  "mercado": {
-   "n": 45,
-   "p25": 11800,
-   "mediana": 12500
-  },
-  "ratio_mercado": 1.017,
-  "motivo": "precio normal (102 % del cuartil bajo de 114060)"
- },
- {
-  "fecha": "2026-12-15T18:43:07.752930+00:00",
-  "marca": "Rolex",
-  "titulo": "Complete Set White Gold Rolex 1908 52509",
-  "total": 23500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960316277073",
-  "item_id": "v1|960316277073|0",
-  "referencia": "52509",
-  "mercado": {
-   "n": 8,
-   "p25": 24500,
-   "mediana": 24799
-  },
-  "ratio_mercado": 0.959,
-  "motivo": "precio normal (96 % del cuartil bajo de 52509)"
- },
- {
-  "fecha": "2026-12-15T18:43:07.752930+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Yacht Master 42 Titanium Oyster 226627 Complete Set",
-  "total": 22900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801046471411",
-  "item_id": "v1|801046471411|0",
-  "referencia": "226627",
-  "mercado": {
-   "n": 15,
-   "p25": 23750,
-   "mediana": 26019
-  },
-  "ratio_mercado": 0.964,
-  "motivo": "precio normal (96 % del cuartil bajo de 226627)"
- },
- {
-  "fecha": "2026-12-15T18:43:07.752930+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust, White Diamond Dial, Steel & Gold, 69173",
-  "total": 8080.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206771702545",
-  "item_id": "v1|206771702545|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 83,
-   "p25": 160,
-   "mediana": 160
-  },
-  "ratio_mercado": 50.5,
-  "motivo": "precio normal (5050 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-15T18:43:07.752930+00:00",
   "marca": "Cartier",
   "titulo": "Ladies Cartier Ballon  Bleu 28mm   732675ZX",
   "total": 2955.77,
@@ -10792,5 +10724,86 @@
    "nota": "Precio pedido de US$6100 muy por encima del valor de venta cerrada estimado; la referencia y el estado no se pueden verificar en la foto."
   },
   "motivo": "triage: Precio pedido de US$6100 muy por encima del valor de venta cerrada estimado; la referencia y el estado no se pueden verificar en la foto. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-17T14:44:30.435907+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Medium Stainless Steel Watch WSSA0029",
+  "total": 8000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920265596560",
+  "item_id": "v1|920265596560|0",
+  "referencia": "WSSA0029",
+  "mercado": {
+   "n": 8,
+   "p25": 7450,
+   "mediana": 7498
+  },
+  "ratio_mercado": 1.074,
+  "motivo": "precio normal (107 % del cuartil bajo de WSSA0029)"
+ },
+ {
+  "fecha": "2026-12-17T14:44:30.435907+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo Large Steel Quartz Watch W5200014 Box Papers",
+  "total": 3099.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128256525737",
+  "item_id": "v1|128256525737|0",
+  "referencia": "W5200014",
+  "mercado": {
+   "n": 3,
+   "p25": 3265,
+   "mediana": 3473
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo Large, acero, cuarzo",
+   "referencia": "W5200014",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$3100 supera el valor de venta de este modelo usado con caja y papeles (aprox. US$2400-2800); no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$3100 supera el valor de venta de este modelo usado con caja y papeles (aprox. US$2400-2800); no hay descuento. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-17T14:44:30.435907+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Carree 0902 Stainless Steel & 18k Gold Automatic Ladies Watch",
+  "total": 3499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206773384871",
+  "item_id": "v1|206773384871|0",
+  "triage": {
+   "modelo": "Cartier Santos Carrée (dos tonos acero y oro 18k, esfera blanca con números romanos)",
+   "referencia": "0902 (según título; no verificable en la foto)",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de 3499 USD por una dama de uso 'Good' parece alto. El título dice automático, pero la ref. 0902 suele ser cuarzo; esa diferencia cambia mucho el valor."
+  },
+  "motivo": "triage: Precio pedido de 3499 USD por una dama de uso 'Good' parece alto. El título dice automático, pero la ref. 0902 suele ser cuarzo; esa diferencia cambia mucho el valor. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-17T14:44:30.435907+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Ranger 79950 stainless steel Bracelet Original box and papers 39MM",
+  "total": 2699.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940175924862",
+  "item_id": "v1|940175924862|0",
+  "referencia": "79950-0001",
+  "mercado": {
+   "n": 12,
+   "p25": 3299,
+   "mediana": 3597
+  },
+  "ratio_mercado": 0.818,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2500,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Usado en buen estado, con caja y papeles de agosto 2023, con rayones leves en el brazalete"
+  },
+  "ratio_justo": 1.08,
+  "motivo": "precio normal segun revision (108 % del justo 2500)"
  }
 ]
