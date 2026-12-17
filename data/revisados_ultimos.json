@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-15T18:58:07.903226+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Watch Stainless Steel 34",
-  "total": 8100.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117570276832",
-  "item_id": "v1|117570276832|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 (esfera plateada, bisel liso)",
-   "referencia": "114200 (probable; verificar número en la caja/entrecasco)",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Pedido de US$8.100 con envío está muy por encima del valor de venta cerrada de un 114200 de acero en estado Good; no es una oportunidad."
-  },
-  "motivo": "triage: Pedido de US$8.100 con envío está muy por encima del valor de venta cerrada de un 114200 de acero en estado Good; no es una oportunidad. (justo 6800)"
- },
- {
-  "fecha": "2026-12-15T18:58:07.903226+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must de Cartier Tank Quartz Watch Stainless Steel and Leather 25",
-  "total": 4825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117570274750",
-  "item_id": "v1|117570274750|0",
-  "triage": {
-   "modelo": "Cartier Tank Must de Cartier, cuarzo, acero inoxidable, correa de piel negra, esfera plateada con números romanos",
-   "referencia": null,
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Modelo de cuarzo de acero que se vende de segunda mano por unos US$1,800-2,600 según tamaño, estado y papeles; el precio pedido de US$4,825 está muy por encima del mercado."
-  },
-  "motivo": "triage: Modelo de cuarzo de acero que se vende de segunda mano por unos US$1,800-2,600 según tamaño, estado y papeles; el precio pedido de US$4,825 está muy por encima del mercado. (justo 2300)"
- },
- {
-  "fecha": "2026-12-15T18:58:07.903226+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha de Cartier Chronograph Automatic Watch Stainless Steel 36",
-  "total": 2700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117570275902",
-  "item_id": "v1|117570275902|0",
-  "triage": {
-   "modelo": "Cartier Pasha C Chronograph Automatic (acero, esfera plateada, 3 subesferas)",
-   "referencia": null,
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Referencia no verificable en la foto; el precio con envío está solo ~10% bajo una estimación conservadora, por debajo del umbral del 15%. Confirmar referencia, papeles y estado de la corona y el movimiento."
-  },
-  "motivo": "triage: Referencia no verificable en la foto; el precio con envío está solo ~10% bajo una estimación conservadora, por debajo del umbral del 15%. Confirmar referencia, papeles y estado de la corona y el movimiento. (justo 3000)"
- },
- {
   "fecha": "2026-12-15T19:13:08.055033+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Women's Stainless Steel model 69174",
@@ -10818,5 +10767,56 @@
   },
   "ratio_mercado": 1.033,
   "motivo": "precio normal (103 % del cuartil bajo de 178271)"
+ },
+ {
+  "fecha": "2026-12-17T15:44:30.305155+00:00",
+  "marca": "Rolex",
+  "titulo": "1999 Rolex Ladies DateJust 79173 Steel & 18k Yellow Gold Gray Roman Jubilee 26mm",
+  "total": 6812.88,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287803439086",
+  "item_id": "v1|287803439086|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm acero y oro amarillo de 18k, bisel acanalado, esfera gris con numerales romanos y brazalete Jubilee",
+   "referencia": "79173",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "El precio pedido de US$6,813 está unos 35% por encima de lo que se vende realmente la 79173 de 1999 en estado usado (~US$4,500-5,500). No parece replica, pero el precio es alto."
+  },
+  "motivo": "triage: El precio pedido de US$6,813 está unos 35% por encima de lo que se vende realmente la 79173 de 1999 en estado usado (~US$4,500-5,500). No parece replica, pero el precio es alto. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-17T15:44:30.305155+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 18k Gold & Stainless Steel Blue 40mm 116613 LB BOX + PAPERS",
+  "total": 16269.24,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287803439077",
+  "item_id": "v1|287803439077|0",
+  "referencia": "116613",
+  "mercado": {
+   "n": 73,
+   "p25": 14800,
+   "mediana": 15200
+  },
+  "ratio_mercado": 1.099,
+  "motivo": "precio normal (110 % del cuartil bajo de 116613)"
+ },
+ {
+  "fecha": "2026-12-17T15:44:30.305155+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay 7941A1A0RU Burgundy Stainless Steel 41mm Watch BOX + PAPERS",
+  "total": 3873.06,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287803439097",
+  "item_id": "v1|287803439097|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Burgundy (bisel burdeos, esfera negra, brazalete de acero)",
+   "referencia": "M7941A1A0RU",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación de venta real para este modelo con caja y papeles en estado usado; no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación de venta real para este modelo con caja y papeles en estado usado; no cumple el umbral del 15 %. (justo 3400)"
  }
 ]
