@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Bracelet Watch: Stainless Steel & Yellow Gold-Tone and Diamonds",
-  "total": 8950.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407433724836",
-  "item_id": "v1|407433724836|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier (acero con bisel de diamantes, posible versión bicolor con acabado dorado)",
-   "referencia": null,
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio pedido por encima de lo que se cierra hoy para un Santos de acero con diamantes; el acabado 'gold-tone' no es oro macizo y reduce el valor. No hay indicios de ganga."
-  },
-  "motivo": "triage: Precio pedido por encima de lo que se cierra hoy para un Santos de acero con diamantes; el acabado 'gold-tone' no es oro macizo y reduce el valor. No hay indicios de ganga. (justo 6800)"
- },
- {
-  "fecha": "2026-12-15T21:28:07.726437+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407435962395",
-  "item_id": "v1|407435962395|0",
-  "triage": {
-   "modelo": "Tudor Oysterdate Ranger (Prince) vintage, esfera negra, acero, cuerda manual",
-   "referencia": "9050",
-   "precio_justo_usd": 1700,
-   "interesante": false,
-   "nota": "Precio 1500 USD unos 12 % bajo un valor conservador de 1700; estado Good y el título mezcla nombres (Prince/Ranger), así que conviene verificar esfera, caja y autenticidad."
-  },
-  "motivo": "triage: Precio 1500 USD unos 12 % bajo un valor conservador de 1700; estado Good y el título mezcla nombres (Prince/Ranger), así que conviene verificar esfera, caja y autenticidad. (justo 1700)"
- },
- {
   "fecha": "2026-12-15T21:43:08.130304+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 \"2026 - Silver Index Dial\" 278274",
@@ -10820,5 +10786,45 @@
   },
   "ratio_mercado": 1.093,
   "motivo": "precio normal (109 % del cuartil bajo de 79030N)"
+ },
+ {
+  "fecha": "2026-12-17T18:14:30.063848+00:00",
+  "marca": "Rolex",
+  "titulo": "Stainless &18k Gold ROLEX R67193 Ladies Oyster Perpetual Automatic",
+  "total": 3450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366888842105",
+  "item_id": "v1|366888842105|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Lady 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera negra, brazalete Jubilee",
+   "referencia": "67193",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$3450 supera en más de 30 % el valor de venta cerrada estimado para esta referencia en estado excelente; no hay indicios de pieza o replica en la foto."
+  },
+  "motivo": "triage: Precio pedido de US$3450 supera en más de 30 % el valor de venta cerrada estimado para esta referencia en estado excelente; no hay indicios de pieza o replica en la foto. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-17T18:14:30.063848+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo - Ref. WSRN0019 - 29mm Stainless Steel",
+  "total": 2400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287803593290",
+  "item_id": "v1|287803593290|0",
+  "referencia": "WSRN0019",
+  "mercado": {
+   "n": 1,
+   "p25": 2600,
+   "mediana": 2600
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Solo de Cartier (29 mm, cuarzo, acero, esfera blanca con números romanos y correa de piel negra)",
+   "referencia": "WSRN0019",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Precio pedido de US$2400 está por encima del valor de venta cerrada para este modelo usado en buen estado; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$2400 está por encima del valor de venta cerrada para este modelo usado en buen estado; no hay descuento suficiente. (justo 2000)"
  }
 ]
