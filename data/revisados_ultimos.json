@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 31mm Datejust Olive Green Diamond TTYG Roman Six Jubilee 278273- 2023 Card",
-  "total": 22275.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287800129094",
-  "item_id": "v1|287800129094|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 18,
-   "p25": 18588,
-   "mediana": 19218
-  },
-  "ratio_mercado": 1.198,
-  "motivo": "precio normal (120 % del cuartil bajo de 278273)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 41mm 126234 Purple Diamond Roman Jubilee Fluted Steel - 2023 Card",
   "total": 19575.0,
   "condicion": "New without box or papers",
@@ -10775,5 +10758,28 @@
   },
   "ratio_mercado": 0.925,
   "motivo": "precio normal (93 % del cuartil bajo de 2599)"
+ },
+ {
+  "fecha": "2026-12-17T01:59:02.061644+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 179174 Lady-Datejust 26mm Jubilee Bracelet New Full Set Box & Papers 2008",
+  "total": 8615.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920260211085",
+  "item_id": "v1|920260211085|0",
+  "referencia": "179174",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero con esfera azul y brazalete Jubilee, caja y papeles",
+   "referencia": "179174",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel."
+  },
+  "motivo": "triage: Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel. (justo 6000)"
  }
 ]
