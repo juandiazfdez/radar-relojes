@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-15T16:43:07.719558+00:00",
   "marca": "Tudor",
-  "titulo": "TUDOR 1926 M91550-0001",
-  "total": 1975.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940171503553",
-  "item_id": "v1|940171503553|0",
-  "referencia": "M91550-0001",
-  "mercado": {
-   "n": 4,
-   "p25": 2449,
-   "mediana": 2462
-  },
-  "triage": {
-   "modelo": "Tudor 1926 36 mm, esfera plateada, brazalete de acero",
-   "referencia": "M91550-0001",
-   "precio_justo_usd": 2250,
-   "interesante": false,
-   "nota": "Precio pedido unos 12 % bajo la estimación; no hay certeza de caja y papeles, y el margen no llega al 15 % exigido."
-  },
-  "motivo": "triage: Precio pedido unos 12 % bajo la estimación; no hay certeza de caja y papeles, y el margen no llega al 15 % exigido. (justo 2250)"
- },
- {
-  "fecha": "2026-12-15T16:43:07.719558+00:00",
-  "marca": "Tudor",
   "titulo": "2026 TUDOR Black Bay 54 Blue Dial/Bezel Automatic 37 mm Box & Papers",
   "total": 3915.0,
   "condicion": "Pre-owned - Excellent",
@@ -10811,5 +10788,28 @@
   },
   "ratio_mercado": 1.099,
   "motivo": "precio normal (110 % del cuartil bajo de 126508)"
+ },
+ {
+  "fecha": "2026-12-17T06:59:12.426344+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Chronograph Black Bay - 41mm - 79350 - FULL SET",
+  "total": 4045.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287802812460",
+  "item_id": "v1|287802812460|0",
+  "referencia": "79350",
+  "mercado": {
+   "n": 3,
+   "p25": 3950,
+   "mediana": 4919
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41 mm (acero, esfera negra)",
+   "referencia": "79350",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente. (justo 3600)"
  }
 ]
