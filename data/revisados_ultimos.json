@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T19:28:52.190029+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis 21 mm 18K Watch",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287800358131",
-  "item_id": "v1|287800358131|0",
-  "triage": {
-   "modelo": "Cartier Tank Louis (Tank Louis de 21 mm, oro 18K, cuarzo)",
-   "referencia": null,
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido US$4000 por encima del valor de mercado estimado para este modelo en 18K y estado Good; la referencia exacta no es legible en la foto."
-  },
-  "motivo": "triage: Precio pedido US$4000 por encima del valor de mercado estimado para este modelo en 18K y estado Good; la referencia exacta no es legible en la foto. (justo 3300)"
- },
- {
-  "fecha": "2026-12-16T19:28:52.190029+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos Ultra 2543C1A7NU LNIB 11/2026",
-  "total": 5450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377739176422",
-  "item_id": "v1|377739176422|0",
-  "triage": {
-   "modelo": "Tudor Pelagos (titanio, esfera negra, bisel unidireccional, brazalete de titanio)",
-   "referencia": null,
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "El código 2543C1A7NU no coincide con el formato de referencia Tudor conocido y el título menciona 'Ultra', que no es un nombre de modelo Tudor. Pedir verificación de referencia y papeles; aun si fuera un Pelagos auténtico, US$5450 está por encima del mercado."
-  },
-  "motivo": "triage: El código 2543C1A7NU no coincide con el formato de referencia Tudor conocido y el título menciona 'Ultra', que no es un nombre de modelo Tudor. Pedir verificación de referencia y papeles; aun si fuera un Pelagos auténtico, US$5450 está por encima del mercado. (justo 4000)"
- },
- {
   "fecha": "2026-12-16T19:43:51.921102+00:00",
   "marca": "Rolex",
   "titulo": "New 2026 Rolex GMT-Master II 126710 BLNR Batman Steel Jubilee Box Papers",
@@ -10937,5 +10903,39 @@
   },
   "ratio_mercado": 1.001,
   "motivo": "precio normal (100 % del cuartil bajo de 25707KN)"
+ },
+ {
+  "fecha": "2026-12-18T21:00:50.607713+00:00",
+  "marca": "Rolex",
+  "titulo": "1980 Rolex Datejust Presidential AM Black Diamond 26mm 18K Yellow Gold 6917",
+  "total": 8599.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267876212983",
+  "item_id": "v1|267876212983|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 40,
+   "p25": 3965,
+   "mediana": 3997
+  },
+  "ratio_mercado": 2.169,
+  "motivo": "precio normal (217 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-18T21:00:50.607713+00:00",
+  "marca": "Rolex",
+  "titulo": "2006 Rolex Blue Index Turn-O-Graph Datejust Steel 116264 36mm Watch Box/Papers",
+  "total": 9010.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257904176265",
+  "item_id": "v1|257904176265|0",
+  "referencia": "116264",
+  "mercado": {
+   "n": 10,
+   "p25": 8334,
+   "mediana": 8880
+  },
+  "ratio_mercado": 1.081,
+  "motivo": "precio normal (108 % del cuartil bajo de 116264)"
  }
 ]
