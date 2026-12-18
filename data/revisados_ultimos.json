@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-16T15:58:52.360231+00:00",
   "marca": "Rolex",
-  "titulo": "UNWORN ROLEX DATEJUST 126300 BLUE OYSTER BRACELET 41MM WATCH 2021 BOX PAPERS",
-  "total": 15888.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664857224",
-  "item_id": "v1|227664857224|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 24,
-   "p25": 9850,
-   "mediana": 10208
-  },
-  "ratio_mercado": 1.613,
-  "motivo": "precio normal (161 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Rolex",
-  "titulo": "UNWORN ROLEX SUBMARINER 124060 CERAMIC MENS 41MM NO-DATE WATCH 2021 BOX PAPERS",
-  "total": 18888.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664856886",
-  "item_id": "v1|227664856886|0",
-  "referencia": "124060",
-  "mercado": {
-   "n": 59,
-   "p25": 13765,
-   "mediana": 14000
-  },
-  "ratio_mercado": 1.372,
-  "motivo": "precio normal (137 % del cuartil bajo de 124060)"
- },
- {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX DATEJUST 16220 OCEAN BLUE ROMAN MEN'S 36MM JUBILEE AUTHENTICATED WATCH BOX",
-  "total": 7995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940173703358",
-  "item_id": "v1|940173703358|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 37,
-   "p25": 5999,
-   "mediana": 6525
-  },
-  "ratio_mercado": 1.333,
-  "motivo": "precio normal (133 % del cuartil bajo de 16220)"
- },
- {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Rolex",
   "titulo": "ROLEX GMT MASTER II 16710 AUTOMATIC OYSTER DATE RED BLACK WATCH BOX AND PAPERS",
   "total": 18888.0,
   "condicion": "Pre-owned - Good",
@@ -10903,5 +10852,62 @@
   },
   "ratio_mercado": 0.948,
   "motivo": "precio normal (95 % del cuartil bajo de 178243)"
+ },
+ {
+  "fecha": "2026-12-18T16:30:31.662247+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX Gent's Wristwatch CELLINI 5330 (PD3051852)",
+  "total": 9007.94,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227667898485",
+  "item_id": "v1|227667898485|0",
+  "referencia": "5330",
+  "mercado": {
+   "n": 1,
+   "p25": 7590,
+   "mediana": 7590
+  },
+  "triage": {
+   "modelo": "Reloj de caja cojín con esfera de nácar (posible Cartier, no Rolex; el título dice Cellini 5330)",
+   "referencia": null,
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "La imagen no coincide con el título: la caja cojín, los números romanos y la esfera de nácar sugieren otra marca (posiblemente Cartier), y el texto de la esfera no confirma Rolex. Sin verificar identidad y referencia, no es una compra interesante."
+  },
+  "motivo": "triage: La imagen no coincide con el título: la caja cojín, los números romanos y la esfera de nácar sugieren otra marca (posiblemente Cartier), y el texto de la esfera no confirma Rolex. Sin verificar identidad y referencia, no es una compra interesante. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-18T16:30:31.662247+00:00",
+  "marca": "Rolex",
+  "titulo": "2016 Rolex Explorer II 216570 Polar White Stainless Steel 42mm Watch Box Papers",
+  "total": 10897.87,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940178451420",
+  "item_id": "v1|940178451420|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 5,
+   "p25": 9345,
+   "mediana": 9540
+  },
+  "ratio_mercado": 1.166,
+  "motivo": "precio normal (117 % del cuartil bajo de 216570)"
+ },
+ {
+  "fecha": "2026-12-18T16:30:31.662247+00:00",
+  "marca": "Cartier",
+  "titulo": "25mm 2007 Cartier Tank Française Medium Quartz Wristwatch 175N Swiss Steel 2465",
+  "total": 3503.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138016299757",
+  "item_id": "v1|138016299757|0",
+  "referencia": "2465",
+  "mercado": {
+   "n": 26,
+   "p25": 3645,
+   "mediana": 4237
+  },
+  "ratio_mercado": 0.961,
+  "motivo": "precio normal (96 % del cuartil bajo de 2465)"
  }
 ]
