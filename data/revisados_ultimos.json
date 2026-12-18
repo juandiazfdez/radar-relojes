@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T13:13:40.781823+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust",
-  "total": 9495.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/237252233862",
-  "item_id": "v1|237252233862|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, oro amarillo de 18k, bisel de diamantes, esfera champán con índices de diamantes, brazalete President",
-   "referencia": "69138 (probable; no verificable en la foto)",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado para oro amarillo con bisel y esfera de diamantes en estado Fair; sin caja ni papeles visibles, conviene verificar autenticidad y diamantes."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado para oro amarillo con bisel y esfera de diamantes en estado Fair; sin caja ni papeles visibles, conviene verificar autenticidad y diamantes. (justo 8500)"
- },
- {
-  "fecha": "2026-12-16T13:13:40.781823+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II",
   "total": 13495.0,
   "condicion": "Pre-owned - Good",
@@ -10883,5 +10866,29 @@
    "nota": "Cellini cuarzo de oro 18K usado, sin caja ni papeles; la referencia exacta no se distingue en la foto. El precio pedido de US$2,899 esta por encima del rango de venta cerrada estimado."
   },
   "motivo": "triage: Cellini cuarzo de oro 18K usado, sin caja ni papeles; la referencia exacta no se distingue en la foto. El precio pedido de US$2,899 esta por encima del rango de venta cerrada estimado. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-18T13:00:15.677431+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 14060M Two-Line – F Serial 2004",
+  "total": 8979.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801053188353",
+  "item_id": "v1|801053188353|0",
+  "referencia": "14060M",
+  "mercado": {
+   "n": 20,
+   "p25": 11000,
+   "mediana": 11736
+  },
+  "ratio_mercado": 0.816,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 9000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado bueno: rayones normales, marca visible en el bisel, brazalete con cierre no original"
+  },
+  "ratio_justo": 0.998,
+  "motivo": "precio normal segun revision (100 % del justo 9000)"
  }
 ]
