@@ -1,120 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T16:43:52.027500+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 40mm Daytona \"Ghost\" 18KWG Oysterflex Ceramic 116519LN - 2023 Card",
-  "total": 54000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366886506731",
-  "item_id": "v1|366886506731|0",
-  "referencia": "116519LN",
-  "mercado": {
-   "n": 21,
-   "p25": 46499,
-   "mediana": 48200
-  },
-  "ratio_mercado": 1.161,
-  "motivo": "precio normal (116 % del cuartil bajo de 116519LN)"
- },
- {
-  "fecha": "2026-12-16T16:43:52.027500+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 mm Two Tone Oyster Automatic Watch 16013 Circa 1983",
-  "total": 6450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147732245275",
-  "item_id": "v1|147732245275|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 15,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 4.26,
-  "motivo": "precio normal (426 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-16T16:43:52.027500+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Automatic Santos de Cartier Caree 29mm",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920262410529",
-  "item_id": "v1|920262410529|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Carrée automático bicolor (acero y oro, vintage, 29 mm)",
-   "referencia": null,
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5200 muy por encima del mercado para esta versión vintage bicolor en estado Good; la referencia exacta no se puede confirmar en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$5200 muy por encima del mercado para esta versión vintage bicolor en estado Good; la referencia exacta no se puede confirmar en la foto. (justo 3000)"
- },
- {
-  "fecha": "2026-12-16T16:43:52.027500+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage 1950s Tudor Prince Oysterdate 34 Steel Automatic Watch ORIGINAL ref 7944",
-  "total": 2507.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377738762874",
-  "item_id": "v1|377738762874|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate 34 (acero, automático, vintage años 1950)",
-   "referencia": "7944",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Acero vintage con fecha, esfera original y estado 'Good' sin caja ni papeles; la referencia 7944 es plausible por la foto, pero la imagen es pequeña y no permite confirmar esfera, agujas ni que la corona sea original."
-  },
-  "motivo": "triage: Acero vintage con fecha, esfera original y estado 'Good' sin caja ni papeles; la referencia 7944 es plausible por la foto, pero la imagen es pequeña y no permite confirmar esfera, agujas ni que la corona sea original. (justo 2200)"
- },
- {
-  "fecha": "2026-12-16T16:43:52.027500+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor 38mm Two Tone Yellow Gold 7-3/4\" Bracelet",
-  "total": 2000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206773547544",
-  "item_id": "v1|206773547544|0",
-  "triage": {
-   "modelo": "Tudor Prince Date / Classic bicolor acero y oro amarillo, 38 mm (probable)",
-   "referencia": "79663 (probable, sin confirmar en la imagen)",
-   "precio_justo_usd": 2600,
-   "interesante": true,
-   "nota": "Se ven caja, papeles y libreto, y el precio pedido queda unos 23% por debajo. Verificar referencia, bisel y pulsera (la foto parece acero) antes de comprar."
-  },
-  "referencia": "12503",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2100,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto excelente y sin desgaste visible, con caja y papeles en las fotos, pero sin fotos del fondo ni del movimiento"
-  },
-  "ratio_justo": 0.952,
-  "motivo": "precio normal segun revision (95 % del justo 2100)"
- },
- {
-  "fecha": "2026-12-16T16:58:52.411026+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 16233 Jubilee 2-Tone 18k Gold, Not Polished, Serviced w 6-Mo Guar",
-  "total": 6488.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960319752087",
-  "item_id": "v1|960319752087|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 24,
-   "p25": 5699,
-   "mediana": 6000
-  },
-  "ratio_mercado": 1.138,
-  "motivo": "precio normal (114 % del cuartil bajo de 16233)"
- },
- {
   "fecha": "2026-12-16T16:58:52.411026+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 'Cellini' 18K Ref. 3833 1974 31mm w/ box",
@@ -10940,5 +10825,113 @@
    "nota": "Precio pedido por encima del mercado gris para un 79250BB nuevo con caja y papeles; además, la condición 'New with imperfections' contradice 'Unworn'."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para un 79250BB nuevo con caja y papeles; además, la condición 'New with imperfections' contradice 'Unworn'. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Rolex",
+  "titulo": "1990s Ladies' Rolex Cellini watch in 18K White Gold w/Diamonds,Rubies Ref.6621",
+  "total": 8500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327514788380",
+  "item_id": "v1|327514788380|0",
+  "referencia": "6621",
+  "mercado": {
+   "n": 11,
+   "p25": 6899,
+   "mediana": 9059
+  },
+  "ratio_mercado": 1.232,
+  "motivo": "precio normal (123 % del cuartil bajo de 6621)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Precision Steel Watch",
+  "total": 3535.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820497619131",
+  "item_id": "v1|820497619131|0",
+  "triage": {
+   "modelo": "Rolex Oyster Precision con fecha (acero, esfera plateada, brazalete Oyster)",
+   "referencia": "6694 (probable, no verificable en la foto)",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Modelo vintage de acero, estado 'Good'; el precio pedido de US$3,535 supera con holgura lo que se paga en venta cerrada."
+  },
+  "motivo": "triage: Modelo vintage de acero, estado 'Good'; el precio pedido de US$3,535 supera con holgura lo que se paga en venta cerrada. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yachtmaster. Rhodium dial. 2024yr. 126622",
+  "total": 14499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820497600893",
+  "item_id": "v1|820497600893|0",
+  "referencia": "126622",
+  "mercado": {
+   "n": 29,
+   "p25": 14499,
+   "mediana": 14978
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 126622)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Date Ref. 6466 31mm",
+  "total": 2300.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168935966960",
+  "item_id": "v1|168935966960|0",
+  "referencia": "6466",
+  "mercado": {
+   "n": 7,
+   "p25": 1888,
+   "mediana": 4000
+  },
+  "ratio_mercado": 1.218,
+  "motivo": "precio normal (122 % del cuartil bajo de 6466)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Rolex",
+  "titulo": "41400: Rolex Ladies Date, Ref. 69190, Circa 1984",
+  "total": 4725.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237257616416",
+  "item_id": "v1|237257616416|0",
+  "referencia": "69190",
+  "mercado": {
+   "n": 3,
+   "p25": 4950,
+   "mediana": 5155
+  },
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm acero, esfera azul con numerales romanos, brazalete jubilee",
+   "referencia": "69190",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Ref. 69190 de acero circa 1984 en buen estado; el precio pedido de US$4725 está bastante por encima del mercado de venta cerrada."
+  },
+  "motivo": "triage: Ref. 69190 de acero circa 1984 en buen estado; el precio pedido de US$4725 está bastante por encima del mercado de venta cerrada. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-18T18:15:30.768509+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Ranger 39mm  79950, Full Set  Excellent ",
+  "total": 2890.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287805395824",
+  "item_id": "v1|287805395824|0",
+  "referencia": "79950",
+  "mercado": {
+   "n": 12,
+   "p25": 3299,
+   "mediana": 3597
+  },
+  "ratio_mercado": 0.876,
+  "motivo": "precio normal (88 % del cuartil bajo de 79950)"
  }
 ]
