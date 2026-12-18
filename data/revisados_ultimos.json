@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T12:58:39.868569+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master",
-  "total": 10995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336944782842",
-  "item_id": "v1|336944782842|0",
-  "triage": {
-   "modelo": "Rolex Yacht-Master 40 acero y oro amarillo, esfera gris",
-   "referencia": "116623 (probable; podría ser 16623 si es anterior)",
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado secundario, sin margen de 15 %. Sin caja ni papeles indicados; verificar autenticidad y estado antes de comprar."
-  },
-  "motivo": "triage: Precio cercano al mercado secundario, sin margen de 15 %. Sin caja ni papeles indicados; verificar autenticidad y estado antes de comprar. (justo 12000)"
- },
- {
-  "fecha": "2026-12-16T12:58:39.868569+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Day date",
   "total": 46995.0,
   "condicion": "Pre-owned - Good",
@@ -10883,5 +10866,22 @@
   },
   "ratio_mercado": 0.988,
   "motivo": "precio normal (99 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-12-18T08:30:16.193236+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis 25x33mm W1529756 18K Yellow Gold Unisex Watch",
+  "total": 9785.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860243774531",
+  "item_id": "v1|860243774531|0",
+  "referencia": "W1529756",
+  "mercado": {
+   "n": 8,
+   "p25": 9790,
+   "mediana": 10090
+  },
+  "ratio_mercado": 0.999,
+  "motivo": "precio normal (100 % del cuartil bajo de W1529756)"
  }
 ]
