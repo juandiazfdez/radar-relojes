@@ -1,63 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX GMT MASTER II 16710 AUTOMATIC OYSTER DATE RED BLACK WATCH BOX AND PAPERS",
-  "total": 18888.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664855986",
-  "item_id": "v1|227664855986|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 76,
-   "p25": 13425,
-   "mediana": 14447
-  },
-  "ratio_mercado": 1.407,
-  "motivo": "precio normal (141 % del cuartil bajo de 16710)"
- },
- {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Rolex",
-  "titulo": "Nice Vintage Rolex 6605 Large Bubbleback Datejust 36mm Watch 1066 Butterfly",
-  "total": 3440.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168931288006",
-  "item_id": "v1|168931288006|0",
-  "referencia": "6605",
-  "mercado": {
-   "n": 10,
-   "p25": 5495,
-   "mediana": 5979
-  },
-  "ratio_mercado": 0.626,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Bueno, con desgaste normal de la edad; solo la cabeza, con correa de cuero genérica"
-  },
-  "ratio_justo": 1.042,
-  "motivo": "precio normal segun revision (104 % del justo 3300)"
- },
- {
-  "fecha": "2026-12-16T15:58:52.360231+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 28mm 18k Rose Gold Quartz Lady's Watch ref. 3007 W6900256",
-  "total": 6499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147732184213",
-  "item_id": "v1|147732184213|0",
-  "referencia": "3007",
-  "mercado": {
-   "n": 7,
-   "p25": 6055,
-   "mediana": 16588
-  },
-  "ratio_mercado": 1.073,
-  "motivo": "precio normal (107 % del cuartil bajo de 3007)"
- },
- {
   "fecha": "2026-12-16T16:13:52.555292+00:00",
   "marca": "Rolex",
   "titulo": "MINT 2022 Rolex Yacht-Master 126655 Everose Gold 40mm Oysterflex Watch Box",
@@ -10909,5 +10851,62 @@
   },
   "ratio_mercado": 0.961,
   "motivo": "precio normal (96 % del cuartil bajo de 2465)"
+ },
+ {
+  "fecha": "2026-12-18T16:45:31.192261+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Cosmograph Daytona Panda 126500LN 40mm Full Set",
+  "total": 34370.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880218182188",
+  "item_id": "v1|880218182188|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 17,
+   "p25": 34500,
+   "mediana": 37750
+  },
+  "ratio_mercado": 0.996,
+  "motivo": "precio normal (100 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-18T16:45:31.192261+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona 40mm 116509 White Gold Meteorite 2013",
+  "total": 53999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147734993957",
+  "item_id": "v1|147734993957|0",
+  "referencia": "116509",
+  "mercado": {
+   "n": 17,
+   "p25": 39459,
+   "mediana": 40560
+  },
+  "ratio_mercado": 1.368,
+  "motivo": "precio normal (137 % del cuartil bajo de 116509)"
+ },
+ {
+  "fecha": "2026-12-18T16:45:31.192261+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 116619 UNWORN Submariner 40mm White Gold Blue 2020 DISCONTINUED #RL173",
+  "total": 63235.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206777531018",
+  "item_id": "v1|206777531018|0",
+  "referencia": "116619",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Submariner Date 40 mm, oro blanco, bisel y esfera azules",
+   "referencia": "116619LB",
+   "precio_justo_usd": 52000,
+   "interesante": false,
+   "nota": "Referencia descatalogada, nueva con cajas y papeles; el precio pedido de US$63,235 supera el mercado secundario estimado."
+  },
+  "motivo": "triage: Referencia descatalogada, nueva con cajas y papeles; el precio pedido de US$63,235 supera el mercado secundario estimado. (justo 52000)"
  }
 ]
