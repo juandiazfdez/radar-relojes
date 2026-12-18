@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-16T14:58:39.892500+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona",
-  "total": 87995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336944916721",
-  "item_id": "v1|336944916721|0",
-  "triage": {
-   "modelo": "Rolex Daytona (según título; la foto no muestra subdiales de cronógrafo y podría ser otro modelo Oyster, como Datejust u Oyster Perpetual)",
-   "referencia": null,
-   "precio_justo_usd": 32000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado para un Daytona de acero; además el título no coincide claramente con lo que se ve en la foto."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado para un Daytona de acero; además el título no coincide claramente con lo que se ve en la foto. (justo 32000)"
- },
- {
-  "fecha": "2026-12-16T14:58:39.892500+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Date",
-  "total": 6300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336944913138",
-  "item_id": "v1|336944913138|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 (bisel acanalado, esfera plateada, indices de barra, brazalete Oyster)",
-   "referencia": "116234 (probable, no verificable en la foto)",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un 116234 en condicion Good; el titulo 'Rolex Date' es vago y falta la referencia, asi que conviene verificar serial, papeles y autenticidad antes de comprar."
-  },
-  "motivo": "triage: Precio cercano al mercado para un 116234 en condicion Good; el titulo 'Rolex Date' es vago y falta la referencia, asi que conviene verificar serial, papeles y autenticidad antes de comprar. (justo 6800)"
- },
- {
-  "fecha": "2026-12-16T14:58:39.892500+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Americaine Large Rose Gold Mens Watch W2609156 Box Papers",
   "total": 10540.0,
@@ -10902,5 +10868,39 @@
    "nota": "Precio pedido de US$5,995 está muy por encima del valor de mercado (aprox. US$2,800-3,200 con caja y papeles); no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$5,995 está muy por encima del valor de mercado (aprox. US$2,800-3,200 con caja y papeles); no es una oportunidad. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-18T15:15:31.086012+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 126300 Blue Motif 41mm Stainless Steel Oyster Watch",
+  "total": 11110.87,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900179877347",
+  "item_id": "v1|900179877347|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 23,
+   "p25": 9587,
+   "mediana": 10250
+  },
+  "ratio_mercado": 1.159,
+  "motivo": "precio normal (116 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-18T15:15:31.086012+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Airking Excellent Condition",
+  "total": 7506.33,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407439831526",
+  "item_id": "v1|407439831526|0",
+  "triage": {
+   "modelo": "Rolex Air-King (caja de 40 mm, esfera negra, brazalete Oyster)",
+   "referencia": "126900",
+   "precio_justo_usd": 8300,
+   "interesante": false,
+   "nota": "Air-King de producción actual con caja y papeles; se vende por encima de retail en secundario. El precio pedido queda solo unos 10 % por debajo, no el 15 % exigido."
+  },
+  "motivo": "triage: Air-King de producción actual con caja y papeles; se vende por encima de retail en secundario. El precio pedido queda solo unos 10 % por debajo, no el 15 % exigido. (justo 8300)"
  }
 ]
