@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T07:43:30.438959+00:00",
   "marca": "Cartier",
-  "titulo": "Stainless Steel Cartier Panthere W25032P5 Jumbo Watch",
-  "total": 4395.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407434583345",
-  "item_id": "v1|407434583345|0",
-  "triage": {
-   "modelo": "Cartier Panthère Jumbo (acero, cuarzo, esfera plateada con números romanos, brazalete de eslabones)",
-   "referencia": "W25032P5 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$4395 con envío, por encima de lo que se vende este Jumbo de acero usado en condición Good. Sin caja ni papeles visibles, no hay margen para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4395 con envío, por encima de lo que se vende este Jumbo de acero usado en condición Good. Sin caja ni papeles visibles, no hay margen para considerarlo oportunidad. (justo 3900)"
- },
- {
-  "fecha": "2026-12-16T07:43:30.438959+00:00",
-  "marca": "Cartier",
   "titulo": "18K Cartier Tank Allongee W15007K3 Small Model Watch",
   "total": 10995.0,
   "condicion": "Pre-owned - Good",
@@ -10864,5 +10847,22 @@
    "nota": "Precio pedido muy por encima del valor de mercado para esta referencia de cuarzo en oro 18K con diamantes; el listado no parece engañoso, pero no ofrece margen de compra."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de mercado para esta referencia de cuarzo en oro 18K con diamantes; el listado no parece engañoso, pero no ofrece margen de compra. (justo 8500)"
+ },
+ {
+  "fecha": "2026-12-18T06:14:48.573356+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1950's Rolex Oyster Perpetual Ref 6085 Two Tone Semi Bubble Back Watch ",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287804477708",
+  "item_id": "v1|287804477708|0",
+  "referencia": "6085",
+  "mercado": {
+   "n": 13,
+   "p25": 3938,
+   "mediana": 4500
+  },
+  "ratio_mercado": 0.863,
+  "motivo": "precio normal (86 % del cuartil bajo de 6085)"
  }
 ]
