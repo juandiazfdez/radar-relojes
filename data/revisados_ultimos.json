@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-16T01:58:21.220405+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Precision 18K Yellow Gold and Stainless Steel Watch Ref 6525 NICE",
-  "total": 2850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227663969655",
-  "item_id": "v1|227663969655|0",
-  "referencia": "6525",
-  "mercado": {
-   "n": 1,
-   "p25": 2223,
-   "mediana": 2223
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Precision (vintage, acero con bisel/detalles de oro amarillo de 18k, esfera champán)",
-   "referencia": "6525",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Ref. 6525 vintage de cuerda manual; las versiones bimetal se venden por debajo de US$2.850 salvo estado excepcional. El precio pedido está por encima del valor de mercado estimado."
-  },
-  "motivo": "triage: Ref. 6525 vintage de cuerda manual; las versiones bimetal se venden por debajo de US$2.850 salvo estado excepcional. El precio pedido está por encima del valor de mercado estimado. (justo 2200)"
- },
- {
-  "fecha": "2026-12-16T01:58:21.220405+00:00",
-  "marca": "Rolex",
   "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
   "total": 1003.95,
   "condicion": "For parts or not working",
@@ -10870,5 +10847,22 @@
    "nota": "El número del título (960670582) no tiene formato de referencia Cartier; verificar la referencia y el movimiento. Al precio pedido de US$7.975 no hay descuento frente al mercado secundario."
   },
   "motivo": "triage: El número del título (960670582) no tiene formato de referencia Cartier; verificar la referencia y el movimiento. Al precio pedido de US$7.975 no hay descuento frente al mercado secundario. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-18T00:29:40.140088+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Submariner Cookie Monster 41mm 126619LB White Gold (STICKERED)",
+  "total": 40135.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147734056422",
+  "item_id": "v1|147734056422|0",
+  "referencia": "126619LB",
+  "mercado": {
+   "n": 18,
+   "p25": 37999,
+   "mediana": 39472
+  },
+  "ratio_mercado": 1.056,
+  "motivo": "precio normal (106 % del cuartil bajo de 126619LB)"
  }
 ]
