@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T07:43:30.438959+00:00",
   "marca": "Cartier",
-  "titulo": "18K Cartier Tank Allongee W15007K3 Small Model Watch",
-  "total": 10995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407434582664",
-  "item_id": "v1|407434582664|0",
-  "triage": {
-   "modelo": "Cartier Tank Allongée pequeño, caja de oro 18K, cuarzo, correa de cocodrilo negra",
-   "referencia": "W15007K3 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para un Tank pequeño de oro 18K de condición usada; la referencia no se puede confirmar solo con la imagen."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un Tank pequeño de oro 18K de condición usada; la referencia no se puede confirmar solo con la imagen. (justo 5500)"
- },
- {
-  "fecha": "2026-12-16T07:43:30.438959+00:00",
-  "marca": "Cartier",
   "titulo": "Stainless Steel Cartier Santos Galbee W20040D6 Large Model Watch",
   "total": 6375.0,
   "condicion": "Pre-owned - Good",
@@ -10864,5 +10847,22 @@
   },
   "ratio_mercado": 0.863,
   "motivo": "precio normal (86 % del cuartil bajo de 6085)"
+ },
+ {
+  "fecha": "2026-12-18T06:29:48.287980+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner \"Bluesy\" Ref 116613LB 40mm 2017 B&P Wrist: 7.25",
+  "total": 13700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336947599399",
+  "item_id": "v1|336947599399|0",
+  "referencia": "116613LB",
+  "mercado": {
+   "n": 63,
+   "p25": 15190,
+   "mediana": 15995
+  },
+  "ratio_mercado": 0.902,
+  "motivo": "precio normal (90 % del cuartil bajo de 116613LB)"
  }
 ]
