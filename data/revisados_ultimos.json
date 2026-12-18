@@ -1,119 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T21:44:02.554950+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm UNWORN 2026- Olive Green Diamond President Wood 278278",
-  "total": 49995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198873404665",
-  "item_id": "v1|198873404665|0",
-  "referencia": "278278",
-  "mercado": {
-   "n": 10,
-   "p25": 49995,
-   "mediana": 49997
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 278278)"
- },
- {
-  "fecha": "2026-12-16T21:44:02.554950+00:00",
-  "marca": "Rolex",
-  "titulo": "1959 Rare Rolex Oyster Precision Ref 5022 Hand Wind Vintage Classic 34mm Watch",
-  "total": 3295.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840226765061",
-  "item_id": "v1|840226765061|0",
-  "referencia": "5022",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Precision (vintage, cuerda manual, caja de acero de 34 mm, aprox. años 1950-60)",
-   "referencia": "5022",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "El precio pedido supera el valor estimado; el logotipo del dial no se lee bien en la foto, así que la autenticidad y el estado del dial deben verificarse antes de comprar."
-  },
-  "motivo": "triage: El precio pedido supera el valor estimado; el logotipo del dial no se lee bien en la foto, así que la autenticidad y el estado del dial deben verificarse antes de comprar. (justo 2300)"
- },
- {
-  "fecha": "2026-12-16T21:44:02.554950+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller 40mm (2014) Complete Set",
-  "total": 12000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117571503919",
-  "item_id": "v1|117571503919|0",
-  "triage": {
-   "modelo": "Rolex Sea-Dweller (4000), generación 2014",
-   "referencia": "116600",
-   "precio_justo_usd": 10000,
-   "interesante": false,
-   "nota": "Precio pedido de US$12,000 queda por encima del valor de venta cerrada estimado para un 116600 de 2014 con juego completo y estado bueno; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$12,000 queda por encima del valor de venta cerrada estimado para un 116600 de 2014 con juego completo y estado bueno; no hay descuento claro. (justo 10000)"
- },
- {
-  "fecha": "2026-12-16T21:44:02.554950+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ronde Louis 42mm WR007003 18K White Gold Unisex Watch",
-  "total": 25020.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168931763054",
-  "item_id": "v1|168931763054|0",
-  "referencia": "WR007003",
-  "mercado": {
-   "n": 2,
-   "p25": 24025,
-   "mediana": 24525
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Louis 42 mm, oro blanco 18K, bisel y esfera con pavé de diamantes (variante de alta joyería, no la versión estándar)",
-   "referencia": "WR007003 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "Estimación conservadora basada en la imagen y el título; el pavé de diamantes en esfera y bisel eleva el valor, pero el precio pedido queda cerca del justo y no hay descuento claro de al menos 15 %."
-  },
-  "motivo": "triage: Estimación conservadora basada en la imagen y el título; el pavé de diamantes en esfera y bisel eleva el valor, pero el precio pedido queda cerca del justo y no hay descuento claro de al menos 15 %. (justo 26000)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 Rolex GMT-Master II Rootbeer 126715CHNR Everose Gold Oyster Box/Papers",
-  "total": 41720.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257901065763",
-  "item_id": "v1|257901065763|0",
-  "referencia": "126715CHNR",
-  "mercado": {
-   "n": 33,
-   "p25": 43720,
-   "mediana": 45950
-  },
-  "ratio_mercado": 0.954,
-  "motivo": "precio normal (95 % del cuartil bajo de 126715CHNR)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "2023 Rolex GMT Master II \"Pepsi\" Complete Set",
-  "total": 26000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840226773132",
-  "item_id": "v1|840226773132|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II \"Pepsi\" (bisel azul/rojo, esfera negra, brazalete Jubilee, acero)",
-   "referencia": "126710BLRO",
-   "precio_justo_usd": 17000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26,000 muy por encima del valor de mercado secundario de esta referencia, incluso con set completo."
-  },
-  "motivo": "triage: Precio pedido de US$26,000 muy por encima del valor de mercado secundario de esta referencia, incluso con set completo. (justo 17000)"
- },
- {
   "fecha": "2026-12-16T21:59:02.627032+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Midsize 31 Steel Yellow Gold Ladies Watch 178273",
@@ -10937,5 +10823,113 @@
   },
   "ratio_mercado": 0.974,
   "motivo": "precio normal (97 % del cuartil bajo de 79000N)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterquartz President Day-Date Yellow Gold Diamond Mens Watch 19018",
+  "total": 25140.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336948911618",
+  "item_id": "v1|336948911618|0",
+  "referencia": "19018",
+  "mercado": {
+   "n": 14,
+   "p25": 21098,
+   "mediana": 23314
+  },
+  "ratio_mercado": 1.192,
+  "motivo": "precio normal (119 % del cuartil bajo de 19018)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 34mm SS 14000",
+  "total": 5539.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147735267978",
+  "item_id": "v1|147735267978|0",
+  "referencia": "14000",
+  "mercado": {
+   "n": 23,
+   "p25": 4715,
+   "mediana": 4959
+  },
+  "ratio_mercado": 1.175,
+  "motivo": "precio normal (117 % del cuartil bajo de 14000)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Date 34 mm Turquoise Blue Oyster Steel Automatic Watch 1501 Circa 1974",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147735265743",
+  "item_id": "v1|147735265743|0",
+  "triage": {
+   "modelo": "Rolex Date 34 mm, acero, esfera turquesa",
+   "referencia": "1501",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Ref. 1501 de ~1974 en acero; la esfera turquesa suele ser repintada y, si no es original, reduce el valor frente a una esfera negra original. Precio pedido sin descuento claro."
+  },
+  "motivo": "triage: Ref. 1501 de ~1974 en acero; la esfera turquesa suele ser repintada y, si no es original, reduce el valor frente a una esfera negra original. Precio pedido sin descuento claro. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 40 mm Steel 18K Yellow Gold Blue Watch 16613 E Series 1990",
+  "total": 10990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801058574519",
+  "item_id": "v1|801058574519|0",
+  "referencia": "16613",
+  "mercado": {
+   "n": 91,
+   "p25": 11500,
+   "mediana": 11995
+  },
+  "ratio_mercado": 0.956,
+  "motivo": "precio normal (96 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust 28 279171 White Roman Jubilee 2026 Unworn With Card No Box",
+  "total": 17000.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/147733977559",
+  "item_id": "v1|147733977559|0",
+  "referencia": "279171",
+  "mercado": {
+   "n": 17,
+   "p25": 16573,
+   "mediana": 18063
+  },
+  "ratio_mercado": 1.026,
+  "motivo": "precio normal (103 % del cuartil bajo de 279171)"
+ },
+ {
+  "fecha": "2026-12-18T22:30:50.372424+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER SANTOS DEMOISELLE DIAMOND 18K ROSE GOLD WATCH - WL1995",
+  "total": 18900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198877927148",
+  "item_id": "v1|198877927148|0",
+  "referencia": "WL1995",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos Demoiselle con bisel de diamantes (oro 18k)",
+   "referencia": "WL1995",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "El precio pedido está muy por encima del valor de mercado. La foto muestra oro amarillo y el título dice oro rosa; conviene verificar el material y la referencia antes de comprar."
+  },
+  "motivo": "triage: El precio pedido está muy por encima del valor de mercado. La foto muestra oro amarillo y el título dice oro rosa; conviene verificar el material y la referencia antes de comprar. (justo 9500)"
  }
 ]
