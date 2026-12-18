@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T03:13:21.044001+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 18K Yellow Gold and Stainless Steel Watch 6719",
-  "total": 3850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664044275",
-  "item_id": "v1|227664044275|0",
-  "referencia": "6719",
-  "mercado": {
-   "n": 16,
-   "p25": 4000,
-   "mediana": 5360
-  },
-  "ratio_mercado": 0.963,
-  "motivo": "precio normal (96 % del cuartil bajo de 6719)"
- },
- {
-  "fecha": "2026-12-16T03:28:21.475361+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust, Slate Gray Sunburst Stick Dial, Jubilee (Ref. 16220)",
-  "total": 6000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287800925088",
-  "item_id": "v1|287800925088|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 37,
-   "p25": 5999,
-   "mediana": 6525
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 16220)"
- },
- {
-  "fecha": "2026-12-16T03:28:21.475361+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona Oyster-Flex in 18k rose gold",
-  "total": 44116.5,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664056055",
-  "item_id": "v1|227664056055|0",
-  "triage": {
-   "modelo": "Rolex Daytona (Cosmograph) en oro Everose de 18k, esfera negra, bisel cerámico negro, pulsera Oysterflex",
-   "referencia": "126515LN (probable, verificar número de serie y papeles)",
-   "precio_justo_usd": 50000,
-   "interesante": false,
-   "nota": "Precio pedido ~12% bajo la estimación, sin alcanzar el umbral del 15%. Esta referencia tiene alta demanda y es muy falsificada, así que el precio tan bajo exige verificación de autenticidad antes de cualquier compra."
-  },
-  "motivo": "triage: Precio pedido ~12% bajo la estimación, sin alcanzar el umbral del 15%. Esta referencia tiene alta demanda y es muy falsificada, así que el precio tan bajo exige verificación de autenticidad antes de cualquier compra. (justo 50000)"
- },
- {
   "fecha": "2026-12-16T03:28:21.475361+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos 100 XL in Palladium",
@@ -10858,5 +10807,56 @@
    "nota": "Precio pedido de US$3300 muy por encima de lo que se vende este modelo de acero usado en EE. UU. (aprox. US$1800-2300)."
   },
   "motivo": "triage: Precio pedido de US$3300 muy por encima de lo que se vende este modelo de acero usado en EE. UU. (aprox. US$1800-2300). (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-18T01:14:40.117360+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126720VTNR GMT-Master II Sprite Jubilee ",
+  "total": 16900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227666876428",
+  "item_id": "v1|227666876428|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 93,
+   "p25": 17850,
+   "mediana": 18499
+  },
+  "ratio_mercado": 0.947,
+  "motivo": "precio normal (95 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-18T01:14:40.117360+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER SANTOS 29MM RUNS WELL 2 TONE ",
+  "total": 6559.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147734089699",
+  "item_id": "v1|147734089699|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier 2 tonos (acero y oro amarillo), caja cuadrada de 29 mm, probable Santos Galbée de generación anterior a 2000",
+   "referencia": null,
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "La foto es de baja resolución y no permite confirmar la referencia ni el calibre (cuarzo o automático). Con esos datos, el precio pedido de US$6,559 queda muy por encima del mercado de venta cerrada para este modelo en estado Good."
+  },
+  "motivo": "triage: La foto es de baja resolución y no permite confirmar la referencia ni el calibre (cuarzo o automático). Con esos datos, el precio pedido de US$6,559 queda muy por encima del mercado de venta cerrada para este modelo en estado Good. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-18T01:14:40.117360+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 58 925 silver box and papers M79010SG",
+  "total": 3599.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287804103828",
+  "item_id": "v1|287804103828|0",
+  "referencia": "M79010SG",
+  "mercado": {
+   "n": 5,
+   "p25": 3999,
+   "mediana": 4065
+  },
+  "ratio_mercado": 0.9,
+  "motivo": "precio normal (90 % del cuartil bajo de M79010SG)"
  }
 ]
