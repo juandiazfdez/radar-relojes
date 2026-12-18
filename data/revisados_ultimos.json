@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T03:28:21.475361+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Santos 100 XL in Palladium",
-  "total": 31865.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227664056043",
-  "item_id": "v1|227664056043|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 XL Skeleton (caja de acero/paladio, correa de piel negra)",
-   "referencia": "WSSA0030 (probable; verificar)",
-   "precio_justo_usd": 9000,
-   "interesante": false,
-   "nota": "El listado pide casi 3-4 veces el valor de mercado de esta referencia; el título menciona paladio, que no coincide con la referencia habitual en acero, así que conviene verificar el material."
-  },
-  "motivo": "triage: El listado pide casi 3-4 veces el valor de mercado de esta referencia; el título menciona paladio, que no coincide con la referencia habitual en acero, así que conviene verificar el material. (justo 9000)"
- },
- {
-  "fecha": "2026-12-16T03:28:21.475361+00:00",
-  "marca": "Cartier",
   "titulo": "2025 Cartier Santos de Cartier Large Titanium WSSA0089 39.8mm Full Set",
   "total": 10299.0,
   "condicion": "Pre-owned - Good",
@@ -10858,5 +10841,22 @@
   },
   "ratio_mercado": 0.9,
   "motivo": "precio normal (90 % del cuartil bajo de M79010SG)"
+ },
+ {
+  "fecha": "2026-12-18T01:29:39.756026+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Pepsi GMT-Master ll 126710BLRO Jubilee B&P",
+  "total": 22900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227666905782",
+  "item_id": "v1|227666905782|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 18,
+   "p25": 23138,
+   "mediana": 23648
+  },
+  "ratio_mercado": 0.99,
+  "motivo": "precio normal (99 % del cuartil bajo de 126710BLRO)"
  }
 ]
