@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T20:13:52.450414+00:00",
-  "marca": "Rolex",
-  "titulo": "2000 Rolex 16613 Submariner 40mm Black 18K Gold Stainless Steel (AM1097715)",
-  "total": 9500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/267874451834",
-  "item_id": "v1|267874451834|0",
-  "referencia": "16613",
-  "mercado": {
-   "n": 88,
-   "p25": 11500,
-   "mediana": 11997
-  },
-  "ratio_mercado": 0.826,
-  "motivo": "descripcion: redial"
- },
- {
-  "fecha": "2026-12-16T20:28:52.473688+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex Daytona Yellow Gold Black Diamond 40mm Oysterflex Box/Papers/Tag",
-  "total": 46250.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336945216773",
-  "item_id": "v1|336945216773|0",
-  "triage": {
-   "modelo": "Rolex Daytona oro amarillo, esfera negra con diamantes, bisel de cerámica negra, correa Oysterflex, 40 mm",
-   "referencia": "126518LN (probable)",
-   "precio_justo_usd": 62000,
-   "interesante": false,
-   "nota": "Precio ~25% bajo mercado para esta referencia, y el año 2022 no coincide con el Oysterflex (lanzado después), lo que sugiere listado engañoso o posible falsificación; verificar autenticidad antes de cualquier compra."
-  },
-  "motivo": "triage: Precio ~25% bajo mercado para esta referencia, y el año 2022 no coincide con el Oysterflex (lanzado después), lo que sugiere listado engañoso o posible falsificación; verificar autenticidad antes de cualquier compra. (justo 62000)"
- },
- {
-  "fecha": "2026-12-16T20:28:52.473688+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex \"Bucherer's\" Double-Stamped Oyster Precision 4377 Watch",
-  "total": 5825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407435886476",
-  "item_id": "v1|407435886476|0",
-  "triage": {
-   "modelo": "Rolex Oyster Precision vintage (esfera de lino con numerales arábigos, doble firma Rolex/Bucherer)",
-   "referencia": "4377",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido por encima de la estimación conservadora; la doble firma Bucherer aporta prima, pero el estado 'Good' limita el valor. Verificar autenticidad de la esfera y la firma."
-  },
-  "motivo": "triage: Precio pedido por encima de la estimación conservadora; la doble firma Bucherer aporta prima, pero el estado 'Good' limita el valor. Verificar autenticidad de la esfera y la firma. (justo 5000)"
- },
- {
   "fecha": "2026-12-16T20:28:52.473688+00:00",
   "marca": "Rolex",
   "titulo": "14K Rolex Oyster Perpetual \"Bombay\" Watch",
@@ -10949,5 +10898,63 @@
    "nota": "Precio pedido de US$5260 supera el valor de mercado secundario estimado para un modelo nuevo con caja y papeles; no hay descuento significativo."
   },
   "motivo": "triage: Precio pedido de US$5260 supera el valor de mercado secundario estimado para un modelo nuevo con caja y papeles; no hay descuento significativo. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-18T21:30:50.359366+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW NOVEMBER 2026 Rolex Oyster Perpetual 100th Anniversary Grey 134303 B&P",
+  "total": 14499.99,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267876232790",
+  "item_id": "v1|267876232790|0",
+  "referencia": "134303",
+  "mercado": {
+   "n": 9,
+   "p25": 14846,
+   "mediana": 15500
+  },
+  "ratio_mercado": 0.977,
+  "motivo": "precio normal (98 % del cuartil bajo de 134303)"
+ },
+ {
+  "fecha": "2026-12-18T21:30:50.359366+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Orchid (ref unknown)",
+  "total": 4950.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336948815894",
+  "item_id": "v1|336948815894|0",
+  "triage": {
+   "modelo": "Rolex Orchid (reloj de dama vintage, caja pequeña, esfera plateada, brazalete extensible)",
+   "referencia": null,
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Referencia no identificada y precio pedido por encima de lo que se paga por este tipo de dama vintage; verificar autenticidad, material de la caja y movimiento antes de considerarlo."
+  },
+  "motivo": "triage: Referencia no identificada y precio pedido por encima de lo que se paga por este tipo de dama vintage; verificar autenticidad, material de la caja y movimiento antes de considerarlo. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-18T21:30:50.359366+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 XL Automatic 2656 38x51mm Watch",
+  "total": 3999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940178906428",
+  "item_id": "v1|940178906428|0",
+  "referencia": "2656",
+  "mercado": {
+   "n": 26,
+   "p25": 5325,
+   "mediana": 5850
+  },
+  "ratio_mercado": 0.751,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Uso visible: bisel y laterales con muchos arañazos, daño alrededor del tornillo de una asa; esfera limpia; correa genérica nueva"
+  },
+  "ratio_justo": 1.143,
+  "motivo": "precio normal segun revision (114 % del justo 3500)"
  }
 ]
