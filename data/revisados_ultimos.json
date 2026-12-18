@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T04:43:30.372695+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 28mm Steel & 18K Rose W3BB0009 Undated Card | Code: 2LJR",
-  "total": 9638.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920260573392",
-  "item_id": "v1|920260573392|0",
-  "referencia": "W3BB0009",
-  "mercado": {
-   "n": 1,
-   "p25": 10650,
-   "mediana": 10650
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu, acero y oro rosa 18K con bisel de diamantes",
-   "referencia": "W3BB0009",
-   "precio_justo_usd": 7000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta estimado para esta referencia de dos tonos con diamantes en estado excelente; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta estimado para esta referencia de dos tonos con diamantes en estado excelente; no hay descuento claro. (justo 7000)"
- },
- {
-  "fecha": "2026-12-16T04:58:30.065320+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 25mm 1959 Rolex Lady-Datejust Ladies Automatic Wristwatch 1035 18k 6517",
-  "total": 5198.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147731562591",
-  "item_id": "v1|147731562591|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 20,
-   "p25": 3950,
-   "mediana": 4100
-  },
-  "ratio_mercado": 1.316,
-  "motivo": "precio normal (132 % del cuartil bajo de 6517)"
- },
- {
   "fecha": "2026-12-16T04:58:30.065320+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu - 2020 Full Set - Excellent Condition - WSBB0025 - Automatic",
@@ -10852,5 +10812,39 @@
    "nota": "La foto es borrosa y no permite confirmar el modelo ni la referencia. Con caja y papeles, el precio pedido de US$45.000 queda por encima del rango de venta cerrada, no ~15 % por debajo."
   },
   "motivo": "triage: La foto es borrosa y no permite confirmar el modelo ni la referencia. Con caja y papeles, el precio pedido de US$45.000 queda por encima del rango de venta cerrada, no ~15 % por debajo. (justo 40000)"
+ },
+ {
+  "fecha": "2026-12-18T02:59:48.347910+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36mm Fluted Jubilee 116234",
+  "total": 12500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880216646177",
+  "item_id": "v1|880216646177|0",
+  "referencia": "116234",
+  "mercado": {
+   "n": 54,
+   "p25": 9000,
+   "mediana": 9586
+  },
+  "ratio_mercado": 1.389,
+  "motivo": "precio normal (139 % del cuartil bajo de 116234)"
+ },
+ {
+  "fecha": "2026-12-18T02:59:48.347910+00:00",
+  "marca": "Rolex",
+  "titulo": "1987 Rolex DateJust #16013 SS 18K Jubilee Quickset Automatic Watch 36MM",
+  "total": 4450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147732903140",
+  "item_id": "v1|147732903140|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 15,
+   "p25": 1514,
+   "mediana": 4472
+  },
+  "ratio_mercado": 2.939,
+  "motivo": "precio normal (294 % del cuartil bajo de 16013)"
  }
 ]
