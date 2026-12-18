@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T06:28:29.767768+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41 \"2025\" 7941A1A0NU",
-  "total": 4675.94,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237251489098",
-  "item_id": "v1|237251489098|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (esfera negra, bisel negro, brazalete de acero tipo Jubilee; identificación visual aproximada)",
-   "referencia": "M7941A1A0NU",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Reloj actual de producción, que en el mercado secundario se vende cerca o algo por debajo de retail; el precio pedido de US$4676 está por encima del valor de mercado."
-  },
-  "motivo": "triage: Reloj actual de producción, que en el mercado secundario se vende cerca o algo por debajo de retail; el precio pedido de US$4676 está por encima del valor de mercado. (justo 3600)"
- },
- {
-  "fecha": "2026-12-16T06:43:30.556873+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date \"2003 - Meteorite Diamond Dial\" 118238",
-  "total": 42159.94,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237251498181",
-  "item_id": "v1|237251498181|0",
-  "referencia": "118238",
-  "mercado": {
-   "n": 56,
-   "p25": 28046,
-   "mediana": 28990
-  },
-  "ratio_mercado": 1.503,
-  "motivo": "precio normal (150 % del cuartil bajo de 118238)"
- },
- {
-  "fecha": "2026-12-16T06:43:30.556873+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41 \"2024\" 126610LV",
-  "total": 15771.34,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237251498037",
-  "item_id": "v1|237251498037|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 77,
-   "p25": 15375,
-   "mediana": 15999
-  },
-  "ratio_mercado": 1.026,
-  "motivo": "precio normal (103 % del cuartil bajo de 126610LV)"
- },
- {
   "fecha": "2026-12-16T06:43:30.556873+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT Master II \"2009 - First Gen. Black Ceramic\" 116710LN",
@@ -10852,5 +10801,56 @@
    "nota": "El precio pedido de US$4825 supera el valor de venta cerrada estimado para esta referencia en estado excelente; no hay descuento de al menos 15 %."
   },
   "motivo": "triage: El precio pedido de US$4825 supera el valor de venta cerrada estimado para esta referencia en estado excelente; no hay descuento de al menos 15 %. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-18T04:44:48.024361+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex 18k Yellow Gold Stainless Steel Diamond Lady-Datejust 26mm Watch",
+  "total": 7006.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117572993432",
+  "item_id": "v1|117572993432|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera champán con marcadores de diamante (posible variante con diamantes), brazalete Jubilee",
+   "referencia": "69173 (probable; confirmar en el interior de la caja de la asa)",
+   "precio_justo_usd": 4800,
+   "interesante": false,
+   "nota": "Precio pedido de US$7,007 muy por encima del valor de venta cerrada estimado para esta referencia en estado bueno y sin caja/papeles; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$7,007 muy por encima del valor de venta cerrada estimado para esta referencia en estado bueno y sin caja/papeles; no es una oportunidad. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-18T04:44:48.024361+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Speedking Precision Stainless Steel 29mm Watch",
+  "total": 2610.75,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117572993415",
+  "item_id": "v1|117572993415|0",
+  "triage": {
+   "modelo": "Rolex Speedking Precision vintage (acero, cuerda manual)",
+   "referencia": null,
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "La referencia exacta no se distingue en la foto; el precio pedido queda por encima del valor estimado para un Speedking vintage en estado Good."
+  },
+  "motivo": "triage: La referencia exacta no se distingue en la foto; el precio pedido queda por encima del valor estimado para un Speedking vintage en estado Good. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-18T04:44:48.024361+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 Blue Lagoon 79000 37mm Stainless Steel Box Paper",
+  "total": 5195.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206739591827",
+  "item_id": "v1|206739591827|0",
+  "referencia": "79000",
+  "mercado": {
+   "n": 22,
+   "p25": 4175,
+   "mediana": 5274
+  },
+  "ratio_mercado": 1.244,
+  "motivo": "precio normal (124 % del cuartil bajo de 79000)"
  }
 ]
