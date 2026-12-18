@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T13:28:39.920678+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Deep-Sea",
-  "total": 12495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237252280327",
-  "item_id": "v1|237252280327|0",
-  "triage": {
-   "modelo": "Rolex Sea-Dweller Deepsea (D-Blue)",
-   "referencia": "126660",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Parece un 126660 con esfera D-Blue, pero el título es vago y el precio está muy por debajo del mercado para este reloj. Verificar autenticidad, número de serie y papeles antes de comprar."
-  },
-  "motivo": "triage: Parece un 126660 con esfera D-Blue, pero el título es vago y el precio está muy por debajo del mercado para este reloj. Verificar autenticidad, número de serie y papeles antes de comprar. (justo 15000)"
- },
- {
-  "fecha": "2026-12-16T13:28:39.920678+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht Master II",
-  "total": 18795.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336944817396",
-  "item_id": "v1|336944817396|0",
-  "triage": {
-   "modelo": "Rolex Yacht-Master II (acero, bisel cerámico azul, esfera blanca)",
-   "referencia": "116680",
-   "precio_justo_usd": 18000,
-   "interesante": false,
-   "nota": "Precio cercano al valor de mercado para 116680 usado; no hay descuento de al menos 15%. Autenticidad no verificable solo con la foto."
-  },
-  "motivo": "triage: Precio cercano al valor de mercado para 116680 usado; no hay descuento de al menos 15%. Autenticidad no verificable solo con la foto. (justo 18000)"
- },
- {
   "fecha": "2026-12-16T13:43:40.509889+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust two tone",
@@ -10890,5 +10856,45 @@
   },
   "ratio_mercado": 0.979,
   "motivo": "precio normal (98 % del cuartil bajo de 16220)"
+ },
+ {
+  "fecha": "2026-12-18T13:30:15.572809+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 6611 18K Yellow Gold Champagne Pie-Pan Spanish Day 1957",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128258193580",
+  "item_id": "v1|128258193580|0",
+  "referencia": "6611",
+  "mercado": {
+   "n": 3,
+   "p25": 9170,
+   "mediana": 11500
+  },
+  "triage": {
+   "modelo": "Rolex Day-Date vintage en oro amarillo 18K, esfera champán tipo pie-pan, versión con rueda de día en español (según título)",
+   "referencia": "6611 (verificar con el número de serie y el calibre)",
+   "precio_justo_usd": 18000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para pieza vintage de 18K con esfera pie-pan y día en español, pero la referencia, la rueda de día y el estado Good deben verificarse antes de cualquier oferta."
+  },
+  "motivo": "triage: Precio cercano al mercado para pieza vintage de 18K con esfera pie-pan y día en español, pero la referencia, la rueda de día y el estado Good deben verificarse antes de cualquier oferta. (justo 18000)"
+ },
+ {
+  "fecha": "2026-12-18T13:30:15.572809+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710BLNR Batman 40mm Steel Oyster 2025 Full Set",
+  "total": 18900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960326633175",
+  "item_id": "v1|960326633175|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 68,
+   "p25": 17970,
+   "mediana": 18650
+  },
+  "ratio_mercado": 1.052,
+  "motivo": "precio normal (105 % del cuartil bajo de 126710BLNR)"
  }
 ]
