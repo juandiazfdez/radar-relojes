@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier Tank Basculante witb Box and Original Papers",
-  "total": 6300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407438240756",
-  "item_id": "v1|407438240756|0",
-  "triage": {
-   "modelo": "Cartier Reverso (Tank Basculante) de acero, con esfera reversible y correa de piel negra; el título lo llama Tank Basculante",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Probablemente un Reverso de acero (cuarzo o manual, referencia no verificable en la foto), con caja y papeles y estado excelente. Precio pedido de US$6300 muy por encima del mercado; no es interesante."
-  },
-  "motivo": "triage: Probablemente un Reverso de acero (cuarzo o manual, referencia no verificable en la foto), con caja y papeles y estado excelente. Precio pedido de US$6300 muy por encima del mercado; no es interesante. (justo 2800)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay One - 36MM - 79640",
-  "total": 3800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168931771448",
-  "item_id": "v1|168931771448|0",
-  "referencia": "79640",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay One",
-   "referencia": "79640",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido US$3,800 supera el valor de venta cerrada de un 79640 usado en buen estado (aprox. US$2,800-3,200). La foto parece mostrar un dial con manecillas doradas, así que conviene verificar que coincida con la referencia listada."
-  },
-  "motivo": "triage: Precio pedido US$3,800 supera el valor de venta cerrada de un 79640 usado en buen estado (aprox. US$2,800-3,200). La foto parece mostrar un dial con manecillas doradas, así que conviene verificar que coincida con la referencia listada. (justo 3000)"
- },
- {
-  "fecha": "2026-12-16T22:14:02.546264+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 16013 1983 w/2025 Service",
-  "total": 5775.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940174342976",
-  "item_id": "v1|940174342976|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 15,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 3.814,
-  "motivo": "precio normal (381 % del cuartil bajo de 16013)"
- },
- {
   "fecha": "2026-12-16T22:14:02.546264+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona 40mm UNWORN 2026- Black Index Oyster Wood 126500LN",
@@ -10937,5 +10880,68 @@
    "nota": "Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo."
   },
   "motivo": "triage: Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-18T23:00:50.671606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust II 126300 41mmStainless Steel 2021 Watch w/ Box & Papers",
+  "total": 13060.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117574091080",
+  "item_id": "v1|117574091080|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 23,
+   "p25": 9587,
+   "mediana": 10250
+  },
+  "ratio_mercado": 1.362,
+  "motivo": "precio normal (136 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-18T23:00:50.671606+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Datejust 26 mm Blue Turquoise Steel Oyster Watch 6519 Circa 1969",
+  "total": 3990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147735311670",
+  "item_id": "v1|147735311670|0",
+  "referencia": "6519",
+  "mercado": {
+   "n": 3,
+   "p25": 3990,
+   "mediana": 4800
+  },
+  "triage": {
+   "modelo": "Rolex Lady Datejust 26 mm, esfera turquesa, acero Oyster, circa 1969",
+   "referencia": "6519 (según listado; verificar)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio dentro del rango de mercado para vintage de esfera turquesa; no cumple el umbral de 15 % bajo mercado. Verificar referencia, autenticidad de esfera y brazalete."
+  },
+  "motivo": "triage: Precio dentro del rango de mercado para vintage de esfera turquesa; no cumple el umbral de 15 % bajo mercado. Verificar referencia, autenticidad de esfera y brazalete. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-18T23:00:50.671606+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Carré Automatic Stainless Steel Watch 29mm Ref 2960",
+  "total": 7499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820498514945",
+  "item_id": "v1|820498514945|0",
+  "referencia": "2960",
+  "mercado": {
+   "n": 2,
+   "p25": 16145,
+   "mediana": 19903
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier (Carré), automático, acero",
+   "referencia": "2960 (según título; no verificable en la imagen)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido US$7499 está ~25% por encima de la estimación de venta cerrada para este modelo en estado Good; identificación basada en la foto y el título."
+  },
+  "motivo": "triage: Precio pedido US$7499 está ~25% por encima de la estimación de venta cerrada para este modelo en estado Good; identificación basada en la foto y el título. (justo 6000)"
  }
 ]
