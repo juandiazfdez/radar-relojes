@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T11:58:39.930012+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Rhonde Automatic Vintage 33mm Watch Running With Box And Papers",
-  "total": 4895.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287801479773",
-  "item_id": "v1|287801479773|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier Ronde (posible Santos Ronde), cuarzo, acero, esfera blanca con números romanos",
-   "referencia": null,
-   "precio_justo_usd": 1100,
-   "interesante": false,
-   "nota": "El título habla de un Santos automático de 33 mm, pero la foto muestra un Ronde de cuarzo de caja redonda. El precio pedido (US$4895) está muy por encima del valor real."
-  },
-  "motivo": "triage: El título habla de un Santos automático de 33 mm, pero la foto muestra un Ronde de cuarzo de caja redonda. El precio pedido (US$4895) está muy por encima del valor real. (justo 1100)"
- },
- {
   "fecha": "2026-12-16T12:58:39.868569+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona",
@@ -10877,5 +10860,28 @@
   },
   "ratio_mercado": 1.088,
   "motivo": "precio normal (109 % del cuartil bajo de 76213)"
+ },
+ {
+  "fecha": "2026-12-18T07:14:47.871497+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36mm – Ref. 16030 – Box, Papers & Original Sales Receipt",
+  "total": 6155.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820495793640",
+  "item_id": "v1|820495793640|0",
+  "referencia": "16030",
+  "mercado": {
+   "n": 4,
+   "p25": 710,
+   "mediana": 2445
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 36mm, bisel acanalado, esfera plateada, brazalete Jubilee de acero",
+   "referencia": "16030",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado."
+  },
+  "motivo": "triage: Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado. (justo 5000)"
  }
 ]
