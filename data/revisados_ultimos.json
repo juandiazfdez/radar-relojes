@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T12:58:39.868569+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Daytona",
-  "total": 26995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336944784170",
-  "item_id": "v1|336944784170|0",
-  "triage": {
-   "modelo": "Rolex Daytona (referencia no indicada)",
-   "referencia": null,
-   "precio_justo_usd": 27500,
-   "interesante": false,
-   "nota": "Sin referencia, año ni material en el título; no se puede confirmar el modelo. Precio no está ≥15 % por debajo del valor estimado y el listado es ambiguo. Requiere fotos de esfera, caja, número de serie y papeles."
-  },
-  "motivo": "triage: Sin referencia, año ni material en el título; no se puede confirmar el modelo. Precio no está ≥15 % por debajo del valor estimado y el listado es ambiguo. Requiere fotos de esfera, caja, número de serie y papeles. (justo 27500)"
- },
- {
-  "fecha": "2026-12-16T12:58:39.868569+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Yacht-Master",
   "total": 10995.0,
   "condicion": "Pre-owned - Good",
@@ -10883,5 +10866,22 @@
    "nota": "Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado."
   },
   "motivo": "triage: Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-18T07:44:48.225433+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Chocolate 126331 Index Two Tone Rose Gold Fluted Jubilee",
+  "total": 20500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940177529058",
+  "item_id": "v1|940177529058|0",
+  "referencia": "126331",
+  "mercado": {
+   "n": 54,
+   "p25": 20759,
+   "mediana": 21950
+  },
+  "ratio_mercado": 0.988,
+  "motivo": "precio normal (99 % del cuartil bajo de 126331)"
  }
 ]
