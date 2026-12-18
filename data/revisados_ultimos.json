@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T13:13:40.781823+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II",
-  "total": 13495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237252223163",
-  "item_id": "v1|237252223163|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II (bisel negro, probablemente 'Batman')",
-   "referencia": "126710BLNR (probable, no confirmada en la imagen)",
-   "precio_justo_usd": 13800,
-   "interesante": false,
-   "nota": "Parece un GMT-Master II con caja y papeles; el precio pedido está en línea con el mercado, sin descuento de al menos 15 %. Verificar referencia, papeles y autenticidad."
-  },
-  "motivo": "triage: Parece un GMT-Master II con caja y papeles; el precio pedido está en línea con el mercado, sin descuento de al menos 15 %. Verificar referencia, papeles y autenticidad. (justo 13800)"
- },
- {
   "fecha": "2026-12-16T13:28:39.920678+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Deep-Sea",
@@ -10890,5 +10873,22 @@
   },
   "ratio_justo": 0.998,
   "motivo": "precio normal segun revision (100 % del justo 9000)"
+ },
+ {
+  "fecha": "2026-12-18T13:15:16.273569+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Jubilee 36mm Vintage and Beautiful year 1990 ref 16220",
+  "total": 5874.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147734822988",
+  "item_id": "v1|147734822988|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 37,
+   "p25": 6000,
+   "mediana": 6525
+  },
+  "ratio_mercado": 0.979,
+  "motivo": "precio normal (98 % del cuartil bajo de 16220)"
  }
 ]
