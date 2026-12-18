@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-16T14:13:40.739359+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller",
-  "total": 14495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237252346706",
-  "item_id": "v1|237252346706|0",
-  "triage": {
-   "modelo": "Rolex Deepsea (esfera D-Blue degradada, bisel Cerachrom negro/azul), no Sea-Dweller como indica el título",
-   "referencia": "126660 (probable)",
-   "precio_justo_usd": 17000,
-   "interesante": false,
-   "nota": "El título dice Sea-Dweller, pero la esfera y el bisel corresponden a un Deepsea D-Blue. El precio ya está cerca del mercado, y un 126660 a este precio con título erróneo exige verificar autenticidad y papeles."
-  },
-  "motivo": "triage: El título dice Sea-Dweller, pero la esfera y el bisel corresponden a un Deepsea D-Blue. El precio ya está cerca del mercado, y un 126660 a este precio con título erróneo exige verificar autenticidad y papeles. (justo 17000)"
- },
- {
-  "fecha": "2026-12-16T14:13:40.739359+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Argent .925 Silver Watch Vintage Quartz XL",
   "total": 3000.0,
@@ -10890,5 +10873,22 @@
   },
   "ratio_mercado": 0.94,
   "motivo": "precio normal (94 % del cuartil bajo de 79030B)"
+ },
+ {
+  "fecha": "2026-12-18T14:30:30.832431+00:00",
+  "marca": "Cartier",
+  "titulo": "Dunhill Men's Rectangular Watch By Cartier C: 1990 28mm/39mm",
+  "total": 373.08,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168935641957",
+  "item_id": "v1|168935641957|0",
+  "triage": {
+   "modelo": "Dunhill rectangular (dial plateado, logo 'd' y numeración arábiga, correa de piel negra), no Cartier",
+   "referencia": null,
+   "precio_justo_usd": 200,
+   "interesante": false,
+   "nota": "El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado."
+  },
+  "motivo": "triage: El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado. (justo 200)"
  }
 ]
