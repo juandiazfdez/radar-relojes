@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T14:13:40.739359+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Argent .925 Silver Watch Vintage Quartz XL",
-  "total": 3000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227664750924",
-  "item_id": "v1|227664750924|0",
-  "triage": {
-   "modelo": "Cartier Tank Argent .925 (Must de Cartier, cuarzo vintage, plata)",
-   "referencia": null,
-   "precio_justo_usd": 1000,
-   "interesante": false,
-   "nota": "Tank de plata 925 de cuarzo, caja pequeña en la foto y no XL. Se vende en torno a US$800-1,200 según estado; el precio pedido de US$3,000 está muy por encima."
-  },
-  "motivo": "triage: Tank de plata 925 de cuarzo, caja pequeña en la foto y no XL. Se vende en torno a US$800-1,200 según estado; el precio pedido de US$3,000 está muy por encima. (justo 1000)"
- },
- {
   "fecha": "2026-12-16T14:28:40.472279+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Pelagos Men's Automatic 42mm Watch",
@@ -10890,5 +10873,22 @@
    "nota": "El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado."
   },
   "motivo": "triage: El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado. (justo 200)"
+ },
+ {
+  "fecha": "2026-12-18T14:45:30.723553+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona – Ref. 126503 – Steel & 18k Yellow Gold – 2025",
+  "total": 25980.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377744834069",
+  "item_id": "v1|377744834069|0",
+  "referencia": "126503",
+  "mercado": {
+   "n": 19,
+   "p25": 26000,
+   "mediana": 27728
+  },
+  "ratio_mercado": 0.999,
+  "motivo": "precio normal (100 % del cuartil bajo de 126503)"
  }
 ]
