@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-16T22:29:02.361339+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 2026 SEPTEMBER 226570 White Polar Oyster Steel 42 mm",
-  "total": 12975.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840226831884",
-  "item_id": "v1|840226831884|0",
-  "referencia": "226570",
-  "mercado": {
-   "n": 29,
-   "p25": 11675,
-   "mediana": 12250
-  },
-  "ratio_mercado": 1.111,
-  "motivo": "precio normal (111 % del cuartil bajo de 226570)"
- },
- {
-  "fecha": "2026-12-16T22:29:02.361339+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Oyster Perpetual 36 mm Two Tone Champagne Watch 1018 Circa 1964",
-  "total": 6250.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147732629493",
-  "item_id": "v1|147732629493|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 36 mm bicolor (acero y oro), esfera champán, circa 1964",
-   "referencia": "1018",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$6250 está muy por encima del valor de venta cerrada de un 1018 bicolor de los años 60 en estado excelente, incluso con esfera champán."
-  },
-  "motivo": "triage: Precio pedido de US$6250 está muy por encima del valor de venta cerrada de un 1018 bicolor de los años 60 en estado excelente, incluso con esfera champán. (justo 4000)"
- },
- {
-  "fecha": "2026-12-16T22:29:02.361339+00:00",
   "marca": "Cartier",
   "titulo": "2011 Cartier Calibre de Cartier Rose Gold/Steel 42mm Watch W7100036 Box/Papers",
   "total": 6330.0,
@@ -10943,5 +10909,39 @@
    "nota": "Precio pedido de US$3400 muy por encima del valor de venta real de este modelo vermeil de cuarzo en estado excelente."
   },
   "motivo": "triage: Precio pedido de US$3400 muy por encima del valor de venta real de este modelo vermeil de cuarzo en estado excelente. (justo 1600)"
+ },
+ {
+  "fecha": "2026-12-18T23:45:49.783235+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 36mm Yellow 18k Gold/Diamond Dial/Bezel w/ Box",
+  "total": 37768.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168936430845",
+  "item_id": "v1|168936430845|0",
+  "triage": {
+   "modelo": "Rolex Day-Date 36 de oro amarillo 18k con esfera y bisel de diamantes (posible modificación con pavé en brazalete)",
+   "referencia": "118348 (probable, no confirmada)",
+   "precio_justo_usd": 30000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado; el brazalete y la esfera pavé parecen personalizados, lo que reduce el valor de reventa. Verificar autenticidad y diamantes."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado; el brazalete y la esfera pavé parecen personalizados, lo que reduce el valor de reventa. Verificar autenticidad y diamantes. (justo 30000)"
+ },
+ {
+  "fecha": "2026-12-18T23:45:49.783235+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 16610 - fantastic condition 2008 - Engraved rehaute - No holes - Submarine",
+  "total": 9830.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407440499861",
+  "item_id": "v1|407440499861|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 76,
+   "p25": 9750,
+   "mediana": 10000
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 16610)"
  }
 ]
