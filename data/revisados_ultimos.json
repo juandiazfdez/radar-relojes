@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T05:28:30.293861+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier. 40mm. Purple Dial. 3ct Natural Diamonds.",
-  "total": 5500.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/227664181462",
-  "item_id": "v1|227664181462|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier, versión con bisel de diamantes y esfera morada (posible personalización)",
-   "referencia": null,
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado."
-  },
-  "motivo": "triage: No se puede confirmar la referencia ni la autenticidad desde la foto; 3 ct de diamantes naturales y esfera morada sugieren modificación posterior. El precio pedido no supera el margen del 15 % sobre el valor estimado. (justo 6000)"
- },
- {
-  "fecha": "2026-12-16T05:43:30.599333+00:00",
-  "marca": "Rolex",
-  "titulo": "2005 Rolex Datejust Turn-O-Graph Ref. 116264",
-  "total": 7950.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147731593659",
-  "item_id": "v1|147731593659|0",
-  "referencia": "116264",
-  "mercado": {
-   "n": 9,
-   "p25": 8334,
-   "mediana": 9120
-  },
-  "ratio_mercado": 0.954,
-  "motivo": "precio normal (95 % del cuartil bajo de 116264)"
- },
- {
   "fecha": "2026-12-16T05:43:30.599333+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 58 Master Chronometer 39mm M7939A1A0NU-0002 – 2026 Full Set",
@@ -10852,5 +10818,39 @@
    "nota": "Acero, esfera plateada, 1995, estado bueno. Precio pedido de US$2703 por encima del valor de venta estimado; la foto no confirma la ventana de día."
   },
   "motivo": "triage: Acero, esfera plateada, 1995, estado bueno. Precio pedido de US$2703 por encima del valor de venta estimado; la foto no confirma la ventana de día. (justo 1900)"
+ },
+ {
+  "fecha": "2026-12-18T03:29:48.054970+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 Large ref W20073X8 .  2017 Box and Papers",
+  "total": 6199.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820495239897",
+  "item_id": "v1|820495239897|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 Large (acero, esfera plateada, números romanos, correa de cuero negra)",
+   "referencia": "W20073X8",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido de 6199 US$ está por encima de la estimación de venta cerrada para esta referencia en acero con caja y papeles; no alcanza el umbral del 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido de 6199 US$ está por encima de la estimación de venta cerrada para esta referencia en acero con caja y papeles; no alcanza el umbral del 15 % por debajo. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-18T03:29:48.054970+00:00",
+  "marca": "Tudor",
+  "titulo": "2017 Tudor Pelagos Titanium Blue 25600TB Full Set",
+  "total": 3995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138015200330",
+  "item_id": "v1|138015200330|0",
+  "referencia": "25600TB",
+  "mercado": {
+   "n": 8,
+   "p25": 4395,
+   "mediana": 4500
+  },
+  "ratio_mercado": 0.909,
+  "motivo": "precio normal (91 % del cuartil bajo de 25600TB)"
  }
 ]
