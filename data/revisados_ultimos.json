@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-16T07:43:30.438959+00:00",
   "marca": "Cartier",
-  "titulo": "Stainless Steel Cartier Santos Galbee W20040D6 Large Model Watch",
-  "total": 6375.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407434582292",
-  "item_id": "v1|407434582292|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée Large (cuarzo, acero, esfera plateada con números romanos)",
-   "referencia": "W20040D6",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Referencia de acero de cuarzo, discontinuada y con mercado secundario moderado; el precio pedido de US$6375 supera con holgura lo que se vende realmente, aunque la pieza parece auténtica."
-  },
-  "motivo": "triage: Referencia de acero de cuarzo, discontinuada y con mercado secundario moderado; el precio pedido de US$6375 supera con holgura lo que se vende realmente, aunque la pieza parece auténtica. (justo 4000)"
- },
- {
-  "fecha": "2026-12-16T07:43:30.438959+00:00",
-  "marca": "Cartier",
   "titulo": "Stainless Steel Cartier Panthere W25032F5 Jumbo Large Model Watch",
   "total": 5045.0,
   "condicion": "Pre-owned - Good",
@@ -10864,5 +10847,22 @@
   },
   "ratio_mercado": 0.902,
   "motivo": "precio normal (90 % del cuartil bajo de 116613LB)"
+ },
+ {
+  "fecha": "2026-12-18T06:44:48.056113+00:00",
+  "marca": "Tudor",
+  "titulo": "2022 Tudor Prince Date-Day 76213 Two-Tone Champagne Roman Full Set",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860243539336",
+  "item_id": "v1|860243539336|0",
+  "referencia": "76213",
+  "mercado": {
+   "n": 5,
+   "p25": 2940,
+   "mediana": 3039
+  },
+  "ratio_mercado": 1.088,
+  "motivo": "precio normal (109 % del cuartil bajo de 76213)"
  }
 ]
