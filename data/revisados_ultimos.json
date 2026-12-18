@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T03:28:21.475361+00:00",
-  "marca": "Cartier",
-  "titulo": "2025 Cartier Santos de Cartier Large Titanium WSSA0089 39.8mm Full Set",
-  "total": 10299.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168930108275",
-  "item_id": "v1|168930108275|0",
-  "referencia": "WSSA0089",
-  "mercado": {
-   "n": 4,
-   "p25": 10995,
-   "mediana": 11201
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Large (esfera plateada, numerales romanos, caja de 39,8 mm)",
-   "referencia": "WSSA0089 (según el título; verificar si es acero o titanio)",
-   "precio_justo_usd": 6900,
-   "interesante": false,
-   "nota": "Precio pedido de US$10.299 muy por encima del mercado; el Santos Large de acero usado con caja y papeles se vende alrededor de US$6.500-7.500, y el título dice titanio cuando la imagen parece acero."
-  },
-  "motivo": "triage: Precio pedido de US$10.299 muy por encima del mercado; el Santos Large de acero usado con caja y papeles se vende alrededor de US$6.500-7.500, y el título dice titanio cuando la imagen parece acero. (justo 6900)"
- },
- {
-  "fecha": "2026-12-16T03:43:21.551678+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Submariner Date 126610LN Silver Oyster Bracelet",
-  "total": 12199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168930143914",
-  "item_id": "v1|168930143914|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 79,
-   "p25": 14264,
-   "mediana": 14990
-  },
-  "ratio_mercado": 0.855,
-  "motivo": "precio normal (86 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-16T03:43:21.551678+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu - W6920046- Full set 2018",
@@ -10858,5 +10818,39 @@
   },
   "ratio_mercado": 0.99,
   "motivo": "precio normal (99 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-18T01:44:40.325363+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Submariner Date 80mm 909010LN B&P",
+  "total": 12500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227666912299",
+  "item_id": "v1|227666912299|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (esfera negra, bisel cerámico/Cerachrom, estilo actual)",
+   "referencia": null,
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "La referencia 909010LN y el tamaño de 80 mm no corresponden a ningún Submariner real (el modelo actual es de 41 mm, p. ej. 126610LN). El título es incoherente, por lo que podría ser un listado engañoso o una réplica. Requiere verificación independiente antes de cualquier compra."
+  },
+  "motivo": "triage: La referencia 909010LN y el tamaño de 80 mm no corresponden a ningún Submariner real (el modelo actual es de 41 mm, p. ej. 126610LN). El título es incoherente, por lo que podría ser un listado engañoso o una réplica. Requiere verificación independiente antes de cualquier compra. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-18T01:44:40.325363+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Women's Watch 69173 Swiss Automatic Steel 18k Gold Vintage 1986",
+  "total": 4399.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206776259953",
+  "item_id": "v1|206776259953|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 83,
+   "p25": 160,
+   "mediana": 160
+  },
+  "ratio_mercado": 27.5,
+  "motivo": "precio normal (2750 % del cuartil bajo de 69173)"
  }
 ]
