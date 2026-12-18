@@ -1,74 +1,6 @@
 [
  {
   "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Midsize 31 Steel Yellow Gold Ladies Watch 178273",
-  "total": 13690.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257901060906",
-  "item_id": "v1|257901060906|0",
-  "referencia": "178273",
-  "mercado": {
-   "n": 102,
-   "p25": 310,
-   "mediana": 810
-  },
-  "ratio_mercado": 44.161,
-  "motivo": "precio normal (4416 % del cuartil bajo de 178273)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "2015 MINT Rolex 116710LN GMT Master II Steel Ceramic Black 40mm Watch Box",
-  "total": 12617.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287802191044",
-  "item_id": "v1|287802191044|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 39,
-   "p25": 13895,
-   "mediana": 14995
-  },
-  "ratio_mercado": 0.908,
-  "motivo": "precio normal (91 % del cuartil bajo de 116710LN)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 NEW PAPERS Rolex Daytona 126500LN White Panda Ceramic Steel Watch Box",
-  "total": 34332.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307338973490",
-  "item_id": "v1|307338973490|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 16,
-   "p25": 35659,
-   "mediana": 37870
-  },
-  "ratio_mercado": 0.963,
-  "motivo": "precio normal (96 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 1002 14K/SS 34mm 1970s Vintage ",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366886952890",
-  "item_id": "v1|366886952890|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual bicolor (acero y oro de 14K), esfera champán",
-   "referencia": "1002",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido bastante por encima del valor de venta real para un 1002 bicolor de los años 70 en estado Good; no hay señales de oportunidad."
-  },
-  "motivo": "triage: Precio pedido bastante por encima del valor de venta real para un 1002 bicolor de los años 70 en estado Good; no hay señales de oportunidad. (justo 2600)"
- },
- {
-  "fecha": "2026-12-16T21:59:02.627032+00:00",
   "marca": "Cartier",
   "titulo": "Vintage Cartier Tank Basculante witb Box and Original Papers",
   "total": 6300.0,
@@ -10931,5 +10863,79 @@
    "nota": "El precio pedido está muy por encima del valor de mercado. La foto muestra oro amarillo y el título dice oro rosa; conviene verificar el material y la referencia antes de comprar."
   },
   "motivo": "triage: El precio pedido está muy por encima del valor de mercado. La foto muestra oro amarillo y el título dice oro rosa; conviene verificar el material y la referencia antes de comprar. (justo 9500)"
+ },
+ {
+  "fecha": "2026-12-18T22:45:50.368528+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Submariner Date | Ref. 126610LN",
+  "total": 15600.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267876271348",
+  "item_id": "v1|267876271348|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 80,
+   "p25": 14264,
+   "mediana": 14898
+  },
+  "ratio_mercado": 1.094,
+  "motivo": "precio normal (109 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-18T22:45:50.368528+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex GMT-Master II 40mm Bruce Wayne 126710GRNR – Complete Set",
+  "total": 20495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801058609852",
+  "item_id": "v1|801058609852|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 68,
+   "p25": 20985,
+   "mediana": 22231
+  },
+  "ratio_mercado": 0.977,
+  "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-18T22:45:50.368528+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank  Must  WSTA0040 4324 XL Excellent With Box And Papers",
+  "total": 4000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307342409453",
+  "item_id": "v1|307342409453|0",
+  "referencia": "WSTA0040",
+  "mercado": {
+   "n": 8,
+   "p25": 4980,
+   "mediana": 5000
+  },
+  "ratio_mercado": 0.803,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 3300,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Aparentemente excelente, casi sin uso visible, con caja y garantía; sin foto del fondo de caja ni del movimiento"
+  },
+  "motivo": "Claude descarto: El reloj parece auténtico: esfera con guilloché, números romanos correctos, corona con cabujón de zafiro azul, 'SWISS MADE' y hebilla desplegable Cartier. No hay señales de redial ni de replica.; Falta foto del fondo de caja y del movimiento, así que no se puede verificar el número de serie del reloj contra el de la tarjeta (4324216157CX). Tampoco se ven rayones en caja o cristal en primer plano."
+ },
+ {
+  "fecha": "2026-12-18T22:45:50.368528+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 36 Stainless Steel Mens Watch W69017Z4 Box Papers",
+  "total": 5080.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940179051212",
+  "item_id": "v1|940179051212|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu (automático, acero, esfera plateada, correa de cocodrilo negra)",
+   "referencia": "W69017Z4 (según título; tamaño 36 mm no verificable en la foto)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo. (justo 3900)"
  }
 ]
