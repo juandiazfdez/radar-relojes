@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-17T08:59:20.297073+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer",
-  "total": 8900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237254027586",
-  "item_id": "v1|237254027586|0",
-  "triage": {
-   "modelo": "Rolex Explorer (acero, esfera negra, índices luminosos 3-6-9)",
-   "referencia": "124270 (36 mm, probable; podría ser 214270 de 39 mm)",
-   "precio_justo_usd": 9300,
-   "interesante": false,
-   "nota": "Precio pedido ~4 % por debajo de una estimación conservadora para estado Good; no alcanza el umbral del 15 %. Sin caja ni papeles visibles; la referencia exacta requiere confirmarla."
-  },
-  "motivo": "triage: Precio pedido ~4 % por debajo de una estimación conservadora para estado Good; no alcanza el umbral del 15 %. Sin caja ni papeles visibles; la referencia exacta requiere confirmarla. (justo 9300)"
- },
- {
-  "fecha": "2026-12-17T08:59:20.297073+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Slider Full Case Stickers",
-  "total": 41495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237254017550",
-  "item_id": "v1|237254017550|0",
-  "triage": {
-   "modelo": "Rolex Day-Date (President) en oro amarillo, con brazalete President",
-   "referencia": "null",
-   "precio_justo_usd": 30000,
-   "interesante": false,
-   "nota": "El título dice 'Slider Full Case Stickers' (posibles stickers o piezas, no el reloj), y la foto muestra un Day-Date de oro con caja y papeles. El listado es ambiguo o engañoso; no conviene comprar sin aclaración."
-  },
-  "motivo": "triage: El título dice 'Slider Full Case Stickers' (posibles stickers o piezas, no el reloj), y la foto muestra un Day-Date de oro con caja y papeles. El listado es ambiguo o engañoso; no conviene comprar sin aclaración. (justo 30000)"
- },
- {
-  "fecha": "2026-12-17T08:59:20.297073+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Roadster Timepiece Automatic Swiss Watch Men's Luxury Watch Date Silver",
   "total": 4629.98,
@@ -10915,5 +10881,45 @@
    "nota": "El término 'Marriage' suele indicar piezas ensambladas, y la esfera con corona azul parece personalizada, no de fábrica. Sin referencia ni papeles verificables, el precio pedido de US$6560 está muy por encima de su valor real."
   },
   "motivo": "triage: El término 'Marriage' suele indicar piezas ensambladas, y la esfera con corona azul parece personalizada, no de fábrica. Sin referencia ni papeles verificables, el precio pedido de US$6560 está muy por encima de su valor real. (justo 1200)"
+ },
+ {
+  "fecha": "2026-12-19T19:01:46.380357+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master Men's Black Watch - 116710",
+  "total": 12395.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840234516339",
+  "item_id": "v1|840234516339|0",
+  "referencia": "116710",
+  "mercado": {
+   "n": 46,
+   "p25": 12990,
+   "mediana": 13713
+  },
+  "ratio_mercado": 0.954,
+  "motivo": "precio normal (95 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-12-19T19:01:46.380357+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing M25807KN 2025 Box Papers",
+  "total": 3988.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257905768478",
+  "item_id": "v1|257905768478|0",
+  "referencia": "M25807KN",
+  "mercado": {
+   "n": 4,
+   "p25": 4195,
+   "mediana": 4295
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing (edición limitada, titanio, esfera azul)",
+   "referencia": "M25807KN",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Precio pedido de US$3988 queda ~11 % bajo una estimación conservadora de venta real con caja y papeles; no alcanza el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$3988 queda ~11 % bajo una estimación conservadora de venta real con caja y papeles; no alcanza el umbral del 15 %. (justo 4500)"
  }
 ]
