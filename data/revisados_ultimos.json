@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-16T23:59:01.841969+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Ladies 24 mm Steel Automatic Watch 6718 Circa 1983",
-  "total": 3500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801051185688",
-  "item_id": "v1|801051185688|0",
-  "referencia": "6718",
-  "mercado": {
-   "n": 14,
-   "p25": 3550,
-   "mediana": 3550
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de 6718)"
- },
- {
-  "fecha": "2026-12-16T23:59:01.841969+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Ladies 18K Yellow Gold White Roman Watch 6718 Circa 1973",
-  "total": 8450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147732707889",
-  "item_id": "v1|147732707889|0",
-  "referencia": "6718",
-  "mercado": {
-   "n": 14,
-   "p25": 3550,
-   "mediana": 3550
-  },
-  "ratio_mercado": 2.38,
-  "motivo": "precio normal (238 % del cuartil bajo de 6718)"
- },
- {
-  "fecha": "2026-12-16T23:59:01.841969+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Galbee 187901 29mm Two-Tone Steel 18k Gold Cream Roman Quartz",
   "total": 4995.0,
@@ -10938,5 +10904,46 @@
   },
   "ratio_mercado": 1.073,
   "motivo": "precio normal (107 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-19T06:01:02.313619+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Chronoflex Stainless Steel Quartz Chronograph Roman 2303",
+  "total": 3150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820499672813",
+  "item_id": "v1|820499672813|0",
+  "referencia": "2303",
+  "mercado": {
+   "n": 30,
+   "p25": 3850,
+   "mediana": 4100
+  },
+  "ratio_mercado": 0.818,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2950,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno a muy bueno, con rayones visibles en el satinado de caja y brazalete; no es excelente"
+  },
+  "ratio_justo": 1.068,
+  "motivo": "precio normal segun revision (107 % del justo 2950)"
+ },
+ {
+  "fecha": "2026-12-19T06:01:02.313619+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos-Dumont XL Stainless Steel Watch, WSSA0032",
+  "total": 6060.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407441026097",
+  "item_id": "v1|407441026097|0",
+  "referencia": "WSSA0032",
+  "mercado": {
+   "n": 5,
+   "p25": 5750,
+   "mediana": 6100
+  },
+  "ratio_mercado": 1.054,
+  "motivo": "precio normal (105 % del cuartil bajo de WSSA0032)"
  }
 ]
