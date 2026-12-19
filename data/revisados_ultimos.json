@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T22:44:02.074364+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle Rose Gold Diamond Ladies Watch WF902006 Box Papers",
-  "total": 11700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336945358943",
-  "item_id": "v1|336945358943|0",
-  "referencia": "WF902006",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle, oro rosa con bisel de diamantes, esfera blanca con números romanos, correa de piel marrón",
-   "referencia": "WF902006",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido por encima de la estimación de venta cerrada para este modelo de oro rosa con diamantes, con caja y papeles, en estado excelente."
-  },
-  "motivo": "triage: Precio pedido por encima de la estimación de venta cerrada para este modelo de oro rosa con diamantes, con caja y papeles, en estado excelente. (justo 10500)"
- },
- {
-  "fecha": "2026-12-16T22:44:02.074364+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Heritage Black Bay Steel M79730-0006, 41mm, Date, Black Dial, Automatic",
-  "total": 2910.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117571545353",
-  "item_id": "v1|117571545353|0",
-  "referencia": "M79730-0006",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Heritage Black Bay Steel 41 mm con fecha, esfera negra, automático",
-   "referencia": "M79730-0006",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio 2910 US$ por encima de mi estimación de venta cerrada (~2800) para estado Good sin caja/papeles confirmados; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio 2910 US$ por encima de mi estimación de venta cerrada (~2800) para estado Good sin caja/papeles confirmados; no cumple el umbral del 15 %. (justo 2800)"
- },
- {
   "fecha": "2026-12-16T22:59:02.155655+00:00",
   "marca": "Rolex",
   "titulo": "Vintage Rolex Oyster Perpetual ss/gold Two Tone 32 mm Automatic Wrist Watch",
@@ -10950,5 +10904,39 @@
    "nota": "Precio justo estimado sin caja ni papeles y con esfera de diamantes; el pedido de 2740 está solo ~5% por debajo. Verificar que la esfera y los diamantes sean originales."
   },
   "motivo": "triage: Precio justo estimado sin caja ni papeles y con esfera de diamantes; el pedido de 2740 está solo ~5% por debajo. Verificar que la esfera y los diamantes sean originales. (justo 2900)"
+ },
+ {
+  "fecha": "2026-12-19T00:45:50.537441+00:00",
+  "marca": "Rolex",
+  "titulo": "1946 Rolex Oyster Perpetual Chronometer 4392 Bubble Back 33mm \"California Dial\"",
+  "total": 3799.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/960328401516",
+  "item_id": "v1|960328401516|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Chronometer bubble back (estilo años 40)",
+   "referencia": "4392 (no verificable en la foto)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para estado Fair. El 'California dial' y el año 1946 no se pueden confirmar en la imagen, y ese dial añadiría prima solo si es auténtico."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para estado Fair. El 'California dial' y el año 1946 no se pueden confirmar en la imagen, y ese dial añadiría prima solo si es auténtico. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-19T00:45:50.537441+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 41mm 79230B",
+  "total": 3334.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147735446358",
+  "item_id": "v1|147735446358|0",
+  "referencia": "79230B",
+  "mercado": {
+   "n": 7,
+   "p25": 3350,
+   "mediana": 3500
+  },
+  "ratio_mercado": 0.996,
+  "motivo": "precio normal (100 % del cuartil bajo de 79230B)"
  }
 ]
