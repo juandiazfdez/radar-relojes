@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:31:31.842236+00:00",
+ "actualizado": "2026-12-19T16:46:32.129583+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,15 +7,89 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 7,
+  "nuevos_vistos": 10,
   "descartes": {
-   "triage": 1,
-   "precio_normal": 4,
+   "precio_normal": 6,
+   "claude": 1,
    "titulo": 2
   },
-  "alertas_nuevas": 0,
-  "llamadas_ebay": 7,
+  "alertas_nuevas": 1,
+  "llamadas_ebay": 11,
   "cuota_agotada": false
  },
- "alertas_hoy": []
+ "alertas_hoy": [
+  {
+   "fecha": "2026-12-19T16:46:32.129583+00:00",
+   "marca": "Tudor",
+   "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+   "precio": 1500.0,
+   "envio": 0.0,
+   "total": 1500.0,
+   "mercado": {
+    "fecha": "2026-12-19",
+    "consulta": "Tudor 9050",
+    "n": 6,
+    "mediana": 2921,
+    "p25": 2507,
+    "p75": 3153,
+    "min": 2350,
+    "max": 9710
+   },
+   "triage": {
+    "modelo": "Tudor Oysterdate Ranger (Prince Oysterdate), esfera negra con marcadores arábigos y ventana de fecha",
+    "referencia": "9050",
+    "precio_justo_usd": 1900,
+    "interesante": true,
+    "nota": "Precio ~21% bajo estimado para estado Good sin caja; verificar esfera, movimiento, corona y autenticidad antes de comprar, porque la fotografía es limitada."
+   },
+   "vendedor": "mrtsupply",
+   "valoraciones": 0,
+   "pct_positivo": "0.0",
+   "url": "https://www.ebay.com/itm/407444236834",
+   "item_id": "v1|407444236834|0",
+   "info": {
+    "departamento": "Men",
+    "referencia": "9050",
+    "modelo_esp": "TUDOR Prince",
+    "caja_mm": "34 mm",
+    "material": "Stainless Steel",
+    "ano": null,
+    "movimiento": "Mechanical (Automatic)",
+    "caja_original": "No",
+    "papeles": "No",
+    "condicion": "Pre-owned - Good",
+    "condicion_id": "3000",
+    "condicion_desc": "",
+    "garantia_autenticidad": false,
+    "devoluciones": false,
+    "amarillas": [],
+    "imagenes": [
+     "https://i.ebayimg.com/images/g/i-0AAeSwreprJrEg/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/x2UAAeSw~-5rJrEq/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/kUwAAeSwwtBrJrE~/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/0lsAAeSw1EFrJrFA/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/iaoAAeSwvhFrJrFA/s-l1600.jpg"
+    ]
+   },
+   "claude": {
+    "veredicto": "dudoso",
+    "modelo": "Tudor Prince Oysterdate Ranger ref. 9050, 34 mm, acero, automático cal. 2834-2, esfera negra 6-9-12 con fecha",
+    "estado": "Bueno para su edad: caja con bordes suaves y esfera con pátina de lume pareja, pero sin servicio y sin caja ni papeles",
+    "riesgo_autenticidad": "medio",
+    "completo": false,
+    "razones": [
+     "La esfera se ve coherente: rosa Tudor, 'RANGER' en rojo, 'T SWISS T' abajo y lume color crema que combina con las agujas. No hay manchas ni retoques evidentes. Las esferas Ranger son muy buscadas y se cambian o falsifican con frecuencia, así que haría falta una foto macro y verificar la impresión y los marcadores.",
+     "El movimiento coincide con la descripción: rotor 'TUDOR AUTO-PRINCE' y cal. 2834-2 visibles, limpio y sin óxido. Falta una foto del exterior del fondo de caja con sus grabados, el número de serie entre los cuernos y la referencia a las 12 o las 6. Sin eso no se confirma que la caja sea una 9050 y que esté en el rango de serie correcto.",
+     "La corona con logo Rolex es normal en Tudor de esa época. En las fotos 1 y 3 se ve algo distinta (más oscura y desgastada en la primera), por lo que hay que confirmar que sea original y que el tubo y la tija estén bien.",
+     "La pieza está incompleta: solo el reloj, con correa de cuero genérica, sin caja ni papeles. El servicio es desconocido y 'funciona' sin garantía de precisión ni de hermeticidad. Hay que presupuestar unos US$250-400 de servicio y quizá junta y cristal.",
+     "El vendedor tiene 0 valoraciones, no acepta devoluciones y no ofrece garantía de autenticidad. Eso es solo información, pero aumenta el riesgo de una pieza 'frankenwatch' (esfera o agujas cambiadas) que no se podría devolver.",
+     "A US$1,500 queda un 20-25% bajo el valor estimado de venta real (~US$1,900-2,100). Los comparables de eBay (cuartil bajo 2,507, mediana 2,921) son precios pedidos e inflados. Tras el servicio el margen es moderado, no excepcional, y solo compensa si se confirma la originalidad.",
+     "Conviene comprarlo solo si el vendedor manda fotos del fondo exterior, del número de serie y de la esfera en macro, o si aceptara una oferta más baja, cerca de US$1,250-1,350."
+    ],
+    "precio_justo_usd": 1900,
+    "precio_reventa_rd_usd": 2400
+   },
+   "ratio_justo": 0.789
+  }
+ ]
 }
