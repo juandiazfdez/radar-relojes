@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-16T22:44:02.074364+00:00",
   "marca": "Rolex",
-  "titulo": "W/Service Papers Rolex Datejust 36mm Two Tone Jubilee Champagne Watch 16013 1979",
-  "total": 6550.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801051023432",
-  "item_id": "v1|801051023432|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 15,
-   "p25": 1514,
-   "mediana": 4472
-  },
-  "ratio_mercado": 4.326,
-  "motivo": "precio normal (433 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-16T22:44:02.074364+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW Rolex 134300 Oyster Perpetual 41mm MultiColor Puzzle WOOD WTY DEC2026 RL659",
-  "total": 19425.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206774019100",
-  "item_id": "v1|206774019100|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 48,
-   "p25": 11249,
-   "mediana": 11550
-  },
-  "ratio_mercado": 1.727,
-  "motivo": "precio normal (173 % del cuartil bajo de 134300)"
- },
- {
-  "fecha": "2026-12-16T22:44:02.074364+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT Master II Batman 40mm Ref. 116710BLNR Oyster Bracelet Full Set",
   "total": 15395.0,
   "condicion": "Pre-owned - Excellent",
@@ -10950,5 +10916,39 @@
    "nota": "Precio pedido cerca del retail para un Royal bicolor nuevo con diamantes; no hay descuento de al menos 15% frente al mercado secundario."
   },
   "motivo": "triage: Precio pedido cerca del retail para un Royal bicolor nuevo con diamantes; no hay descuento de al menos 15% frente al mercado secundario. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-19T00:15:50.527565+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master 116710BLNR-0002 Pre-owned Box & Papers",
+  "total": 14480.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138017050799",
+  "item_id": "v1|138017050799|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 50,
+   "p25": 15950,
+   "mediana": 16301
+  },
+  "ratio_mercado": 0.908,
+  "motivo": "precio normal (91 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-19T00:15:50.527565+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 – Black/Gilt – 39mm – Five-Link Bracelet",
+  "total": 4995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366891614181",
+  "item_id": "v1|366891614181|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Black/Gilt, 39 mm, acero con brazalete de cinco eslabones",
+   "referencia": "M79030N-0001",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de US$4995 está muy por encima de retail (~US$3800-3950) y del mercado secundario para un modelo nuevo con caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$4995 está muy por encima de retail (~US$3800-3950) y del mercado secundario para un modelo nuevo con caja y papeles. (justo 3200)"
  }
 ]
