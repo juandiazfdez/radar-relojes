@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T00:44:02.177504+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini. 50525. Dual Time. Night/Day. 18K Everose Gold.. Gorgeous Dial..",
-  "total": 15015.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206774182411",
-  "item_id": "v1|206774182411|0",
-  "referencia": "50525",
-  "mercado": {
-   "n": 1,
-   "p25": 19575,
-   "mediana": 19575
-  },
-  "triage": {
-   "modelo": "Rolex Cellini Dual Time (Night/Day) en oro Everose 18K",
-   "referencia": "50525",
-   "precio_justo_usd": 17500,
-   "interesante": false,
-   "nota": "Referencia 50525 correcta según el título, con esfera plateada y subesfera día/noche. Precio cercano al mercado de usados, pero no llega al 15 % de descuento; estado 'Good' y sin confirmar caja y papeles."
-  },
-  "motivo": "triage: Referencia 50525 correcta según el título, con esfera plateada y subesfera día/noche. Precio cercano al mercado de usados, pero no llega al 15 % de descuento; estado 'Good' y sin confirmar caja y papeles. (justo 17500)"
- },
- {
   "fecha": "2026-12-17T00:59:02.052662+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 116613LN. Full Set. Two-tone. Black Dial.",
@@ -10964,5 +10941,22 @@
   },
   "ratio_mercado": 1.101,
   "motivo": "precio normal (110 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-19T13:46:32.147640+00:00",
+  "marca": "Tudor",
+  "titulo": "2023 Tudor Black Bay M7941A1A0RU-0001 Black Papers 41mm",
+  "total": 3705.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366892836853",
+  "item_id": "v1|366892836853|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 (bisel burdeos/rojo, esfera negra, acero)",
+   "referencia": "M7941A1A0RU-0001",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$3,705 por encima del valor de venta cerrada estimado para un 2023 nuevo con caja y papeles. Verificar la referencia exacta en la imagen, ya que el bisel podría corresponder a otra variante."
+  },
+  "motivo": "triage: Precio pedido de US$3,705 por encima del valor de venta cerrada estimado para un 2023 nuevo con caja y papeles. Verificar la referencia exacta en la imagen, ya que el bisel podría corresponder a otra variante. (justo 3400)"
  }
 ]
