@@ -1,36 +1,6 @@
 [
  {
   "fecha": "2026-12-17T00:59:02.052662+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu de Cartier WSBB0026 42mm Steel Automatic Leather Excellent",
-  "total": 4625.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128255516693",
-  "item_id": "v1|128255516693|0",
-  "referencia": "WSBB0026",
-  "mercado": {
-   "n": 3,
-   "p25": 4950,
-   "mediana": 5750
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier 42 mm, acero, automático, esfera plateada con números romanos",
-   "referencia": "WSBB0026",
-   "precio_justo_usd": 5500,
-   "interesante": true,
-   "nota": "Precio pedido un ~16 % bajo estimación para uso excelente; confirmar caja, papeles y autenticidad antes de comprar, ya que el listado no los menciona."
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 4900,
-   "riesgo_autenticidad": "medio",
-   "estado": "Cuerpo con rayones visibles en caja y bisel (más que 'Excellent'); el cabujón de la corona se ve gris/oscuro, agrietado o dañado, no azul"
-  },
-  "ratio_justo": 0.944,
-  "motivo": "precio normal segun revision (94 % del justo 4900)"
- },
- {
-  "fecha": "2026-12-17T00:59:02.052662+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay 54 Lagoon Blue 37mm - 79000 - FULL SET",
   "total": 5295.0,
@@ -10958,5 +10928,22 @@
   },
   "ratio_mercado": 0.874,
   "motivo": "precio normal (87 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-19T15:01:31.602789+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Deepsea Sea-Dweller 136660 James Cameron D-Blue 44mm Box & Papers",
+  "total": 15995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206779419213",
+  "item_id": "v1|206779419213|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 56,
+   "p25": 15000,
+   "mediana": 15998
+  },
+  "ratio_mercado": 1.066,
+  "motivo": "precio normal (107 % del cuartil bajo de 136660)"
  }
 ]
