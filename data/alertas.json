@@ -3059,5 +3059,77 @@
    "precio_reventa_rd_usd": 2400
   },
   "ratio_justo": 0.789
+ },
+ {
+  "fecha": "2026-12-19T21:01:45.847471+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 124270 / 36mm / Stainless Steel / Watch Only",
+  "precio": 6695.0,
+  "envio": 0.0,
+  "total": 6695.0,
+  "mercado": {
+   "fecha": "2026-12-19",
+   "consulta": "Rolex 124270",
+   "n": 27,
+   "mediana": 9450,
+   "p25": 8858,
+   "p75": 9990,
+   "min": 8295,
+   "max": 11895
+  },
+  "triage": null,
+  "vendedor": "throwinsalt",
+  "valoraciones": 97,
+  "pct_positivo": "100.0",
+  "url": "https://www.ebay.com/itm/227669441536",
+  "item_id": "v1|227669441536|0",
+  "info": {
+   "departamento": "Men",
+   "referencia": "124270",
+   "modelo_esp": "Rolex Explorer",
+   "caja_mm": "36 mm",
+   "material": "Stainless Steel",
+   "ano": null,
+   "movimiento": "Mechanical (Automatic)",
+   "caja_original": null,
+   "papeles": "No",
+   "condicion": "Pre-owned - Good",
+   "condicion_id": "3000",
+   "condicion_desc": "",
+   "garantia_autenticidad": false,
+   "devoluciones": false,
+   "amarillas": [
+    "all sales final",
+    "no box",
+    "no returns"
+   ],
+   "imagenes": [
+    "https://i.ebayimg.com/images/g/CGYAAeSwDaBrJu8r/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/AqUAAeSwSFNrJu8t/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DR0AAeSwCilrJu8o/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DC0AAeSw5ahrJu8o/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DAgAAeSw~NlrJu8o/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/CX0AAeSww59rJu8p/s-l1600.jpg"
+   ]
+  },
+  "claude": {
+   "veredicto": "alerta",
+   "modelo": "Rolex Explorer 124270 (36mm, acero, esfera negra, Oyster con Easylink)",
+   "estado": "Usado, bueno; solo reloj, sin caja ni papeles; año no indicado (generación 124270, 2021 o posterior)",
+   "riesgo_autenticidad": "medio",
+   "completo": false,
+   "razones": [
+    "Precio de US$6,695 frente a unos US$7,800-8,300 de cierre real para un 124270 solo reloj. Queda un 15-18 % por debajo y es claramente bueno para la referencia. Los comparables de eBay (mediana 9,450) son precios pedidos e inflados, así que no sirven como referencia de cierre.",
+    "Las fotos son coherentes con un 124270 auténtico. La esfera tiene números 3-6-9 y triángulo en el 12, con 'SWISS MADE' en la posición correcta y el texto nítido. Las agujas Mercedes y el segundero con lume tienen buen acabado. El rehaut está grabado con ROLEX, el bisel liso es correcto, la corona lleva el logo y los eslabones son macizos. En el cierre se leen 'STEELINX', el grabado de la corona y 'GENEVA'.",
+    "Las tres fotos nítidas del reloj no muestran pulido agresivo, golpes visibles ni cristal rayado. Hay marcas leves en el cierre, normales en un reloj usado.",
+    "Faltan fotos del fondo de caja y del movimiento, y no hay foto del número de serie ni de las asas. No se puede confirmar la autenticidad solo con las fotos. Pide fondo de caja, número de serie (entre las asas, a las 6) y un video con el segundero en movimiento antes de pagar.",
+    "El vendedor es un dealer de Miami con 97 valoraciones y 100 % positivo (solo informativo). Dice 'serial validated' pero no ofrece garantía de autenticidad ni devoluciones. Todas las ventas son finales, lo que aumenta el riesgo si resulta ser réplica o tener piezas no originales.",
+    "No trae caja ni papeles, lo que resta unos US$500-800 frente a un set completo y limita la reventa a compradores que no los exigen. La descripción de '8 links' es ambigua, así que pregunta cuántos eslabones incluye y si se conservan los extraídos.",
+    "Reventa estimada: unos US$8,300 en el mercado secundario de EE. UU. o RD. El margen bruto es de unos US$1,600, razonable si se confirma la autenticidad. Hay margen para ofertar, porque acepta ofertas."
+   ],
+   "precio_justo_usd": 7900,
+   "precio_reventa_rd_usd": 8300
+  },
+  "ratio_justo": 0.847
  }
 ]

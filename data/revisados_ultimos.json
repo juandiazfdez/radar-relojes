@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-17T14:29:21.043160+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Solo Quartz Watch Stainless Steel and Leather 24",
-  "total": 3775.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128256510320",
-  "item_id": "v1|128256510320|0",
-  "triage": {
-   "modelo": "Cartier Tank Solo Quartz, acero inoxidable, correa de piel negra, esfera blanca con numerales romanos",
-   "referencia": "W5200003 (probable; verificar en el caso y el reverso)",
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "El precio pedido de US$3775 supera el retail de este modelo (~US$3.300-3.500) y el mercado secundario usado ronda US$2.300-2.900; no hay descuento."
-  },
-  "motivo": "triage: El precio pedido de US$3775 supera el retail de este modelo (~US$3.300-3.500) y el mercado secundario usado ronda US$2.300-2.900; no hay descuento. (justo 2500)"
- },
- {
-  "fecha": "2026-12-17T14:29:21.043160+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle Quartz Watch Stainless Steel 20",
-  "total": 4615.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128256510188",
-  "item_id": "v1|128256510188|0",
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle (cuarzo, acero, esfera plateada con numerales romanos)",
-   "referencia": "WSSA0009 (probable; confirmar en el reverso o en los papeles)",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$4615 supera con creces el valor de venta cerrada de un Demoiselle de acero de cuarzo usado; sin caja ni papeles visibles, el valor sería aún menor."
-  },
-  "motivo": "triage: Precio pedido de US$4615 supera con creces el valor de venta cerrada de un Demoiselle de acero de cuarzo usado; sin caja ni papeles visibles, el valor sería aún menor. (justo 3200)"
- },
- {
-  "fecha": "2026-12-17T14:29:21.043160+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu de Cartier Quartz Watch Stainless Steel and Yellow Gold 28",
   "total": 6240.0,
   "condicion": "Pre-owned - Good",
@@ -10940,5 +10906,53 @@
    "nota": "Precio pedido alrededor de 5 % por debajo de la estimación de venta cerrada con caja y papeles; no alcanza el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido alrededor de 5 % por debajo de la estimación de venta cerrada con caja y papeles; no alcanza el umbral del 15 %. (justo 42000)"
+ },
+ {
+  "fecha": "2026-12-19T21:01:45.847471+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 124270 / 36mm / Stainless Steel / Watch Only",
+  "total": 6695.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227669441536",
+  "item_id": "v1|227669441536|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 27,
+   "p25": 8858,
+   "mediana": 9450
+  },
+  "ratio_mercado": 0.756,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 7900,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, bueno; solo reloj, sin caja ni papeles; año no indicado (generación 124270, 2021 o posterior)"
+  },
+  "ratio_justo": 0.847,
+  "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-19T21:01:45.847471+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller Deepsea 136660 James Cameron D-Blue Men's Dive Watch 44mm",
+  "total": 12499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840235045056",
+  "item_id": "v1|840235045056|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 56,
+   "p25": 15000,
+   "mediana": 15998
+  },
+  "ratio_mercado": 0.833,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 13200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Excelente a la vista, solo reloj, sin caja ni papeles"
+  },
+  "ratio_justo": 0.947,
+  "motivo": "precio normal segun revision (95 % del justo 13200)"
  }
 ]
