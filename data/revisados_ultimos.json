@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-17T16:29:29.701469+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34 15200 Silver Index Steel Mens Watch",
-  "total": 5625.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875160574",
-  "item_id": "v1|267875160574|0",
-  "referencia": "15200",
-  "mercado": {
-   "n": 16,
-   "p25": 5250,
-   "mediana": 5662
-  },
-  "ratio_mercado": 1.071,
-  "motivo": "precio normal (107 % del cuartil bajo de 15200)"
- },
- {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex President Datejust 31 Rose Gold Diamond Ladies Watch 278285 Box Card",
-  "total": 52330.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940176094754",
-  "item_id": "v1|940176094754|0",
-  "referencia": "278285",
-  "mercado": {
-   "n": 3,
-   "p25": 45945,
-   "mediana": 52330
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 Everose, bisel de diamantes, esfera nácar con diamantes, brazalete President",
-   "referencia": "278285 (RBR)",
-   "precio_justo_usd": 19000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado para esta referencia; no es una oportunidad de compra."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado para esta referencia; no es una oportunidad de compra. (justo 19000)"
- },
- {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
   "titulo": "Renewed Rolex Lady-Datejust 26, 179384, Steel & White Gold, Mother of Pearl D...",
   "total": 17065.0,
   "condicion": "Seller refurbished",
@@ -10928,5 +10888,39 @@
   },
   "ratio_mercado": 0.948,
   "motivo": "precio normal (95 % del cuartil bajo de WHSA0015)"
+ },
+ {
+  "fecha": "2026-12-19T22:46:46.399254+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 15mm Rolex Cocktail Beveled Ladies Champagne Wristwatch 1400 Swiss 14k",
+  "total": 3051.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147736521710",
+  "item_id": "v1|147736521710|0",
+  "triage": {
+   "modelo": "Rolex Cocktail (ref. 1400) de señora, oro 14k, vintage",
+   "referencia": "1400",
+   "precio_justo_usd": 1800,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado (oro 14k más algo de coleccionismo). La foto no permite verificar la esfera ni las marcas de autenticidad."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado (oro 14k más algo de coleccionismo). La foto no permite verificar la esfera ni las marcas de autenticidad. (justo 1800)"
+ },
+ {
+  "fecha": "2026-12-19T22:46:46.399254+00:00",
+  "marca": "Tudor",
+  "titulo": "'26 Tudor Black Bay 58 Black Burgundy \"Coke\" 39mm 5-Link Steel M7939G1A0NRU-0003",
+  "total": 5547.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/117575117804",
+  "item_id": "v1|117575117804|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 'Coke' (bisel negro/burdeos, 39 mm, brazalete de 5 eslabones)",
+   "referencia": "M7939G1A0NRU-0003",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles, se vende cerca de 3.800-4.300 USD en mercado gris, por debajo del precio pedido de 5.547 USD. La foto muestra un bisel bicolor que debe confirmarse con el listado."
+  },
+  "motivo": "triage: Nuevo con caja y papeles, se vende cerca de 3.800-4.300 USD en mercado gris, por debajo del precio pedido de 5.547 USD. La foto muestra un bisel bicolor que debe confirmarse con el listado. (justo 3900)"
  }
 ]
