@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-17T16:29:29.701469+00:00",
   "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26, 179384, Steel & White Gold, Mother of Pearl D...",
-  "total": 17065.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206775557401",
-  "item_id": "v1|206775557401|0",
-  "referencia": "179384",
-  "mercado": {
-   "n": 9,
-   "p25": 12495,
-   "mediana": 13072
-  },
-  "ratio_mercado": 1.366,
-  "motivo": "precio normal (137 % del cuartil bajo de 179384)"
- },
- {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
-  "titulo": "116234 Rolex Datejust",
-  "total": 11450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801053813172",
-  "item_id": "v1|801053813172|0",
-  "referencia": "116234",
-  "mercado": {
-   "n": 54,
-   "p25": 9000,
-   "mediana": 9586
-  },
-  "ratio_mercado": 1.272,
-  "motivo": "precio normal (127 % del cuartil bajo de 116234)"
- },
- {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust 26, 179384, Steel & White Gold, Silver Jubilee Diamond Di...",
   "total": 13471.0,
   "condicion": "Seller refurbished",
@@ -10922,5 +10888,45 @@
    "nota": "Nuevo con caja y papeles, se vende cerca de 3.800-4.300 USD en mercado gris, por debajo del precio pedido de 5.547 USD. La foto muestra un bisel bicolor que debe confirmarse con el listado."
   },
   "motivo": "triage: Nuevo con caja y papeles, se vende cerca de 3.800-4.300 USD en mercado gris, por debajo del precio pedido de 5.547 USD. La foto muestra un bisel bicolor que debe confirmarse con el listado. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-19T23:01:45.946370+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Turquoise Men's Watch - 126000",
+  "total": 16000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/138018816891",
+  "item_id": "v1|138018816891|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 40,
+   "p25": 11200,
+   "mediana": 12322
+  },
+  "ratio_mercado": 1.429,
+  "motivo": "precio normal (143 % del cuartil bajo de 126000)"
+ },
+ {
+  "fecha": "2026-12-19T23:01:45.946370+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Fastrider Black 42000 Chronograph date automatic w/box",
+  "total": 2900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960331389912",
+  "item_id": "v1|960331389912|0",
+  "referencia": "42000",
+  "mercado": {
+   "n": 11,
+   "p25": 3500,
+   "mediana": 3650
+  },
+  "ratio_mercado": 0.829,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 2300,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado con desgaste visible: bisel y caja rayados y pulidos de forma irregular, lejos de 'Excellent'"
+  },
+  "motivo": "Claude descarto: Las fotos parecen de un reloj genuino: logo Tudor, esfera con franja central, subesferas rojas, bisel taquimétrico y fondo grabado 'Suisse/Genève'. Pero no hay foto del movimiento ni del número de serie completo, así que no puedo confirmarlo.; La condición 'Excellent' no se ve en las fotos: el bisel tiene rayones y marcas, las asas y la caja tienen cepillado desigual, y hay arañazos en los flancos y los pulsadores. Parece un reloj de uso diario, posiblemente pulido."
  }
 ]
