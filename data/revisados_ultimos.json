@@ -1,68 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T06:14:11.952254+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 116233 Two Tone 36mm Oyster 14k W/ DIAMONDS EVERYWHERE!",
-  "total": 7900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287802780214",
-  "item_id": "v1|287802780214|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 62,
-   "p25": 10890,
-   "mediana": 11238
-  },
-  "ratio_mercado": 0.725,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 4200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado con desgaste. Bisel, esfera y brazalete con diamantes aftermarket, caja con marcas de uso. Sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: La referencia del anuncio (116233, 2000s) no coincide con el fondo de caja, que dice 16200 (acero, circa 1988-1999). El anuncio dice 1980-1989, y el 16200 no corresponde a ese rango. Esto indica un anuncio mal descrito.; El movimiento calibre 3135 y el fondo de caja de Montres Rolex SA parecen genuinos. Entonces el reloj base probablemente es un Rolex real, pero con una transformación pesada."
- },
- {
-  "fecha": "2026-12-17T06:44:12.008737+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona \"2026\" 126508",
-  "total": 86609.59,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/336945805854",
-  "item_id": "v1|336945805854|0",
-  "referencia": "126508",
-  "mercado": {
-   "n": 18,
-   "p25": 78772,
-   "mediana": 81524
-  },
-  "ratio_mercado": 1.099,
-  "motivo": "precio normal (110 % del cuartil bajo de 126508)"
- },
- {
-  "fecha": "2026-12-17T06:59:12.426344+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Chronograph Black Bay - 41mm - 79350 - FULL SET",
-  "total": 4045.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287802812460",
-  "item_id": "v1|287802812460|0",
-  "referencia": "79350",
-  "mercado": {
-   "n": 3,
-   "p25": 3950,
-   "mediana": 4919
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono 41 mm (acero, esfera negra)",
-   "referencia": "79350",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido US$4045 por encima de lo que se vende realmente esta referencia con caja y papeles en estado Good; no hay descuento suficiente. (justo 3600)"
- },
- {
   "fecha": "2026-12-17T07:14:11.826017+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 41 126300 41mm Watch with original box and papers 2026",
@@ -10927,5 +10864,56 @@
   },
   "ratio_mercado": 1.131,
   "motivo": "precio normal (113 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-19T18:16:31.897118+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX GMT-MASTER II 126710BLNR BATGIRL 40MM JUBILEE 2021 CARD + 2025 CPO CARD",
+  "total": 17999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147736343217",
+  "item_id": "v1|147736343217|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 66,
+   "p25": 17900,
+   "mediana": 18597
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-19T18:16:31.897118+00:00",
+  "marca": "Rolex",
+  "titulo": "1995 Rolex Submariner 14060 Unpolished Matching Tritium Patina w/ box & receipt",
+  "total": 10950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267876956854",
+  "item_id": "v1|267876956854|0",
+  "referencia": "14060",
+  "mercado": {
+   "n": 51,
+   "p25": 9895,
+   "mediana": 10738
+  },
+  "ratio_mercado": 1.107,
+  "motivo": "precio normal (111 % del cuartil bajo de 14060)"
+ },
+ {
+  "fecha": "2026-12-19T18:16:31.897118+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 16610 Rehaut No-Holes Black Stainless Steel 40mm Watch Box",
+  "total": 9674.16,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267876956121",
+  "item_id": "v1|267876956121|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 76,
+   "p25": 9823,
+   "mediana": 10048
+  },
+  "ratio_mercado": 0.985,
+  "motivo": "precio normal (98 % del cuartil bajo de 16610)"
  }
 ]
