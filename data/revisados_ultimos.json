@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T08:59:20.297073+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster Timepiece Automatic Swiss Watch Men's Luxury Watch Date Silver",
-  "total": 4629.98,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237254025406",
-  "item_id": "v1|237254025406|0",
-  "triage": {
-   "modelo": "Cartier Roadster XL automático, acero con correa de caucho, esfera plateada con numerales romanos y ventana de fecha",
-   "referencia": "W62000V3 (probable, sin confirmar desde las fotos)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4,630 por encima del valor de venta cerrada estimado para este Roadster XL usado en buen estado; no se ve la caja ni los papeles."
-  },
-  "motivo": "triage: Precio pedido de US$4,630 por encima del valor de venta cerrada estimado para este Roadster XL usado en buen estado; no se ve la caja ni los papeles. (justo 4000)"
- },
- {
-  "fecha": "2026-12-17T09:14:20.670183+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II",
-  "total": 10895.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237254048603",
-  "item_id": "v1|237254048603|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II (acero, referencia no indicada; probablemente 116710LN o similar)",
-   "referencia": null,
-   "precio_justo_usd": 12000,
-   "interesante": false,
-   "nota": "El título no indica referencia ni año; sin ellos no se puede confirmar el precio. Con un 116710LN usado en buen estado, US$10,895 queda aprox. 9 % por debajo, sin llegar al 15 %. Pedir referencia, número de serie, caja y papeles."
-  },
-  "motivo": "triage: El título no indica referencia ni año; sin ellos no se puede confirmar el precio. Con un 116710LN usado en buen estado, US$10,895 queda aprox. 9 % por debajo, sin llegar al 15 %. Pedir referencia, número de serie, caja y papeles. (justo 12000)"
- },
- {
   "fecha": "2026-12-17T09:59:19.523322+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Date",
@@ -10921,5 +10887,46 @@
    "nota": "Precio pedido de US$3988 queda ~11 % bajo una estimación conservadora de venta real con caja y papeles; no alcanza el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido de US$3988 queda ~11 % bajo una estimación conservadora de venta real con caja y papeles; no alcanza el umbral del 15 %. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-19T19:16:46.199695+00:00",
+  "marca": "Rolex",
+  "titulo": "Beautiful Rolex Thunderbird / 16263",
+  "total": 5250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168937937984",
+  "item_id": "v1|168937937984|0",
+  "referencia": "16263",
+  "mercado": {
+   "n": 26,
+   "p25": 7508,
+   "mediana": 8000
+  },
+  "ratio_mercado": 0.699,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 6000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado visible, sin pulido excesivo evidente; con cajas y libreto, sin papeles; fotos solo del frente"
+  },
+  "ratio_justo": 0.875,
+  "motivo": "precio normal segun revision (88 % del justo 6000)"
+ },
+ {
+  "fecha": "2026-12-19T19:16:46.199695+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos De Cartier Stainless Steel Iced Out  Natiral Diamonds Wssa0062",
+  "total": 8995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147736384855",
+  "item_id": "v1|147736384855|0",
+  "referencia": "WSSA0062",
+  "mercado": {
+   "n": 5,
+   "p25": 8200,
+   "mediana": 8545
+  },
+  "ratio_mercado": 1.097,
+  "motivo": "precio normal (110 % del cuartil bajo de WSSA0062)"
  }
 ]
