@@ -1,46 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T14:59:30.270749+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 39mm 214270 MK1 with papers",
-  "total": 7800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407439804487",
-  "item_id": "v1|407439804487|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 20,
-   "p25": 8300,
-   "mediana": 8929
-  },
-  "ratio_mercado": 0.94,
-  "motivo": "precio normal (94 % del cuartil bajo de 214270)"
- },
- {
-  "fecha": "2026-12-17T15:29:30.645506+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Ref 6718 - SS – Cal 2030 – 1982 – Serviced 11/2026",
-  "total": 2695.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307340230540",
-  "item_id": "v1|307340230540|0",
-  "referencia": "6718",
-  "mercado": {
-   "n": 15,
-   "p25": 3500,
-   "mediana": 3550
-  },
-  "ratio_mercado": 0.77,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2100,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aceptable-bueno: caja y bisel con rayones de uso, esfera limpia, sin caja ni papeles"
-  },
-  "ratio_justo": 1.283,
-  "motivo": "precio normal segun revision (128 % del justo 2100)"
- },
- {
   "fecha": "2026-12-17T15:29:30.645506+00:00",
   "marca": "Rolex",
   "titulo": "Original Rolex 3035 5019 BALANCE Complete Swiss Made",
@@ -10929,5 +10888,45 @@
   },
   "ratio_mercado": 1.015,
   "motivo": "precio normal (101 % del cuartil bajo de M79360N-0012)"
+ },
+ {
+  "fecha": "2026-12-19T21:31:45.722994+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 126231 White Roman Stainless Steel & Rose Gold on Jubilee",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267877085816",
+  "item_id": "v1|267877085816|0",
+  "referencia": "126231",
+  "mercado": {
+   "n": 29,
+   "p25": 15950,
+   "mediana": 16950
+  },
+  "ratio_mercado": 1.003,
+  "motivo": "precio normal (100 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-19T21:31:45.722994+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 16710T Pepsi 2006 Z Serial No Holes Case Watch Only",
+  "total": 12988.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257905953882",
+  "item_id": "v1|257905953882|0",
+  "referencia": "16710T",
+  "mercado": {
+   "n": 4,
+   "p25": 14750,
+   "mediana": 14822
+  },
+  "triage": {
+   "modelo": "Rolex GMT-Master II Pepsi (acero, bisel aluminio Pepsi, pulsera Oyster)",
+   "referencia": "16710T",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Ref. 16710 Pepsi de época Z (2006), solo reloj, estado Good. Venta cerrada típica ~US$9.500-11.500, así que el precio de US$12.988 está muy por encima del mercado."
+  },
+  "motivo": "triage: Ref. 16710 Pepsi de época Z (2006), solo reloj, estado Good. Venta cerrada típica ~US$9.500-11.500, así que el precio de US$12.988 está muy por encima del mercado. (justo 10500)"
  }
 ]
