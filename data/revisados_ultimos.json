@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T04:14:12.126364+00:00",
-  "marca": "Cartier",
-  "titulo": "Lady Vintage Cartier 16mm 18k Yellow Gold 1980s 15432 09280",
-  "total": 1499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407438786305",
-  "item_id": "v1|407438786305|0",
-  "triage": {
-   "modelo": "Cartier Lady vintage en oro amarillo 18k, caja redonda de 16 mm, esfera plateada con marcadores dorados (años 1980, según el título)",
-   "referencia": null,
-   "precio_justo_usd": 1300,
-   "interesante": false,
-   "nota": "La referencia del título (15432 09280) no corresponde a un formato Cartier verificable, así que no puedo confirmar el modelo exacto. Aun así, sin caja ni papeles y con correa desgastada, US$1,499 queda por encima de lo que suele cerrarse para un Lady de oro vintage en estado Good."
-  },
-  "motivo": "triage: La referencia del título (15432 09280) no corresponde a un formato Cartier verificable, así que no puedo confirmar el modelo exacto. Aun así, sin caja ni papeles y con correa desgastada, US$1,499 queda por encima de lo que suele cerrarse para un Lady de oro vintage en estado Good. (justo 1300)"
- },
- {
   "fecha": "2026-12-17T04:44:11.782914+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16610 stainless 40mm box & papers",
@@ -10927,5 +10910,22 @@
   },
   "ratio_mercado": 1.099,
   "motivo": "precio normal (110 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-19T17:16:32.706826+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 216570–42mm GMT | Mint Condition| Original Rolex Papers | 2019",
+  "total": 9700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407444288147",
+  "item_id": "v1|407444288147|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 6,
+   "p25": 9100,
+   "mediana": 9442
+  },
+  "ratio_mercado": 1.066,
+  "motivo": "precio normal (107 % del cuartil bajo de 216570)"
  }
 ]
