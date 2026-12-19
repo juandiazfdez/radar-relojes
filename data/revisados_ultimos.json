@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T01:44:01.565573+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Divan Ref 2599 – SS - Quartz mvt – 32mm",
-  "total": 2795.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307339229614",
-  "item_id": "v1|307339229614|0",
-  "referencia": "2599",
-  "mercado": {
-   "n": 5,
-   "p25": 3020,
-   "mediana": 3295
-  },
-  "ratio_mercado": 0.925,
-  "motivo": "precio normal (93 % del cuartil bajo de 2599)"
- },
- {
-  "fecha": "2026-12-17T01:59:02.061644+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 179174 Lady-Datejust 26mm Jubilee Bracelet New Full Set Box & Papers 2008",
-  "total": 8615.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/920260211085",
-  "item_id": "v1|920260211085|0",
-  "referencia": "179174",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, acero con esfera azul y brazalete Jubilee, caja y papeles",
-   "referencia": "179174",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel."
-  },
-  "motivo": "triage: Precio pedido de US$8.615 muy por encima del valor de venta real de esta referencia de 2008 con set completo; la estimación es conservadora y no se verificó la composición exacta del bisel. (justo 6000)"
- },
- {
   "fecha": "2026-12-17T02:14:02.119412+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner 126610LN Box & Paper",
@@ -10938,5 +10898,39 @@
    "nota": "Precio pedido de US$8,020 muy por encima del mercado para esta referencia en acero con diamantes; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$8,020 muy por encima del mercado para esta referencia en acero con diamantes; no es una oportunidad. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-19T16:16:32.125960+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1930's  Rolex Oyster Royal Chronometer Grade Watch Ref.2765 FLAT BACK",
+  "total": 4035.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920272947824",
+  "item_id": "v1|920272947824|0",
+  "triage": {
+   "modelo": "Rolex Oyster Royal (vintage, años 1930, caja flat back, con indicación de cronómetro)",
+   "referencia": "2765",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Referencia plausible para la época, pero el precio está por encima de la estimación conservadora y la autenticidad y el estado del esfera y la caja no se pueden verificar solo con la foto."
+  },
+  "motivo": "triage: Referencia plausible para la época, pero el precio está por encima de la estimación conservadora y la autenticidad y el estado del esfera y la caja no se pueden verificar solo con la foto. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-19T16:16:32.125960+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 XL Automatic – Box Included",
+  "total": 5250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336950253316",
+  "item_id": "v1|336950253316|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 XL Automatic (acero, esfera plateada, numerales romanos, correa de cuero marrón)",
+   "referencia": "W20073X8",
+   "precio_justo_usd": 5300,
+   "interesante": false,
+   "nota": "Precio cercano al mercado de segunda mano para acero con caja; el listado no menciona papeles y el precio pedido no está al menos 15 % por debajo del valor real."
+  },
+  "motivo": "triage: Precio cercano al mercado de segunda mano para acero con caja; el listado no menciona papeles y el precio pedido no está al menos 15 % por debajo del valor real. (justo 5300)"
  }
 ]
