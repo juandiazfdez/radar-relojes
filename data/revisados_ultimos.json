@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T23:29:02.526610+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II Black 216570 2021 Full Set Excellent Condition",
-  "total": 10590.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287802303401",
-  "item_id": "v1|287802303401|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 6,
-   "p25": 9345,
-   "mediana": 9720
-  },
-  "ratio_mercado": 1.133,
-  "motivo": "precio normal (113 % del cuartil bajo de 216570)"
- },
- {
-  "fecha": "2026-12-16T23:29:02.526610+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 58 GMT 39mm Stainless Steel M7939G1A0NRU-0001",
-  "total": 4795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880212843588",
-  "item_id": "v1|880212843588|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT 39 mm (bisel rojo/negro, bracelet de acero)",
-   "referencia": "M7939G1A0NRU-0001",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio pedido por encima del retail aproximado; el mercado gris de Tudor nuevo suele estar 15-35 % bajo tienda, así que no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido por encima del retail aproximado; el mercado gris de Tudor nuevo suele estar 15-35 % bajo tienda, así que no hay descuento claro. (justo 3700)"
- },
- {
-  "fecha": "2026-12-16T23:29:02.526610+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 37mm Stainless Steel M79000B-0001",
-  "total": 3795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880212842752",
-  "item_id": "v1|880212842752|0",
-  "referencia": "M79000B-0001",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay (bisel y esfera azul, brazalete de acero; la foto parece una Black Bay 58 Navy Blue, no una Black Bay 54 de 37 mm)",
-   "referencia": null,
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "El título indica Black Bay 54 37 mm, pero la foto sugiere otro modelo; la referencia no es verificable con certeza. Aun así, US$3795 no supera el umbral del 15% por debajo del mercado."
-  },
-  "motivo": "triage: El título indica Black Bay 54 37 mm, pero la foto sugiere otro modelo; la referencia no es verificable con certeza. Aun así, US$3795 no supera el umbral del 15% por debajo del mercado. (justo 3500)"
- },
- {
   "fecha": "2026-12-16T23:44:02.575340+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 2005 Sea-Dweller With Box & Papers Ref. 16600",
@@ -10950,5 +10893,56 @@
    "nota": "Precio pedido de US$4549 con envío está por encima del precio de venta real de este modelo de segunda mano en excelente estado (aprox. US$3.600-4.000). No hay descuento suficiente para considerarlo oportunidad."
   },
   "motivo": "triage: Precio pedido de US$4549 con envío está por encima del precio de venta real de este modelo de segunda mano en excelente estado (aprox. US$3.600-4.000). No hay descuento suficiente para considerarlo oportunidad. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-19T04:31:02.176822+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 124270",
+  "total": 8319.63,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147735635326",
+  "item_id": "v1|147735635326|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 27,
+   "p25": 8858,
+   "mediana": 9450
+  },
+  "ratio_mercado": 0.939,
+  "motivo": "precio normal (94 % del cuartil bajo de 124270)"
+ },
+ {
+  "fecha": "2026-12-19T04:31:02.176822+00:00",
+  "marca": "Rolex",
+  "titulo": "1995 Rolex Submariner 14060 Unpolished Matching Patina w/ box receipt 2 day ship",
+  "total": 11495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267876473187",
+  "item_id": "v1|267876473187|0",
+  "referencia": "14060",
+  "mercado": {
+   "n": 51,
+   "p25": 9895,
+   "mediana": 10738
+  },
+  "ratio_mercado": 1.162,
+  "motivo": "precio normal (116 % del cuartil bajo de 14060)"
+ },
+ {
+  "fecha": "2026-12-19T04:31:02.176822+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere 1120 22mm Roman 18K Gold Steel 2-Row Ladies Quartz Watch",
+  "total": 6495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128259242859",
+  "item_id": "v1|128259242859|0",
+  "referencia": "1120",
+  "mercado": {
+   "n": 7,
+   "p25": 2999,
+   "mediana": 6800
+  },
+  "ratio_mercado": 2.166,
+  "motivo": "precio normal (217 % del cuartil bajo de 1120)"
  }
 ]
