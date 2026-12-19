@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-16T23:59:01.841969+00:00",
   "marca": "Rolex",
-  "titulo": "2026 Rolex Datejust 41 126334-0033 Green Ombré Fluted Oyster Unworn Box Papers",
-  "total": 17995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/287802338563",
-  "item_id": "v1|287802338563|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (acero Oyster con bisel acanalado, esfera Green Ombré)",
-   "referencia": "126334-0033",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "Precio pedido de US$17,995 supera con holgura lo que este Datejust 41 nuevo se vende en el mercado secundario de EE. UU.; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$17,995 supera con holgura lo que este Datejust 41 nuevo se vende en el mercado secundario de EE. UU.; no hay descuento claro. (justo 14000)"
- },
- {
-  "fecha": "2026-12-16T23:59:01.841969+00:00",
-  "marca": "Rolex",
-  "titulo": "W/Papers 1981 Rolex Ladies Datejust 26 mm 18K Yellow Gold President Watch 6917",
-  "total": 9995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801051190788",
-  "item_id": "v1|801051190788|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 42,
-   "p25": 3965,
-   "mediana": 4000
-  },
-  "ratio_mercado": 2.521,
-  "motivo": "precio normal (252 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-16T23:59:01.841969+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Ladies 24 mm Steel Automatic Watch 6718 Circa 1983",
   "total": 3500.0,
   "condicion": "Pre-owned - Excellent",
@@ -10944,5 +10904,39 @@
   },
   "ratio_mercado": 0.987,
   "motivo": "precio normal (99 % del cuartil bajo de WSSA0029)"
+ },
+ {
+  "fecha": "2026-12-19T05:46:01.864974+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust II \"2017\" 116300",
+  "total": 9931.24,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336949472746",
+  "item_id": "v1|336949472746|0",
+  "referencia": "116300",
+  "mercado": {
+   "n": 35,
+   "p25": 9500,
+   "mediana": 10500
+  },
+  "ratio_mercado": 1.045,
+  "motivo": "precio normal (105 % del cuartil bajo de 116300)"
+ },
+ {
+  "fecha": "2026-12-19T05:46:01.864974+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II \"2017\" 116710LN",
+  "total": 14473.54,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336949472423",
+  "item_id": "v1|336949472423|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 39,
+   "p25": 13495,
+   "mediana": 14200
+  },
+  "ratio_mercado": 1.073,
+  "motivo": "precio normal (107 % del cuartil bajo de 116710LN)"
  }
 ]
