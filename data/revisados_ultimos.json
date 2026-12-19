@@ -1,86 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust 26, 179384, Steel & White Gold, Silver Jubilee Diamond Di...",
-  "total": 13471.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206775564337",
-  "item_id": "v1|206775564337|0",
-  "referencia": "179384",
-  "mercado": {
-   "n": 9,
-   "p25": 12495,
-   "mediana": 13072
-  },
-  "ratio_mercado": 1.078,
-  "motivo": "precio normal (108 % del cuartil bajo de 179384)"
- },
- {
-  "fecha": "2026-12-17T16:29:29.701469+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex DateJust Black Steel Date 116200 36mm Oyster Smooth Red Roulette Watch",
-  "total": 6699.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267875155344",
-  "item_id": "v1|267875155344|0",
-  "referencia": "116200",
-  "mercado": {
-   "n": 55,
-   "p25": 8000,
-   "mediana": 8679
-  },
-  "ratio_mercado": 0.837,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 6500,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Muy buen estado, desgaste leve. Caja posiblemente pulida alguna vez. Sin caja ni papeles."
-  },
-  "ratio_justo": 1.031,
-  "motivo": "precio normal segun revision (103 % del justo 6500)"
- },
- {
-  "fecha": "2026-12-17T16:44:29.984321+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126655 Yachtmaster 18K Rose Gold",
-  "total": 33925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920265986147",
-  "item_id": "v1|920265986147|0",
-  "referencia": "126655",
-  "mercado": {
-   "n": 22,
-   "p25": 32590,
-   "mediana": 33778
-  },
-  "ratio_mercado": 1.041,
-  "motivo": "precio normal (104 % del cuartil bajo de 126655)"
- },
- {
-  "fecha": "2026-12-17T16:44:29.984321+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date President 18138  Factory Champ Dia Dial/Bezel/Lugs 18K Gold 1986",
-  "total": 33050.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128256699701",
-  "item_id": "v1|128256699701|0",
-  "referencia": "18138",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Day-Date 36 President, oro amarillo 18K, esfera champán con diamantes (bisel y cajas con diamantes según título), 1986",
-   "referencia": "18138",
-   "precio_justo_usd": 29000,
-   "interesante": false,
-   "nota": "Precio pedido algo por encima de la estimación para esta variante con diamantes, 1986, estado Good; el lote incluye caja y papeles, pero la esfera y el bisel con diamantes no se pueden verificar en la foto."
-  },
-  "motivo": "triage: Precio pedido algo por encima de la estimación para esta variante con diamantes, 1986, estado Good; el lote incluye caja y papeles, pero la esfera y el bisel con diamantes no se pueden verificar en la foto. (justo 29000)"
- },
- {
   "fecha": "2026-12-17T16:44:29.984321+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 16610LN Submariner",
@@ -10928,5 +10847,79 @@
    "estado": "Usado con desgaste visible: bisel y caja rayados y pulidos de forma irregular, lejos de 'Excellent'"
   },
   "motivo": "Claude descarto: Las fotos parecen de un reloj genuino: logo Tudor, esfera con franja central, subesferas rojas, bisel taquimétrico y fondo grabado 'Suisse/Genève'. Pero no hay foto del movimiento ni del número de serie completo, así que no puedo confirmarlo.; La condición 'Excellent' no se ve en las fotos: el bisel tiene rayones y marcas, las asas y la caja tienen cepillado desigual, y hay arañazos en los flancos y los pulsadores. Parece un reloj de uso diario, posiblemente pulido."
+ },
+ {
+  "fecha": "2026-12-19T23:16:46.137467+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28mm UNWORN 2026 Silver Star Diamond IX Fluted Jubilee 279173",
+  "total": 19495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198880004623",
+  "item_id": "v1|198880004623|0",
+  "referencia": "279173",
+  "mercado": {
+   "n": 16,
+   "p25": 17490,
+   "mediana": 19230
+  },
+  "ratio_mercado": 1.115,
+  "motivo": "precio normal (111 % del cuartil bajo de 279173)"
+ },
+ {
+  "fecha": "2026-12-19T23:16:46.137467+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm UNWORN 2026 Black Diamond Fluted Jubilee 126334",
+  "total": 18495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198880004625",
+  "item_id": "v1|198880004625|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 Oyster Perpetual, acero y oro blanco, bisel acanalado, brazalete Jubilee",
+   "referencia": "126334",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación de venta real para 126334 nuevo con papeles; el dial de la foto parece marrón oscuro, conviene verificarlo."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación de venta real para 126334 nuevo con papeles; el dial de la foto parece marrón oscuro, conviene verificarlo. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-19T23:16:46.137467+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier 18K Yellow Gold Roadster | Gently Pre-Owned | Ships From Beverly Hills",
+  "total": 33195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168938151839",
+  "item_id": "v1|168938151839|0",
+  "triage": {
+   "modelo": "Cartier Roadster en oro amarillo 18K (la foto es de baja resolución; la caja es de Cartier, pero el modelo no se distingue con certeza)",
+   "referencia": null,
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "El precio pedido de US$33,195 supera con creces el valor de mercado de un Roadster de oro 18K usado; ni siquiera el valor del oro fundido lo justifica."
+  },
+  "motivo": "triage: El precio pedido de US$33,195 supera con creces el valor de mercado de un Roadster de oro 18K usado; ni siquiera el valor del oro fundido lo justifica. (justo 19000)"
+ },
+ {
+  "fecha": "2026-12-19T23:16:46.137467+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Fifty-Eight 79030B Navy Blue 39mm 2021 Box & Papers",
+  "total": 3895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880221118931",
+  "item_id": "v1|880221118931|0",
+  "referencia": "79030B",
+  "mercado": {
+   "n": 16,
+   "p25": 3400,
+   "mediana": 3544
+  },
+  "ratio_mercado": 1.146,
+  "motivo": "precio normal (115 % del cuartil bajo de 79030B)"
  }
 ]
