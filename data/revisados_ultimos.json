@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T08:29:11.953236+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 40mm Stainless Steel Black Dial/Bezel Box & Papers 116610",
-  "total": 12025.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960322000155",
-  "item_id": "v1|960322000155|0",
-  "referencia": "116610",
-  "mercado": {
-   "n": 41,
-   "p25": 12250,
-   "mediana": 12560
-  },
-  "ratio_mercado": 0.982,
-  "motivo": "precio normal (98 % del cuartil bajo de 116610)"
- },
- {
   "fecha": "2026-12-17T08:59:20.297073+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Explorer",
@@ -10915,5 +10898,22 @@
   },
   "ratio_mercado": 0.896,
   "motivo": "precio normal (90 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-19T18:46:45.994709+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Marriage Watch",
+  "total": 6560.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257905762599",
+  "item_id": "v1|257905762599|0",
+  "triage": {
+   "modelo": "Rolex 'Marriage' (esfera personalizada, caja dorada, correa de cuero negra; posible pieza modificada o ensamblada)",
+   "referencia": null,
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "El término 'Marriage' suele indicar piezas ensambladas, y la esfera con corona azul parece personalizada, no de fábrica. Sin referencia ni papeles verificables, el precio pedido de US$6560 está muy por encima de su valor real."
+  },
+  "motivo": "triage: El término 'Marriage' suele indicar piezas ensambladas, y la esfera con corona azul parece personalizada, no de fábrica. Sin referencia ni papeles verificables, el precio pedido de US$6560 está muy por encima de su valor real. (justo 1200)"
  }
 ]
