@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T07:14:11.826017+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 126300 41mm Watch with original box and papers 2026",
-  "total": 11948.5,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147733110631",
-  "item_id": "v1|147733110631|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 23,
-   "p25": 9587,
-   "mediana": 10250
-  },
-  "ratio_mercado": 1.246,
-  "motivo": "precio normal (125 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-17T07:44:11.823365+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Automatic Stainless Steel And Yellow Gold Watch",
-  "total": 6120.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267874862134",
-  "item_id": "v1|267874862134|0",
-  "triage": {
-   "modelo": "Rolex Datejust vintage bicolor (acero y oro amarillo, bisel acanalado, esfera champagne)",
-   "referencia": "Probablemente 1601 o 1603 (no verificable con la imagen)",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "El título dice Oyster Perpetual Date, pero la imagen muestra bisel acanalado de Datejust; hay que verificar la referencia y la autenticidad. Aun así, US$6120 queda por encima del valor de venta cerrada estimado."
-  },
-  "motivo": "triage: El título dice Oyster Perpetual Date, pero la imagen muestra bisel acanalado de Datejust; hay que verificar la referencia y la autenticidad. Aun así, US$6120 queda por encima del valor de venta cerrada estimado. (justo 4200)"
- },
- {
   "fecha": "2026-12-17T08:29:11.953236+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 40mm Stainless Steel Black Dial/Bezel Box & Papers 116610",
@@ -10915,5 +10881,39 @@
   },
   "ratio_mercado": 0.985,
   "motivo": "precio normal (98 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-19T18:31:46.581731+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona Zenith 18K Yellow Gold Watch 16528",
+  "total": 45000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407444387600",
+  "item_id": "v1|407444387600|0",
+  "referencia": "16528",
+  "mercado": {
+   "n": 12,
+   "p25": 42995,
+   "mediana": 47685
+  },
+  "ratio_mercado": 1.047,
+  "motivo": "precio normal (105 % del cuartil bajo de 16528)"
+ },
+ {
+  "fecha": "2026-12-19T18:31:46.581731+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 116710LN / 40mm / Stainless Steel / Watch Only",
+  "total": 12085.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227669316625",
+  "item_id": "v1|227669316625|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 39,
+   "p25": 13495,
+   "mediana": 14200
+  },
+  "ratio_mercado": 0.896,
+  "motivo": "precio normal (90 % del cuartil bajo de 116710LN)"
  }
 ]
