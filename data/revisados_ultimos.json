@@ -1,63 +1,6 @@
 [
  {
   "fecha": "2026-12-16T22:59:02.155655+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Oyster Perpetual ss/gold Two Tone 32 mm Automatic Wrist Watch",
-  "total": 2490.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900175617739",
-  "item_id": "v1|900175617739|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual vintage bicolor acero/oro (aprox. años 1950-60)",
-   "referencia": null,
-   "precio_justo_usd": 1600,
-   "interesante": false,
-   "nota": "Referencia no legible en la foto y posible chapado en oro en lugar de oro macizo; con estado Good el precio pedido de US$2490 está por encima de lo que se vende realmente."
-  },
-  "motivo": "triage: Referencia no legible en la foto y posible chapado en oro en lugar de oro macizo; con estado Good el precio pedido de US$2490 está por encima de lo que se vende realmente. (justo 1600)"
- },
- {
-  "fecha": "2026-12-16T22:59:02.155655+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Men's Blue Dial/Bezel Steel Bracelet Date 300m Watch",
-  "total": 7499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407438326283",
-  "item_id": "v1|407438326283|0",
-  "triage": {
-   "modelo": "Submariner Date estilo homenaje (esfera y bisel azules, acero; posible réplica o reloj no Rolex)",
-   "referencia": null,
-   "precio_justo_usd": 300,
-   "interesante": false,
-   "nota": "No existe un Submariner de acero con esfera y bisel azul en producción estándar de Rolex, y el '300m' del título es típico de homenajes. Parece réplica o pieza no original; a US$7,499 el listado es engañoso."
-  },
-  "motivo": "triage: No existe un Submariner de acero con esfera y bisel azul en producción estándar de Rolex, y el '300m' del título es típico de homenajes. Parece réplica o pieza no original; a US$7,499 el listado es engañoso. (justo 300)"
- },
- {
-  "fecha": "2026-12-16T22:59:02.155655+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle Rose Gold Diamond Ladies Watch WF902006 Box Papers",
-  "total": 11700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940174397390",
-  "item_id": "v1|940174397390|0",
-  "referencia": "WF902006",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle (versión pequeña, oro rosa con bisel de diamantes, correa de cocodrilo marrón)",
-   "referencia": "WF902006",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido de US$11.700 muy por encima de lo que se vende realmente este modelo de oro rosa con diamantes, aunque tenga caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$11.700 muy por encima de lo que se vende realmente este modelo de oro rosa con diamantes, aunque tenga caja y papeles. (justo 8000)"
- },
- {
-  "fecha": "2026-12-16T22:59:02.155655+00:00",
   "marca": "Tudor",
   "titulo": "Tudor 1926 Automatic Blue Opaline  Dial, 39mm,  91550 Very Clean",
   "total": 1700.0,
@@ -10938,5 +10881,56 @@
   },
   "ratio_mercado": 0.996,
   "motivo": "precio normal (100 % del cuartil bajo de 79230B)"
+ },
+ {
+  "fecha": "2026-12-19T01:00:50.572492+00:00",
+  "marca": "Rolex",
+  "titulo": "2016  Rolex GMT-Master II “Batman” Oyster Bracelet Ref 116710BLNR Box & Papers",
+  "total": 14580.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407442869792",
+  "item_id": "v1|407442869792|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 50,
+   "p25": 15950,
+   "mediana": 16301
+  },
+  "ratio_mercado": 0.914,
+  "motivo": "precio normal (91 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-19T01:00:50.572492+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Large 28mm W51002Q3 2302 Stainless Steel Automatic Watch",
+  "total": 3800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267876349006",
+  "item_id": "v1|267876349006|0",
+  "referencia": "2302",
+  "mercado": {
+   "n": 39,
+   "p25": 3855,
+   "mediana": 4345
+  },
+  "ratio_mercado": 0.986,
+  "motivo": "precio normal (99 % del cuartil bajo de 2302)"
+ },
+ {
+  "fecha": "2026-12-19T01:00:50.572492+00:00",
+  "marca": "Cartier",
+  "titulo": "Ladies CARTIER TANK QUARTZ, Stunning Roman Numerals Dial, One Year Warranty",
+  "total": 2850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198878113346",
+  "item_id": "v1|198878113346|0",
+  "triage": {
+   "modelo": "Cartier Tank Must (cuarzo, chapado en oro vermeil, esfera de números romanos)",
+   "referencia": null,
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "Tank Must de cuarzo en vermeil, de talla pequeña y de uso; se vende de forma habitual en torno a US$1,000-1,400, así que US$2,850 está muy por encima del mercado."
+  },
+  "motivo": "triage: Tank Must de cuarzo en vermeil, de talla pequeña y de uso; se vende de forma habitual en torno a US$1,000-1,400, así que US$2,850 está muy por encima del mercado. (justo 1200)"
  }
 ]
