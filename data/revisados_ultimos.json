@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-16T23:14:02.284074+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 26mm 2017 Black Diamond Fluted Jubilee 179173",
-  "total": 11495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198873521196",
-  "item_id": "v1|198873521196|0",
-  "referencia": "179173",
-  "mercado": {
-   "n": 112,
-   "p25": 160,
-   "mediana": 310
-  },
-  "ratio_mercado": 71.844,
-  "motivo": "precio normal (7184 % del cuartil bajo de 179173)"
- },
- {
-  "fecha": "2026-12-16T23:14:02.284074+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm 2010 White Diamond Fluted Jubilee 116231",
-  "total": 13695.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198873521198",
-  "item_id": "v1|198873521198|0",
-  "referencia": "116231",
-  "mercado": {
-   "n": 43,
-   "p25": 11612,
-   "mediana": 12995
-  },
-  "ratio_mercado": 1.179,
-  "motivo": "precio normal (118 % del cuartil bajo de 116231)"
- },
- {
-  "fecha": "2026-12-16T23:14:02.284074+00:00",
-  "marca": "Rolex",
-  "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
-  "total": 1003.95,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/198873500209",
-  "item_id": "v1|198873500209|0",
-  "triage": {
-   "modelo": "Reloj de pulsera vintage de dama en oro 9 quilates, años 1920 (no se distingue firma Rolex en la foto)",
-   "referencia": null,
-   "precio_justo_usd": 450,
-   "interesante": false,
-   "nota": "Proyecto no funcional para piezas; la foto no muestra firma Rolex visible. El precio pedido de US$1004 está muy por encima del valor del oro y de un reloj incompleto."
-  },
-  "motivo": "triage: Proyecto no funcional para piezas; la foto no muestra firma Rolex visible. El precio pedido de US$1004 está muy por encima del valor del oro y de un reloj incompleto. (justo 450)"
- },
- {
-  "fecha": "2026-12-16T23:14:02.284074+00:00",
-  "marca": "Rolex",
   "titulo": "2017 Rolex Submariner Date Hulk 116610LV 41mm Full Set",
   "total": 20500.0,
   "condicion": "Pre-owned - Excellent",
@@ -10956,5 +10905,56 @@
    "nota": "Precio pedido por encima del mercado gris para un modelo nuevo; además, título y foto no coinciden en tamaño/modelo, así que verifica la referencia antes de comprar."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para un modelo nuevo; además, título y foto no coinciden en tamaño/modelo, así que verifica la referencia antes de comprar. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-19T03:01:02.230803+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 14060M 2-Liner Y-Serial RSC Service Card 11/2027 Warranty",
+  "total": 10265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801059217599",
+  "item_id": "v1|801059217599|0",
+  "referencia": "14060M",
+  "mercado": {
+   "n": 21,
+   "p25": 10560,
+   "mediana": 11699
+  },
+  "ratio_mercado": 0.972,
+  "motivo": "precio normal (97 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2026-12-19T03:01:02.230803+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Pelagos 39 39mm Titanium M25407N-0001",
+  "total": 4495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880219150610",
+  "item_id": "v1|880219150610|0",
+  "referencia": "M25407N-0001",
+  "mercado": {
+   "n": 6,
+   "p25": 4699,
+   "mediana": 4748
+  },
+  "ratio_mercado": 0.957,
+  "motivo": "precio normal (96 % del cuartil bajo de M25407N-0001)"
+ },
+ {
+  "fecha": "2026-12-19T03:01:02.230803+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 58 39mm Stainless Steel M7939A1A0RU-0001",
+  "total": 4395.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880219149863",
+  "item_id": "v1|880219149863|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 39mm acero (bisel burdeos, esfera granate, brazalete Jubilee)",
+   "referencia": "M7939A1A0RU-0001",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles, el precio pedido de US$4,395 está cerca o por encima del retail de esta referencia y solo un poco por debajo del precio de mercado gris; no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Nuevo con caja y papeles, el precio pedido de US$4,395 está cerca o por encima del retail de esta referencia y solo un poco por debajo del precio de mercado gris; no cumple el umbral del 15 %. (justo 3500)"
  }
 ]
