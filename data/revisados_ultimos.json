@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-16T23:59:01.841969+00:00",
-  "marca": "Tudor",
-  "titulo": "Complete Set Pepsi Tudor Black Bay GMT M79830RB-0001 / M79830RB / 79830RB",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960320734758",
-  "item_id": "v1|960320734758|0",
-  "referencia": "M79830RB-0001",
-  "mercado": {
-   "n": 19,
-   "p25": 4000,
-   "mediana": 4150
-  },
-  "ratio_mercado": 0.938,
-  "motivo": "precio normal (94 % del cuartil bajo de M79830RB-0001)"
- },
- {
   "fecha": "2026-12-17T00:44:02.177504+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX Gent's Wristwatch 16233 18K STAINLESS DATEJUST JUBILEE (CSC055719)",
@@ -10951,5 +10934,35 @@
    "nota": "La foto muestra un Panthère de acero, pero el título dice oro blanco 18K; si fuera oro, rondaría US$7,000-9,000, y como acero está muy por encima de su valor. Pedir fotos del caso y del cierre para verificar."
   },
   "motivo": "triage: La foto muestra un Panthère de acero, pero el título dice oro blanco 18K; si fuera oro, rondaría US$7,000-9,000, y como acero está muy por encima de su valor. Pedir fotos del caso y del cierre para verificar. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-19T08:01:16.939931+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Rotonde Second Time Zone 42mm Silver W1556368 2020 Full Set",
+  "total": 5600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267876622974",
+  "item_id": "v1|267876622974|0",
+  "referencia": "W1556368",
+  "mercado": {
+   "n": 4,
+   "p25": 5500,
+   "mediana": 5848
+  },
+  "triage": {
+   "modelo": "Cartier Rotonde de Cartier Dual Time (Second Time Zone) 42 mm, acero, esfera plateada, correa de cocodrilo negra",
+   "referencia": "W1556368",
+   "precio_justo_usd": 6800,
+   "interesante": true,
+   "nota": "Posible descuento de ~18% sobre el valor de venta cerrada; verificar autenticidad, estado real y papeles antes de comprar."
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5400,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado visible, set con caja y papeles, sin fotos del fondo de caja ni del movimiento"
+  },
+  "ratio_justo": 1.037,
+  "motivo": "precio normal segun revision (104 % del justo 5400)"
  }
 ]
