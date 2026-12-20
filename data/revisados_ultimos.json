@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T23:59:40.374249+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Monarch 39mm Stainless Steel M2639W1A0U-0001",
-  "total": 6895.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880216310773",
-  "item_id": "v1|880216310773|0",
-  "triage": {
-   "modelo": "Tudor Monarch 39 mm, acero, esfera champán con subesfera de segundos",
-   "referencia": "M2639W1A0U-0001 (según el título, no verificable en la imagen)",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "El precio pedido de US$6,895 está muy por encima del valor de mercado de un Monarch nuevo con caja y papeles, que ronda los US$3,500. No hay descuento que justifique la compra."
-  },
-  "motivo": "triage: El precio pedido de US$6,895 está muy por encima del valor de mercado de un Monarch nuevo con caja y papeles, que ronda los US$3,500. No hay descuento que justifique la compra. (justo 3500)"
- },
- {
-  "fecha": "2026-12-17T23:59:40.374249+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay CERAMIC. M79210CNU-0001",
-  "total": 3190.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206776146657",
-  "item_id": "v1|206776146657|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Ceramic (caja negra cerámica, esfera negra, correa de piel)",
-   "referencia": "M79210CNU-0001 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio 3190 US$ solo ~9 % bajo un valor de venta estimado de 3500; no cumple el umbral del 15 %. Verificar caja, papeles y autenticidad."
-  },
-  "motivo": "triage: Precio 3190 US$ solo ~9 % bajo un valor de venta estimado de 3500; no cumple el umbral del 15 %. Verificar caja, papeles y autenticidad. (justo 3500)"
- },
- {
   "fecha": "2026-12-18T00:14:39.719719+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 2026 DECEMBER UNWORN 126710GRNR Oyster Bruce Wayne Steel",
@@ -10929,5 +10895,45 @@
   },
   "ratio_justo": 1.111,
   "motivo": "precio normal segun revision (111 % del justo 4500)"
+ },
+ {
+  "fecha": "2026-12-20T21:32:53.530531+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Gold Gents Watch 18k Yellow Day Date 36mm Quartz Box & Papers",
+  "total": 18598.9,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227670825631",
+  "item_id": "v1|227670825631|0",
+  "triage": {
+   "modelo": "Rolex Day-Date 36mm oro amarillo 18k, brazalete President, bisel acanalado, esfera champán",
+   "referencia": "1803 (probable)",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "El precio pedido supera la estimación para esta referencia en estado bueno. El título menciona 'Quartz', lo que no encaja con un Day-Date de Rolex, que es automático; conviene verificar el calibre."
+  },
+  "motivo": "triage: El precio pedido supera la estimación para esta referencia en estado bueno. El título menciona 'Quartz', lo que no encaja con un Day-Date de Rolex, que es automático; conviene verificar el calibre. (justo 15000)"
+ },
+ {
+  "fecha": "2026-12-20T21:32:53.530531+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos M25600TB-0001 Blue 42mm Titanium Automatic 500m Dive Watch Box",
+  "total": 3839.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880223676192",
+  "item_id": "v1|880223676192|0",
+  "referencia": "M25600TB-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 4500,
+   "mediana": 4650
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos 42 mm titanio, esfera azul",
+   "referencia": "M25600TB-0001",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Pelagos de titanio con bisel y esfera azules, en buen estado y con caja. Su precio de venta cerrada ronda US$3,300-3,600, así que el listado a US$3,840 está por encima del mercado."
+  },
+  "motivo": "triage: Pelagos de titanio con bisel y esfera azules, en buen estado y con caja. Su precio de venta cerrada ronda US$3,300-3,600, así que el listado a US$3,840 está por encima del mercado. (justo 3400)"
  }
 ]
