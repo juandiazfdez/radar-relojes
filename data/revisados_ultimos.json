@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T20:44:40.527046+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm W6920071 3489 Silver Roman Steel Ladies Watch",
-  "total": 4625.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875309861",
-  "item_id": "v1|267875309861|0",
-  "referencia": "W6920071",
-  "mercado": {
-   "n": 4,
-   "p25": 4405,
-   "mediana": 4700
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu acero, esfera plateada con numerales romanos, bisel liso y corona con cabujón azul (automático)",
-   "referencia": "W6920071 (la referencia del título; el tamaño de 33 mm no coincide con mi lectura de esa referencia, así que conviene verificarlo)",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4625 con envío, por encima de un estimado de venta cerrada de ~US$4000-4500 para este modelo de acero de uso; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$4625 con envío, por encima de un estimado de venta cerrada de ~US$4000-4500 para este modelo de acero de uso; no hay descuento claro. (justo 4300)"
- },
- {
   "fecha": "2026-12-17T20:59:39.709983+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual OP 41 134300 Graffiti",
@@ -10966,5 +10943,22 @@
   },
   "ratio_mercado": 1.056,
   "motivo": "precio normal (106 % del cuartil bajo de 70330B)"
+ },
+ {
+  "fecha": "2026-12-20T14:17:38.688503+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 M79000-0001 Blue Papers 37mm",
+  "total": 5395.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366894852002",
+  "item_id": "v1|366894852002|0",
+  "referencia": "M79000-0001",
+  "mercado": {
+   "n": 11,
+   "p25": 4248,
+   "mediana": 4458
+  },
+  "ratio_mercado": 1.27,
+  "motivo": "precio normal (127 % del cuartil bajo de M79000-0001)"
  }
 ]
