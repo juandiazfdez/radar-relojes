@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-17T16:44:29.984321+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Cellini 4170",
-  "total": 6900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920265958567",
-  "item_id": "v1|920265958567|0",
-  "triage": {
-   "modelo": "Rolex Cellini (caja cuadrada/cushion, esfera dorada, dos correas de piel)",
-   "referencia": "4170",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "La foto no muestra claramente logos ni grabados Rolex, así que la autenticidad no se puede verificar solo con la imagen. Con el precio pedido no hay margen suficiente frente al valor de mercado."
-  },
-  "motivo": "triage: La foto no muestra claramente logos ni grabados Rolex, así que la autenticidad no se puede verificar solo con la imagen. Con el precio pedido no hay margen suficiente frente al valor de mercado. (justo 5500)"
- },
- {
-  "fecha": "2026-12-17T16:44:29.984321+00:00",
-  "marca": "Rolex",
-  "titulo": "2002 Rolex Oyster Perpetual Lady 76193 26mm",
-  "total": 5499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168931374785",
-  "item_id": "v1|168931374785|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Lady 26mm bicolor (acero y oro amarillo, bisel acanalado)",
-   "referencia": "76193",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$5499 muy por encima del valor de venta real de esta referencia bicolor de 2002 en estado Good (aprox. US$2800-3800)."
-  },
-  "motivo": "triage: Precio pedido de US$5499 muy por encima del valor de venta real de esta referencia bicolor de 2002 en estado Good (aprox. US$2800-3800). (justo 3300)"
- },
- {
-  "fecha": "2026-12-17T16:44:29.984321+00:00",
-  "marca": "Rolex",
   "titulo": "Renewed Rolex Lady-Datejust 26 179384, Steel & White Gold, Silver Diamond Dia...",
   "total": 13671.0,
   "condicion": "Seller refurbished",
@@ -10915,5 +10881,45 @@
    "nota": "Base de acero de producción actual, pero el iced out es una modificación de terceros que suele reducir el valor frente a la pieza de fábrica. El precio pedido queda alrededor de 15 % por encima de lo que se vende realmente."
   },
   "motivo": "triage: Base de acero de producción actual, pero el iced out es una modificación de terceros que suele reducir el valor frente a la pieza de fábrica. El precio pedido queda alrededor de 15 % por encima de lo que se vende realmente. (justo 4800)"
+ },
+ {
+  "fecha": "2026-12-20T00:17:00.288755+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date Men's 34mm",
+  "total": 5515.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801062194632",
+  "item_id": "v1|801062194632|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date 34mm (esfera marrón, brazalete Oyster de acero)",
+   "referencia": "15200 (probable, según bisel liso y esfera; confirmar con número de serie y caja)",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "Precio pedido de US$5515 está en línea con el mercado para esta referencia en acero; no alcanza el umbral del 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$5515 está en línea con el mercado para esta referencia en acero; no alcanza el umbral del 15 % por debajo. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-20T00:17:00.288755+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Land-Dweller 36mm 127234 Unworn 2026 B&P SS Flat Jubilee Bracelet",
+  "total": 20999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307342507905",
+  "item_id": "v1|307342507905|0",
+  "referencia": "127234",
+  "mercado": {
+   "n": 2,
+   "p25": 23699,
+   "mediana": 29536
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 36 (acero y oro blanco, bisel acanalado, esfera blanca con números romanos, brazalete Jubilee)",
+   "referencia": "127234 (según el listado; la imagen corresponde a un Datejust 36, no a un Land-Dweller)",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "El título dice Land-Dweller 36mm, pero ese modelo es de 40mm y la referencia y el diseño corresponden a un Datejust 36. Con esa identificación, US$20,999 está muy por encima del valor de reventa nuevo con papeles, así que el listado parece engañoso."
+  },
+  "motivo": "triage: El título dice Land-Dweller 36mm, pero ese modelo es de 40mm y la referencia y el diseño corresponden a un Datejust 36. Con esa identificación, US$20,999 está muy por encima del valor de reventa nuevo con papeles, así que el listado parece engañoso. (justo 13000)"
  }
 ]
