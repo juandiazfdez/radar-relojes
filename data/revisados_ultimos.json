@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T19:44:30.164875+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II \"Batgirl\" 126710BLNR-0002 40mm Oystersteel",
-  "total": 19895.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138014504542",
-  "item_id": "v1|138014504542|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 69,
-   "p25": 19495,
-   "mediana": 20450
-  },
-  "ratio_mercado": 1.021,
-  "motivo": "precio normal (102 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-17T19:44:30.164875+00:00",
-  "marca": "Rolex",
-  "titulo": "New Fully Stickered Rolex GMT-Master II Two-Tone 40mm Watch 126711 Box Papers",
-  "total": 21607.88,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940176418908",
-  "item_id": "v1|940176418908|0",
-  "referencia": "126711",
-  "mercado": {
-   "n": 30,
-   "p25": 23300,
-   "mediana": 23610
-  },
-  "ratio_mercado": 0.927,
-  "motivo": "precio normal (93 % del cuartil bajo de 126711)"
- },
- {
-  "fecha": "2026-12-17T19:44:30.164875+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Submariner 124060 41mm Black Ceramic Stainless Steel Box Papers",
-  "total": 13995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880215829558",
-  "item_id": "v1|880215829558|0",
-  "referencia": "124060",
-  "mercado": {
-   "n": 58,
-   "p25": 13855,
-   "mediana": 14000
-  },
-  "ratio_mercado": 1.01,
-  "motivo": "precio normal (101 % del cuartil bajo de 124060)"
- },
- {
   "fecha": "2026-12-17T19:59:29.999824+00:00",
   "marca": "Tudor",
   "titulo": "2026 TUDOR Black Bay 54 with Box and Papers - 5 YEARS WARRANTY",
@@ -10930,5 +10879,68 @@
   },
   "ratio_mercado": 4.317,
   "motivo": "precio normal (432 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-20T03:17:00.244201+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 18K Gold Ladies Watch 67198",
+  "total": 10969.5,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117574295974",
+  "item_id": "v1|117574295974|0",
+  "referencia": "67198",
+  "mercado": {
+   "n": 2,
+   "p25": 9515,
+   "mediana": 10971
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Lady 26 mm en oro amarillo 18K, bisel acanalado, esfera champagne, brazalete Jubilee",
+   "referencia": "67198",
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "El precio pedido de US$10,970 queda muy por encima del valor de venta cerrada estimado para esta referencia en oro 18K, aun en excelente estado."
+  },
+  "motivo": "triage: El precio pedido de US$10,970 queda muy por encima del valor de venta cerrada estimado para esta referencia en oro 18K, aun en excelente estado. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-20T03:17:00.244201+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Large - WSSA0071 - 40mm - Blue - Warranty till 2034",
+  "total": 7919.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336949298825",
+  "item_id": "v1|336949298825|0",
+  "referencia": "WSSA0071",
+  "mercado": {
+   "n": 4,
+   "p25": 8201,
+   "mediana": 8350
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (acero, esfera azul, automático)",
+   "referencia": "WSSA0071",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido de 7919 USD con envío, por encima del valor de venta cerrada estimado para este modelo de acero semiusado, incluso con garantía vigente."
+  },
+  "motivo": "triage: Precio pedido de 7919 USD con envío, por encima del valor de venta cerrada estimado para este modelo de acero semiusado, incluso con garantía vigente. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-20T03:17:00.244201+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay Chrono 79360N Panda 41mm 5-Link Unworn Box Papers",
+  "total": 5690.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366893926582",
+  "item_id": "v1|366893926582|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 38,
+   "p25": 6510,
+   "mediana": 9424
+  },
+  "ratio_mercado": 0.874,
+  "motivo": "precio normal (87 % del cuartil bajo de 79360N)"
  }
 ]
