@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T21:44:40.226315+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 GMT \"Coke\" New Never Worn Complete Set with Box and Card",
-  "total": 5754.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875356024",
-  "item_id": "v1|267875356024|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT \"Coke\" (bisel negro/burdeos, brazalete de acero)",
-   "referencia": "M79030B (aprox.)",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para un modelo de producción actual; además la condición 'Pre-owned' contradice el título 'Never Worn'."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para un modelo de producción actual; además la condición 'Pre-owned' contradice el título 'Never Worn'. (justo 3600)"
- },
- {
   "fecha": "2026-12-17T21:59:40.353377+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II “Bruce Wayne” 2025 Complete - 126710GRNR",
@@ -10967,5 +10950,22 @@
   },
   "ratio_mercado": 1.087,
   "motivo": "precio normal (109 % del cuartil bajo de 79030B)"
+ },
+ {
+  "fecha": "2026-12-20T19:47:52.981318+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER BALLON BLEU PINK MOTHER PEARL 18K ROSE GOLD/SS WATCH 3009 W6920034 B&P's",
+  "total": 4895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801065318891",
+  "item_id": "v1|801065318891|0",
+  "referencia": "3009",
+  "mercado": {
+   "n": 10,
+   "p25": 4215,
+   "mediana": 4445
+  },
+  "ratio_mercado": 1.161,
+  "motivo": "precio normal (116 % del cuartil bajo de 3009)"
  }
 ]
