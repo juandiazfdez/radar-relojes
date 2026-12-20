@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-17T19:29:30.375883+00:00",
   "marca": "Rolex",
-  "titulo": "**VINTAGE ROLEX 1601 DATEJUST STEEL/ ROSE GOLD *SIGMA DIAL* JUBILEE MENS WATCH**",
-  "total": 6850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940176397342",
-  "item_id": "v1|940176397342|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm bicolor acero/oro rosa, bisel acanalado, esfera plateada (sigma dial), brazalete jubilee",
-   "referencia": "1601",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Ref. 1601 de los años 70 en bicolor con esfera sigma; precio pedido de 6850 USD supera el valor de venta cerrada, aunque la esfera sigma puede justificar una prima."
-  },
-  "motivo": "triage: Ref. 1601 de los años 70 en bicolor con esfera sigma; precio pedido de 6850 USD supera el valor de venta cerrada, aunque la esfera sigma puede justificar una prima. (justo 4800)"
- },
- {
-  "fecha": "2026-12-17T19:29:30.375883+00:00",
-  "marca": "Rolex",
   "titulo": "1985 Rolex Lady-Datejust President 18K Yellow Gold, Blue Vignette Diamond 69178",
   "total": 15100.0,
   "condicion": "Pre-owned - Excellent",
@@ -10930,5 +10913,22 @@
   },
   "ratio_mercado": 1.528,
   "motivo": "precio normal (153 % del cuartil bajo de 67193)"
+ },
+ {
+  "fecha": "2026-12-20T02:47:00.418349+00:00",
+  "marca": "Rolex",
+  "titulo": "2007 Rolex Date 115200 Date w/papers engraved rehaut & easylink adjust",
+  "total": 6305.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377748752842",
+  "item_id": "v1|377748752842|0",
+  "referencia": "115200",
+  "mercado": {
+   "n": 9,
+   "p25": 6500,
+   "mediana": 6900
+  },
+  "ratio_mercado": 0.97,
+  "motivo": "precio normal (97 % del cuartil bajo de 115200)"
  }
 ]
