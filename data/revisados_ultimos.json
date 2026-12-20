@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T19:29:30.375883+00:00",
-  "marca": "Rolex",
-  "titulo": "1985 Rolex Lady-Datejust President 18K Yellow Gold, Blue Vignette Diamond 69178",
-  "total": 15100.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257902339261",
-  "item_id": "v1|257902339261|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 6,
-   "p25": 5450,
-   "mediana": 5969
-  },
-  "ratio_mercado": 2.771,
-  "motivo": "precio normal (277 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-17T19:44:30.164875+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Datejust 36, 116233, Jubilee Bracelet, Steel & Gold, Black Diam...",
-  "total": 13072.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/801054301656",
-  "item_id": "v1|801054301656|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 62,
-   "p25": 10890,
-   "mediana": 11238
-  },
-  "ratio_mercado": 1.2,
-  "motivo": "precio normal (120 % del cuartil bajo de 116233)"
- },
- {
   "fecha": "2026-12-17T19:44:30.164875+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II \"Batgirl\" 126710BLNR-0002 40mm Oystersteel",
@@ -10930,5 +10896,39 @@
   },
   "ratio_mercado": 0.97,
   "motivo": "precio normal (97 % del cuartil bajo de 115200)"
+ },
+ {
+  "fecha": "2026-12-20T03:01:59.787143+00:00",
+  "marca": "Rolex",
+  "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
+  "total": 1003.95,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/198880290986",
+  "item_id": "v1|198880290986|0",
+  "triage": {
+   "modelo": "Reloj de pulsera vintage de oro de 9 quilates, años 1920, para piezas (no funciona)",
+   "referencia": null,
+   "precio_justo_usd": 500,
+   "interesante": false,
+   "nota": "La esfera está muy desgastada, no se ve el logotipo de Rolex y el reloj no funciona ni tiene papeles; con esas condiciones, US$1,004 supera con holgura su valor de venta."
+  },
+  "motivo": "triage: La esfera está muy desgastada, no se ve el logotipo de Rolex y el reloj no funciona ni tiene papeles; con esas condiciones, US$1,004 supera con holgura su valor de venta. (justo 500)"
+ },
+ {
+  "fecha": "2026-12-20T03:01:59.787143+00:00",
+  "marca": "Rolex",
+  "titulo": "1988 Rolex Datejust 16013 SS 18k Gold 36mm Jubilee Roman Warranty W1511",
+  "total": 6536.03,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327516856403",
+  "item_id": "v1|327516856403|0",
+  "referencia": "16013",
+  "mercado": {
+   "n": 16,
+   "p25": 1514,
+   "mediana": 4531
+  },
+  "ratio_mercado": 4.317,
+  "motivo": "precio normal (432 % del cuartil bajo de 16013)"
  }
 ]
