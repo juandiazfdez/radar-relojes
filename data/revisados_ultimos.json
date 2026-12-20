@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-18T00:44:40.007286+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Dark Grey Diamond Two Tone Yellow Gold Smooth Oyster",
-  "total": 20995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801055008704",
-  "item_id": "v1|801055008704|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo, bisel liso, esfera gris oscuro con diamantes",
-   "referencia": "278243",
-   "precio_justo_usd": 14500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para un Datejust 31 bicolor nuevo con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para un Datejust 31 bicolor nuevo con caja y papeles; no es una oportunidad. (justo 14500)"
- },
- {
-  "fecha": "2026-12-18T00:44:40.007286+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Champagne Index Two Tone Yellow Gold Smooth Oyster",
-  "total": 18995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801055000857",
-  "item_id": "v1|801055000857|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor acero y oro amarillo, bisel liso, esfera champán con índices, brazalete Oyster",
-   "referencia": "278273",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido de US$18,995 muy por encima del valor de mercado secundario para un 278273 nuevo (aprox. US$13,000 conservador)."
-  },
-  "motivo": "triage: Precio pedido de US$18,995 muy por encima del valor de mercado secundario para un 278273 nuevo (aprox. US$13,000 conservador). (justo 13000)"
- },
- {
-  "fecha": "2026-12-18T00:44:40.007286+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Pasha 2378 W31035T6-Mens 38mm Automatic-18K GoldSteel-Date-Just Serviced",
   "total": 3695.0,
@@ -10947,5 +10913,45 @@
   },
   "ratio_mercado": 0.947,
   "motivo": "precio normal (95 % del cuartil bajo de 126660)"
+ },
+ {
+  "fecha": "2026-12-20T23:48:07.656452+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41, Grey Wimbledon, Jubilee, 126334, Unworn Complete 2026",
+  "total": 17650.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/206781906730",
+  "item_id": "v1|206781906730|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, brazalete Jubilee, esfera gris Wimbledon, con caja y papeles)",
+   "referencia": "126334",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "El precio pedido de US$17,650 está por encima del valor de venta estimado para una 126334 nueva con esfera Wimbledon; la foto no permite confirmar bien la esfera ni el bisel."
+  },
+  "motivo": "triage: El precio pedido de US$17,650 está por encima del valor de venta estimado para una 126334 nueva con esfera Wimbledon; la foto no permite confirmar bien la esfera ni el bisel. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-20T23:48:07.656452+00:00",
+  "marca": "Rolex",
+  "titulo": "1993 Rolex Submariner Men's Black Watch - 16610",
+  "total": 8999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860248270727",
+  "item_id": "v1|860248270727|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 75,
+   "p25": 9823,
+   "mediana": 10000
+  },
+  "ratio_mercado": 0.916,
+  "motivo": "precio normal (92 % del cuartil bajo de 16610)"
  }
 ]
