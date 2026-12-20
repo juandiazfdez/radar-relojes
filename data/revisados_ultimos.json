@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Rolex",
-  "titulo": "Unpolished Rolex Daytona Cosmograph 16528 Champagne 18K Yellow Gold 40mm Watch",
-  "total": 38438.6,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267875281593",
-  "item_id": "v1|267875281593|0",
-  "referencia": "16528",
-  "mercado": {
-   "n": 11,
-   "p25": 44000,
-   "mediana": 47888
-  },
-  "ratio_mercado": 0.874,
-  "motivo": "precio normal (87 % del cuartil bajo de 16528)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex DateJust II 116334 Black Stainless Steel Oyster Fluted 41mm Watch",
   "total": 9368.79,
   "condicion": "Pre-owned - Excellent",
@@ -10948,5 +10931,28 @@
    "nota": "Precio pedido unos 15 % bajo un estimado conservador de mercado gris para pieza nueva con caja y papeles; el margen no llega al umbral del 15 %."
   },
   "motivo": "triage: Precio pedido unos 15 % bajo un estimado conservador de mercado gris para pieza nueva con caja y papeles; el margen no llega al umbral del 15 %. (justo 2850)"
+ },
+ {
+  "fecha": "2026-12-20T04:02:00.512478+00:00",
+  "marca": "Cartier",
+  "titulo": "New 2026 Cartier Panthère de Cartier W3PN0014 Full Set",
+  "total": 15500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/820503651488",
+  "item_id": "v1|820503651488|0",
+  "referencia": "W3PN0014",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier (esfera cuadrada, brazalete de eslabones)",
+   "referencia": "W3PN0014 (no verificable en la foto)",
+   "precio_justo_usd": 7200,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado secundario para una Panthère nueva de este tipo; la foto parece de stock y el título 'New 2026' no es verificable."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado secundario para una Panthère nueva de este tipo; la foto parece de stock y el título 'New 2026' no es verificable. (justo 7200)"
  }
 ]
