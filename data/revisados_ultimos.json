@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Rolex",
-  "titulo": "Great “look alike “ Rolex Gorgeous ",
-  "total": 55.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/407438088546",
-  "item_id": "v1|407438088546|0",
-  "triage": {
-   "modelo": "Reloj tipo 'look alike' estilo Rolex Datejust bicolor (bisel acanalado dorado, esfera champán). No es un Rolex auténtico.",
-   "referencia": null,
-   "precio_justo_usd": 25,
-   "interesante": false,
-   "nota": "El título dice 'look alike', así que es una imitación o homenaje sin valor de Rolex; el precio de US$55 está por encima de lo que vale como reloj genérico."
-  },
-  "motivo": "triage: El título dice 'look alike', así que es una imitación o homenaje sin valor de Rolex; el precio de US$55 está por encima de lo que vale como reloj genérico. (justo 25)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 36 126234 Black Diamonds Steel Jubilee Mens Watch Card",
   "total": 13650.0,
   "condicion": "Pre-owned - Good",
@@ -10948,5 +10931,22 @@
   },
   "ratio_mercado": 1.144,
   "motivo": "precio normal (114 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-20T07:02:14.981162+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 126300 Automatic Mechanical Stainless Steel Case & Bracelet",
+  "total": 10250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860246436520",
+  "item_id": "v1|860246436520|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 24,
+   "p25": 9850,
+   "mediana": 10253
+  },
+  "ratio_mercado": 1.041,
+  "motivo": "precio normal (104 % del cuartil bajo de 126300)"
  }
 ]
