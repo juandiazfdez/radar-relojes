@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay GMT - Red and Blue (\"Pepsi\")  ref. 79830",
-  "total": 4199.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900177942658",
-  "item_id": "v1|900177942658|0",
-  "referencia": "79830",
-  "mercado": {
-   "n": 58,
-   "p25": 3800,
-   "mediana": 4025
-  },
-  "ratio_mercado": 1.105,
-  "motivo": "precio normal (110 % del cuartil bajo de 79830)"
- },
- {
-  "fecha": "2026-12-17T20:29:41.054244+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 16570 40mm White Steel Oyster Mens Watch Papers",
-  "total": 10725.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875301489",
-  "item_id": "v1|267875301489|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 36,
-   "p25": 8445,
-   "mediana": 8990
-  },
-  "ratio_mercado": 1.27,
-  "motivo": "precio normal (127 % del cuartil bajo de 16570)"
- },
- {
   "fecha": "2026-12-17T20:29:41.054244+00:00",
   "marca": "Rolex",
   "titulo": "Ladies ROLEX Watch 18K Gold & Steel Datejust Jubilee 69173",
@@ -10960,5 +10926,45 @@
    "nota": "Es un Tudor, no un Rolex, aunque el título diga Rolex Tudor. Caja chapada en oro y estado 'refurbished' de vintage; el precio pedido de US$1199 queda por encima del rango de venta realizada para esta pieza."
   },
   "motivo": "triage: Es un Tudor, no un Rolex, aunque el título diga Rolex Tudor. Caja chapada en oro y estado 'refurbished' de vintage; el precio pedido de US$1199 queda por encima del rango de venta realizada para esta pieza. (justo 1000)"
+ },
+ {
+  "fecha": "2026-12-20T12:17:38.809855+00:00",
+  "marca": "Rolex",
+  "titulo": "2006 Rolex Explorer II 40mm Ref. 16570 SS Auto Date GMT Watch Cal. 3185",
+  "total": 9601.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206780973738",
+  "item_id": "v1|206780973738|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 35,
+   "p25": 8450,
+   "mediana": 8990
+  },
+  "ratio_mercado": 1.136,
+  "motivo": "precio normal (114 % del cuartil bajo de 16570)"
+ },
+ {
+  "fecha": "2026-12-20T12:17:38.809855+00:00",
+  "marca": "Cartier",
+  "titulo": "Large 25mm  Must de Cartier Tank 2413 18k Vermeil Quartz Date Watch Cal 87",
+  "total": 4329.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206780973701",
+  "item_id": "v1|206780973701|0",
+  "referencia": "2413",
+  "mercado": {
+   "n": 2,
+   "p25": 3758,
+   "mediana": 4380
+  },
+  "triage": {
+   "modelo": "Must de Cartier Tank Large vermeil (chapado en oro 18k), cuarzo con fecha",
+   "referencia": "2413",
+   "precio_justo_usd": 850,
+   "interesante": false,
+   "nota": "Reloj de vermeil de cuarzo, no de oro macizo; se vende usado en torno a US$600-1,100 según estado. El precio pedido de US$4,329 está muy por encima del mercado."
+  },
+  "motivo": "triage: Reloj de vermeil de cuarzo, no de oro macizo; se vende usado en torno a US$600-1,100 según estado. El precio pedido de US$4,329 está muy por encima del mercado. (justo 850)"
  }
 ]
