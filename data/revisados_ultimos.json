@@ -1,81 +1,6 @@
 [
  {
   "fecha": "2026-12-17T16:59:30.586841+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ladies Oyster Perpetual Date 6917 Two-Tone Automatic 25mm Watch LW-309",
-  "total": 2717.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237254905136",
-  "item_id": "v1|237254905136|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 42,
-   "p25": 3965,
-   "mediana": 3997
-  },
-  "ratio_mercado": 0.685,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado bueno: rayones en caja, cristal y brazalete, brazalete estirado, sin caja ni papeles"
-  },
-  "ratio_justo": 0.906,
-  "motivo": "precio normal segun revision (91 % del justo 3000)"
- },
- {
-  "fecha": "2026-12-17T16:59:30.586841+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126710BLNR GMT Master II on Jubilee",
-  "total": 20725.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920265998554",
-  "item_id": "v1|920265998554|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 69,
-   "p25": 17970,
-   "mediana": 18650
-  },
-  "ratio_mercado": 1.153,
-  "motivo": "precio normal (115 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-17T16:59:30.586841+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126900 Air King",
-  "total": 9925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920265998223",
-  "item_id": "v1|920265998223|0",
-  "referencia": "126900",
-  "mercado": {
-   "n": 30,
-   "p25": 9290,
-   "mediana": 9888
-  },
-  "ratio_mercado": 1.068,
-  "motivo": "precio normal (107 % del cuartil bajo de 126900)"
- },
- {
-  "fecha": "2026-12-17T16:59:30.586841+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 116713LN GMT Master II 18K/SS",
-  "total": 15925.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920265985792",
-  "item_id": "v1|920265985792|0",
-  "referencia": "116713LN",
-  "mercado": {
-   "n": 37,
-   "p25": 14250,
-   "mediana": 14990
-  },
-  "ratio_mercado": 1.118,
-  "motivo": "precio normal (112 % del cuartil bajo de 116713LN)"
- },
- {
-  "fecha": "2026-12-17T16:59:30.586841+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Dumont - Ref. WSSA0046 - 43.5mm * 31.4mm Stainless Steel",
   "total": 8595.0,
@@ -10915,5 +10840,85 @@
   },
   "ratio_mercado": 4.293,
   "motivo": "precio normal (429 % del cuartil bajo de 16013)"
+ },
+ {
+  "fecha": "2026-12-20T01:01:59.996550+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 16030 Grey Stick Stainless Steel on Jubilee",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267877233355",
+  "item_id": "v1|267877233355|0",
+  "referencia": "16030",
+  "mercado": {
+   "n": 3,
+   "p25": 660,
+   "mediana": 710
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 36 (acero, bisel acanalado, brazalete Jubilee, esfera gris con indices de barra)",
+   "referencia": "16030",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Referencia 16030 de finales de los 70 a 80, con esfera gris de barras. Por el precio pedido de US$6000 queda muy por encima del valor de venta cerrada; la foto es pequena, conviene verificar la referencia y el estado."
+  },
+  "motivo": "triage: Referencia 16030 de finales de los 70 a 80, con esfera gris de barras. Por el precio pedido de US$6000 queda muy por encima del valor de venta cerrada; la foto es pequena, conviene verificar la referencia y el estado. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-20T01:01:59.996550+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu W6920011 White Stainless Steel on Stainless Steel",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267877233996",
+  "item_id": "v1|267877233996|0",
+  "referencia": "W6920011",
+  "mercado": {
+   "n": 2,
+   "p25": 4405,
+   "mediana": 5252
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu acero con esfera blanca, numerales romanos y subesfera",
+   "referencia": "W6920011 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 5600,
+   "interesante": false,
+   "nota": "Sin verificar tamaño, caja y papeles en la foto; con esos datos, 6.500 USD queda cerca del precio de venta cerrada, sin el descuento del 15 % necesario."
+  },
+  "motivo": "triage: Sin verificar tamaño, caja y papeles en la foto; con esos datos, 6.500 USD queda cerca del precio de venta cerrada, sin el descuento del 15 % necesario. (justo 5600)"
+ },
+ {
+  "fecha": "2026-12-20T01:01:59.996550+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 2878 Automatic 33mm Stainless Steel Black Leather",
+  "total": 4600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287805860723",
+  "item_id": "v1|287805860723|0",
+  "referencia": "2878",
+  "mercado": {
+   "n": 19,
+   "p25": 4995,
+   "mediana": 5495
+  },
+  "ratio_mercado": 0.921,
+  "motivo": "precio normal (92 % del cuartil bajo de 2878)"
+ },
+ {
+  "fecha": "2026-12-20T01:01:59.996550+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos Ultra \"2025\" M2543C1A7NU-0001",
+  "total": 5713.39,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336950885493",
+  "item_id": "v1|336950885493|0",
+  "triage": {
+   "modelo": "Tudor Pelagos 39 (titanio, esfera negra, bisel giratorio)",
+   "referencia": null,
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "La referencia del título no coincide con ningún modelo Pelagos conocido; el precio pedido supera el valor de mercado del Pelagos de titanio usado."
+  },
+  "motivo": "triage: La referencia del título no coincide con ningún modelo Pelagos conocido; el precio pedido supera el valor de mercado del Pelagos de titanio usado. (justo 3900)"
  }
 ]
