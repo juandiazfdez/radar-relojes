@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Cartier",
-  "titulo": "Unisex Vintage Cartier Tank 1990s Quartz 23mm  Classic Clean & Chic With The Box",
-  "total": 2816.8,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327513256796",
-  "item_id": "v1|327513256796|0",
-  "triage": {
-   "modelo": "Cartier Tank Must de Cartier (chapado en oro/vermeil, cuarzo, años 90)",
-   "referencia": null,
-   "precio_justo_usd": 900,
-   "interesante": false,
-   "nota": "Parece un Must de Cartier Tank de cuarzo chapado en oro con caja; el precio pedido de US$2,817 está muy por encima del valor de reventa de este modelo, sin que se vea ninguna característica que lo justifique."
-  },
-  "motivo": "triage: Parece un Must de Cartier Tank de cuarzo chapado en oro con caja; el precio pedido de US$2,817 está muy por encima del valor de reventa de este modelo, sin que se vea ninguna característica que lo justifique. (justo 900)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay Chrono 79360N White Stainless Steel 41mm Watch Box Papers",
   "total": 5288.82,
@@ -10960,5 +10943,22 @@
    "nota": "Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles."
   },
   "motivo": "triage: Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles. (justo 1700)"
+ },
+ {
+  "fecha": "2026-12-20T09:17:15.130247+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Pelagos 25600TN Titanium Diver 42mm Full Set Excellent",
+  "total": 3824.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801063554111",
+  "item_id": "v1|801063554111|0",
+  "referencia": "25600TN",
+  "mercado": {
+   "n": 8,
+   "p25": 4350,
+   "mediana": 4400
+  },
+  "ratio_mercado": 0.879,
+  "motivo": "precio normal (88 % del cuartil bajo de 25600TN)"
  }
 ]
