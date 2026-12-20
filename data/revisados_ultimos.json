@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Chronoflex 2303 W51001Q3 Steel Quartz Chrono",
-  "total": 3500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237255220257",
-  "item_id": "v1|237255220257|0",
-  "referencia": "2303",
-  "mercado": {
-   "n": 29,
-   "p25": 3850,
-   "mediana": 4100
-  },
-  "ratio_mercado": 0.909,
-  "motivo": "precio normal (91 % del cuartil bajo de 2303)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Cartier",
   "titulo": "Unisex Vintage Cartier Tank 1990s Quartz 23mm  Classic Clean & Chic With The Box",
   "total": 2816.8,
   "condicion": "Pre-owned - Good",
@@ -10954,5 +10937,28 @@
   },
   "ratio_mercado": 0.979,
   "motivo": "precio normal (98 % del cuartil bajo de 6694)"
+ },
+ {
+  "fecha": "2026-12-20T08:17:15.102269+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must Quartz Burgundy Box & Papers WSTA0054",
+  "total": 4270.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801063433226",
+  "item_id": "v1|801063433226|0",
+  "referencia": "WSTA0054",
+  "mercado": {
+   "n": 2,
+   "p25": 5222,
+   "mediana": 5468
+  },
+  "triage": {
+   "modelo": "Cartier Tank Must Quartz, esfera burdeos, correa de piel roja, tamaño pequeño",
+   "referencia": "WSTA0054",
+   "precio_justo_usd": 1700,
+   "interesante": false,
+   "nota": "Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles. (justo 1700)"
  }
 ]
