@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36mm Automatic 18k Rose Gold Watch Box & Papers W69004Z2",
-  "total": 22000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287803713445",
-  "item_id": "v1|287803713445|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 36 mm automático en oro de 18k con brazalete",
-   "referencia": "W69004Z2",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "El precio pedido de US$22.000 está muy por encima del valor de reventa. La foto parece oro amarillo y el título dice oro rosa, conviene verificar el metal."
-  },
-  "motivo": "triage: El precio pedido de US$22.000 está muy por encima del valor de reventa. La foto parece oro amarillo y el título dice oro rosa, conviene verificar el metal. (justo 15000)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Tank Francaise Chronoflex 2303 W51001Q3 Steel Quartz Chrono",
   "total": 3500.0,
   "condicion": "Pre-owned - Good",
@@ -10954,5 +10937,22 @@
    "nota": "Precio pedido US$3700 supera el valor de venta cerrada estimado (~US$3000-3400 con caja, sin tarjeta); no hay descuento real."
   },
   "motivo": "triage: Precio pedido US$3700 supera el valor de venta cerrada estimado (~US$3000-3400 con caja, sin tarjeta); no hay descuento real. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-20T07:32:14.717518+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterdate Precision Ref. 6694 Vintage Stainless Steel Braclet",
+  "total": 3425.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940181937442",
+  "item_id": "v1|940181937442|0",
+  "referencia": "6694",
+  "mercado": {
+   "n": 15,
+   "p25": 3499,
+   "mediana": 3950
+  },
+  "ratio_mercado": 0.979,
+  "motivo": "precio normal (98 % del cuartil bajo de 6694)"
  }
 ]
