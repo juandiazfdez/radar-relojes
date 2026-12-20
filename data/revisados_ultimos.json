@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-17T20:14:30.662859+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 126234 Black Diamonds Steel Jubilee Mens Watch Card",
-  "total": 13650.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257902384214",
-  "item_id": "v1|257902384214|0",
-  "referencia": "126234",
-  "mercado": {
-   "n": 36,
-   "p25": 12990,
-   "mediana": 13934
-  },
-  "ratio_mercado": 1.051,
-  "motivo": "precio normal (105 % del cuartil bajo de 126234)"
- },
- {
-  "fecha": "2026-12-17T20:14:30.662859+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 36mm Automatic 18k Rose Gold Watch Box & Papers W69004Z2",
   "total": 22000.0,
@@ -10948,5 +10931,28 @@
   },
   "ratio_mercado": 1.041,
   "motivo": "precio normal (104 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-20T07:17:14.930559+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 M79000N-0001 37mm Bracelet 2023 Box, No Card — Please Read",
+  "total": 3700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117575425422",
+  "item_id": "v1|117575425422|0",
+  "referencia": "M79000N-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 3860,
+   "mediana": 3980
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54 (acero, esfera negra, bisel negro, brazalete de eslabones)",
+   "referencia": "M79000N-0001",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido US$3700 supera el valor de venta cerrada estimado (~US$3000-3400 con caja, sin tarjeta); no hay descuento real."
+  },
+  "motivo": "triage: Precio pedido US$3700 supera el valor de venta cerrada estimado (~US$3000-3400 con caja, sin tarjeta); no hay descuento real. (justo 3200)"
  }
 ]
