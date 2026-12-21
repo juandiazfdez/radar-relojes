@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T04:14:48.253311+00:00",
-  "marca": "Rolex",
-  "titulo": "2011 Rolex Daytona Black 116520 Full Set",
-  "total": 21495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138015241212",
-  "item_id": "v1|138015241212|0",
-  "referencia": "116520",
-  "mercado": {
-   "n": 22,
-   "p25": 20589,
-   "mediana": 22628
-  },
-  "ratio_mercado": 1.044,
-  "motivo": "precio normal (104 % del cuartil bajo de 116520)"
- },
- {
   "fecha": "2026-12-18T04:29:47.926631+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Calibre De Cartier",
@@ -10965,5 +10948,22 @@
    "nota": "Precio unos 12 % por debajo de una estimación conservadora; el margen no alcanza el 15 %. Hay que verificar autenticidad, número de serie y estado antes de considerarlo."
   },
   "motivo": "triage: Precio unos 12 % por debajo de una estimación conservadora; el margen no alcanza el 15 %. Hay que verificar autenticidad, número de serie y estado antes de considerarlo. (justo 20000)"
+ },
+ {
+  "fecha": "2026-12-21T07:48:22.662290+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Turn-O-Graph",
+  "total": 9995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237263782794",
+  "item_id": "v1|237263782794|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 bicolor (acero y oro amarillo), esfera negra",
+   "referencia": "126233 (probable; podría ser 116233)",
+   "precio_justo_usd": 9300,
+   "interesante": false,
+   "nota": "Precio pedido de 9995 USD está en línea o algo por encima del mercado para esta referencia bicolor con caja y papeles; no cumple el umbral del 15 % de descuento. Verificar referencia y autenticidad en persona."
+  },
+  "motivo": "triage: Precio pedido de 9995 USD está en línea o algo por encima del mercado para esta referencia bicolor con caja y papeles; no cumple el umbral del 15 % de descuento. Verificar referencia y autenticidad en persona. (justo 9300)"
  }
 ]
