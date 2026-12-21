@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T04:59:47.821504+00:00",
-  "marca": "Tudor",
-  "titulo": "2020 Tudor Black Bay 58 M79030N-0001 Black Complete 39mm",
-  "total": 3805.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366889770447",
-  "item_id": "v1|366889770447|0",
-  "referencia": "M79030N-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 4100,
-   "mediana": 4198
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (esfera negra, bisel negro con marcas doradas, brazalete de acero)",
-   "referencia": "M79030N-0001",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido cercano al retail y por encima del valor de venta cerrada para un 2020 de uso con caja y papeles; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido cercano al retail y por encima del valor de venta cerrada para un 2020 de uso con caja y papeles; no hay descuento suficiente. (justo 3300)"
- },
- {
-  "fecha": "2026-12-18T05:29:48.067347+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Navy Automatic Yellow Gold Watch",
-  "total": 6980.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875608538",
-  "item_id": "v1|267875608538|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual bicolor (acero y oro, bisel acanalado), posible era años 50-60; el título dice 'Navy yellow gold' pero la foto muestra caja de acero con bisel dorado",
-   "referencia": null,
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "El título no coincide con la foto (oro amarillo vs. acero/bicolor) y el esfera está envejecida; sin referencia ni número de serie verificables, el precio pedido de 6980 no está claramente por debajo del valor real."
-  },
-  "motivo": "triage: El título no coincide con la foto (oro amarillo vs. acero/bicolor) y el esfera está envejecida; sin referencia ni número de serie verificables, el precio pedido de 6980 no está claramente por debajo del valor real. (justo 4000)"
- },
- {
   "fecha": "2026-12-18T05:29:48.067347+00:00",
   "marca": "Rolex",
   "titulo": "Genuine 18k Rolex Watch. 18k YG Ladies 3301 Dainty Cocktail Ladies Rolex",
@@ -10965,5 +10925,39 @@
    "nota": "Reloj chapado en oro (no macizo) de la era transicional; el precio pedido de US$5,483 está muy por encima de lo que se vende realmente, incluso con caja."
   },
   "motivo": "triage: Reloj chapado en oro (no macizo) de la era transicional; el precio pedido de US$5,483 está muy por encima de lo que se vende realmente, incluso con caja. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-21T10:18:21.742993+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon bleu 36mm automatic factory diamond",
+  "total": 21495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237264008759",
+  "item_id": "v1|237264008759|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 36 mm automático con diamantes de fábrica (material no especificado en el título)",
+   "referencia": null,
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Si es acero con bisel de diamantes, el precio justo ronda US$9.000-11.000 y el pedido está muy por encima; si es oro, el precio sería más alto, pero el título no lo indica. Confirmar material y referencia."
+  },
+  "motivo": "triage: Si es acero con bisel de diamantes, el precio justo ronda US$9.000-11.000 y el pedido está muy por encima; si es oro, el precio sería más alto, pero el título no lo indica. Confirmar material y referencia. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-21T10:18:21.742993+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos FXD GMT 2026               Box/Papers",
+  "total": 5475.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880225217648",
+  "item_id": "v1|880225217648|0",
+  "triage": {
+   "modelo": "Tudor Pelagos FXD GMT",
+   "referencia": null,
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,475 por encima del mercado secundario (aprox. US$3,600-4,200 con caja y papeles); la referencia exacta no es visible en la foto."
+  },
+  "motivo": "triage: Precio pedido de US$5,475 por encima del mercado secundario (aprox. US$3,600-4,200 con caja y papeles); la referencia exacta no es visible en la foto. (justo 3900)"
  }
 ]
