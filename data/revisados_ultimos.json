@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T18:45:30.933128+00:00",
-  "marca": "Rolex",
-  "titulo": "41mm Rolex Datejust Diamond Watch",
-  "total": 18555.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407442401243",
-  "item_id": "v1|407442401243|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 modificada (bisel y mallas con diamantes, esfera de madre perla con numerales romanos, brazalete Jubilee)",
-   "referencia": "126333 (probable, no verificable en la imagen)",
-   "precio_justo_usd": 17000,
-   "interesante": false,
-   "nota": "Modificación aftermarket con diamantes; el valor de reventa suele acercarse al del reloj base sin diamantes. Precio pedido por encima de ese valor; confirmar autenticidad, papeles y peso de diamantes."
-  },
-  "motivo": "triage: Modificación aftermarket con diamantes; el valor de reventa suele acercarse al del reloj base sin diamantes. Precio pedido por encima de ese valor; confirmar autenticidad, papeles y peso de diamantes. (justo 17000)"
- },
- {
-  "fecha": "2026-12-18T18:45:30.933128+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 1503 14k Yellow Gold Silver Mosaic 34mm Watch",
-  "total": 6623.33,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307342191640",
-  "item_id": "v1|307342191640|0",
-  "triage": {
-   "modelo": "Rolex Datejust (posible 1601/1603 de oro amarillo 14k; el título dice Oyster Perpetual Date 1503)",
-   "referencia": "1601/1603 probable; título indica 1503",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "La foto muestra bisel acanalado, más propio de Datejust que de OP Date 1503 (bisel liso); la referencia del título no coincide. Aun así, 6623 USD supera el valor de venta realista de un oro 14k de esta época."
-  },
-  "motivo": "triage: La foto muestra bisel acanalado, más propio de Datejust que de OP Date 1503 (bisel liso); la referencia del título no coincide. Aun así, 6623 USD supera el valor de venta realista de un oro 14k de esta época. (justo 4500)"
- },
- {
-  "fecha": "2026-12-18T18:45:30.933128+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis Solid 18K Yellow Gold Quartz W1529856 2442 Box Paper Receipt",
-  "total": 8995.84,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206777730084",
-  "item_id": "v1|206777730084|0",
-  "referencia": "W1529856",
-  "mercado": {
-   "n": 12,
-   "p25": 9255,
-   "mediana": 9738
-  },
-  "ratio_mercado": 0.972,
-  "motivo": "precio normal (97 % del cuartil bajo de W1529856)"
- },
- {
   "fecha": "2026-12-18T19:00:31.357306+00:00",
   "marca": "Rolex",
   "titulo": "2023 Rolex Air-King 126900 40mm Automatic Wristwatch - Box Papers",
@@ -10927,5 +10876,56 @@
    "nota": "Precio pedido US$5295 con envío, por encima del rango de venta cerrada (~US$4000-4800) para este cronógrafo de acero con caja y papeles en estado excelente."
   },
   "motivo": "triage: Precio pedido US$5295 con envío, por encima del rango de venta cerrada (~US$4000-4800) para este cronógrafo de acero con caja y papeles en estado excelente. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-21T20:34:03.265126+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 18K Gold Datejust President 6917",
+  "total": 9440.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237265041086",
+  "item_id": "v1|237265041086|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 42,
+   "p25": 3965,
+   "mediana": 4000
+  },
+  "ratio_mercado": 2.381,
+  "motivo": "precio normal (238 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-21T20:34:03.265126+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT 79830RB Pepsi 41mm Steel Bracelet 2022 Box Papers",
+  "total": 3609.36,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168941404683",
+  "item_id": "v1|168941404683|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 52,
+   "p25": 3850,
+   "mediana": 4028
+  },
+  "ratio_mercado": 0.937,
+  "motivo": "precio normal (94 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-21T20:34:03.265126+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay Chrono 79360N White Stainless Steel 41mm Watch Box Papers",
+  "total": 6308.83,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940185441586",
+  "item_id": "v1|940185441586|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 67,
+   "p25": 4600,
+   "mediana": 4965
+  },
+  "ratio_mercado": 1.371,
+  "motivo": "precio normal (137 % del cuartil bajo de 79360N)"
  }
 ]
