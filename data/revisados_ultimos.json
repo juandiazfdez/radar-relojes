@@ -2,69 +2,6 @@
  {
   "fecha": "2026-12-18T19:45:50.060536+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Santos-Dumont Small Silver Roman Blue Alligator 2024 WSSA0023",
-  "total": 5295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198877739099",
-  "item_id": "v1|198877739099|0",
-  "referencia": "WSSA0023",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont Small (esfera plateada, números romanos, correa de caimán azul)",
-   "referencia": "WSSA0023",
-   "precio_justo_usd": 4700,
-   "interesante": false,
-   "nota": "Precio pedido de US$5295 está por encima de lo que se vende este modelo de segunda mano en EE. UU.; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$5295 está por encima de lo que se vende este modelo de segunda mano en EE. UU.; no hay descuento suficiente para considerarlo oportunidad. (justo 4700)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm Automatic Pink Roman Steel Bracelet 2022 WSBB0046",
-  "total": 5995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198877739100",
-  "item_id": "v1|198877739100|0",
-  "referencia": "WSBB0046",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33 mm automático, esfera rosa con numerales romanos, brazalete de acero",
-   "referencia": "WSBB0046",
-   "precio_justo_usd": 5300,
-   "interesante": false,
-   "nota": "Modelo de acero de producción actual (2022) que se vende de segunda mano por debajo de retail. Con 5995 USD incluido envío no hay descuento de al menos 15 % y no puedo verificar papeles ni caja desde la foto."
-  },
-  "motivo": "triage: Modelo de acero de producción actual (2022) que se vende de segunda mano por debajo de retail. Con 5995 USD incluido envío no hay descuento de al menos 15 % y no puedo verificar papeles ni caja desde la foto. (justo 5300)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33mm Automatic Pink Roman Steel Bracelet 2018 W6920100",
-  "total": 5295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198877739101",
-  "item_id": "v1|198877739101|0",
-  "referencia": "W6920100",
-  "mercado": {
-   "n": 5,
-   "p25": 5485,
-   "mediana": 5995
-  },
-  "ratio_mercado": 0.965,
-  "motivo": "precio normal (97 % del cuartil bajo de W6920100)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 28mm Silver Roman Steel & Yellow Gold 2014 W69007Z3",
   "total": 4395.0,
   "condicion": "Pre-owned - Excellent",
@@ -10927,5 +10864,56 @@
    "nota": "Nuevo con caja y papeles, pero el precio pedido (US$4030 con envío) está por encima del precio de mercado gris actual para esta referencia; no cumple el umbral de 15 % por debajo."
   },
   "motivo": "triage: Nuevo con caja y papeles, pero el precio pedido (US$4030 con envío) está por encima del precio de mercado gris actual para esta referencia; no cumple el umbral de 15 % por debajo. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-21T22:04:02.661886+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Date 34 mm Two Tone Jubilee White Roman Automatic Watch 15053 Circa 1984",
+  "total": 5790.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407448722955",
+  "item_id": "v1|407448722955|0",
+  "referencia": "15053",
+  "mercado": {
+   "n": 21,
+   "p25": 5700,
+   "mediana": 5760
+  },
+  "ratio_mercado": 1.016,
+  "motivo": "precio normal (102 % del cuartil bajo de 15053)"
+ },
+ {
+  "fecha": "2026-12-21T22:04:02.661886+00:00",
+  "marca": "Cartier",
+  "titulo": "Excellent Cartier Tank Must with Box & Papers - WSTA0040 XL -",
+  "total": 5205.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138022974539",
+  "item_id": "v1|138022974539|0",
+  "referencia": "WSTA0040",
+  "mercado": {
+   "n": 8,
+   "p25": 4980,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.045,
+  "motivo": "precio normal (105 % del cuartil bajo de WSTA0040)"
+ },
+ {
+  "fecha": "2026-12-21T22:04:02.661886+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 18K/Stainless Steel Watch W51005Q4",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407448739738",
+  "item_id": "v1|407448739738|0",
+  "triage": {
+   "modelo": "Cartier Tank Française acero y oro amarillo 18K (bicolor), esfera plateada con números romanos, cuarzo, tamaño grande",
+   "referencia": "W51005Q4",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,500 muy por encima de lo que se vende realmente este modelo bicolor de cuarzo usado (aprox. US$2,500-3,200); no es oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4,500 muy por encima de lo que se vende realmente este modelo bicolor de cuarzo usado (aprox. US$2,500-3,200); no es oportunidad. (justo 2800)"
  }
 ]
