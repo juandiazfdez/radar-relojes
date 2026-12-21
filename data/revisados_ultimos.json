@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T14:30:30.832431+00:00",
-  "marca": "Cartier",
-  "titulo": "Dunhill Men's Rectangular Watch By Cartier C: 1990 28mm/39mm",
-  "total": 373.08,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168935641957",
-  "item_id": "v1|168935641957|0",
-  "triage": {
-   "modelo": "Dunhill rectangular (dial plateado, logo 'd' y numeración arábiga, correa de piel negra), no Cartier",
-   "referencia": null,
-   "precio_justo_usd": 200,
-   "interesante": false,
-   "nota": "El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado."
-  },
-  "motivo": "triage: El reloj lleva marca Dunhill en la esfera y el título dice Cartier, lo que es engañoso. Como Dunhill de cuarzo de 1990 de segunda mano se vende en torno a US$150-250, US$373 está muy por encima del precio de mercado. (justo 200)"
- },
- {
-  "fecha": "2026-12-18T14:45:30.723553+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph Daytona – Ref. 126503 – Steel & 18k Yellow Gold – 2025",
-  "total": 25980.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377744834069",
-  "item_id": "v1|377744834069|0",
-  "referencia": "126503",
-  "mercado": {
-   "n": 19,
-   "p25": 26000,
-   "mediana": 27728
-  },
-  "ratio_mercado": 0.999,
-  "motivo": "precio normal (100 % del cuartil bajo de 126503)"
- },
- {
-  "fecha": "2026-12-18T15:00:30.919603+00:00",
-  "marca": "Rolex",
-  "titulo": "Mint 2026 Rolex Daytona 126500LN 40MM Black Oyster Steel Box Paper",
-  "total": 31500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138016150758",
-  "item_id": "v1|138016150758|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 17,
-   "p25": 34500,
-   "mediana": 37750
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 126500LN)"
- },
- {
   "fecha": "2026-12-18T15:00:30.919603+00:00",
   "marca": "Rolex",
   "titulo": "2023 Rolex Datejust 278278 31MM Green Floral 18K Yg President Box Paper",
@@ -10945,5 +10894,56 @@
    "nota": "La foto es de baja resolución y no muestra logo ni grabados; el modelo parece cuarzo y en condición Fair se vende por debajo de US$3642. Pedir fotos de caja, grabados y movimiento antes de cualquier oferta."
   },
   "motivo": "triage: La foto es de baja resolución y no muestra logo ni grabados; el modelo parece cuarzo y en condición Fair se vende por debajo de US$3642. Pedir fotos de caja, grabados y movimiento antes de cualquier oferta. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-21T17:19:03.167415+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex 116519LN Cosmograph Daytona 40mm 18K White Gold Diamond Watch",
+  "total": 44888.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407448346208",
+  "item_id": "v1|407448346208|0",
+  "referencia": "116519LN",
+  "mercado": {
+   "n": 23,
+   "p25": 44048,
+   "mediana": 48200
+  },
+  "ratio_mercado": 1.019,
+  "motivo": "precio normal (102 % del cuartil bajo de 116519LN)"
+ },
+ {
+  "fecha": "2026-12-21T17:19:03.167415+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II | Ref. 126720VTNR",
+  "total": 17680.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267878612238",
+  "item_id": "v1|267878612238|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 96,
+   "p25": 17750,
+   "mediana": 18455
+  },
+  "ratio_mercado": 0.996,
+  "motivo": "precio normal (100 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-21T17:19:03.167415+00:00",
+  "marca": "Cartier",
+  "titulo": "2017 Cartier Santos 100, W20073X8, 51.1mm x 41.3mm, Stainless Steel, White Ro...",
+  "total": 5984.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/801068745514",
+  "item_id": "v1|801068745514|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 (XL, 51.1 x 41.3 mm), acero, esfera blanca con números romanos",
+   "referencia": "W20073X8",
+   "precio_justo_usd": 5600,
+   "interesante": false,
+   "nota": "Precio pedido de US$5984 por encima de la estimación de venta real para estado Fair; no cumple el umbral de 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$5984 por encima de la estimación de venta real para estado Fair; no cumple el umbral de 15 % por debajo. (justo 5600)"
  }
 ]
