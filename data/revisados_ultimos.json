@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-18T03:14:47.756690+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II \"Lefty Sprite\" in stainless steel",
-  "total": 20594.29,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206776409863",
-  "item_id": "v1|206776409863|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II \"Sprite\" (\"Lefty\") en acero con brazalete Jubilee",
-   "referencia": "126720VTNR",
-   "precio_justo_usd": 19500,
-   "interesante": false,
-   "nota": "Precio pedido ~5-6% por encima de una estimación conservadora del mercado secundario para este modelo en estado Good; no cumple el umbral del 15% de descuento."
-  },
-  "motivo": "triage: Precio pedido ~5-6% por encima de una estimación conservadora del mercado secundario para este modelo en estado Good; no cumple el umbral del 15% de descuento. (justo 19500)"
- },
- {
-  "fecha": "2026-12-18T03:14:47.756690+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II \"Bruce Wayne\" Oystersteel (126710GRNR-0004)",
   "total": 23500.0,
   "condicion": "Pre-owned - Excellent",
@@ -10965,5 +10948,22 @@
    "nota": "La esfera con diamantes puede ser de fábrica o aftermarket, lo que afecta mucho al valor; el título de '$13,000' no es un precio de mercado. Precio pedido solo ~14% por debajo de la estimación, sin margen suficiente."
   },
   "motivo": "triage: La esfera con diamantes puede ser de fábrica o aftermarket, lo que afecta mucho al valor; el título de '$13,000' no es un precio de mercado. Precio pedido solo ~14% por debajo de la estimación, sin margen suficiente. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-21T03:18:08.132009+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Heritage Chrono Blue 70330B Automatic 42mm Monte Carlo Full Set 2013",
+  "total": 4250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138021297675",
+  "item_id": "v1|138021297675|0",
+  "referencia": "70330B",
+  "mercado": {
+   "n": 5,
+   "p25": 4215,
+   "mediana": 4240
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 70330B)"
  }
 ]
