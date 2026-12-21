@@ -1,70 +1,6 @@
 [
  {
   "fecha": "2026-12-18T06:59:48.122319+00:00",
-  "marca": "Rolex",
-  "titulo": "Genuine Rolex 6517 Salmon Dial. WG and SS ROLEX Oyster Perpetual Date Watch",
-  "total": 2970.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257903148524",
-  "item_id": "v1|257903148524|0",
-  "referencia": "6517",
-  "mercado": {
-   "n": 21,
-   "p25": 3950,
-   "mediana": 4200
-  },
-  "ratio_mercado": 0.752,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2900,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto general bueno, con cristal rayado o fisurado, sin fotos de fondo de caja ni movimiento, y sin caja ni papeles"
-  },
-  "ratio_justo": 1.024,
-  "motivo": "precio normal segun revision (102 % del justo 2900)"
- },
- {
-  "fecha": "2026-12-18T06:59:48.122319+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Officer Trench Watch. W&D Sterling Silver WW1 Military Watch.",
-  "total": 4620.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257903148460",
-  "item_id": "v1|257903148460|0",
-  "triage": {
-   "modelo": "Rolex Officer Trench Watch (W&D, plata esterlina, WWI)",
-   "referencia": null,
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Modelo de trinchera temprano con firma W&D, pero estos relojes son muy falsificados y no se puede verificar la autenticidad desde la foto; el precio no supera el umbral del 15 % con esa incertidumbre."
-  },
-  "motivo": "triage: Modelo de trinchera temprano con firma W&D, pero estos relojes son muy falsificados y no se puede verificar la autenticidad desde la foto; el precio no supera el umbral del 15 % con esa incertidumbre. (justo 5500)"
- },
- {
-  "fecha": "2026-12-18T06:59:48.122319+00:00",
-  "marca": "Rolex",
-  "titulo": "Genuine Rolex 67230 Salmon Dial. Diamond ROLEX Oyster Perpetual Ladies Watch",
-  "total": 4620.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257903148464",
-  "item_id": "v1|257903148464|0",
-  "referencia": "67230",
-  "mercado": {
-   "n": 2,
-   "p25": 3359,
-   "mediana": 4180
-  },
-  "triage": {
-   "modelo": "Rolex Lady Oyster Perpetual 24 mm, esfera salmón, bisel con diamantes",
-   "referencia": "67230",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4620 muy por encima de lo que se vende realmente; el bisel con diamantes parece añadido y no sube el valor de la referencia."
-  },
-  "motivo": "triage: Precio pedido de US$4620 muy por encima de lo que se vende realmente; el bisel con diamantes parece añadido y no sube el valor de la referencia. (justo 3000)"
- },
- {
-  "fecha": "2026-12-18T06:59:48.122319+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph 79360N-0002 Pre-owned Box & Papers 2025",
   "total": 4480.0,
@@ -10959,5 +10895,56 @@
   },
   "ratio_mercado": 1.062,
   "motivo": "precio normal (106 % del cuartil bajo de 79733N)"
+ },
+ {
+  "fecha": "2026-12-21T15:48:37.245307+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date Two-Tone Black",
+  "total": 11200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366896967479",
+  "item_id": "v1|366896967479|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date two-tone (acero y oro amarillo 18k), bisel negro",
+   "referencia": "16613 (probable, según la imagen)",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido unos 14 % bajo la estimación; no alcanza el umbral del 15 %. Los bicolor son muy falsificados, así que verificar autenticidad, número de serie y estado antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 14 % bajo la estimación; no alcanza el umbral del 15 %. Los bicolor son muy falsificados, así que verificar autenticidad, número de serie y estado antes de comprar. (justo 13000)"
+ },
+ {
+  "fecha": "2026-12-21T15:48:37.245307+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ladies Datejust Oyster Perpetual Watch",
+  "total": 5100.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168941066130",
+  "item_id": "v1|168941066130|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero con bisel acanalado y esfera salmón con índices (brazalete jubilee)",
+   "referencia": "69174 o 79174 (probable, no verificable en la foto)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio pedido de US$5.100 supera en ~20 % el valor estimado de venta cerrada para este modelo en estado Good; sin caja, papeles ni número de serie visible."
+  },
+  "motivo": "triage: Precio pedido de US$5.100 supera en ~20 % el valor estimado de venta cerrada para este modelo en estado Good; sin caja, papeles ni número de serie visible. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-21T15:48:37.245307+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II 40mm 116710 Green Arrow Black Ceramic 2007",
+  "total": 13399.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147738660994",
+  "item_id": "v1|147738660994|0",
+  "referencia": "116710",
+  "mercado": {
+   "n": 46,
+   "p25": 12990,
+   "mediana": 13713
+  },
+  "ratio_mercado": 1.031,
+  "motivo": "precio normal (103 % del cuartil bajo de 116710)"
  }
 ]
