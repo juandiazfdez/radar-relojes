@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-18T19:45:50.060536+00:00",
   "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II \"Bruce Wayne\" 40mm 126710GRNR Jubilee (STICKERED)",
-  "total": 24515.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147735159674",
-  "item_id": "v1|147735159674|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 68,
-   "p25": 20985,
-   "mediana": 22231
-  },
-  "ratio_mercado": 1.168,
-  "motivo": "precio normal (117 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 40mm UNWORN 2026 Meteorite Black Index Oysterflex Wood 126515LN",
-  "total": 79900.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198877741046",
-  "item_id": "v1|198877741046|0",
-  "referencia": "126515LN",
-  "mercado": {
-   "n": 9,
-   "p25": 56195,
-   "mediana": 69500
-  },
-  "ratio_mercado": 1.422,
-  "motivo": "precio normal (142 % del cuartil bajo de 126515LN)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Daytona 40mm UNWORN 2026 Black Index Yellow Gold Oyster Wood 126508",
   "total": 63995.0,
   "condicion": "New with box and papers",
@@ -10933,5 +10899,45 @@
    "nota": "El título anuncia un Black Bay 26 con numeración baja, pero la foto no permite verificar la referencia ni el número de serie. Un Black Bay nuevo se mueve en torno a US$3.500-4.000 en el mercado gris, así que US$8.008 queda muy por encima salvo que sea una edición limitada documentada."
   },
   "motivo": "triage: El título anuncia un Black Bay 26 con numeración baja, pero la foto no permite verificar la referencia ni el número de serie. Un Black Bay nuevo se mueve en torno a US$3.500-4.000 en el mercado gris, así que US$8.008 queda muy por encima salvo que sea una edición limitada documentada. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-21T21:34:03.233366+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo 24mm 18k Yellow Gold W1018755 - 2014",
+  "total": 6495.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/117577315215",
+  "item_id": "v1|117577315215|0",
+  "referencia": "W1018755",
+  "mercado": {
+   "n": 4,
+   "p25": 6666,
+   "mediana": 6808
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo 24 mm, oro amarillo 18k, cuarzo, correa de cocodrilo negra (la foto coincide con la línea Tank, pero el listado no confirma el tamaño)",
+   "referencia": "W1018755",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido US$6495 está muy por encima del cierre típico para esta referencia de oro 18k usada con estado reacondicionado; la foto no permite confirmar el tamaño exacto."
+  },
+  "motivo": "triage: Precio pedido US$6495 está muy por encima del cierre típico para esta referencia de oro 18k usada con estado reacondicionado; la foto no permite confirmar el tamaño exacto. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-21T21:34:03.233366+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 'Black Bay 58' Blue Steel 39mm Watch Ref#79030B R$ 4700 (Box/Card)",
+  "total": 3549.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198884012919",
+  "item_id": "v1|198884012919|0",
+  "referencia": "79030B",
+  "mercado": {
+   "n": 17,
+   "p25": 3400,
+   "mediana": 3554
+  },
+  "ratio_mercado": 1.044,
+  "motivo": "precio normal (104 % del cuartil bajo de 79030B)"
  }
 ]
