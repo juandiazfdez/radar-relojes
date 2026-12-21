@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-18T15:00:30.919603+00:00",
-  "marca": "Rolex",
-  "titulo": "2023 Rolex Datejust 278278 31MM Green Floral 18K Yg President Box Paper",
-  "total": 42000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117573583502",
-  "item_id": "v1|117573583502|0",
-  "referencia": "278278",
-  "mercado": {
-   "n": 1,
-   "p25": 38949,
-   "mediana": 38949
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 mm, oro amarillo 18k, bisel acanalado, brazalete President, esfera verde con diamantes (floral)",
-   "referencia": "278278",
-   "precio_justo_usd": 28000,
-   "interesante": false,
-   "nota": "Precio pedido de US$42.000 muy por encima del mercado secundario para esta referencia y esfera; la esfera floral con diamantes da prima, pero no lo suficiente para cubrir ese precio."
-  },
-  "motivo": "triage: Precio pedido de US$42.000 muy por encima del mercado secundario para esta referencia y esfera; la esfera floral con diamantes da prima, pero no lo suficiente para cubrir ese precio. (justo 28000)"
- },
- {
-  "fecha": "2026-12-18T15:00:30.919603+00:00",
-  "marca": "Rolex",
-  "titulo": "1930s Rolex Standard Ladies Watch 14K Gold 1 CTW Diamond Bracelet 7.5\" Box",
-  "total": 2835.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138016149048",
-  "item_id": "v1|138016149048|0",
-  "triage": {
-   "modelo": "Rolex vintage de dama, caja de oro 14K tipo cojín con pulsera de eslabones con diamantes (año 1930s según el listado, no verificable en la foto)",
-   "referencia": null,
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido por encima del estimado. Oro 14K y diamantes aportan valor, pero la marca y la autenticidad no se confirman en la foto; hay que verificar firmas, movimiento y los diamantes antes de comprar."
-  },
-  "motivo": "triage: Precio pedido por encima del estimado. Oro 14K y diamantes aportan valor, pero la marca y la autenticidad no se confirman en la foto; hay que verificar firmas, movimiento y los diamantes antes de comprar. (justo 2600)"
- },
- {
-  "fecha": "2026-12-18T15:00:30.919603+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise 18k Yellow Gold & Steel Quartz Ladies Midsize Watch 2301",
   "total": 5650.0,
@@ -10945,5 +10905,45 @@
    "nota": "Precio pedido de US$5984 por encima de la estimación de venta real para estado Fair; no cumple el umbral de 15 % por debajo."
   },
   "motivo": "triage: Precio pedido de US$5984 por encima de la estimación de venta real para estado Fair; no cumple el umbral de 15 % por debajo. (justo 5600)"
+ },
+ {
+  "fecha": "2026-12-21T17:34:02.961425+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Ladies Rolex Oyster Perpetual Ref. 6509 18K Gold 25mm Watch Swiss",
+  "total": 3500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327519528993",
+  "item_id": "v1|327519528993|0",
+  "referencia": "6509",
+  "mercado": {
+   "n": 2,
+   "p25": 5000,
+   "mediana": 6510
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual dama vintage, bisel acanalado en oro",
+   "referencia": "6509",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta cerrada estimado para esta referencia en oro amarillo, con la condición indicada y sin verificar el material ni la autenticidad del movimiento."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para esta referencia en oro amarillo, con la condición indicada y sin verificar el material ni la autenticidad del movimiento. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-21T17:34:02.961425+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Monochrome 41mm Full Set",
+  "total": 4475.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940185155440",
+  "item_id": "v1|940185155440|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Monochrome (acero, bisel negro, esfera negra)",
+   "referencia": "M79840 (probable, según el título de 41 mm; confirmar con fotos del caso y las asas)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido de US$4475 por encima del mercado secundario para este modelo en estado excelente con caja y papeles; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$4475 por encima del mercado secundario para este modelo en estado excelente con caja y papeles; no hay descuento claro. (justo 3500)"
  }
 ]
