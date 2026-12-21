@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T06:59:48.122319+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph 79360N-0002 Pre-owned Box & Papers 2025",
-  "total": 4480.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138015422750",
-  "item_id": "v1|138015422750|0",
-  "referencia": "79360N-0002",
-  "mercado": {
-   "n": 66,
-   "p25": 4600,
-   "mediana": 4917
-  },
-  "ratio_mercado": 0.974,
-  "motivo": "precio normal (97 % del cuartil bajo de 79360N-0002)"
- },
- {
-  "fecha": "2026-12-18T06:59:48.122319+00:00",
-  "marca": "Tudor",
-  "titulo": "OS/NIB Tudor Date-Day 76213 Champagne Arabic Full Set",
-  "total": 3200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860243570280",
-  "item_id": "v1|860243570280|0",
-  "referencia": "76213",
-  "mercado": {
-   "n": 5,
-   "p25": 2940,
-   "mediana": 3039
-  },
-  "ratio_mercado": 1.088,
-  "motivo": "precio normal (109 % del cuartil bajo de 76213)"
- },
- {
-  "fecha": "2026-12-18T07:14:47.871497+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm – Ref. 16030 – Box, Papers & Original Sales Receipt",
-  "total": 6155.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820495793640",
-  "item_id": "v1|820495793640|0",
-  "referencia": "16030",
-  "mercado": {
-   "n": 4,
-   "p25": 710,
-   "mediana": 2445
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 36mm, bisel acanalado, esfera plateada, brazalete Jubilee de acero",
-   "referencia": "16030",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado."
-  },
-  "motivo": "triage: Ref. 16030 de la generación de los 80, con caja y papeles, en estado Good; el precio pedido de US$6155 supera el valor de venta cerrada estimado. (justo 5000)"
- },
- {
   "fecha": "2026-12-18T07:44:48.225433+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 41 Chocolate 126331 Index Two Tone Rose Gold Fluted Jubilee",
@@ -10946,5 +10889,56 @@
   },
   "ratio_mercado": 1.031,
   "motivo": "precio normal (103 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-12-21T16:03:36.834601+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date Automatic Stainless Steel 34 Watch",
+  "total": 3959.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267878570970",
+  "item_id": "v1|267878570970|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (no date, esfera plateada, bisel liso, brazalete Oyster de acero; aparenta ser de los años 60-70)",
+   "referencia": "1002 o 1005 (posible, según la imagen; no verificable)",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "El título dice 'Date', pero la esfera no muestra ventanilla de fecha, así que podría ser un modelo sin fecha. Sin fecha, el precio pedido de US$3959 está por encima del valor de mercado; con fecha (ref. 1500/1501) sería más razonable, pero hay que verificar la referencia y la autenticidad con fotos adicionales."
+  },
+  "motivo": "triage: El título dice 'Date', pero la esfera no muestra ventanilla de fecha, así que podría ser un modelo sin fecha. Sin fecha, el precio pedido de US$3959 está por encima del valor de mercado; con fecha (ref. 1500/1501) sería más razonable, pero hay que verificar la referencia y la autenticidad con fotos adicionales. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-21T16:03:36.834601+00:00",
+  "marca": "Rolex",
+  "titulo": "New 2026 Rolex Daytona Cosmograph 126500 LN White Panda Steel 40mm Box Papers",
+  "total": 37928.5,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960336994560",
+  "item_id": "v1|960336994560|0",
+  "referencia": "126500",
+  "mercado": {
+   "n": 32,
+   "p25": 33258,
+   "mediana": 36074
+  },
+  "ratio_mercado": 1.14,
+  "motivo": "precio normal (114 % del cuartil bajo de 126500)"
+ },
+ {
+  "fecha": "2026-12-21T16:03:36.834601+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha Seatimer Automatic Stainless Steel 40 Watch",
+  "total": 3540.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820509308987",
+  "item_id": "v1|820509308987|0",
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier Seatimer Automatic, acero, esfera plateada, 40 mm (identificación visual, sin confirmar)",
+   "referencia": "W31080M7 (probable; verificar caso y trasera)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$3,540 con envío queda ~4 % por encima de la estimación de venta cerrada para este modelo en estado Good; no cumple el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$3,540 con envío queda ~4 % por encima de la estimación de venta cerrada para este modelo en estado Good; no cumple el umbral del 15 %. (justo 3400)"
  }
 ]
