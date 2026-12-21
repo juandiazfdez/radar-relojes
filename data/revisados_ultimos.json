@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 28mm Silver Roman Steel & Yellow Gold 2014 W69007Z3",
-  "total": 4395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198877739102",
-  "item_id": "v1|198877739102|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 28 mm acero y oro amarillo, esfera plateada con números romanos",
-   "referencia": "W69007Z3",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado de usado para esta versión cuarzo bicolor de 28 mm; la referencia y el año de la publicación no se pueden verificar en la imagen."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado de usado para esta versión cuarzo bicolor de 28 mm; la referencia y el año de la publicación no se pueden verificar en la imagen. (justo 2600)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Small Silver Roman Steel & Yellow Gold W51007Q4",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198877739103",
-  "item_id": "v1|198877739103|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (small, cuarzo, acero y oro amarillo)",
-   "referencia": "W51007Q4",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4995 muy por encima del valor de venta real de esta referencia de cuarzo bicolor usada (aprox. US$1800-2600)."
-  },
-  "motivo": "triage: Precio pedido de US$4995 muy por encima del valor de venta real de esta referencia de cuarzo bicolor usada (aprox. US$1800-2600). (justo 2300)"
- },
- {
-  "fecha": "2026-12-18T19:45:50.060536+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthère Vendome Ladies Two Tone Watch 1057920 #28682",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287805495184",
-  "item_id": "v1|287805495184|0",
-  "triage": {
-   "modelo": "Cartier Panthère Vendôme Ladies, dos tonos (acero y oro amarillo), cuarzo",
-   "referencia": "1057920",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Reloj de dama de cuarzo bicolor usado; su precio de venta real ronda los US$2,400-2,800, y el pedido de US$4,995 está muy por encima."
-  },
-  "motivo": "triage: Reloj de dama de cuarzo bicolor usado; su precio de venta real ronda los US$2,400-2,800, y el pedido de US$4,995 está muy por encima. (justo 2600)"
- },
- {
   "fecha": "2026-12-18T20:00:50.221922+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex Sea-Dweller Deepsea James Cameron 136660 44mm Full Set",
@@ -10915,5 +10864,56 @@
    "nota": "Precio pedido de US$4,500 muy por encima de lo que se vende realmente este modelo bicolor de cuarzo usado (aprox. US$2,500-3,200); no es oportunidad."
   },
   "motivo": "triage: Precio pedido de US$4,500 muy por encima de lo que se vende realmente este modelo bicolor de cuarzo usado (aprox. US$2,500-3,200); no es oportunidad. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-21T22:19:15.970370+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 31 Midsize Steel Pink Hour Markers Watch 177200 Box Card",
+  "total": 7500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336954236102",
+  "item_id": "v1|336954236102|0",
+  "referencia": "177200",
+  "mercado": {
+   "n": 12,
+   "p25": 7290,
+   "mediana": 8499
+  },
+  "ratio_mercado": 1.029,
+  "motivo": "precio normal (103 % del cuartil bajo de 177200)"
+ },
+ {
+  "fecha": "2026-12-21T22:19:15.970370+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 42mm Black 226570 12/2023",
+  "total": 10750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920280356481",
+  "item_id": "v1|920280356481|0",
+  "referencia": "226570",
+  "mercado": {
+   "n": 32,
+   "p25": 11675,
+   "mediana": 12333
+  },
+  "ratio_mercado": 0.921,
+  "motivo": "precio normal (92 % del cuartil bajo de 226570)"
+ },
+ {
+  "fecha": "2026-12-21T22:19:15.970370+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT S&G Steel Gold Capped Auto 41mm Brown Black Watch 79833MN",
+  "total": 5450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900187603764",
+  "item_id": "v1|900187603764|0",
+  "referencia": "79833MN",
+  "mercado": {
+   "n": 12,
+   "p25": 4100,
+   "mediana": 4875
+  },
+  "ratio_mercado": 1.329,
+  "motivo": "precio normal (133 % del cuartil bajo de 79833MN)"
  }
 ]
