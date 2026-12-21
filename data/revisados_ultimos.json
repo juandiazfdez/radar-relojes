@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T05:44:48.197473+00:00",
-  "marca": "Cartier",
-  "titulo": "Brand New Warrantied Cartier Panthere Watches Women WSPN0015",
-  "total": 4627.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147734335860",
-  "item_id": "v1|147734335860|0",
-  "referencia": "WSPN0015",
-  "mercado": {
-   "n": 4,
-   "p25": 5600,
-   "mediana": 5900
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier (talla mediana, cuarzo, brazalete de eslabones, con detalles dorados según la foto)",
-   "referencia": "WSPN0015 (según el título, no verificable en la imagen)",
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Precio muy por debajo del mercado gris para un Panthère nuevo con caja y papeles; el descuento es demasiado grande para ser real. Alto riesgo de réplica o listado engañoso."
-  },
-  "motivo": "triage: Precio muy por debajo del mercado gris para un Panthère nuevo con caja y papeles; el descuento es demasiado grande para ser real. Alto riesgo de réplica o listado engañoso. (justo 5500)"
- },
- {
   "fecha": "2026-12-18T05:59:47.844145+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthere Cougar 887907 Factory Diamond 26mm 18K Gold Watch",
@@ -10953,5 +10930,22 @@
   },
   "ratio_mercado": 1.291,
   "motivo": "precio normal (129 % del cuartil bajo de 16233)"
+ },
+ {
+  "fecha": "2026-12-21T14:03:37.298522+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Collector Rolex President Day Date 18078 36mm Bark Finish 18k Gold",
+  "total": 25500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267878485060",
+  "item_id": "v1|267878485060|0",
+  "referencia": "18078",
+  "mercado": {
+   "n": 21,
+   "p25": 16314,
+   "mediana": 18039
+  },
+  "ratio_mercado": 1.563,
+  "motivo": "precio normal (156 % del cuartil bajo de 18078)"
  }
 ]
