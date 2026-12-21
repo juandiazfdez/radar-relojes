@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T03:14:47.756690+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR STAINLESS STEEL BLACK BAY 54 M79000N BOX & PAPERS 2025",
-  "total": 3860.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960324920862",
-  "item_id": "v1|960324920862|0",
-  "referencia": "M79000N",
-  "mercado": {
-   "n": 2,
-   "p25": 3700,
-   "mediana": 3900
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54 (esfera negra, acero)",
-   "referencia": "M79000N",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$3860 con envío supera el retail aproximado y el mercado secundario para caja y papeles 2025; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$3860 con envío supera el retail aproximado y el mercado secundario para caja y papeles 2025; no hay descuento. (justo 3200)"
- },
- {
-  "fecha": "2026-12-18T03:14:47.756690+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Prince Date+Day 36mm Original 1995",
-  "total": 2702.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267875534008",
-  "item_id": "v1|267875534008|0",
-  "triage": {
-   "modelo": "Tudor Oyster Prince Date (el listado dice Date+Day; en la foto solo se ve la ventana de fecha)",
-   "referencia": null,
-   "precio_justo_usd": 1900,
-   "interesante": false,
-   "nota": "Acero, esfera plateada, 1995, estado bueno. Precio pedido de US$2703 por encima del valor de venta estimado; la foto no confirma la ventana de día."
-  },
-  "motivo": "triage: Acero, esfera plateada, 1995, estado bueno. Precio pedido de US$2703 por encima del valor de venta estimado; la foto no confirma la ventana de día. (justo 1900)"
- },
- {
-  "fecha": "2026-12-18T03:29:48.054970+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Large ref W20073X8 .  2017 Box and Papers",
-  "total": 6199.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820495239897",
-  "item_id": "v1|820495239897|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 Large (acero, esfera plateada, números romanos, correa de cuero negra)",
-   "referencia": "W20073X8",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido de 6199 US$ está por encima de la estimación de venta cerrada para esta referencia en acero con caja y papeles; no alcanza el umbral del 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido de 6199 US$ está por encima de la estimación de venta cerrada para esta referencia en acero con caja y papeles; no alcanza el umbral del 15 % por debajo. (justo 5800)"
- },
- {
   "fecha": "2026-12-18T03:29:48.054970+00:00",
   "marca": "Tudor",
   "titulo": "2017 Tudor Pelagos Titanium Blue 25600TB Full Set",
@@ -10959,5 +10902,56 @@
    "nota": "Precio pedido de US$4480 está por encima del precio de mercado gris para esta referencia actual; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$4480 está por encima del precio de mercado gris para esta referencia actual; no es una oportunidad. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-21T04:18:08.595391+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 CARD ROLEX OYSTER PERPETUAL 277200 31MM LAVENDER STAINLESS STEEL WATCH",
+  "total": 9990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801066789559",
+  "item_id": "v1|801066789559|0",
+  "referencia": "277200",
+  "mercado": {
+   "n": 22,
+   "p25": 8529,
+   "mediana": 11598
+  },
+  "ratio_mercado": 1.171,
+  "motivo": "precio normal (117 % del cuartil bajo de 277200)"
+ },
+ {
+  "fecha": "2026-12-21T04:18:08.595391+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX DATEJUST 1625 TURN-O-GRAPH THUNDERBIRD GRAY 18K WHITE GOLD STEEL WATCH",
+  "total": 6990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880224596319",
+  "item_id": "v1|880224596319|0",
+  "triage": {
+   "modelo": "Rolex Datejust Turn-O-Graph (Thunderbird) acero y oro blanco de 36 mm, esfera gris",
+   "referencia": "1625 (posible 16264, según confirmar el bisel y el año)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido de 6990 USD por encima de lo estimado; la referencia y el año exactos cambian mucho el valor, así que hay que verificar el número de referencia y el bisel."
+  },
+  "motivo": "triage: Precio pedido de 6990 USD por encima de lo estimado; la referencia y el año exactos cambian mucho el valor, así que hay que verificar el número de referencia y el bisel. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-21T04:18:08.595391+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 XL W20072X7 18K Gold Steel Automatic Box & Papers",
+  "total": 5195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237263430781",
+  "item_id": "v1|237263430781|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 XL (acero y oro amarillo de 18K, automático)",
+   "referencia": "W20072X7",
+   "precio_justo_usd": 5900,
+   "interesante": false,
+   "nota": "Esfera blanca con números romanos y bisel con tornillos dorados, consistente con la referencia. Con caja y papeles, un precio de US$5,195 queda unos 12 % bajo el estimado, por debajo del umbral del 15 %. Verificar autenticidad y estado."
+  },
+  "motivo": "triage: Esfera blanca con números romanos y bisel con tornillos dorados, consistente con la referencia. Con caja y papeles, un precio de US$5,195 queda unos 12 % bajo el estimado, por debajo del umbral del 15 %. Verificar autenticidad y estado. (justo 5900)"
  }
 ]
