@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T03:44:48.359508+00:00",
-  "marca": "Rolex",
-  "titulo": "2017 Rolex Submariner Date 116610LN Full Set",
-  "total": 11995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138015217550",
-  "item_id": "v1|138015217550|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 64,
-   "p25": 12560,
-   "mediana": 13100
-  },
-  "ratio_mercado": 0.955,
-  "motivo": "precio normal (96 % del cuartil bajo de 116610LN)"
- },
- {
-  "fecha": "2026-12-18T03:44:48.359508+00:00",
-  "marca": "Rolex",
-  "titulo": "2016 Rolex GMT-Master II Green Arrow 116710LN Black Full Set",
-  "total": 13495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138015209607",
-  "item_id": "v1|138015209607|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 43,
-   "p25": 13799,
-   "mediana": 14699
-  },
-  "ratio_mercado": 0.978,
-  "motivo": "precio normal (98 % del cuartil bajo de 116710LN)"
- },
- {
   "fecha": "2026-12-18T03:59:47.718838+00:00",
   "marca": "Rolex",
   "titulo": "1999 Rolex Explorer II White Polar 16570 2023 RSC Overhaul Full Set",
@@ -10959,5 +10925,45 @@
    "nota": "Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-21T07:18:21.852108+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner",
+  "total": 21995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237263718486",
+  "item_id": "v1|237263718486|0",
+  "triage": {
+   "modelo": "Rolex Submariner (generación y referencia no indicadas)",
+   "referencia": null,
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Título sin referencia ni año; el precio justo varía mucho según la referencia (de unos 8.000 a más de 14.000 USD en acero). Con US$21.995 queda por encima del valor estimado, y el listado es demasiado vago para verificarlo."
+  },
+  "motivo": "triage: Título sin referencia ni año; el precio justo varía mucho según la referencia (de unos 8.000 a más de 14.000 USD en acero). Con US$21.995 queda por encima del valor estimado, y el listado es demasiado vago para verificarlo. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-21T07:18:21.852108+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier W7100056 Calibre de Cartier Diver Watch",
+  "total": 3939.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407447358569",
+  "item_id": "v1|407447358569|0",
+  "referencia": "W7100056",
+  "mercado": {
+   "n": 1,
+   "p25": 5900,
+   "mediana": 5900
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver 42 mm (acero, esfera negra, caucho, automático)",
+   "referencia": "W7100056",
+   "precio_justo_usd": 5600,
+   "interesante": false,
+   "nota": "Precio ~30% bajo el mercado de venta cerrada para esta referencia; tan bajo que sugiere posible replica o listado engañoso. Verificar papeles, caja, número de serie y autenticación profesional antes de comprar."
+  },
+  "motivo": "triage: Precio ~30% bajo el mercado de venta cerrada para esta referencia; tan bajo que sugiere posible replica o listado engañoso. Verificar papeles, caja, número de serie y autenticación profesional antes de comprar. (justo 5600)"
  }
 ]
