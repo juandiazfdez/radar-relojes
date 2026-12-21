@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T03:29:48.054970+00:00",
-  "marca": "Tudor",
-  "titulo": "2017 Tudor Pelagos Titanium Blue 25600TB Full Set",
-  "total": 3995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138015200330",
-  "item_id": "v1|138015200330|0",
-  "referencia": "25600TB",
-  "mercado": {
-   "n": 8,
-   "p25": 4395,
-   "mediana": 4500
-  },
-  "ratio_mercado": 0.909,
-  "motivo": "precio normal (91 % del cuartil bajo de 25600TB)"
- },
- {
   "fecha": "2026-12-18T03:44:48.359508+00:00",
   "marca": "Rolex",
   "titulo": "2017 Rolex Submariner Date 116610LN Full Set",
@@ -10953,5 +10936,28 @@
    "nota": "Esfera blanca con números romanos y bisel con tornillos dorados, consistente con la referencia. Con caja y papeles, un precio de US$5,195 queda unos 12 % bajo el estimado, por debajo del umbral del 15 %. Verificar autenticidad y estado."
   },
   "motivo": "triage: Esfera blanca con números romanos y bisel con tornillos dorados, consistente con la referencia. Con caja y papeles, un precio de US$5,195 queda unos 12 % bajo el estimado, por debajo del umbral del 15 %. Verificar autenticidad y estado. (justo 5900)"
+ },
+ {
+  "fecha": "2026-12-21T06:33:22.423437+00:00",
+  "marca": "Tudor",
+  "titulo": "MINT Full Set Tudor Prince Date Day 76200 Black Arabic 36mm",
+  "total": 2895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366896221640",
+  "item_id": "v1|366896221640|0",
+  "referencia": "76200",
+  "mercado": {
+   "n": 4,
+   "p25": 3450,
+   "mediana": 4560
+  },
+  "triage": {
+   "modelo": "Tudor Prince Date Day (esfera negra, números arábigos, bracelete Jubilee)",
+   "referencia": "76200",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro. (justo 2400)"
  }
 ]
