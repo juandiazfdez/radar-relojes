@@ -1,120 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T16:45:31.192261+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 116619 UNWORN Submariner 40mm White Gold Blue 2020 DISCONTINUED #RL173",
-  "total": 63235.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206777531018",
-  "item_id": "v1|206777531018|0",
-  "referencia": "116619",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date 40 mm, oro blanco, bisel y esfera azules",
-   "referencia": "116619LB",
-   "precio_justo_usd": 52000,
-   "interesante": false,
-   "nota": "Referencia descatalogada, nueva con cajas y papeles; el precio pedido de US$63,235 supera el mercado secundario estimado."
-  },
-  "motivo": "triage: Referencia descatalogada, nueva con cajas y papeles; el precio pedido de US$63,235 supera el mercado secundario estimado. (justo 52000)"
- },
- {
-  "fecha": "2026-12-18T17:00:30.826538+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona. 20265yr. 126500LN",
-  "total": 29499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820497339672",
-  "item_id": "v1|820497339672|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 17,
-   "p25": 34500,
-   "mediana": 37750
-  },
-  "ratio_mercado": 0.855,
-  "motivo": "precio normal (86 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-18T17:00:30.826538+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Factory Champagne Diamond Yellow Gold/Steel Jubilee 36mm Box/Apr",
-  "total": 7620.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336948436833",
-  "item_id": "v1|336948436833|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36mm acero y oro amarillo, bisel acanalado, esfera champán con diamantes, brazalete Jubilee",
-   "referencia": "16233 (probable)",
-   "precio_justo_usd": 8300,
-   "interesante": false,
-   "nota": "Precio cercano al mercado; la esfera con diamantes exige verificar que sea factory y no un redial, y el descuento es menor al 15 %."
-  },
-  "motivo": "triage: Precio cercano al mercado; la esfera con diamantes exige verificar que sea factory y no un redial, y el descuento es menor al 15 %. (justo 8300)"
- },
- {
-  "fecha": "2026-12-18T17:00:30.826538+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex black sub date 126610LN - Feb 2026",
-  "total": 15000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168935864436",
-  "item_id": "v1|168935864436|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 80,
-   "p25": 14264,
-   "mediana": 14898
-  },
-  "ratio_mercado": 1.052,
-  "motivo": "precio normal (105 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-12-18T17:00:30.826538+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu Automatic - Steel Bracelet - 42mm",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147735014971",
-  "item_id": "v1|147735014971|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu Automatic 42 mm, acero con brazalete",
-   "referencia": "WSBB0002 (probable; confirmar con serie y año)",
-   "precio_justo_usd": 5800,
-   "interesante": true,
-   "nota": "Precio pedido ~31% bajo el valor estimado de venta cerrada; verificar autenticidad, papeles, caja y número de serie antes de comprar."
-  },
-  "referencia": null,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 5000,
-   "riesgo_autenticidad": "alto",
-   "estado": "Aspecto limpio, pero con caja y tarjeta genéricas y señales de posible réplica"
-  },
-  "motivo": "Claude descarto: La caja no parece de Cartier. Es una caja negra genérica de símil piel con interior color camel y sin logo, del tipo que se usa con réplicas o relojes sueltos. Las cajas Cartier originales son rojas o negras con logotipo y almohadilla específica.; La tarjeta que cuelga del brazalete es genérica, con texto tipo 'If any part of this card is damaged, missing or altered, the information herein shall be invalid'. No muestra marca Cartier, número de serie ni sello de dealer autorizado, y es una señal típica de réplica."
- },
- {
-  "fecha": "2026-12-18T17:00:30.826538+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 36 New Model Light Blue M2836C1A0-0106",
-  "total": 2950.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900180079636",
-  "item_id": "v1|900180079636|0",
-  "triage": {
-   "modelo": "Tudor Royal 36 (nuevo modelo) esfera azul claro, brazalete de acero",
-   "referencia": "M2836C1A0-0106 (no verificada; la referencia en la imagen no es legible con certeza)",
-   "precio_justo_usd": 2700,
-   "interesante": false,
-   "nota": "Reloj de producción reciente, usado en excelente estado; el gris/secundario ronda 2.600-2.900 USD, así que 2.950 USD con envío no está por debajo del mercado. Confirmar referencia, tamaño y si incluye caja y papeles."
-  },
-  "motivo": "triage: Reloj de producción reciente, usado en excelente estado; el gris/secundario ronda 2.600-2.900 USD, así que 2.950 USD con envío no está por debajo del mercado. Confirmar referencia, tamaño y si incluye caja y papeles. (justo 2700)"
- },
- {
   "fecha": "2026-12-18T17:00:30.826538+00:00",
   "marca": "Tudor",
   "titulo": "💥Tudor HERITAGE ADVISOR ALARM Watch Titanium FULL SET REF M79620TN 42mm 💥",
@@ -10934,5 +10819,125 @@
    "nota": "Precio pedido por encima del valor estimado de mercado para un 2024 con caja y papeles; no cumple el umbral del 15%."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado de mercado para un 2024 con caja y papeles; no cumple el umbral del 15%. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date Steel Watch 116610LN",
+  "total": 14392.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960337406028",
+  "item_id": "v1|960337406028|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 63,
+   "p25": 12455,
+   "mediana": 12999
+  },
+  "ratio_mercado": 1.156,
+  "motivo": "precio normal (116 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Ref 1630 UNPOLISHED Preowned",
+  "total": 8900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138022671010",
+  "item_id": "v1|138022671010|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm bicolor (acero y oro amarillo) con bisel acanalado, esfera champán y brazalete Jubilee",
+   "referencia": "1630",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido por encima de lo que se vende este bicolor 1630 en estado Good; la condición 'unpolished' suma valor, pero no lo suficiente para un descuento del 15 %."
+  },
+  "motivo": "triage: Precio pedido por encima de lo que se vende este bicolor 1630 en estado Good; la condición 'unpolished' suma valor, pero no lo suficiente para un descuento del 15 %. (justo 7000)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Large \"2025\" WSSA0071 / 4072",
+  "total": 8200.84,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237264876567",
+  "item_id": "v1|237264876567|0",
+  "referencia": "WSSA0071",
+  "mercado": {
+   "n": 4,
+   "p25": 7919,
+   "mediana": 8060
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (acero, esfera azul, brazalete integrado)",
+   "referencia": "WSSA0071",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario para un Santos Large de acero usado en buen estado; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario para un Santos Large de acero usado en buen estado; no hay descuento claro. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos-Dumont Small WSSA0023",
+  "total": 3899.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168941279136",
+  "item_id": "v1|168941279136|0",
+  "referencia": "WSSA0023",
+  "mercado": {
+   "n": 1,
+   "p25": 5295,
+   "mediana": 5295
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont Small (esfera de numeros romanos, caja cuadrada de acero, correa de piel negra)",
+   "referencia": "WSSA0023",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Precio pedido de US$3899 queda por encima del valor de reventa estimado para un Santos-Dumont pequeno de acero usado en buen estado; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$3899 queda por encima del valor de reventa estimado para un Santos-Dumont pequeno de acero usado en buen estado; no hay descuento suficiente. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank WSTA0030",
+  "total": 2800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920276593296",
+  "item_id": "v1|920276593296|0",
+  "referencia": "WSTA0030",
+  "mercado": {
+   "n": 2,
+   "p25": 3149,
+   "mediana": 3217
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo (Tank Louis Cartier simplificado), caja de acero, esfera plateada con números romanos, correa de piel azul",
+   "referencia": "WSTA0030",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Tank Solo de acero de cuarzo, usada en buen estado. El precio de US$2800 con envío está por encima del precio de venta cerrada estimado para este modelo."
+  },
+  "motivo": "triage: Tank Solo de acero de cuarzo, usada en buen estado. El precio de US$2800 con envío está por encima del precio de venta cerrada estimado para este modelo. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-21T18:49:03.142583+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Pelagos Titanium Black 39mm Auto 25407N In-house Bracelet",
+  "total": 4214.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960337399551",
+  "item_id": "v1|960337399551|0",
+  "referencia": "25407N",
+  "mercado": {
+   "n": 10,
+   "p25": 4590,
+   "mediana": 4724
+  },
+  "ratio_mercado": 0.918,
+  "motivo": "precio normal (92 % del cuartil bajo de 25407N)"
  }
 ]
