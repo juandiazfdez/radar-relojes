@@ -15895,9 +15895,14 @@
   "n": 0
  },
  "Cartier WSNM0005|usado": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-21",
   "consulta": "Cartier WSNM0005",
-  "n": 0
+  "n": 1,
+  "mediana": 7180,
+  "p25": 7180,
+  "p75": 7180,
+  "min": 7180,
+  "max": 7180
  },
  "Cartier W6800251|usado": {
   "fecha": "2026-12-01",
@@ -26043,5 +26048,15 @@
   "fecha": "2026-12-21",
   "consulta": "Cartier 3064",
   "n": 0
+ },
+ "Cartier 1776|usado": {
+  "fecha": "2026-12-21",
+  "consulta": "Cartier 1776",
+  "n": 1,
+  "mediana": 13445,
+  "p25": 13445,
+  "p75": 13445,
+  "min": 13445,
+  "max": 13445
  }
 }
