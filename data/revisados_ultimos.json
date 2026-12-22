@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T22:15:50.311600+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Rotonde de Cartier W1556368 | Mint Condition Full Set Box & Papers",
-  "total": 6195.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227668255994",
-  "item_id": "v1|227668255994|0",
-  "referencia": "W1556368",
-  "mercado": {
-   "n": 3,
-   "p25": 5355,
-   "mediana": 5500
-  },
-  "triage": {
-   "modelo": "Cartier Rotonde de Cartier Grand Date Moon Phase (acero, esfera plateada, fecha grande y fase lunar)",
-   "referencia": "W1556368",
-   "precio_justo_usd": 7200,
-   "interesante": false,
-   "nota": "Precio pedido unos 14% por debajo de la venta real estimada para acero con caja y papeles; no cumple el umbral del 15%. Estado y papeles sin verificar desde la foto."
-  },
-  "motivo": "triage: Precio pedido unos 14% por debajo de la venta real estimada para acero con caja y papeles; no cumple el umbral del 15%. Estado y papeles sin verificar desde la foto. (justo 7200)"
- },
- {
-  "fecha": "2026-12-18T22:15:50.311600+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 - 79000N - Pre owned - Full Kit",
-  "total": 3760.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366891449720",
-  "item_id": "v1|366891449720|0",
-  "referencia": "79000N",
-  "mercado": {
-   "n": 5,
-   "p25": 3860,
-   "mediana": 3899
-  },
-  "ratio_mercado": 0.974,
-  "motivo": "precio normal (97 % del cuartil bajo de 79000N)"
- },
- {
-  "fecha": "2026-12-18T22:30:50.372424+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oysterquartz President Day-Date Yellow Gold Diamond Mens Watch 19018",
-  "total": 25140.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336948911618",
-  "item_id": "v1|336948911618|0",
-  "referencia": "19018",
-  "mercado": {
-   "n": 14,
-   "p25": 21098,
-   "mediana": 23314
-  },
-  "ratio_mercado": 1.192,
-  "motivo": "precio normal (119 % del cuartil bajo de 19018)"
- },
- {
   "fecha": "2026-12-18T22:30:50.372424+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Air-King 34mm SS 14000",
@@ -10902,5 +10845,68 @@
   },
   "ratio_mercado": 1.813,
   "motivo": "precio normal (181 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-22T09:04:45.735191+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 Automatic Diamond Ladies Watch 278384GYRDJ",
+  "total": 19425.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960339301103",
+  "item_id": "v1|960339301103|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero y oro blanco, bisel de diamantes, esfera chocolate con numerales romanos y brazalete jubilee",
+   "referencia": "278384RBR (probable, no verificada; el sufijo \"GYRDJ\" del título no es una referencia Rolex estándar)",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Precio pedido de US$19,425 por encima de lo que se cierra en el mercado secundario para esta configuración nueva; la referencia del título no coincide con el formato Rolex, conviene verificarla."
+  },
+  "motivo": "triage: Precio pedido de US$19,425 por encima de lo que se cierra en el mercado secundario para esta configuración nueva; la referencia del título no coincide con el formato Rolex, conviene verificarla. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-22T09:04:45.735191+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Automatic Chronometer Diamond Men's Watch 126301MDO",
+  "total": 20081.25,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801071010342",
+  "item_id": "v1|801071010342|0",
+  "referencia": "126301MDO",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 Oystersteel y Everose, bisel liso, esfera de nácar con diamantes",
+   "referencia": "126301",
+   "precio_justo_usd": 17000,
+   "interesante": false,
+   "nota": "Precio pedido US$20.081 muy por encima del valor de venta real (aprox. US$16.000-18.000 nuevo con caja y papeles); no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido US$20.081 muy por encima del valor de venta real (aprox. US$16.000-18.000 nuevo con caja y papeles); no es una oportunidad. (justo 17000)"
+ },
+ {
+  "fecha": "2026-12-22T09:04:45.735191+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu Diamond Ladies 28 mm Watch W4BB0015",
+  "total": 12810.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801071010490",
+  "item_id": "v1|801071010490|0",
+  "referencia": "W4BB0015",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 28 mm, acero con bisel de diamantes, esfera plateada",
+   "referencia": "W4BB0015",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido de US$12.810 muy por encima del mercado secundario para un modelo nuevo con caja y papeles, que ronda los US$6.000 o menos."
+  },
+  "motivo": "triage: Precio pedido de US$12.810 muy por encima del mercado secundario para un modelo nuevo con caja y papeles, que ronda los US$6.000 o menos. (justo 6000)"
  }
 ]
