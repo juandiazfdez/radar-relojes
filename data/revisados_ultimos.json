@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T20:45:50.653340+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Pelagos FXD Alinghi Red Bull Racing Auto 42mm 25707KN Watch Box & Papers",
-  "total": 3400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257904169828",
-  "item_id": "v1|257904169828|0",
-  "referencia": "25707KN",
-  "mercado": {
-   "n": 5,
-   "p25": 3395,
-   "mediana": 3500
-  },
-  "ratio_mercado": 1.001,
-  "motivo": "precio normal (100 % del cuartil bajo de 25707KN)"
- },
- {
   "fecha": "2026-12-18T21:00:50.607713+00:00",
   "marca": "Rolex",
   "titulo": "1980 Rolex Datejust Presidential AM Black Diamond 26mm 18K Yellow Gold 6917",
@@ -10921,5 +10904,29 @@
    "nota": "La 1500 de 1973 en estado Fair vale mucho menos que US$14,000 aunque sea oro macizo; en acero o bicolor ronda US$4,000-7,000. El título de oro de 14k no se aprecia en la foto y debe verificarse."
   },
   "motivo": "triage: La 1500 de 1973 en estado Fair vale mucho menos que US$14,000 aunque sea oro macizo; en acero o bicolor ronda US$4,000-7,000. El título de oro de 14k no se aprecia en la foto y debe verificarse. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-22T00:34:16.155319+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36mm, 16220, Steel, Black Dial, Oyster Bracelet 1999",
+  "total": 4900.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/117577479437",
+  "item_id": "v1|117577479437|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 36,
+   "p25": 5999,
+   "mediana": 6687
+  },
+  "ratio_mercado": 0.817,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 4800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Desgaste visible en broche y brazalete, probablemente estirado; fondo de caja rayado; sin historial de servicio; caja y accesorios originales sin papeles"
+  },
+  "ratio_justo": 1.021,
+  "motivo": "precio normal segun revision (102 % del justo 4800)"
  }
 ]
