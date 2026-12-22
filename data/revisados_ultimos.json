@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T05:31:01.817348+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 1501 Engine Turned Vintage With Service Box & Papers",
-  "total": 3650.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206778743255",
-  "item_id": "v1|206778743255|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (vintage, esfera plateada, brazalete Oyster)",
-   "referencia": "1501",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Precio ~13% bajo el estimado con caja y papeles, sin alcanzar el umbral del 15%. El título menciona bisel 'engine turned', que no es típico del 1501, así que hay que verificar referencia, año y bisel antes de comprar."
-  },
-  "motivo": "triage: Precio ~13% bajo el estimado con caja y papeles, sin alcanzar el umbral del 15%. El título menciona bisel 'engine turned', que no es típico del 1501, así que hay que verificar referencia, año y bisel antes de comprar. (justo 4200)"
- },
- {
-  "fecha": "2026-12-19T05:31:01.817348+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Medium WSSA0029 Full Set 2023",
-  "total": 7350.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/920267809219",
-  "item_id": "v1|920267809219|0",
-  "referencia": "WSSA0029",
-  "mercado": {
-   "n": 8,
-   "p25": 7450,
-   "mediana": 7498
-  },
-  "ratio_mercado": 0.987,
-  "motivo": "precio normal (99 % del cuartil bajo de WSSA0029)"
- },
- {
-  "fecha": "2026-12-19T05:46:01.864974+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust II \"2017\" 116300",
-  "total": 9931.24,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336949472746",
-  "item_id": "v1|336949472746|0",
-  "referencia": "116300",
-  "mercado": {
-   "n": 35,
-   "p25": 9500,
-   "mediana": 10500
-  },
-  "ratio_mercado": 1.045,
-  "motivo": "precio normal (105 % del cuartil bajo de 116300)"
- },
- {
-  "fecha": "2026-12-19T05:46:01.864974+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master II \"2017\" 116710LN",
-  "total": 14473.54,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336949472423",
-  "item_id": "v1|336949472423|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 39,
-   "p25": 13495,
-   "mediana": 14200
-  },
-  "ratio_mercado": 1.073,
-  "motivo": "precio normal (107 % del cuartil bajo de 116710LN)"
- },
- {
   "fecha": "2026-12-19T06:01:02.313619+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise Chronoflex Stainless Steel Quartz Chronograph Roman 2303",
@@ -10909,5 +10841,79 @@
    "nota": "Precio pedido de US$3000 está unos 9 % por debajo del valor estimado de mercado para un BB36 de acero usado con documentación completa; no cumple el umbral del 15 %. La referencia exacta no se distingue en la foto."
   },
   "motivo": "triage: Precio pedido de US$3000 está unos 9 % por debajo del valor estimado de mercado para un BB36 de acero usado con documentación completa; no cumple el umbral del 15 %. La referencia exacta no se distingue en la foto. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-22T17:05:20.405569+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Datejust 16030 Black 36mm Steel Engine Turned Jubilee Watch",
+  "total": 5093.82,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900189867545",
+  "item_id": "v1|900189867545|0",
+  "referencia": "16030",
+  "mercado": {
+   "n": 3,
+   "p25": 660,
+   "mediana": 710
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm acero con bisel estriado, esfera negra y brazalete Jubilee",
+   "referencia": "16030",
+   "precio_justo_usd": 4900,
+   "interesante": false,
+   "nota": "Referencia 16030 de los años 80 a 90, en buen estado. El precio pedido de US$5094 con envío queda por encima del valor de venta cerrada estimado, así que no es una oportunidad."
+  },
+  "motivo": "triage: Referencia 16030 de los años 80 a 90, en buen estado. El precio pedido de US$5094 con envío queda por encima del valor de venta cerrada estimado, así que no es una oportunidad. (justo 4900)"
+ },
+ {
+  "fecha": "2026-12-22T17:05:20.405569+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 40 224270 40mm Stainless Steel B&P 2023",
+  "total": 9995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840242202753",
+  "item_id": "v1|840242202753|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 16,
+   "p25": 9369,
+   "mediana": 10017
+  },
+  "ratio_mercado": 1.067,
+  "motivo": "precio normal (107 % del cuartil bajo de 224270)"
+ },
+ {
+  "fecha": "2026-12-22T17:05:20.405569+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sky-Dweller 326934 Blue 42mm Stainless Steel 18k Fluted Jubilee Watch",
+  "total": 21607.88,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267879487418",
+  "item_id": "v1|267879487418|0",
+  "triage": {
+   "modelo": "Rolex Sky-Dweller, esfera azul, bisel acanalado en oro blanco, brazalete Jubilee de acero y oro blanco, 42 mm",
+   "referencia": "326934",
+   "precio_justo_usd": 33000,
+   "interesante": false,
+   "nota": "Precio pedido muy por debajo del mercado para esta referencia; sospecha de réplica o listado engañoso, verificar autenticidad antes de cualquier compra."
+  },
+  "motivo": "triage: Precio pedido muy por debajo del mercado para esta referencia; sospecha de réplica o listado engañoso, verificar autenticidad antes de cualquier compra. (justo 33000)"
+ },
+ {
+  "fecha": "2026-12-22T17:05:20.405569+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Datejust 36, 16233, Steel & Yellow Gold, Champagne Dial, Jubile...",
+  "total": 8220.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/366899069074",
+  "item_id": "v1|366899069074|0",
+  "referencia": "16233",
+  "mercado": {
+   "n": 23,
+   "p25": 5695,
+   "mediana": 6170
+  },
+  "ratio_mercado": 1.443,
+  "motivo": "precio normal (144 % del cuartil bajo de 16233)"
  }
 ]
