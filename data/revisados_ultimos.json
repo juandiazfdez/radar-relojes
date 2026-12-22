@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T21:45:50.123126+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 38mm Pasha 2378 Automatic Open Skeleton Back Date Indicator",
-  "total": 2900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257904234265",
-  "item_id": "v1|257904234265|0",
-  "referencia": "2378",
-  "mercado": {
-   "n": 4,
-   "p25": 2900,
-   "mediana": 3100
-  },
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier 38 mm automático, acero, esfera blanca",
-   "referencia": "2378 (según título; no verificable en la foto)",
-   "precio_justo_usd": 2500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del rango de venta cerrada para esta referencia en estado Good; el fondo skeleton no se ve en la foto y debe verificarse."
-  },
-  "motivo": "triage: Precio pedido por encima del rango de venta cerrada para esta referencia en estado Good; el fondo skeleton no se ve en la foto y debe verificarse. (justo 2500)"
- },
- {
-  "fecha": "2026-12-18T22:00:50.037556+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex 19mm/57ends circa 1956 tiny logo stretch bracelet,best condition!",
-  "total": 1515.75,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940178954171",
-  "item_id": "v1|940178954171|0",
-  "triage": {
-   "modelo": "Pulsera Rolex vintage de eslabones tipo Oyster, 19 mm con terminales 57, logo pequeño (circa 1956)",
-   "referencia": null,
-   "precio_justo_usd": 600,
-   "interesante": false,
-   "nota": "La foto y el título muestran solo la pulsera, sin reloj. Su precio de venta cerrada suele ser mucho menor que US$1,516, y la referencia exacta no se puede confirmar desde la imagen."
-  },
-  "motivo": "triage: La foto y el título muestran solo la pulsera, sin reloj. Su precio de venta cerrada suele ser mucho menor que US$1,516, y la referencia exacta no se puede confirmar desde la imagen. (justo 600)"
- },
- {
-  "fecha": "2026-12-18T22:00:50.037556+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date Bluesy Two-Tone Watch 116613LB",
-  "total": 17066.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840232377765",
-  "item_id": "v1|840232377765|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 63,
-   "p25": 15190,
-   "mediana": 15995
-  },
-  "ratio_mercado": 1.124,
-  "motivo": "precio normal (112 % del cuartil bajo de 116613LB)"
- },
- {
   "fecha": "2026-12-18T22:00:50.037556+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 28 Steel Yellow Gold Diamond Ladies Watch 279383 Box Card",
@@ -10909,5 +10852,56 @@
   },
   "ratio_mercado": 1.02,
   "motivo": "precio normal (102 % del cuartil bajo de 116613LB)"
+ },
+ {
+  "fecha": "2026-12-22T03:34:16.304438+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26, 179173, Steel & Gold, White Diamond Dial, Oys...",
+  "total": 12972.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206784063526",
+  "item_id": "v1|206784063526|0",
+  "referencia": "179173",
+  "mercado": {
+   "n": 116,
+   "p25": 160,
+   "mediana": 310
+  },
+  "ratio_mercado": 81.075,
+  "motivo": "precio normal (8108 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-12-22T03:34:16.304438+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 179173, Steel & Gold, White Diamond Dial, Oyster ...",
+  "total": 12373.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206784063567",
+  "item_id": "v1|206784063567|0",
+  "referencia": "179173",
+  "mercado": {
+   "n": 116,
+   "p25": 160,
+   "mediana": 310
+  },
+  "ratio_mercado": 77.331,
+  "motivo": "precio normal (7733 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-12-22T03:34:16.304438+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise W51008Q3 Silver Stainless Steel on Bracelet",
+  "total": 3600.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267879022588",
+  "item_id": "v1|267879022588|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (mediana, cuarzo, acero, esfera plateada con números romanos)",
+   "referencia": "W51008Q3",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Precio pedido en línea con el mercado de segunda mano; no hay descuento claro de al menos 15% sin confirmar caja y papeles."
+  },
+  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano; no hay descuento claro de al menos 15% sin confirmar caja y papeles. (justo 3700)"
  }
 ]
