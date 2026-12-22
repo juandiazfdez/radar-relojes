@@ -1,113 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T23:46:46.356115+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady Datejust Watch in 18k White Gold Ref No. 69179",
-  "total": 11969.5,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128258931091",
-  "item_id": "v1|128258931091|0",
-  "referencia": "69179",
-  "mercado": {
-   "n": 7,
-   "p25": 12120,
-   "mediana": 13600
-  },
-  "ratio_mercado": 0.988,
-  "motivo": "precio normal (99 % del cuartil bajo de 69179)"
- },
- {
-  "fecha": "2026-12-19T23:46:46.356115+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise 18K Yellow Gold & Steel Ref. 2384, Small Ladies Watch",
-  "total": 4818.5,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128258931095",
-  "item_id": "v1|128258931095|0",
-  "referencia": "2384",
-  "mercado": {
-   "n": 35,
-   "p25": 3835,
-   "mediana": 4180
-  },
-  "ratio_mercado": 1.256,
-  "motivo": "precio normal (126 % del cuartil bajo de 2384)"
- },
- {
-  "fecha": "2026-12-20T00:01:45.445919+00:00",
-  "marca": "Cartier",
-  "titulo": "Mens Cartier Santos 39.8 mm Iced Out",
-  "total": 5506.01,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168938183306",
-  "item_id": "v1|168938183306|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier 39.8 mm acero, esfera negra, bisel con diamantes (iced out, probablemente añadidos después de fábrica)",
-   "referencia": "WSSA0018 (probable)",
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Base de acero de producción actual, pero el iced out es una modificación de terceros que suele reducir el valor frente a la pieza de fábrica. El precio pedido queda alrededor de 15 % por encima de lo que se vende realmente."
-  },
-  "motivo": "triage: Base de acero de producción actual, pero el iced out es una modificación de terceros que suele reducir el valor frente a la pieza de fábrica. El precio pedido queda alrededor de 15 % por encima de lo que se vende realmente. (justo 4800)"
- },
- {
-  "fecha": "2026-12-20T00:17:00.288755+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Men's 34mm",
-  "total": 5515.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801062194632",
-  "item_id": "v1|801062194632|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date 34mm (esfera marrón, brazalete Oyster de acero)",
-   "referencia": "15200 (probable, según bisel liso y esfera; confirmar con número de serie y caja)",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido de US$5515 está en línea con el mercado para esta referencia en acero; no alcanza el umbral del 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido de US$5515 está en línea con el mercado para esta referencia en acero; no alcanza el umbral del 15 % por debajo. (justo 5800)"
- },
- {
-  "fecha": "2026-12-20T00:17:00.288755+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 36mm 127234 Unworn 2026 B&P SS Flat Jubilee Bracelet",
-  "total": 20999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307342507905",
-  "item_id": "v1|307342507905|0",
-  "referencia": "127234",
-  "mercado": {
-   "n": 2,
-   "p25": 23699,
-   "mediana": 29536
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 36 (acero y oro blanco, bisel acanalado, esfera blanca con números romanos, brazalete Jubilee)",
-   "referencia": "127234 (según el listado; la imagen corresponde a un Datejust 36, no a un Land-Dweller)",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "El título dice Land-Dweller 36mm, pero ese modelo es de 40mm y la referencia y el diseño corresponden a un Datejust 36. Con esa identificación, US$20,999 está muy por encima del valor de reventa nuevo con papeles, así que el listado parece engañoso."
-  },
-  "motivo": "triage: El título dice Land-Dweller 36mm, pero ese modelo es de 40mm y la referencia y el diseño corresponden a un Datejust 36. Con esa identificación, US$20,999 está muy por encima del valor de reventa nuevo con papeles, así que el listado parece engañoso. (justo 13000)"
- },
- {
-  "fecha": "2026-12-20T00:47:00.345591+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex ladies OP 76183 gray stainless and gold on oyster",
-  "total": 5000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267877229529",
-  "item_id": "v1|267877229529|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Lady 26 mm, acero y oro amarillo, esfera gris",
-   "referencia": "76183",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido de US$5000 muy por encima del mercado para esta referencia bicolor; la foto no permite verificar autenticidad ni estado real."
-  },
-  "motivo": "triage: Precio pedido de US$5000 muy por encima del mercado para esta referencia bicolor; la foto no permite verificar autenticidad ni estado real. (justo 3500)"
- },
- {
   "fecha": "2026-12-20T00:47:00.345591+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Date 1500 Silver Stick Stainless Steel on Oyster",
@@ -10922,5 +10814,131 @@
    "nota": "Referencia plausible por la descripción, pero no puedo verificar el calibre ni la autenticidad desde la foto. Con estado Good y el precio total de US$3846, no queda por debajo del valor de venta cerrada."
   },
   "motivo": "triage: Referencia plausible por la descripción, pero no puedo verificar el calibre ni la autenticidad desde la foto. Con estado Good y el precio total de US$3846, no queda por debajo del valor de venta cerrada. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Rolex",
+  "titulo": "1997 Rolex President Champagne Roman Yellow Gold 26mm Watch 69178 Box/Papers",
+  "total": 13850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237267902312",
+  "item_id": "v1|237267902312|0",
+  "referencia": "69178",
+  "mercado": {
+   "n": 6,
+   "p25": 5450,
+   "mediana": 5856
+  },
+  "ratio_mercado": 2.541,
+  "motivo": "precio normal (254 % del cuartil bajo de 69178)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28, Lady-Datejust 279163 Watch 28 mm Stainless Steel Roman Cha...",
+  "total": 13824.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198886180319",
+  "item_id": "v1|198886180319|0",
+  "referencia": "279163",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 acero y oro amarillo, esfera champán con números romanos",
+   "referencia": "279163 (el listado indica 279163; en la foto el bisel parece liso, así que conviene verificar si es 279173)",
+   "precio_justo_usd": 9800,
+   "interesante": false,
+   "nota": "El precio pedido de US$13,824 está muy por encima del valor de venta cerrada de este modelo usado en EE. UU., aunque esté en buen estado."
+  },
+  "motivo": "triage: El precio pedido de US$13,824 está muy por encima del valor de venta cerrada de este modelo usado en EE. UU., aunque esté en buen estado. (justo 9800)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28, Lady-Datejust 278243 Watch 31 mm Stainless Steel Roman Whi...",
+  "total": 19332.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198886180321",
+  "item_id": "v1|198886180321|0",
+  "referencia": "278243",
+  "mercado": {
+   "n": 2,
+   "p25": 16999,
+   "mediana": 19228
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero y oro amarillo, bisel liso, esfera blanca con números romanos",
+   "referencia": "278243",
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "Precio pedido de US$19,332 casi el doble del valor de mercado nuevo con caja y papeles. El título mezcla 'Datejust 28' con '31 mm', pero la imagen corresponde a un 31 mm."
+  },
+  "motivo": "triage: Precio pedido de US$19,332 casi el doble del valor de mercado nuevo con caja y papeles. El título mezcla 'Datejust 28' con '31 mm', pero la imagen corresponde a un 31 mm. (justo 10000)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31, Lady-Datejust 278381RBR Watch 31 mm Stainless Steel Diamon...",
+  "total": 41904.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198886180328",
+  "item_id": "v1|198886180328|0",
+  "referencia": "278381RBR",
+  "mercado": {
+   "n": 3,
+   "p25": 29644,
+   "mediana": 30842
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 (Lady-Datejust), acero y Everose, bisel de diamantes, esfera chocolate con diamantes, brazalete Jubilee",
+   "referencia": "278381RBR",
+   "precio_justo_usd": 18500,
+   "interesante": false,
+   "nota": "Precio pedido de US$41,904 muy por encima del valor de mercado secundario para un 278381RBR nuevo con caja y papeles, que ronda US$17,000-20,000."
+  },
+  "motivo": "triage: Precio pedido de US$41,904 muy por encima del valor de mercado secundario para un 278381RBR nuevo con caja y papeles, que ronda US$17,000-20,000. (justo 18500)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 126000 Watch 36 mm Stainless Steel Index Turquoise Blu...",
+  "total": 19332.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198886180338",
+  "item_id": "v1|198886180338|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 42,
+   "p25": 11204,
+   "mediana": 12521
+  },
+  "ratio_mercado": 1.725,
+  "motivo": "precio normal (173 % del cuartil bajo de 126000)"
+ },
+ {
+  "fecha": "2026-12-22T22:20:34.689692+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Americaine 19mm Ladies 18k White Gold W2601956",
+  "total": 5765.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/117578621722",
+  "item_id": "v1|117578621722|0",
+  "referencia": "W2601956",
+  "mercado": {
+   "n": 4,
+   "p25": 4950,
+   "mediana": 5684
+  },
+  "triage": {
+   "modelo": "Cartier Tank Américaine 19 mm (dama), caja rectangular, esfera plateada con números romanos, correa de cuero negro",
+   "referencia": "W2601956 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 6200,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para una Américaine pequeña de oro blanco de segunda mano; la condición 'refurbished' exige revisar qué trabajos tuvo y que la caja y los papeles sean auténticos."
+  },
+  "motivo": "triage: Precio cercano al mercado para una Américaine pequeña de oro blanco de segunda mano; la condición 'refurbished' exige revisar qué trabajos tuvo y que la caja y los papeles sean auténticos. (justo 6200)"
  }
 ]

@@ -5640,14 +5640,14 @@
   "max": 10000
  },
  "Cartier W2601956|usado": {
-  "fecha": "2026-10-29",
+  "fecha": "2026-12-22",
   "consulta": "Cartier W2601956",
-  "n": 5,
-  "mediana": 5000,
-  "p25": 5000,
+  "n": 4,
+  "mediana": 5684,
+  "p25": 4950,
   "p75": 6417,
-  "min": 4950,
-  "max": 6709
+  "min": 4900,
+  "max": 6417
  },
  "Tudor 42149|usado": {
   "fecha": "2026-10-22",
@@ -17630,14 +17630,14 @@
   "max": 5795
  },
  "Rolex 278243|nuevo": {
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-22",
   "consulta": "Rolex 278243",
-  "n": 1,
-  "mediana": 16999,
+  "n": 2,
+  "mediana": 19228,
   "p25": 16999,
-  "p75": 16999,
+  "p75": 21457,
   "min": 16999,
-  "max": 16999
+  "max": 21457
  },
  "Tudor 79730|usado": {
   "fecha": "2026-12-21",
@@ -23275,13 +23275,13 @@
   "max": 7045
  },
  "Rolex 278381RBR|nuevo": {
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-22",
   "consulta": "Rolex 278381RBR",
-  "n": 1,
-  "mediana": 34980,
-  "p25": 34980,
+  "n": 3,
+  "mediana": 30842,
+  "p25": 29644,
   "p75": 34980,
-  "min": 34980,
+  "min": 29644,
   "max": 34980
  },
  "Rolex 278344RBR|nuevo": {
@@ -26172,6 +26172,11 @@
  "Rolex 278240GNSO|nuevo": {
   "fecha": "2026-12-22",
   "consulta": "Rolex 278240GNSO",
+  "n": 0
+ },
+ "Rolex 279163|usado": {
+  "fecha": "2026-12-22",
+  "consulta": "Rolex 279163",
   "n": 0
  }
 }
