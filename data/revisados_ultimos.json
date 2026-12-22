@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T22:45:50.368528+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank  Must  WSTA0040 4324 XL Excellent With Box And Papers",
-  "total": 4000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307342409453",
-  "item_id": "v1|307342409453|0",
-  "referencia": "WSTA0040",
-  "mercado": {
-   "n": 8,
-   "p25": 4980,
-   "mediana": 5000
-  },
-  "ratio_mercado": 0.803,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 3300,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Aparentemente excelente, casi sin uso visible, con caja y garantía; sin foto del fondo de caja ni del movimiento"
-  },
-  "motivo": "Claude descarto: El reloj parece auténtico: esfera con guilloché, números romanos correctos, corona con cabujón de zafiro azul, 'SWISS MADE' y hebilla desplegable Cartier. No hay señales de redial ni de replica.; Falta foto del fondo de caja y del movimiento, así que no se puede verificar el número de serie del reloj contra el de la tarjeta (4324216157CX). Tampoco se ven rayones en caja o cristal en primer plano."
- },
- {
-  "fecha": "2026-12-18T22:45:50.368528+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 36 Stainless Steel Mens Watch W69017Z4 Box Papers",
-  "total": 5080.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940179051212",
-  "item_id": "v1|940179051212|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu (automático, acero, esfera plateada, correa de cocodrilo negra)",
-   "referencia": "W69017Z4 (según título; tamaño 36 mm no verificable en la foto)",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo."
-  },
-  "motivo": "triage: Precio pedido de US$5080 está bastante por encima del valor de venta cerrada de esta referencia de acero usada con caja y papeles; no cumple el umbral de 15 % por debajo. (justo 3900)"
- },
- {
-  "fecha": "2026-12-18T23:00:50.671606+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust II 126300 41mmStainless Steel 2021 Watch w/ Box & Papers",
-  "total": 13060.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117574091080",
-  "item_id": "v1|117574091080|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 23,
-   "p25": 9587,
-   "mediana": 10250
-  },
-  "ratio_mercado": 1.362,
-  "motivo": "precio normal (136 % del cuartil bajo de 126300)"
- },
- {
   "fecha": "2026-12-18T23:00:50.671606+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Ladies Datejust 26 mm Blue Turquoise Steel Oyster Watch 6519 Circa 1969",
@@ -10915,5 +10858,62 @@
    "nota": "Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto."
   },
   "motivo": "triage: Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-22T12:20:00.791016+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 37mm M79000N 2026 Full Set Mint",
+  "total": 3845.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377755454206",
+  "item_id": "v1|377755454206|0",
+  "referencia": "M79000N",
+  "mercado": {
+   "n": 2,
+   "p25": 3700,
+   "mediana": 3900
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54 (bisel negro, brazalete de acero, esfera negra)",
+   "referencia": "M79000N",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de US$3845 está al nivel o por encima del retail (~US$3825), y el mercado secundario de esta referencia suele venderse 15-20% por debajo. Título dice 2026 pero figura como usado; verificar año y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$3845 está al nivel o por encima del retail (~US$3825), y el mercado secundario de esta referencia suele venderse 15-20% por debajo. Título dice 2026 pero figura como usado; verificar año y papeles. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-22T12:20:00.791016+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Pro GMT 39mm M79470-0001 2022 Full Set",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377755452684",
+  "item_id": "v1|377755452684|0",
+  "referencia": "M79470-0001",
+  "mercado": {
+   "n": 11,
+   "p25": 3510,
+   "mediana": 3600
+  },
+  "ratio_mercado": 0.969,
+  "motivo": "precio normal (97 % del cuartil bajo de M79470-0001)"
+ },
+ {
+  "fecha": "2026-12-22T12:20:00.791016+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor North Flag M9140G1A0U Full Set Unworn Unsized Factory Stickers",
+  "total": 6000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/377755452303",
+  "item_id": "v1|377755452303|0",
+  "triage": {
+   "modelo": "Tudor North Flag (acero, esfera negra con acento amarillo)",
+   "referencia": "M9140G1A0U",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido de US$6000 muy por encima del mercado gris para un North Flag de acero nuevo con papeles; no cumple el umbral de compra."
+  },
+  "motivo": "triage: Precio pedido de US$6000 muy por encima del mercado gris para un North Flag de acero nuevo con papeles; no cumple el umbral de compra. (justo 3900)"
  }
 ]
