@@ -1,136 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "1998 Rolex Air-King 14000 Blue Stainless Steel Oyster 34mm Watch Box Papers",
-  "total": 5492.01,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940180964884",
-  "item_id": "v1|940180964884|0",
-  "referencia": "14000",
-  "mercado": {
-   "n": 23,
-   "p25": 4715,
-   "mediana": 4959
-  },
-  "ratio_mercado": 1.165,
-  "motivo": "precio normal (116 % del cuartil bajo de 14000)"
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "Unpolished 2005 Rolex Explorer 114270 Black 36mm 3-6-9 Oyster Steel Box Papers",
-  "total": 6878.64,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307343870550",
-  "item_id": "v1|307343870550|0",
-  "referencia": "114270",
-  "mercado": {
-   "n": 11,
-   "p25": 7025,
-   "mediana": 7125
-  },
-  "ratio_mercado": 0.979,
-  "motivo": "precio normal (98 % del cuartil bajo de 114270)"
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona Cosmograph 126500 LN Black Ceramic 40mm Stainless Steel Watch Box",
-  "total": 27533.49,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900182642998",
-  "item_id": "v1|900182642998|0",
-  "referencia": "126500",
-  "mercado": {
-   "n": 25,
-   "p25": 34332,
-   "mediana": 35890
-  },
-  "ratio_mercado": 0.802,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 25500,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto de casi nuevo en las fotos, con caja interior y exterior pero sin papeles ni tarjeta de garantía"
-  },
-  "motivo": "Claude descarto: Precio de US$27,533 sin papeles. La 126500LN con caja y papeles se cierra hoy en unos US$27-29k, y sin tarjeta de garantía lo normal es 5-8 % menos. Este precio está en el mercado o algo por encima, así que no hay margen.; Los comparables de eBay (mediana de US$35,890) son precios pedidos e inflados. No sirven para justificar este precio."
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 16528 18K Y/G \"N\" Serial Cosmograph White Diamond Dial. Mint. ",
-  "total": 42590.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287807378901",
-  "item_id": "v1|287807378901|0",
-  "referencia": "16528",
-  "mercado": {
-   "n": 12,
-   "p25": 42995,
-   "mediana": 47685
-  },
-  "ratio_mercado": 0.991,
-  "motivo": "precio normal (99 % del cuartil bajo de 16528)"
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Datejust 31, 278288RBR, Yellow Gold, Malachite Roman Dial, Preside...",
-  "total": 68877.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206779749306",
-  "item_id": "v1|206779749306|0",
-  "referencia": "278288RBR",
-  "mercado": {
-   "n": 1,
-   "p25": 54590,
-   "mediana": 54590
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 oro amarillo, bisel de diamantes, esfera de malaquita con números romanos, brazalete President",
-   "referencia": "278288RBR",
-   "precio_justo_usd": 37000,
-   "interesante": false,
-   "nota": "El precio pedido (US$68,877) está muy por encima de lo que se vende esta referencia; además, el título indica '2026', algo que Rolex no usa como año de fabricación."
-  },
-  "motivo": "triage: El precio pedido (US$68,877) está muy por encima de lo que se vende esta referencia; además, el título indica '2026', algo que Rolex no usa como año de fabricación. (justo 37000)"
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Rolex",
-  "titulo": "Brand New 2026 Rolex 228235 Olive Green Day Date President Rose Gold Never Worn",
-  "total": 80600.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840234942993",
-  "item_id": "v1|840234942993|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 28,
-   "p25": 60845,
-   "mediana": 64584
-  },
-  "ratio_mercado": 1.325,
-  "motivo": "precio normal (132 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-19T19:46:46.213156+00:00",
-  "marca": "Cartier",
-  "titulo": "Ladies Cartier Santos 187901 Gray Roman 18K Yellow Gold Steel Quartz 29mm Watch",
-  "total": 5093.82,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307343868733",
-  "item_id": "v1|307343868733|0",
-  "triage": {
-   "modelo": "Cartier Santos (acero y oro amarillo 18K, cuarzo, 29 mm, esfera gris romana)",
-   "referencia": "187901",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio pedido de US$5094 muy por encima del valor de venta cerrada de un Santos bicolor de cuarzo usado en buen estado, aprox. US$2000-3000."
-  },
-  "motivo": "triage: Precio pedido de US$5094 muy por encima del valor de venta cerrada de un Santos bicolor de cuarzo usado en buen estado, aprox. US$2000-3000. (justo 2600)"
- },
- {
   "fecha": "2026-12-19T20:01:46.078332+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 16263 Turn O Graph Mens Steel & 18k Gold Automatic Watch Oyster",
@@ -10911,5 +10780,124 @@
    "nota": "Precio pedido de US$4.548 está por encima del valor de reventa usado de un 2024 con set completo; la referencia del listado no pude verificarla con certeza en la foto."
   },
   "motivo": "triage: Precio pedido de US$4.548 está por encima del valor de reventa usado de un 2024 con set completo; la referencia del listado no pude verificarla con certeza en la foto. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Wimbledon Two-Tone Oyster Watch 126303",
+  "total": 16318.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840242543695",
+  "item_id": "v1|840242543695|0",
+  "referencia": "126303",
+  "mercado": {
+   "n": 20,
+   "p25": 14990,
+   "mediana": 15408
+  },
+  "ratio_mercado": 1.089,
+  "motivo": "precio normal (109 % del cuartil bajo de 126303)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex Datejust 116200 White Roman Steel Jubilee 36mm Watch Box/Papers",
+  "total": 9170.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257911164161",
+  "item_id": "v1|257911164161|0",
+  "referencia": "116200",
+  "mercado": {
+   "n": 56,
+   "p25": 8000,
+   "mediana": 8634
+  },
+  "ratio_mercado": 1.146,
+  "motivo": "precio normal (115 % del cuartil bajo de 116200)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air King Oyster Perpetual 114200 BLUE 3-6-9 Steel Oyster 34mm BOX + TAG",
+  "total": 6188.16,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940187834620",
+  "item_id": "v1|940187834620|0",
+  "referencia": "114200",
+  "mercado": {
+   "n": 28,
+   "p25": 6800,
+   "mediana": 7500
+  },
+  "ratio_mercado": 0.91,
+  "motivo": "precio normal (91 % del cuartil bajo de 114200)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm Two Tone 126333 Oyster Wimbledon 2019 Box and Papers watch",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940187837423",
+  "item_id": "v1|940187837423|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 26,
+   "p25": 14750,
+   "mediana": 14964
+  },
+  "ratio_mercado": 1.085,
+  "motivo": "precio normal (108 % del cuartil bajo de 126333)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 18K Gold/Stainless Steel Perpetual atejust 69173 26MM Champagne Linen",
+  "total": 5802.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336956034523",
+  "item_id": "v1|336956034523|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 85,
+   "p25": 160,
+   "mediana": 160
+  },
+  "ratio_mercado": 36.263,
+  "motivo": "precio normal (3626 % del cuartil bajo de 69173)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Rolex",
+  "titulo": "*Reserved for ardeshirirani1980* Vintage 1938 17J Rolex Wristwatch In 34mm 14K",
+  "total": 3000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801072912505",
+  "item_id": "v1|801072912505|0",
+  "triage": {
+   "modelo": "Rolex vintage de oro amarillo 14K, calibre 17 rubíes (c. 1938), esfera plateada y pulsera de malla",
+   "referencia": null,
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio cercano al valor de mercado sin margen de 15 %; la foto no muestra corona ni marcas, la autenticidad debe verificarse y el título 'Reserved for' es un aviso de listado confuso."
+  },
+  "motivo": "triage: Precio cercano al valor de mercado sin margen de 15 %; la foto no muestra corona ni marcas, la autenticidad debe verificarse y el título 'Reserved for' es un aviso de listado confuso. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-22T20:20:19.819207+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Ranger 36mm Dune Bracelet. New, unworn with Box and Joma Shop Warranty",
+  "total": 3050.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336956046597",
+  "item_id": "v1|336956046597|0",
+  "triage": {
+   "modelo": "Tudor Ranger 36 mm (esfera Dune, brazalete de acero)",
+   "referencia": "M79950 (no confirmada en la imagen)",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles se vende normalmente 15-25 % bajo retail en el mercado gris; US$3050 es un precio de mercado normal, no una oportunidad."
+  },
+  "motivo": "triage: Nuevo con caja y papeles se vende normalmente 15-25 % bajo retail en el mercado gris; US$3050 es un precio de mercado normal, no una oportunidad. (justo 2800)"
  }
 ]
