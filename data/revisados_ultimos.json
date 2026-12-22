@@ -1,102 +1,5 @@
 [
  {
-  "fecha": "2026-12-18T21:15:50.506948+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX CELLINI Mechanical Hand-Winding 30mm  Yellow Gold Watch ",
-  "total": 4772.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206775930912",
-  "item_id": "v1|206775930912|0",
-  "triage": {
-   "modelo": "Rolex Cellini Classic (esfera blanca con numerales romanos, caja de oro amarillo, cuerda manual)",
-   "referencia": "null",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Oro amarillo de 18k, cuerda manual, estado usado. Sin ver la referencia exacta, el precio pedido de US$4.772 está por encima del valor de venta cerrada estimado."
-  },
-  "motivo": "triage: Oro amarillo de 18k, cuerda manual, estado usado. Sin ver la referencia exacta, el precio pedido de US$4.772 está por encima del valor de venta cerrada estimado. (justo 3800)"
- },
- {
-  "fecha": "2026-12-18T21:15:50.506948+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX men's watch, CELLINI 50509, SOLID 18K WHITE GOLD, 39mm, Box/Papers, WOW!!!",
-  "total": 12999.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940178894309",
-  "item_id": "v1|940178894309|0",
-  "referencia": "50509",
-  "mercado": {
-   "n": 2,
-   "p25": 16895,
-   "mediana": 17088
-  },
-  "triage": {
-   "modelo": "Rolex Cellini Time (dial blanco, correa de cuero negra)",
-   "referencia": "50509",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Cellini Time 39 mm en oro blanco 18k se vende de forma realista en torno a US$9.500-11.500 con caja y papeles; el precio pedido de US$13.000 está por encima del mercado. El metal no se puede confirmar solo con la foto."
-  },
-  "motivo": "triage: Cellini Time 39 mm en oro blanco 18k se vende de forma realista en torno a US$9.500-11.500 con caja y papeles; el precio pedido de US$13.000 está por encima del mercado. El metal no se puede confirmar solo con la foto. (justo 10500)"
- },
- {
-  "fecha": "2026-12-18T21:15:50.506948+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier 18K Tank Solo Large Model 3167 ",
-  "total": 4820.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227668199849",
-  "item_id": "v1|227668199849|0",
-  "referencia": "3167",
-  "mercado": {
-   "n": 5,
-   "p25": 6055,
-   "mediana": 6290
-  },
-  "ratio_mercado": 0.796,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 3700,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Bueno, con rayones de uso en el fondo y en la caja; correa de aligátor y hebilla de oro 18K Cartier; sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: La autenticidad se ve bien: esfera con tipografía y firma secreta correctas, fondo grabado 'ACIER / Au 750' con número de serie 689461RX y 3167, corona de cabujón azul y hebilla con punzones Au 750 y 'Swiss Made'. Hay fotos propias del fondo de caja. No hay foto del movimiento, pero en un cuarzo es poco relevante.; No incluye caja ni papeles, no ofrece garantía de autenticidad ni acepta devoluciones. Eso resta valor y deja el riesgo en el comprador."
- },
- {
-  "fecha": "2026-12-18T21:15:50.506948+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Oyster-Prince Junior Ref. 7810 Gold Capped 31mm Automatic Watch ",
-  "total": 795.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/801058406357",
-  "item_id": "v1|801058406357|0",
-  "triage": {
-   "modelo": "Tudor Oyster Prince Junior (vintage, caja chapada en oro, automático)",
-   "referencia": "7810 (no verificable en la foto)",
-   "precio_justo_usd": 900,
-   "interesante": false,
-   "nota": "Estado Fair y referencia no confirmable en la imagen; el precio pedido está cerca del valor de mercado, sin margen de al menos 15%."
-  },
-  "motivo": "triage: Estado Fair y referencia no confirmable en la imagen; el precio pedido está cerca del valor de mercado, sin margen de al menos 15%. (justo 900)"
- },
- {
-  "fecha": "2026-12-18T21:15:50.506948+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 GMT 7939G1A0NRU Jubilee New Full Set 2026",
-  "total": 5260.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/920270192887",
-  "item_id": "v1|920270192887|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT (acero, bisel rojo/negro, esfera gris, brazalete Jubilee)",
-   "referencia": "M7939G1A0NRU",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido de US$5260 supera el valor de mercado secundario estimado para un modelo nuevo con caja y papeles; no hay descuento significativo."
-  },
-  "motivo": "triage: Precio pedido de US$5260 supera el valor de mercado secundario estimado para un modelo nuevo con caja y papeles; no hay descuento significativo. (justo 4500)"
- },
- {
   "fecha": "2026-12-18T21:30:50.359366+00:00",
   "marca": "Rolex",
   "titulo": "NEW NOVEMBER 2026 Rolex Oyster Perpetual 100th Anniversary Grey 134303 B&P",
@@ -10922,5 +10825,90 @@
    "nota": "Sin logo visible ni movimiento verificable; como pieza para reparar o chatarra de oro vale mucho menos que los US$1004 pedidos. Sin autenticación, no encaja en la oferta."
   },
   "motivo": "triage: Sin logo visible ni movimiento verificable; como pieza para reparar o chatarra de oro vale mucho menos que los US$1004 pedidos. Sin autenticación, no encaja en la oferta. (justo 450)"
+ },
+ {
+  "fecha": "2026-12-22T01:19:16.621355+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date 34mm Silver Oyster 115200 w/Service Card - 47088",
+  "total": 7555.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128263733286",
+  "item_id": "v1|128263733286|0",
+  "referencia": "115200",
+  "mercado": {
+   "n": 10,
+   "p25": 6500,
+   "mediana": 6700
+  },
+  "ratio_mercado": 1.162,
+  "motivo": "precio normal (116 % del cuartil bajo de 115200)"
+ },
+ {
+  "fecha": "2026-12-22T01:19:16.621355+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 40mm Oyster Bracelet 16600 w/Papers 2001 - 47092",
+  "total": 10155.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128263733171",
+  "item_id": "v1|128263733171|0",
+  "referencia": "16600",
+  "mercado": {
+   "n": 53,
+   "p25": 9495,
+   "mediana": 10000
+  },
+  "ratio_mercado": 1.07,
+  "motivo": "precio normal (107 % del cuartil bajo de 16600)"
+ },
+ {
+  "fecha": "2026-12-22T01:19:16.621355+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 40mm Oyster Bracelet 16610 w/Service Card - 47093",
+  "total": 10355.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128263733114",
+  "item_id": "v1|128263733114|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 75,
+   "p25": 9830,
+   "mediana": 10000
+  },
+  "ratio_mercado": 1.053,
+  "motivo": "precio normal (105 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-22T01:19:16.621355+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner No Date 40mm Oyster Bracelet 14060 - 2000 - 47094",
+  "total": 10255.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128263733057",
+  "item_id": "v1|128263733057|0",
+  "referencia": "14060",
+  "mercado": {
+   "n": 50,
+   "p25": 9800,
+   "mediana": 10869
+  },
+  "ratio_mercado": 1.046,
+  "motivo": "precio normal (105 % del cuartil bajo de 14060)"
+ },
+ {
+  "fecha": "2026-12-22T01:19:16.621355+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate 34mm Two-Tone Automatic Watch Jubilee Tudor Box",
+  "total": 1105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840240373955",
+  "item_id": "v1|840240373955|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate 34 mm dos tonos (acero y oro) con brazalete Jubilee",
+   "referencia": "null",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "El precio es un 45 % inferior al valor de mercado, lo que sugiere replica o listado enganoso; la caja no garantiza autenticidad. Verificar referencia, movimiento y papeles antes de comprar."
+  },
+  "motivo": "triage: El precio es un 45 % inferior al valor de mercado, lo que sugiere replica o listado enganoso; la caja no garantiza autenticidad. Verificar referencia, movimiento y papeles antes de comprar. (justo 2000)"
  }
 ]
