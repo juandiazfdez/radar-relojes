@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-18T22:00:50.037556+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Pasha watch pink",
-  "total": 2567.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/336948858661",
-  "item_id": "v1|336948858661|0",
-  "triage": {
-   "modelo": "Cartier Pasha C (cuarzo, acero, esfera rosa, tamaño pequeño, aprox. 27-30 mm)",
-   "referencia": null,
-   "precio_justo_usd": 2100,
-   "interesante": false,
-   "nota": "Precio pedido por encima de lo que se vende realmente este modelo; la referencia no es identificable en la foto y el estado 'con imperfecciones' no justifica la prima."
-  },
-  "motivo": "triage: Precio pedido por encima de lo que se vende realmente este modelo; la referencia no es identificable en la foto y el estado 'con imperfecciones' no justifica la prima. (justo 2100)"
- },
- {
-  "fecha": "2026-12-18T22:00:50.037556+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Tank Solo Quartz Watch Stainless Steel and Leather 27",
   "total": 3860.0,
   "condicion": "Pre-owned - Good",
@@ -10909,5 +10892,22 @@
    "nota": "Precio pedido unos 8% por debajo de un estimado conservador; no alcanza el umbral del 15%. Título truncado y sin número de serie visible: verificar autenticidad y papeles antes de considerar."
   },
   "motivo": "triage: Precio pedido unos 8% por debajo de un estimado conservador; no alcanza el umbral del 15%. Título truncado y sin número de serie visible: verificar autenticidad y papeles antes de considerar. (justo 15000)"
+ },
+ {
+  "fecha": "2026-12-22T05:34:46.346626+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master 40 126621 Two-Tone Rose Gold ",
+  "total": 15511.8,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820511418524",
+  "item_id": "v1|820511418524|0",
+  "referencia": "126621",
+  "mercado": {
+   "n": 21,
+   "p25": 16990,
+   "mediana": 17495
+  },
+  "ratio_mercado": 0.913,
+  "motivo": "precio normal (91 % del cuartil bajo de 126621)"
  }
 ]
