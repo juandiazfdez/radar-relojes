@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-19T04:16:01.747485+00:00",
   "marca": "Rolex",
-  "titulo": "2018 Rolex Day-Date 40 228239 40mm",
-  "total": 40999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168936852634",
-  "item_id": "v1|168936852634|0",
-  "referencia": "228239",
-  "mercado": {
-   "n": 21,
-   "p25": 46000,
-   "mediana": 48900
-  },
-  "ratio_mercado": 0.891,
-  "motivo": "precio normal (89 % del cuartil bajo de 228239)"
- },
- {
-  "fecha": "2026-12-19T04:16:01.747485+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 67193 24mm 18K Yellow Gold Steel Jubilee Lady's Watch",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128259221302",
-  "item_id": "v1|128259221302|0",
-  "referencia": "67193",
-  "mercado": {
-   "n": 20,
-   "p25": 4778,
-   "mediana": 4962
-  },
-  "ratio_mercado": 1.045,
-  "motivo": "precio normal (105 % del cuartil bajo de 67193)"
- },
- {
-  "fecha": "2026-12-19T04:16:01.747485+00:00",
-  "marca": "Rolex",
   "titulo": "2024 Rolex Daytona 126500LN 40mm \"Panda\"",
   "total": 35749.0,
   "condicion": "Pre-owned - Excellent",
@@ -10891,5 +10857,45 @@
    "nota": "Descripcion inconsistente: el titulo dice Obus (caja curva) pero la foto muestra caja rectangular. Sin funcionar y para piezas, el precio pedido de US$8950 no esta 15% por debajo del valor real."
   },
   "motivo": "triage: Descripcion inconsistente: el titulo dice Obus (caja curva) pero la foto muestra caja rectangular. Sin funcionar y para piezas, el precio pedido de US$8950 no esta 15% por debajo del valor real. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-22T16:35:20.698543+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II Bruce Wayne 40mm Jubilee Full Set Wood Card-126710GRNR",
+  "total": 22699.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960340474155",
+  "item_id": "v1|960340474155|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 64,
+   "p25": 20845,
+   "mediana": 21988
+  },
+  "ratio_mercado": 1.089,
+  "motivo": "precio normal (109 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-22T16:35:20.698543+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT Pepsi Opaline White NEW 2026 M79830RB",
+  "total": 4499.95,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147740145814",
+  "item_id": "v1|147740145814|0",
+  "referencia": "M79830RB",
+  "mercado": {
+   "n": 2,
+   "p25": 3475,
+   "mediana": 4338
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay GMT \"Pepsi\" esfera blanca opalina, bisel rojo/negro, brazalete de acero",
+   "referencia": "M79830RB",
+   "precio_justo_usd": 4400,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para un nuevo con caja y papeles; no cumple el descuento de 15 % necesario."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para un nuevo con caja y papeles; no cumple el descuento de 15 % necesario. (justo 4400)"
  }
 ]
