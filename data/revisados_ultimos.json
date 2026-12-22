@@ -1,119 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T02:46:01.739232+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 40 Landdweller , white gold bought from AD yesterday!!!",
-  "total": 24000.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/820499217048",
-  "item_id": "v1|820499217048|0",
-  "triage": {
-   "modelo": "Rolex Land-Dweller 40 (según el título; la foto muestra un brazalete que parece de acero, no de oro blanco)",
-   "referencia": null,
-   "precio_justo_usd": 35000,
-   "interesante": false,
-   "nota": "Precio muy bajo para oro blanco y la foto no coincide con la descripción (brazalete que parece de acero). Título con errores. Riesgo alto de replica o listado engañoso; verificar antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio muy bajo para oro blanco y la foto no coincide con la descripción (brazalete que parece de acero). Título con errores. Riesgo alto de replica o listado engañoso; verificar antes de cualquier oferta. (justo 35000)"
- },
- {
-  "fecha": "2026-12-19T02:46:01.739232+00:00",
-  "marca": "Rolex",
-  "titulo": "2019 Rolex Daytona 40 mm White Gold M116519LN-0027",
-  "total": 40995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880219133895",
-  "item_id": "v1|880219133895|0",
-  "triage": {
-   "modelo": "Rolex Daytona 40 mm oro blanco (esfera blanca, subesferas negras, bisel cerámico negro)",
-   "referencia": "116519LN",
-   "precio_justo_usd": 52000,
-   "interesante": false,
-   "nota": "Precio ~21% bajo mercado con correa de caucho no original y foto poco concluyente: alto riesgo de réplica o listado engañoso; requiere verificación oficial antes de considerar."
-  },
-  "motivo": "triage: Precio ~21% bajo mercado con correa de caucho no original y foto poco concluyente: alto riesgo de réplica o listado engañoso; requiere verificación oficial antes de considerar. (justo 52000)"
- },
- {
-  "fecha": "2026-12-19T02:46:01.739232+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Ranger 36mm Stainless Steel M79930-0001",
-  "total": 3395.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880219140173",
-  "item_id": "v1|880219140173|0",
-  "referencia": "M79930-0001",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Ranger 36mm (acero, bisel acanalado, brazalete Oyster, esfera negra)",
-   "referencia": "M79930-0001",
-   "precio_justo_usd": 3100,
-   "interesante": false,
-   "nota": "Precio pedido de US$3395 está cerca del retail y no 15% por debajo del mercado secundario; no es una oportunidad clara."
-  },
-  "motivo": "triage: Precio pedido de US$3395 está cerca del retail y no 15% por debajo del mercado secundario; no es una oportunidad clara. (justo 3100)"
- },
- {
-  "fecha": "2026-12-19T02:46:01.739232+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 37mm Stainless Steel M79000B-0001",
-  "total": 3795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880219139548",
-  "item_id": "v1|880219139548|0",
-  "referencia": "M79000B-0001",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Blue (la foto parece corresponder a este modelo de 39 mm, no a la BB54 de 37 mm del título)",
-   "referencia": "M79030B-0001 (probable; el título indica M79000B-0001)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un modelo nuevo; además, título y foto no coinciden en tamaño/modelo, así que verifica la referencia antes de comprar."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un modelo nuevo; además, título y foto no coinciden en tamaño/modelo, así que verifica la referencia antes de comprar. (justo 3300)"
- },
- {
-  "fecha": "2026-12-19T03:01:02.230803+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 14060M 2-Liner Y-Serial RSC Service Card 11/2027 Warranty",
-  "total": 10265.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801059217599",
-  "item_id": "v1|801059217599|0",
-  "referencia": "14060M",
-  "mercado": {
-   "n": 21,
-   "p25": 10560,
-   "mediana": 11699
-  },
-  "ratio_mercado": 0.972,
-  "motivo": "precio normal (97 % del cuartil bajo de 14060M)"
- },
- {
-  "fecha": "2026-12-19T03:01:02.230803+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 Tudor Pelagos 39 39mm Titanium M25407N-0001",
-  "total": 4495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880219150610",
-  "item_id": "v1|880219150610|0",
-  "referencia": "M25407N-0001",
-  "mercado": {
-   "n": 6,
-   "p25": 4699,
-   "mediana": 4748
-  },
-  "ratio_mercado": 0.957,
-  "motivo": "precio normal (96 % del cuartil bajo de M25407N-0001)"
- },
- {
   "fecha": "2026-12-19T03:01:02.230803+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay 58 39mm Stainless Steel M7939A1A0RU-0001",
@@ -10903,5 +10789,107 @@
   },
   "ratio_mercado": 1.103,
   "motivo": "precio normal (110 % del cuartil bajo de 25600TN)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710GRNR 40mm Bruce Wayne Jubilee Grey Black Box Papers",
+  "total": 22750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237267033324",
+  "item_id": "v1|237267033324|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 90,
+   "p25": 21850,
+   "mediana": 23394
+  },
+  "ratio_mercado": 1.041,
+  "motivo": "precio normal (104 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Automatic Stainless Steel 34 Watch",
+  "total": 3610.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820513047630",
+  "item_id": "v1|820513047630|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm (vintage, esfera plateada, brazalete Oyster)",
+   "referencia": "1002 o 1005 (probable, no confirmable en la foto)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Pieza vintage de acero, con precio pedido unos 6 % por encima de la estimación; referencia y año deben verificarse en el número de serie y el estado de la esfera."
+  },
+  "motivo": "triage: Pieza vintage de acero, con precio pedido unos 6 % por encima de la estimación; referencia y año deben verificarse en el número de serie y el estado de la esfera. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona Rose Gold Mens Watch 116515 Box Card",
+  "total": 45190.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940187383656",
+  "item_id": "v1|940187383656|0",
+  "referencia": "116515",
+  "mercado": {
+   "n": 19,
+   "p25": 40999,
+   "mediana": 42000
+  },
+  "ratio_mercado": 1.102,
+  "motivo": "precio normal (110 % del cuartil bajo de 116515)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Rolex",
+  "titulo": "1987 Rolex Day-Date President 18078 36mm Blue Vignette Diamond 18K Bark Watch",
+  "total": 21922.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900189692258",
+  "item_id": "v1|900189692258|0",
+  "referencia": "18078",
+  "mercado": {
+   "n": 23,
+   "p25": 16823,
+   "mediana": 18840
+  },
+  "ratio_mercado": 1.303,
+  "motivo": "precio normal (130 % del cuartil bajo de 18078)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex GMT-Master II 126711 CHNR Root Beer Brown 18K Gold 40mm Box Papers",
+  "total": 21667.98,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900189694025",
+  "item_id": "v1|900189694025|0",
+  "referencia": "126711",
+  "mercado": {
+   "n": 100,
+   "p25": 20499,
+   "mediana": 21589
+  },
+  "ratio_mercado": 1.057,
+  "motivo": "precio normal (106 % del cuartil bajo de 126711)"
+ },
+ {
+  "fecha": "2026-12-22T16:05:20.322157+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Heritage Black Bay 79230N Automatic Men's Watch 41MM, No Box Or Papers",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880228280813",
+  "item_id": "v1|880228280813|0",
+  "referencia": "79230N",
+  "mercado": {
+   "n": 21,
+   "p25": 3275,
+   "mediana": 3495
+  },
+  "ratio_mercado": 0.977,
+  "motivo": "precio normal (98 % del cuartil bajo de 79230N)"
  }
 ]
