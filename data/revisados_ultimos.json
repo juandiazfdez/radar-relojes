@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-18T22:00:50.037556+00:00",
-  "marca": "Rolex",
-  "titulo": "2018 MINT PAPERS Rolex GMT Master II 116710BLNR 40mm Steel Batman Blue Oyster",
-  "total": 15546.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287805642224",
-  "item_id": "v1|287805642224|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 49,
-   "p25": 15950,
-   "mediana": 16400
-  },
-  "ratio_mercado": 0.975,
-  "motivo": "precio normal (97 % del cuartil bajo de 116710BLNR)"
- },
- {
-  "fecha": "2026-12-18T22:00:50.037556+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Sprite 126720VTNR 40mm Jubilee 2023 Box Papers Full Set Mint",
-  "total": 17400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138014717806",
-  "item_id": "v1|138014717806|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 93,
-   "p25": 17850,
-   "mediana": 18499
-  },
-  "ratio_mercado": 0.975,
-  "motivo": "precio normal (97 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-18T22:00:50.037556+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Pasha watch pink",
   "total": 2567.0,
@@ -10909,5 +10875,39 @@
   },
   "ratio_mercado": 0.884,
   "motivo": "precio normal (88 % del cuartil bajo de W2SA0008)"
+ },
+ {
+  "fecha": "2026-12-22T05:19:46.255536+00:00",
+  "marca": "Rolex",
+  "titulo": "1960's Vintage Rolex Datejust 18k Rose Gold ref.1601 w/Rivet Bracelet",
+  "total": 12549.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336954792444",
+  "item_id": "v1|336954792444|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 mm, oro de 18k (rosa/amarillo), esfera champán con marcadores de barra y ventana de fecha",
+   "referencia": "1601",
+   "precio_justo_usd": 8000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado para un 1601 de oro de 18k de los años 60 en estado bueno; la pulsera y la esfera no justifican el sobreprecio."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un 1601 de oro de 18k de los años 60 en estado bueno; la pulsera y la esfera no justifican el sobreprecio. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-22T05:19:46.255536+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Deepsea Se",
+  "total": 13840.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920281336994",
+  "item_id": "v1|920281336994|0",
+  "triage": {
+   "modelo": "Rolex Sea-Dweller Deepsea (acero, esfera negra, bisel Cyclops)",
+   "referencia": "126660",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "Precio pedido unos 8% por debajo de un estimado conservador; no alcanza el umbral del 15%. Título truncado y sin número de serie visible: verificar autenticidad y papeles antes de considerar."
+  },
+  "motivo": "triage: Precio pedido unos 8% por debajo de un estimado conservador; no alcanza el umbral del 15%. Título truncado y sin número de serie visible: verificar autenticidad y papeles antes de considerar. (justo 15000)"
  }
 ]
