@@ -1,92 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T06:01:02.313619+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos-Dumont XL Stainless Steel Watch, WSSA0032",
-  "total": 6060.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407441026097",
-  "item_id": "v1|407441026097|0",
-  "referencia": "WSSA0032",
-  "mercado": {
-   "n": 5,
-   "p25": 5750,
-   "mediana": 6100
-  },
-  "ratio_mercado": 1.054,
-  "motivo": "precio normal (105 % del cuartil bajo de WSSA0032)"
- },
- {
-  "fecha": "2026-12-19T06:31:01.447348+00:00",
-  "marca": "Cartier",
-  "titulo": "Panthere de Cartier Watch 27mm 18K White Gold 1650 Size: 7",
-  "total": 12700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307342864811",
-  "item_id": "v1|307342864811|0",
-  "referencia": "1650",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Panthère (cuarzo, caja rectangular, pulsera de eslabones)",
-   "referencia": "1650 (según título, no verificable en la foto)",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "La foto muestra un Panthère de acero, pero el título dice oro blanco 18K; si fuera oro, rondaría US$7,000-9,000, y como acero está muy por encima de su valor. Pedir fotos del caso y del cierre para verificar."
-  },
-  "motivo": "triage: La foto muestra un Panthère de acero, pero el título dice oro blanco 18K; si fuera oro, rondaría US$7,000-9,000, y como acero está muy por encima de su valor. Pedir fotos del caso y del cierre para verificar. (justo 2800)"
- },
- {
-  "fecha": "2026-12-19T08:01:16.939931+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Rotonde Second Time Zone 42mm Silver W1556368 2020 Full Set",
-  "total": 5600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267876622974",
-  "item_id": "v1|267876622974|0",
-  "referencia": "W1556368",
-  "mercado": {
-   "n": 4,
-   "p25": 5500,
-   "mediana": 5848
-  },
-  "triage": {
-   "modelo": "Cartier Rotonde de Cartier Dual Time (Second Time Zone) 42 mm, acero, esfera plateada, correa de cocodrilo negra",
-   "referencia": "W1556368",
-   "precio_justo_usd": 6800,
-   "interesante": true,
-   "nota": "Posible descuento de ~18% sobre el valor de venta cerrada; verificar autenticidad, estado real y papeles antes de comprar."
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 5400,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado visible, set con caja y papeles, sin fotos del fondo de caja ni del movimiento"
-  },
-  "ratio_justo": 1.037,
-  "motivo": "precio normal segun revision (104 % del justo 5400)"
- },
- {
-  "fecha": "2026-12-19T12:46:31.995491+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Cosmograph Daytona “Panda” Ref 126500LN Full Set, Box & Papers",
-  "total": 37850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/117574668960",
-  "item_id": "v1|117574668960|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 20,
-   "p25": 34370,
-   "mediana": 36061
-  },
-  "ratio_mercado": 1.101,
-  "motivo": "precio normal (110 % del cuartil bajo de 126500LN)"
- },
- {
   "fecha": "2026-12-19T13:46:32.147640+00:00",
   "marca": "Tudor",
   "titulo": "2023 Tudor Black Bay M7941A1A0RU-0001 Black Papers 41mm",
@@ -10914,5 +10827,73 @@
    "nota": "Es un modelo de producción actual que se vende cerca del retail (unos US$4.400) y el precio pedido de US$5.000 está por encima del mercado, no por debajo."
   },
   "motivo": "triage: Es un modelo de producción actual que se vende cerca del retail (unos US$4.400) y el precio pedido de US$5.000 está por encima del mercado, no por debajo. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-22T17:35:20.256232+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date \"2004 - Bluesy\" 16613",
+  "total": 13608.34,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237267219673",
+  "item_id": "v1|237267219673|0",
+  "referencia": "16613",
+  "mercado": {
+   "n": 88,
+   "p25": 11500,
+   "mediana": 11997
+  },
+  "ratio_mercado": 1.183,
+  "motivo": "precio normal (118 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-22T17:35:20.256232+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate Rolex Diamond Datejust Pearl Master Women's Automatic Watch Ref#80298",
+  "total": 31622.47,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198885806123",
+  "item_id": "v1|198885806123|0",
+  "triage": {
+   "modelo": "Rolex Datejust Pearlmaster 29 mm, oro amarillo de 18 k con bisel de diamantes, esfera champán con marcadores de diamante y brazalete Pearlmaster",
+   "referencia": "80298",
+   "precio_justo_usd": 26000,
+   "interesante": false,
+   "nota": "Referencia 80298 en oro amarillo con bisel de diamantes; el precio pedido de US$31.622 está por encima del valor de venta cerrada estimado, y la referencia no se puede confirmar solo con la foto."
+  },
+  "motivo": "triage: Referencia 80298 en oro amarillo con bisel de diamantes; el precio pedido de US$31.622 está por encima del valor de venta cerrada estimado, y la referencia no se puede confirmar solo con la foto. (justo 26000)"
+ },
+ {
+  "fecha": "2026-12-22T17:35:20.256232+00:00",
+  "marca": "Rolex",
+  "titulo": "Estate Rolex Datejust Men's Automatic Watch Ref#126200",
+  "total": 11382.47,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206785223830",
+  "item_id": "v1|206785223830|0",
+  "referencia": "126200",
+  "mercado": {
+   "n": 21,
+   "p25": 10185,
+   "mediana": 11495
+  },
+  "ratio_mercado": 1.118,
+  "motivo": "precio normal (112 % del cuartil bajo de 126200)"
+ },
+ {
+  "fecha": "2026-12-22T17:35:20.256232+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank 3167",
+  "total": 5589.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960340632032",
+  "item_id": "v1|960340632032|0",
+  "referencia": "3167",
+  "mercado": {
+   "n": 7,
+   "p25": 4820,
+   "mediana": 6290
+  },
+  "ratio_mercado": 1.16,
+  "motivo": "precio normal (116 % del cuartil bajo de 3167)"
  }
 ]
