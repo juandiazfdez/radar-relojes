@@ -1,47 +1,6 @@
 [
  {
   "fecha": "2026-12-18T22:15:50.311600+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex oyster perpetual GMT Master II 16710 \"coke\" 2002~ SEL ",
-  "total": 10865.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336948879374",
-  "item_id": "v1|336948879374|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 76,
-   "p25": 13448,
-   "mediana": 14482
-  },
-  "ratio_mercado": 0.808,
-  "motivo": "descripcion: as-is"
- },
- {
-  "fecha": "2026-12-18T22:15:50.311600+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise 2384 Stainless Steel 20mm Watch",
-  "total": 2780.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117574059849",
-  "item_id": "v1|117574059849|0",
-  "referencia": "2384",
-  "mercado": {
-   "n": 34,
-   "p25": 3884,
-   "mediana": 4288
-  },
-  "ratio_mercado": 0.716,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2350,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Muy bueno (8/10), marcas leves en el cristal. El movimiento fue reemplazado, sin caja ni papeles."
-  },
-  "ratio_justo": 1.183,
-  "motivo": "precio normal segun revision (118 % del justo 2350)"
- },
- {
-  "fecha": "2026-12-18T22:15:50.311600+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Rotonde de Cartier W1556368 | Mint Condition Full Set Box & Papers",
   "total": 6195.0,
@@ -10909,5 +10868,39 @@
   },
   "ratio_mercado": 1.261,
   "motivo": "precio normal (126 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-22T08:49:45.780749+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX LADIES DATE 6917 BLUE DIAMOND 14K YELLOW GOLD STEEL BROWN LEATHER WATCH",
+  "total": 4999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880227543159",
+  "item_id": "v1|880227543159|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 42,
+   "p25": 3965,
+   "mediana": 4000
+  },
+  "ratio_mercado": 1.261,
+  "motivo": "precio normal (126 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-22T08:49:45.780749+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 41 134300 New Condition",
+  "total": 20400.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/168942293637",
+  "item_id": "v1|168942293637|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 46,
+   "p25": 11249,
+   "mediana": 11652
+  },
+  "ratio_mercado": 1.813,
+  "motivo": "precio normal (181 % del cuartil bajo de 134300)"
  }
 ]
