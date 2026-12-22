@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-18T21:45:50.123126+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Lady Oyster Perpetual 67193 18K Gold SS Factory Diamond Dial, Box & Papers",
-  "total": 4495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128258775522",
-  "item_id": "v1|128258775522|0",
-  "referencia": "67193",
-  "mercado": {
-   "n": 19,
-   "p25": 4778,
-   "mediana": 4995
-  },
-  "ratio_mercado": 0.941,
-  "motivo": "precio normal (94 % del cuartil bajo de 67193)"
- },
- {
-  "fecha": "2026-12-18T21:45:50.123126+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Batman 116710BLNR 40mm Black Blue Ceramic Oyster Watch Only",
-  "total": 14800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138014714270",
-  "item_id": "v1|138014714270|0",
-  "referencia": "116710BLNR",
-  "mercado": {
-   "n": 49,
-   "p25": 15950,
-   "mediana": 16400
-  },
-  "ratio_mercado": 0.928,
-  "motivo": "precio normal (93 % del cuartil bajo de 116710BLNR)"
- },
- {
-  "fecha": "2026-12-18T21:45:50.123126+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $8000 ROLEX DATEJUST PINK MOP Diamond SS Ladies Watch SERVICED",
-  "total": 3359.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307342340728",
-  "item_id": "v1|307342340728|0",
-  "triage": {
-   "modelo": "Rolex Datejust 26 mm de señora, acero, bisel acanalado, dial de nácar rosa con motivo floral, brazalete Jubilee, fecha en las 3",
-   "referencia": "69174 o 79174 (no verificable en la imagen)",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio ligeramente por debajo del mercado (~12 %), pero no alcanza el 15 % de descuento. La referencia exacta y los diamantes del dial no se ven con claridad; verificar fotos de cerca antes de comprar."
-  },
-  "motivo": "triage: Precio ligeramente por debajo del mercado (~12 %), pero no alcanza el 15 % de descuento. La referencia exacta y los diamantes del dial no se ven con claridad; verificar fotos de cerca antes de comprar. (justo 3800)"
- },
- {
-  "fecha": "2026-12-18T21:45:50.123126+00:00",
   "marca": "Cartier",
   "titulo": "Cartier 38mm Pasha 2378 Automatic Open Skeleton Back Date Indicator",
   "total": 2900.0,
@@ -10909,5 +10858,56 @@
   },
   "ratio_mercado": 1.132,
   "motivo": "precio normal (113 % del cuartil bajo de 2423)"
+ },
+ {
+  "fecha": "2026-12-22T03:19:15.864218+00:00",
+  "marca": "Rolex",
+  "titulo": "Renewed Rolex Lady-Datejust 26, 179173, Steel & Yellow Gold, White Diamond Di...",
+  "total": 12872.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/206784057362",
+  "item_id": "v1|206784057362|0",
+  "referencia": "179173",
+  "mercado": {
+   "n": 116,
+   "p25": 160,
+   "mediana": 310
+  },
+  "ratio_mercado": 80.45,
+  "motivo": "precio normal (8045 % del cuartil bajo de 179173)"
+ },
+ {
+  "fecha": "2026-12-22T03:19:15.864218+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Perpetual 34 mm Two Tone Champagne Watch 1005 Circa 1966",
+  "total": 4680.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227672524890",
+  "item_id": "v1|227672524890|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm bicolor (acero y oro amarillo), esfera champagne",
+   "referencia": "1005",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Con la referencia 1005 de los años 60 en buen estado, el precio pedido de US$4680 queda por encima de lo que se vende realmente; no hay descuento."
+  },
+  "motivo": "triage: Con la referencia 1005 de los años 60 en buen estado, el precio pedido de US$4680 queda por encima de lo que se vende realmente; no hay descuento. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-22T03:19:15.864218+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Blusey 116613LB Blue Stainless Steel & Yellow Gold on Oyster",
+  "total": 15500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267879019199",
+  "item_id": "v1|267879019199|0",
+  "referencia": "116613LB",
+  "mercado": {
+   "n": 62,
+   "p25": 15200,
+   "mediana": 15995
+  },
+  "ratio_mercado": 1.02,
+  "motivo": "precio normal (102 % del cuartil bajo de 116613LB)"
  }
 ]
