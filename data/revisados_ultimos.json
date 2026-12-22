@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-19T02:31:02.042571+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex DATEJUST 41mm 2025 FULL SET - 18K WG Fluted Jubilee 126334 Box Papers",
-  "total": 17940.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960328635062",
-  "item_id": "v1|960328635062|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 2,
-   "p25": 10083,
-   "mediana": 10236
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, brazalete Jubilee, esfera gris pizarra)",
-   "referencia": "126334",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "El título dice 18K WG, pero la caja y brazalete parecen de acero con bisel de oro blanco; el precio pedido queda por encima de la estimación para esta referencia con caja y papeles."
-  },
-  "motivo": "triage: El título dice 18K WG, pero la caja y brazalete parecen de acero con bisel de oro blanco; el precio pedido queda por encima de la estimación para esta referencia con caja y papeles. (justo 16500)"
- },
- {
-  "fecha": "2026-12-19T02:31:02.042571+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner \"Bluesy\" Ref 116613LB 40mm 2017 B&P Wrist: 7.25",
-  "total": 13200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336949233921",
-  "item_id": "v1|336949233921|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 64,
-   "p25": 15200,
-   "mediana": 15995
-  },
-  "ratio_mercado": 0.868,
-  "motivo": "precio normal (87 % del cuartil bajo de 116613LB)"
- },
- {
-  "fecha": "2026-12-19T02:31:02.042571+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor 1926 28mm Stainless Steel M91350-0005",
   "total": 1995.0,
@@ -10915,5 +10875,39 @@
    "nota": "El precio pedido (US$5,870) supera con holgura el valor de mercado de un 33 mm de acero usado. La foto sugiere cuarzo, no automático como indica el título; verificar la referencia exacta antes de cualquier oferta."
   },
   "motivo": "triage: El precio pedido (US$5,870) supera con holgura el valor de mercado de un 33 mm de acero usado. La foto sugiere cuarzo, no automático como indica el título; verificar la referencia exacta antes de cualquier oferta. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-22T15:35:20.219331+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 PAPERS Rolex DateJust 31mm MINT GREEN 18K Gold JUBILEE Steel 278274 BOX",
+  "total": 12232.97,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267879413884",
+  "item_id": "v1|267879413884|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 25,
+   "p25": 13975,
+   "mediana": 14569
+  },
+  "ratio_mercado": 0.875,
+  "motivo": "precio normal (88 % del cuartil bajo de 278274)"
+ },
+ {
+  "fecha": "2026-12-22T15:35:20.219331+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 PAPERS Rolex DateJust 31mm MINT GREEN 18K Gold JUBILEE Steel 278274 BOX",
+  "total": 12232.97,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960340378987",
+  "item_id": "v1|960340378987|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 25,
+   "p25": 13975,
+   "mediana": 14569
+  },
+  "ratio_mercado": 0.875,
+  "motivo": "precio normal (88 % del cuartil bajo de 278274)"
  }
 ]
