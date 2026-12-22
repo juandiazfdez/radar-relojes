@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-18T22:45:50.368528+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Submariner Date | Ref. 126610LN",
-  "total": 15600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267876271348",
-  "item_id": "v1|267876271348|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 80,
-   "p25": 14264,
-   "mediana": 14898
-  },
-  "ratio_mercado": 1.094,
-  "motivo": "precio normal (109 % del cuartil bajo de 126610LN)"
- },
- {
-  "fecha": "2026-12-18T22:45:50.368528+00:00",
-  "marca": "Rolex",
-  "titulo": "NEW 2026 Rolex GMT-Master II 40mm Bruce Wayne 126710GRNR – Complete Set",
-  "total": 20495.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801058609852",
-  "item_id": "v1|801058609852|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 68,
-   "p25": 20985,
-   "mediana": 22231
-  },
-  "ratio_mercado": 0.977,
-  "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-18T22:45:50.368528+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank  Must  WSTA0040 4324 XL Excellent With Box And Papers",
   "total": 4000.0,
@@ -10915,5 +10881,39 @@
   },
   "ratio_justo": 0.982,
   "motivo": "precio normal segun revision (98 % del justo 9600)"
+ },
+ {
+  "fecha": "2026-12-22T12:05:00.656286+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos De Cartier Galbee Automatic Stainless Steel 24 Watch",
+  "total": 4742.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267879296825",
+  "item_id": "v1|267879296825|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Galbée (acero, 24 mm, esfera plateada con números romanos)",
+   "referencia": "W20044D6 (probable, según título automático; verificar en caja o en el reverso)",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4742 está muy por encima del valor de venta cerrada de este Galbée de acero usado, incluso en versión automática."
+  },
+  "motivo": "triage: Precio pedido de US$4742 está muy por encima del valor de venta cerrada de este Galbée de acero usado, incluso en versión automática. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-22T12:05:00.656286+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Stainless Blue  37mm Automatic ",
+  "total": 3049.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307347879175",
+  "item_id": "v1|307347879175|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 Stainless Blue 37mm (automático)",
+   "referencia": null,
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto. (justo 3100)"
  }
 ]
