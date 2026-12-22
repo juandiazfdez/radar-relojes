@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-19T01:46:01.655629+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36, 116200, White Arabic Dial, Super Jubilee Bracelet FULL SET ",
-  "total": 7200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820499018187",
-  "item_id": "v1|820499018187|0",
-  "referencia": "116200",
-  "mercado": {
-   "n": 54,
-   "p25": 8000,
-   "mediana": 8679
-  },
-  "ratio_mercado": 0.9,
-  "motivo": "precio normal (90 % del cuartil bajo de 116200)"
- },
- {
-  "fecha": "2026-12-19T01:46:01.655629+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chronograph 79360N-0001 Pre-owned Box & Papers 2021",
-  "total": 4190.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138017195119",
-  "item_id": "v1|138017195119|0",
-  "referencia": "79360N-0001",
-  "mercado": {
-   "n": 66,
-   "p25": 4600,
-   "mediana": 4917
-  },
-  "ratio_mercado": 0.911,
-  "motivo": "precio normal (91 % del cuartil bajo de 79360N-0001)"
- },
- {
-  "fecha": "2026-12-19T02:16:02.341638+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Men's Black Watch - 116618LN really good condition full set.",
-  "total": 34500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168936690649",
-  "item_id": "v1|168936690649|0",
-  "referencia": "116618LN",
-  "mercado": {
-   "n": 6,
-   "p25": 37990,
-   "mediana": 38672
-  },
-  "ratio_mercado": 0.908,
-  "motivo": "precio normal (91 % del cuartil bajo de 116618LN)"
- },
- {
   "fecha": "2026-12-19T02:16:02.341638+00:00",
   "marca": "Rolex",
   "titulo": "2023 Rolex GMT-Master II 40mm Batgirl 126710BLNR Full Set Excellent",
@@ -10915,5 +10864,56 @@
    "nota": "Precio pedido de US$3200 muy por encima del valor de mercado usado de un Tank Must de acero; el listado no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$3200 muy por encima del valor de mercado usado de un Tank Must de acero; el listado no es una oportunidad. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-22T15:05:00.769514+00:00",
+  "marca": "Rolex",
+  "titulo": "1966 Rolex Ref. 6466 Oysterdate Precision Midsize 30mm Stainless Steel Watch",
+  "total": 2799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138024327477",
+  "item_id": "v1|138024327477|0",
+  "referencia": "6466",
+  "mercado": {
+   "n": 8,
+   "p25": 2300,
+   "mediana": 3186
+  },
+  "ratio_mercado": 1.217,
+  "motivo": "precio normal (122 % del cuartil bajo de 6466)"
+ },
+ {
+  "fecha": "2026-12-22T15:05:00.769514+00:00",
+  "marca": "Rolex",
+  "titulo": "2014 PAPERS Rolex Submariner Hulk Green 40mm Ceramic 116610LV Watch BOX",
+  "total": 18799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168942802860",
+  "item_id": "v1|168942802860|0",
+  "referencia": "116610LV",
+  "mercado": {
+   "n": 25,
+   "p25": 19365,
+   "mediana": 20699
+  },
+  "ratio_mercado": 0.971,
+  "motivo": "precio normal (97 % del cuartil bajo de 116610LV)"
+ },
+ {
+  "fecha": "2026-12-22T15:05:00.769514+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 40mm Stainless Steel VS1 Diamond Set",
+  "total": 10000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198885577425",
+  "item_id": "v1|198885577425|0",
+  "triage": {
+   "modelo": "Cartier Santos (estilo Santos de acero con bisel de diamantes, aparente)",
+   "referencia": null,
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "La foto no permite verificar la referencia, los diamantes ni la autenticidad. El precio se ve bajo, pero no basta para confirmarlo sin fotos de cerca, número de serie y papeles."
+  },
+  "motivo": "triage: La foto no permite verificar la referencia, los diamantes ni la autenticidad. El precio se ve bajo, pero no basta para confirmarlo sin fotos de cerca, número de serie y papeles. (justo 12000)"
  }
 ]
