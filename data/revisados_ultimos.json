@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-20T01:16:59.829740+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust Midsize 31 Steel Yellow Gold Ladies Watch 178243",
-  "total": 12640.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336950912484",
-  "item_id": "v1|336950912484|0",
-  "referencia": "178243",
-  "mercado": {
-   "n": 7,
-   "p25": 11284,
-   "mediana": 11988
-  },
-  "ratio_mercado": 1.12,
-  "motivo": "precio normal (112 % del cuartil bajo de 178243)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex President Day-Date Tridor White Yellow Rose Gold Diamond Mens Watch 18239",
   "total": 22930.0,
   "condicion": "Pre-owned - Excellent",
@@ -10928,5 +10911,22 @@
   },
   "ratio_mercado": 1.0,
   "motivo": "precio normal (100 % del cuartil bajo de 2656)"
+ },
+ {
+  "fecha": "2026-12-22T22:50:35.183585+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Submariner Snowflake 7021/0 Prince Oysterdate Automatic Running",
+  "total": 9500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377756795703",
+  "item_id": "v1|377756795703|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Submariner (estilo Snowflake), vintage",
+   "referencia": "7021/0",
+   "precio_justo_usd": 8500,
+   "interesante": false,
+   "nota": "Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado."
+  },
+  "motivo": "triage: Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado. (justo 8500)"
  }
 ]
