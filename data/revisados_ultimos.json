@@ -2,69 +2,6 @@
  {
   "fecha": "2026-12-20T01:16:59.829740+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex President Day-Date Tridor White Yellow Rose Gold Diamond Mens Watch 18239",
-  "total": 22930.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257906271364",
-  "item_id": "v1|257906271364|0",
-  "referencia": "18239",
-  "mercado": {
-   "n": 7,
-   "p25": 19799,
-   "mediana": 22950
-  },
-  "ratio_mercado": 1.158,
-  "motivo": "precio normal (116 % del cuartil bajo de 18239)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex President Midsize Yellow Gold Mother of Pearl Ruby Watch 178288 Box Card",
-  "total": 51490.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257906271337",
-  "item_id": "v1|257906271337|0",
-  "referencia": "178288",
-  "mercado": {
-   "n": 1,
-   "p25": 37945,
-   "mediana": 37945
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 (President, oro amarillo de 18k, bisel de diamantes, esfera de nácar con marcadores de rubí)",
-   "referencia": "178288",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Precio pedido de US$51.490 muy por encima del valor de mercado de esta referencia, que ronda US$15.000-18.000 según estado y esfera. Sin margen de compra."
-  },
-  "motivo": "triage: Precio pedido de US$51.490 muy por encima del valor de mercado de esta referencia, que ronda US$15.000-18.000 según estado y esfera. Sin margen de compra. (justo 16000)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust President White Gold Mother of Pearl Diamond Ladies Watch 179159",
-  "total": 26400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940181437360",
-  "item_id": "v1|940181437360|0",
-  "referencia": "179159",
-  "mercado": {
-   "n": 2,
-   "p25": 24000,
-   "mediana": 24990
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust President 26 mm, oro blanco con bisel de diamantes y esfera de nácar con marcadores de diamante",
-   "referencia": "179159",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26.400 muy por encima del valor de venta cerrada estimado (~US$14.000-17.000) para esta referencia en EE. UU., según estado, caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$26.400 muy por encima del valor de venta cerrada estimado (~US$14.000-17.000) para esta referencia en EE. UU., según estado, caja y papeles. (justo 15000)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 Midsize Steel Yellow Gold Diamond Ladies Watch 178383",
   "total": 22930.0,
   "condicion": "Pre-owned - Excellent",
@@ -10928,5 +10865,63 @@
    "nota": "Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado."
   },
   "motivo": "triage: Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado. (justo 8500)"
+ },
+ {
+  "fecha": "2026-12-22T23:05:35.030794+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Land-Dweller 40 127334-0001 Box and Papers",
+  "total": 21995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227673770130",
+  "item_id": "v1|227673770130|0",
+  "referencia": "127334-0001",
+  "mercado": {
+   "n": 12,
+   "p25": 27315,
+   "mediana": 28852
+  },
+  "ratio_mercado": 0.805,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 22500,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Pre-owned bueno/muy bueno, aparentemente casi nuevo, con caja y papeles, modelo 2025-2026"
+  },
+  "ratio_justo": 0.978,
+  "motivo": "precio normal segun revision (98 % del justo 22500)"
+ },
+ {
+  "fecha": "2026-12-22T23:05:35.030794+00:00",
+  "marca": "Rolex",
+  "titulo": "RARE 1920s/1930S ART DECO MENS UNICORN  BRAND ROLEX WATCH",
+  "total": 2500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960341315572",
+  "item_id": "v1|960341315572|0",
+  "triage": {
+   "modelo": "Reloj de pulsera Art Deco rectangular/tonneau, esfera blanca, caja de metal plateado, correa de cuero negro (marca no visible; el título 'Unicorn brand' no corresponde a Rolex)",
+   "referencia": null,
+   "precio_justo_usd": 1500,
+   "interesante": false,
+   "nota": "No se ven corona ni firma Rolex en la foto y 'Unicorn' no es una marca Rolex; el listado parece engañoso o una marca genérica. Sin verificar, no sería interesante a US$2500."
+  },
+  "motivo": "triage: No se ven corona ni firma Rolex en la foto y 'Unicorn' no es una marca Rolex; el listado parece engañoso o una marca genérica. Sin verificar, no sería interesante a US$2500. (justo 1500)"
+ },
+ {
+  "fecha": "2026-12-22T23:05:35.030794+00:00",
+  "marca": "Tudor",
+  "titulo": "1950'S TUDOR AUTOMATIC MENS WATCH/ SMALL ROSE / SCREW DOWN BACK / RUNNING WELL.",
+  "total": 2750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960341313935",
+  "item_id": "v1|960341313935|0",
+  "triage": {
+   "modelo": "Tudor Oyster automático de los años 50 (posible Oyster Prince, esfera plateada con escudo Rose), caja chapada en oro",
+   "referencia": null,
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Sin referencia verificable ni fondo visible; el precio pedido de US$2750 está por encima de lo que suele cerrarse para un Tudor vintage de caja chapada en oro en estado Good."
+  },
+  "motivo": "triage: Sin referencia verificable ni fondo visible; el precio pedido de US$2750 está por encima de lo que suele cerrarse para un Tudor vintage de caja chapada en oro en estado Good. (justo 2000)"
  }
 ]
