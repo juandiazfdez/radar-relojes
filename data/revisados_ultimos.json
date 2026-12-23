@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T01:33:07.607420+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 41 Monochrome Full Kit Jubilee.  Also, includes Oyster Bracelet",
-  "total": 3700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138021173997",
-  "item_id": "v1|138021173997|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 41 Monochrome (acero, bisel negro, esfera negra)",
-   "referencia": "M79030N (no verificable en la imagen)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$3700 esta unos 9 % por encima de la estimación; la foto es pequeña y la referencia exacta no se confirma."
-  },
-  "motivo": "triage: Precio pedido de US$3700 esta unos 9 % por encima de la estimación; la foto es pequeña y la referencia exacta no se confirma. (justo 3400)"
- },
- {
-  "fecha": "2026-12-21T01:48:08.290155+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cellini 5241 Platinum Glacier Blue 38mm Watch - Just Serviced RSC 2026",
-  "total": 16333.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168939920766",
-  "item_id": "v1|168939920766|0",
-  "referencia": "5241",
-  "mercado": {
-   "n": 1,
-   "p25": 13448,
-   "mediana": 13448
-  },
-  "triage": {
-   "modelo": "Rolex Cellini (según título, 5241 en platino, esfera azul glaciar; la foto no permite confirmarlo)",
-   "referencia": "5241",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "El precio pedido supera la estimación de venta real. La foto muestra caja de acero y correa de cocodrilo negra, no platino, y no se ven marcas Rolex, así que hay que verificar autenticidad y referencia antes de cualquier oferta."
-  },
-  "motivo": "triage: El precio pedido supera la estimación de venta real. La foto muestra caja de acero y correa de cocodrilo negra, no platino, y no se ven marcas Rolex, así que hay que verificar autenticidad y referencia antes de cualquier oferta. (justo 15000)"
- },
- {
   "fecha": "2026-12-21T01:48:08.290155+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Large WSSA0047 - Warranty until 2031",
@@ -10893,5 +10853,45 @@
    "nota": "El precio pedido de US$5999 supera con creces el valor de venta cerrada de esta referencia en estado excelente; no hay descuento aprovechable."
   },
   "motivo": "triage: El precio pedido de US$5999 supera con creces el valor de venta cerrada de esta referencia en estado excelente; no hay descuento aprovechable. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-23T17:51:32.362068+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Oyster Perpetual 126000 Pink 36mm Stainless Steel Watch Box Papers",
+  "total": 10897.87,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267880542122",
+  "item_id": "v1|267880542122|0",
+  "referencia": "126000",
+  "mercado": {
+   "n": 34,
+   "p25": 10280,
+   "mediana": 12391
+  },
+  "ratio_mercado": 1.06,
+  "motivo": "precio normal (106 % del cuartil bajo de 126000)"
+ },
+ {
+  "fecha": "2026-12-23T17:51:32.362068+00:00",
+  "marca": "Rolex",
+  "titulo": "2012 Rolex DateJust 178374 Black Roman Diamond 31mm 18K Jubilee Steel Box Papers",
+  "total": 12938.07,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267880539970",
+  "item_id": "v1|267880539970|0",
+  "referencia": "178374",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 31 mm acero y oro blanco 18K con bisel de diamantes, esfera negra con números romanos, brazalete Jubilee (2012)",
+   "referencia": "178374 (según título; verificar con el número de serie y el grabado en el cierre)",
+   "precio_justo_usd": 9500,
+   "interesante": false,
+   "nota": "Precio pedido de US$12,938 está muy por encima del valor de venta cerrada para esta referencia y año, aunque tenga caja y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$12,938 está muy por encima del valor de venta cerrada para esta referencia y año, aunque tenga caja y papeles. (justo 9500)"
  }
 ]
