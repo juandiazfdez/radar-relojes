@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T02:48:08.490884+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must de Colisee 590002 Ladies 24mm Vermeil 925 Silver Quartz Watch",
-  "total": 1201.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880221479413",
-  "item_id": "v1|880221479413|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier Colisée (vermeil, cuarzo, dama, 24 mm)",
-   "referencia": "590002",
-   "precio_justo_usd": 450,
-   "interesante": false,
-   "nota": "Must de Colisée vermeil de cuarzo, esfera crema con números romanos y correa de piel. Vendido de segunda mano suele rondar US$350-550; el pedido de US$1202 está muy por encima."
-  },
-  "motivo": "triage: Must de Colisée vermeil de cuarzo, esfera crema con números romanos y correa de piel. Vendido de segunda mano suele rondar US$350-550; el pedido de US$1202 está muy por encima. (justo 450)"
- },
- {
-  "fecha": "2026-12-21T03:03:08.193052+00:00",
-  "marca": "Rolex",
-  "titulo": "Estate $13,000 ROLEX Oyster Perpetual BLUE MOP Diamond SS Mens Watch SERVICED",
-  "total": 3859.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307341033212",
-  "item_id": "v1|307341033212|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date / Datejust de acero, esfera azul nácar con marcadores de diamante (posiblemente Datejust 36 de bisel liso, no confirmado)",
-   "referencia": "15000/15200 (no verificable en la imagen)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "La esfera con diamantes puede ser de fábrica o aftermarket, lo que afecta mucho al valor; el título de '$13,000' no es un precio de mercado. Precio pedido solo ~14% por debajo de la estimación, sin margen suficiente."
-  },
-  "motivo": "triage: La esfera con diamantes puede ser de fábrica o aftermarket, lo que afecta mucho al valor; el título de '$13,000' no es un precio de mercado. Precio pedido solo ~14% por debajo de la estimación, sin margen suficiente. (justo 4500)"
- },
- {
   "fecha": "2026-12-21T03:18:08.132009+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Heritage Chrono Blue 70330B Automatic 42mm Monte Carlo Full Set 2013",
@@ -10887,5 +10853,39 @@
   },
   "ratio_mercado": 1.058,
   "motivo": "precio normal (106 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-23T19:06:32.193412+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Galbee Small Ref. W20012C4 Two-Tone Quartz",
+  "total": 5440.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138026823496",
+  "item_id": "v1|138026823496|0",
+  "triage": {
+   "modelo": "Cartier Santos Galbée Small, cuarzo bicolor (acero y oro amarillo), esfera crema con números romanos",
+   "referencia": "W20012C4",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$5440 muy por encima del valor de venta real (aprox. US$2,200-3,000 para este modelo en estado excelente); no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$5440 muy por encima del valor de venta real (aprox. US$2,200-3,000 para este modelo en estado excelente); no es una oportunidad. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-23T19:06:32.193412+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Master Chronometer 41mm 7941a1a0nu Monochrome 2025",
+  "total": 4999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147741547517",
+  "item_id": "v1|147741547517|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Master Chronometer Monochrome (esfera negra, bisel negro, brazalete de acero)",
+   "referencia": "M7941A1A0NU",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Pedido de US$4,999 está muy por encima del mercado secundario para este modelo de 2025, que ronda US$3,300-3,700 usado en excelente estado. No cumple el umbral de 15 % por debajo."
+  },
+  "motivo": "triage: Pedido de US$4,999 está muy por encima del mercado secundario para este modelo de 2025, que ronda US$3,300-3,700 usado en excelente estado. No cumple el umbral de 15 % por debajo. (justo 3500)"
  }
 ]
