@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T18:32:52.903836+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Pepsi 41mm 79830RB GMT B&P '24",
-  "total": 4200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820505770376",
-  "item_id": "v1|820505770376|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 52,
-   "p25": 3850,
-   "mediana": 4028
-  },
-  "ratio_mercado": 1.091,
-  "motivo": "precio normal (109 % del cuartil bajo de 79830RB)"
- },
- {
   "fecha": "2026-12-20T18:47:53.186333+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Sprite 126720VTNR 2026 Unworn Full Set Oyster Box Papers",
@@ -10857,5 +10840,22 @@
   },
   "ratio_justo": 1.018,
   "motivo": "precio normal segun revision (102 % del justo 10800)"
+ },
+ {
+  "fecha": "2026-12-23T15:06:31.949169+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere medium women",
+  "total": 10486.0,
+  "condicion": "Neu mit Karton und Unterlagen",
+  "url": "https://www.ebay.com/itm/327522824628",
+  "item_id": "v1|327522824628|0",
+  "triage": {
+   "modelo": "Cartier Panthère de tamaño medio, dos tonos (acero y oro amarillo), cuarzo",
+   "referencia": "W2PN0007 (probable, no verificable con la imagen)",
+   "precio_justo_usd": 5800,
+   "interesante": false,
+   "nota": "El precio pedido de US$10,486 supera con creces el valor de mercado secundario de este modelo nuevo con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: El precio pedido de US$10,486 supera con creces el valor de mercado secundario de este modelo nuevo con caja y papeles; no es una oportunidad. (justo 5800)"
  }
 ]
