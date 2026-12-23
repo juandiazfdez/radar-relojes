@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T16:02:38.975356+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41mm  \"Smiley\" Blue #79220B W/ Papers!",
-  "total": 3285.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860249985926",
-  "item_id": "v1|860249985926|0",
-  "referencia": "79220B",
-  "mercado": {
-   "n": 4,
-   "p25": 4000,
-   "mediana": 4175
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 41 (bisel azul, esfera negra, acero)",
-   "referencia": "79220B",
-   "precio_justo_usd": 3100,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado de segunda mano con papeles; no hay descuento de al menos 15 %. Referencia no verificable en la foto."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado de segunda mano con papeles; no hay descuento de al menos 15 %. Referencia no verificable en la foto. (justo 3100)"
- },
- {
   "fecha": "2026-12-20T16:17:38.795759+00:00",
   "marca": "Rolex",
   "titulo": "Renewed Rolex Lady-Datejust, 79178 President Bracelet, Mother of Pearl Diamon...",
@@ -10856,5 +10833,22 @@
   },
   "ratio_mercado": 0.886,
   "motivo": "precio normal (89 % del cuartil bajo de 127334)"
+ },
+ {
+  "fecha": "2026-12-23T05:50:49.887439+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller Deepsea 44mm Stainless Steel 116660 2017 B&P",
+  "total": 9700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801074182917",
+  "item_id": "v1|801074182917|0",
+  "referencia": "116660",
+  "mercado": {
+   "n": 50,
+   "p25": 10325,
+   "mediana": 11997
+  },
+  "ratio_mercado": 0.939,
+  "motivo": "precio normal (94 % del cuartil bajo de 116660)"
  }
 ]
