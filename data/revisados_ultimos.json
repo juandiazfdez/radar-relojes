@@ -1,79 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T16:34:04.114710+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Datejust 36 \"Mint Green\" | Ref. 126234",
-  "total": 14300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267878588824",
-  "item_id": "v1|267878588824|0",
-  "referencia": "126234",
-  "mercado": {
-   "n": 38,
-   "p25": 12900,
-   "mediana": 13812
-  },
-  "ratio_mercado": 1.109,
-  "motivo": "precio normal (111 % del cuartil bajo de 126234)"
- },
- {
-  "fecha": "2026-12-21T16:49:02.627483+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX  18K Yellow Gold  36mm Datejust  116138 BOX WARRANTY MINTY",
-  "total": 16990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287810341050",
-  "item_id": "v1|287810341050|0",
-  "referencia": "116138",
-  "mercado": {
-   "n": 2,
-   "p25": 16000,
-   "mediana": 16254
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 36 en oro amarillo 18K, bisel acanalado, esfera blanca con índices de barra y correa de piel marrón",
-   "referencia": "116138",
-   "precio_justo_usd": 13500,
-   "interesante": false,
-   "nota": "Precio pedido por encima de lo que se vende este modelo con correa de piel; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima de lo que se vende este modelo con correa de piel; no hay descuento de al menos 15 %. (justo 13500)"
- },
- {
-  "fecha": "2026-12-21T16:49:02.627483+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must de Cartier 21 Quartz 31 Two Tone/Cream",
-  "total": 1403.4,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147737372371",
-  "item_id": "v1|147737372371|0",
-  "triage": {
-   "modelo": "Cartier Must de Cartier 21 Quartz 31 mm, dos tonos (acero y oro), esfera crema con números romanos",
-   "referencia": null,
-   "precio_justo_usd": 1150,
-   "interesante": false,
-   "nota": "Cuarzo de línea Must 21 con bisel y pulsera bicolor; el precio pedido de US$1403 supera la venta real estimada para esta condición."
-  },
-  "motivo": "triage: Cuarzo de línea Must 21 con bisel y pulsera bicolor; el precio pedido de US$1403 supera la venta real estimada para esta condición. (justo 1150)"
- },
- {
-  "fecha": "2026-12-21T16:49:02.627483+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Chrono “Panda” 41mm Jubilee Ref. 79360N | Full Set | Unworn 2026",
-  "total": 6225.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366897051741",
-  "item_id": "v1|366897051741|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 41,
-   "p25": 6495,
-   "mediana": 9400
-  },
-  "ratio_mercado": 0.958,
-  "motivo": "precio normal (96 % del cuartil bajo de 79360N)"
- },
- {
   "fecha": "2026-12-21T17:04:02.853258+00:00",
   "marca": "Rolex",
   "titulo": "1990s Rolex Date Just Stainless Steel 18K Yellow Gold With Box Swiss Auto 26 mm",
@@ -10888,5 +10814,79 @@
    "nota": "Precio pedido de US$8.250 está por encima del valor de venta cerrada estimado para este modelo bicolor en condición Good; no hay margen de oportunidad."
   },
   "motivo": "triage: Precio pedido de US$8.250 está por encima del valor de venta cerrada estimado para este modelo bicolor en condición Good; no hay margen de oportunidad. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-23T21:37:06.577839+00:00",
+  "marca": "Rolex",
+  "titulo": "1984 Rolex Datejust 18k Jubilee Bracelet Black 68278 31mm Ladies Watch p34582",
+  "total": 16999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366901380402",
+  "item_id": "v1|366901380402|0",
+  "referencia": "68278",
+  "mercado": {
+   "n": 39,
+   "p25": 20858,
+   "mediana": 21358
+  },
+  "ratio_mercado": 0.815,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 11500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Bueno/muy bueno, recién servido, sin caja ni papeles"
+  },
+  "motivo": "Claude descarto: US$16,999 es demasiado alto. El valor de venta cerrada de un 68278 de oro 18k con Jubilee de oro, sin caja ni papeles, ronda US$10,500-12,500. Los comparables a US$20-21k son precios pedidos inflados, y el margen aquí es negativo.; El oro sólido de 18k aporta un piso de valor (unos 90-110 g de aleación), pero eso ya está en el precio de mercado de US$11-12k. No justifica pagar casi US$17k."
+ },
+ {
+  "fecha": "2026-12-23T21:37:06.577839+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 2026 DECEMBER UNWORN 224270 Black Oyster Steel",
+  "total": 10450.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840245242131",
+  "item_id": "v1|840245242131|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 5,
+   "p25": 10825,
+   "mediana": 10825
+  },
+  "ratio_mercado": 0.965,
+  "motivo": "precio normal (97 % del cuartil bajo de 224270)"
+ },
+ {
+  "fecha": "2026-12-23T21:37:06.577839+00:00",
+  "marca": "Cartier",
+  "titulo": "Santos de Cartier 268153AX Stainless Steel 4072 Used No Box or Papers",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900190317998",
+  "item_id": "v1|900190317998|0",
+  "triage": {
+   "modelo": "Santos de Cartier (talla grande, acero, esfera blanca con numerales romanos y manecillas azules)",
+   "referencia": "null",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "La referencia del título (268153AX) y el '4072' no corresponden a un Santos de Cartier conocido; parece un Santos actual de talla grande (p. ej. WSSA00xx). Sin caja ni papeles, el precio pedido solo está ~10% por debajo del valor estimado, no llega al 15%."
+  },
+  "motivo": "triage: La referencia del título (268153AX) y el '4072' no corresponden a un Santos de Cartier conocido; parece un Santos actual de talla grande (p. ej. WSSA00xx). Sin caja ni papeles, el precio pedido solo está ~10% por debajo del valor estimado, no llega al 15%. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-23T21:37:06.577839+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Stainless Steel Watch 79360N",
+  "total": 4300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407453141827",
+  "item_id": "v1|407453141827|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 68,
+   "p25": 4650,
+   "mediana": 4982
+  },
+  "ratio_mercado": 0.925,
+  "motivo": "precio normal (92 % del cuartil bajo de 79360N)"
  }
 ]
