@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T17:17:39.451846+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Lapis Pasha Watch",
-  "total": 3250.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/267877751963",
-  "item_id": "v1|267877751963|0",
-  "triage": {
-   "modelo": "Cartier Pasha (estilo Lapis, aparente réplica)",
-   "referencia": null,
-   "precio_justo_usd": 60,
-   "interesante": false,
-   "nota": "La foto muestra un reloj de aspecto económico, con esfera azul y correa de tipo cocodrilo, que no coincide con un Pasha Lapis genuino. El listado es para piezas o no funciona, y US$3250 está muy por encima de su valor real."
-  },
-  "motivo": "triage: La foto muestra un reloj de aspecto económico, con esfera azul y correa de tipo cocodrilo, que no coincide con un Pasha Lapis genuino. El listado es para piezas o no funciona, y US$3250 está muy por encima de su valor real. (justo 60)"
- },
- {
   "fecha": "2026-12-20T17:32:52.874190+00:00",
   "marca": "Rolex",
   "titulo": "Men’s Rolex Datejust 41 Ref 126333 Wimbledon 18k Gold & Steel ~ Jubilee Bracelet",
@@ -10850,5 +10833,22 @@
   },
   "ratio_mercado": 1.101,
   "motivo": "precio normal (110 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2026-12-23T11:21:17.801523+00:00",
+  "marca": "Cartier",
+  "titulo": "Very RARE Vintage Cartier Tank Basculante with Box and Original Papers",
+  "total": 5995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407449970510",
+  "item_id": "v1|407449970510|0",
+  "triage": {
+   "modelo": "Cartier Reverso Classic (Tank Basculante), caja rectangular reversible de acero, esfera negra con numerales arábigos y correa de piel negra",
+   "referencia": "No confirmada; podría ser una Tank Basculante vintage tipo 2441 u otra variante de acero",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$5995 muy por encima del valor de mercado para un Reverso de acero en buen estado, aunque tenga caja y papeles; 'very rare' no lo justifica."
+  },
+  "motivo": "triage: Precio pedido de US$5995 muy por encima del valor de mercado para un Reverso de acero en buen estado, aunque tenga caja y papeles; 'very rare' no lo justifica. (justo 3000)"
  }
 ]
