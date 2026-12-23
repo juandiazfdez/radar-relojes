@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-20T13:32:39.104132+00:00",
   "marca": "Tudor",
-  "titulo": "2026 Unworn Tudor Black Bay 58 Black/Gilt Jubilee Stickered 11/26 Ref 7939A1A0NU",
-  "total": 4734.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/257907202305",
-  "item_id": "v1|257907202305|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 (esfera negra con indices dorados, bisel negro, brazalete Jubilee)",
-   "referencia": "7939A1A0NU (no verificable en la imagen)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4,734 por encima de lo que se vende un Black Bay 58 nuevo con caja y papeles; no hay descuento. La referencia no se puede confirmar solo con la foto."
-  },
-  "motivo": "triage: Precio pedido de US$4,734 por encima de lo que se vende un Black Bay 58 nuevo con caja y papeles; no hay descuento. La referencia no se puede confirmar solo con la foto. (justo 4000)"
- },
- {
-  "fecha": "2026-12-20T13:32:39.104132+00:00",
-  "marca": "Tudor",
   "titulo": "2026 Unworn Tudor Black Bay 58 GMT 11/26 7939G1A0NRU “Coke”",
   "total": 4998.0,
   "condicion": "New with box and papers",
@@ -10881,5 +10864,22 @@
    "nota": "Precio pedido de US$5.250 supera claramente el valor de mercado secundario de un Black Bay 54 nuevo con caja y papeles; no hay descuento."
   },
   "motivo": "triage: Precio pedido de US$5.250 supera claramente el valor de mercado secundario de un Black Bay 54 nuevo con caja y papeles; no hay descuento. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-23T03:35:49.803791+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day Date 118238 President 36mm 18K Yellow Gold Fluted Champagne Diamond",
+  "total": 32199.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257911723476",
+  "item_id": "v1|257911723476|0",
+  "referencia": "118238",
+  "mercado": {
+   "n": 57,
+   "p25": 27990,
+   "mediana": 28990
+  },
+  "ratio_mercado": 1.15,
+  "motivo": "precio normal (115 % del cuartil bajo de 118238)"
  }
 ]
