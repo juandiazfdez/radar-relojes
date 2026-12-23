@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-20T17:02:39.015934+00:00",
-  "marca": "Rolex",
-  "titulo": "2014 Rolex Deepsea Sea-Dweller 44mm - 116660 - Box & Papers",
-  "total": 9950.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/366895042250",
-  "item_id": "v1|366895042250|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 51,
-   "p25": 10185,
-   "mediana": 11995
-  },
-  "ratio_mercado": 0.977,
-  "motivo": "precio normal (98 % del cuartil bajo de 116660)"
- },
- {
-  "fecha": "2026-12-20T17:02:39.015934+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Calibre de Cartier W7100037",
   "total": 4499.0,
@@ -10850,5 +10833,22 @@
   },
   "ratio_mercado": 0.855,
   "motivo": "precio normal (85 % del cuartil bajo de 2961)"
+ },
+ {
+  "fecha": "2026-12-23T10:36:17.945020+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier. 40mm. Purple Dial. 3ct Natural Diamonds.",
+  "total": 4600.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900191701469",
+  "item_id": "v1|900191701469|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier (talla grande, ~40 mm) con esfera morada y bisel de diamantes; parece una versión personalizada o modificada, no de catálogo",
+   "referencia": null,
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Los diamantes en bisel y caja parecen un acabado posterior al de fábrica; sin certificado de diamantes ni prueba de autenticidad, el valor es menor que el de un Santos de acero usado con papeles. El precio pedido no está 15% por debajo del valor estimado."
+  },
+  "motivo": "triage: Los diamantes en bisel y caja parecen un acabado posterior al de fábrica; sin certificado de diamantes ni prueba de autenticidad, el valor es menor que el de un Santos de acero usado con papeles. El precio pedido no está 15% por debajo del valor estimado. (justo 4000)"
  }
 ]
