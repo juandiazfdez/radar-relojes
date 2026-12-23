@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-20T16:17:38.795759+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust, 79178 President Bracelet, Mother of Pearl Diamon...",
-  "total": 20958.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206781321989",
-  "item_id": "v1|206781321989|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, oro amarillo, bisel acanalado, brazalete President, esfera de madre perla con marcadores de diamante",
-   "referencia": "79178",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido de US$20.958 muy por encima del valor de venta cerrada para esta referencia en EE. UU.; el listado 'Renewed/refurbished' tampoco justifica esa diferencia."
-  },
-  "motivo": "triage: Precio pedido de US$20.958 muy por encima del valor de venta cerrada para esta referencia en EE. UU.; el listado 'Renewed/refurbished' tampoco justifica esa diferencia. (justo 13000)"
- },
- {
-  "fecha": "2026-12-20T16:17:38.795759+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Lanieres  18k Watch $22,000",
   "total": 12650.0,
@@ -10850,5 +10833,22 @@
   },
   "ratio_mercado": 0.939,
   "motivo": "precio normal (94 % del cuartil bajo de 116660)"
+ },
+ {
+  "fecha": "2026-12-23T06:05:49.991297+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Deepsea James Cameron 136660 D-Blue 44mm 2026 Full Set Box Papers",
+  "total": 15800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840243541021",
+  "item_id": "v1|840243541021|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 57,
+   "p25": 15095,
+   "mediana": 15997
+  },
+  "ratio_mercado": 1.047,
+  "motivo": "precio normal (105 % del cuartil bajo de 136660)"
  }
 ]
