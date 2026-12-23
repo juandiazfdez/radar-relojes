@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T16:17:38.795759+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Lanieres  18k Watch $22,000",
-  "total": 12650.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138020296781",
-  "item_id": "v1|138020296781|0",
-  "triage": {
-   "modelo": "Cartier Lanières (tonneau, esfera crema con números romanos, pulsera de eslabones), probablemente de oro blanco 18k",
-   "referencia": null,
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido US$12.650 con envío, muy por encima de lo que se cierra normalmente para un Lanières 18k de cuarzo; la referencia exacta no se puede confirmar en la foto."
-  },
-  "motivo": "triage: Precio pedido US$12.650 con envío, muy por encima de lo que se cierra normalmente para un Lanières 18k de cuarzo; la referencia exacta no se puede confirmar en la foto. (justo 8000)"
- },
- {
-  "fecha": "2026-12-20T16:32:39.039001+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26 179383, Steel & Yellow Gold, Mother of Pearl D...",
-  "total": 21258.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/801064788364",
-  "item_id": "v1|801064788364|0",
-  "referencia": "179383",
-  "mercado": {
-   "n": 26,
-   "p25": 14270,
-   "mediana": 14769
-  },
-  "ratio_mercado": 1.49,
-  "motivo": "precio normal (149 % del cuartil bajo de 179383)"
- },
- {
-  "fecha": "2026-12-20T16:32:39.039001+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Lady-Datejust 26 179383, Steel & Yellow Gold, Mother of Pearl D...",
-  "total": 21058.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/366895013803",
-  "item_id": "v1|366895013803|0",
-  "referencia": "179383",
-  "mercado": {
-   "n": 26,
-   "p25": 14270,
-   "mediana": 14769
-  },
-  "ratio_mercado": 1.476,
-  "motivo": "precio normal (148 % del cuartil bajo de 179383)"
- },
- {
   "fecha": "2026-12-20T16:32:39.039001+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Gold Vermeil Quartz 23.5mm Wide 31mm Tall Complete w/ Box & Papers",
@@ -10850,5 +10799,56 @@
   },
   "ratio_mercado": 1.047,
   "motivo": "precio normal (105 % del cuartil bajo de 136660)"
+ },
+ {
+  "fecha": "2026-12-23T07:20:50.599261+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 CARD ROLEX DAYTONA COSMOGRAPH 126500LN PANDA WHITE 40MM OYSTER STEEL WATCH",
+  "total": 37190.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801074415521",
+  "item_id": "v1|801074415521|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 23,
+   "p25": 34332,
+   "mediana": 35890
+  },
+  "ratio_mercado": 1.083,
+  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-23T07:20:50.599261+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX LADIES PRESIDENT DATEJUST 6917 WHITE 18K GOLD DIAMOND LUGS LEATHER WATCH",
+  "total": 8540.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840243689074",
+  "item_id": "v1|840243689074|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 43,
+   "p25": 3990,
+   "mediana": 4067
+  },
+  "ratio_mercado": 2.14,
+  "motivo": "precio normal (214 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-23T07:20:50.599261+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX LADIES PRESIDENT DATEJUST 6917 ICE BLUE 18K GOLD DIAMOND LEATHER WATCH",
+  "total": 8540.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880229871497",
+  "item_id": "v1|880229871497|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 43,
+   "p25": 3990,
+   "mediana": 4067
+  },
+  "ratio_mercado": 2.14,
+  "motivo": "precio normal (214 % del cuartil bajo de 6917)"
  }
 ]
