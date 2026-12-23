@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T15:33:36.901227+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Sky-Dweller 336934 Blue 42mm Jubilee 18K Gold Steel Box Papers",
-  "total": 27524.59,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267878558926",
-  "item_id": "v1|267878558926|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller (acero y oro blanco, bisel estriado, esfera azul, brazalete Jubilee)",
-   "referencia": "336934",
-   "precio_justo_usd": 29500,
-   "interesante": false,
-   "nota": "El precio pedido está solo unos 7% por debajo de la estimación de venta secundaria; el título menciona oro 18K, pero el modelo es acero con bisel de oro blanco, así que conviene verificar la descripción."
-  },
-  "motivo": "triage: El precio pedido está solo unos 7% por debajo de la estimación de venta secundaria; el título menciona oro 18K, pero el modelo es acero con bisel de oro blanco, así que conviene verificar la descripción. (justo 29500)"
- },
- {
-  "fecha": "2026-12-21T15:33:36.901227+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo XL Automatic Stainless Steel Mens Watch WSTA0029",
-  "total": 4240.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940184929128",
-  "item_id": "v1|940184929128|0",
-  "referencia": "WSTA0029",
-  "mercado": {
-   "n": 1,
-   "p25": 4199,
-   "mediana": 4199
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo XL Automatic (acero, esfera plateada, numerales romanos, manecillas azules, correa de cocodrilo negra)",
-   "referencia": "WSTA0029",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4240 con envío, solo unos 6% por debajo de un estimado conservador de venta cerrada; no cumple el umbral del 15%."
-  },
-  "motivo": "triage: Precio pedido de US$4240 con envío, solo unos 6% por debajo de un estimado conservador de venta cerrada; no cumple el umbral del 15%. (justo 4000)"
- },
- {
-  "fecha": "2026-12-21T15:33:36.901227+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay S&G 79733N Mens 41mm Steel Automatic Divers Watch Box Card",
-  "total": 4249.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801068497803",
-  "item_id": "v1|801068497803|0",
-  "referencia": "79733N",
-  "mercado": {
-   "n": 5,
-   "p25": 4000,
-   "mediana": 4097
-  },
-  "ratio_mercado": 1.062,
-  "motivo": "precio normal (106 % del cuartil bajo de 79733N)"
- },
- {
   "fecha": "2026-12-21T15:48:37.245307+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date Two-Tone Black",
@@ -10888,5 +10831,56 @@
   },
   "ratio_mercado": 0.991,
   "motivo": "precio normal (99 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-23T20:52:06.128198+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust NEW 2026 White Roman Everose Gold Diamond President",
+  "total": 67995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801076308774",
+  "item_id": "v1|801076308774|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 Everose, bisel de diamantes, esfera blanca nácar con números romanos, brazalete President",
+   "referencia": "279135RBR (probable; verificar número de referencia y tamaño, 28 o 31 mm)",
+   "precio_justo_usd": 38000,
+   "interesante": false,
+   "nota": "El precio pedido de US$67,995 está muy por encima del valor de mercado para este modelo nuevo, aunque sea oro Everose con diamantes. No es una oportunidad."
+  },
+  "motivo": "triage: El precio pedido de US$67,995 está muy por encima del valor de mercado para este modelo nuevo, aunque sea oro Everose con diamantes. No es una oportunidad. (justo 38000)"
+ },
+ {
+  "fecha": "2026-12-23T20:52:06.128198+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 40 Steel 126900 2024 Box & Papers",
+  "total": 11595.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257913043731",
+  "item_id": "v1|257913043731|0",
+  "referencia": "126900",
+  "mercado": {
+   "n": 31,
+   "p25": 9290,
+   "mediana": 9827
+  },
+  "ratio_mercado": 1.248,
+  "motivo": "precio normal (125 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-12-23T20:52:06.128198+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust NEW 2026 Pink Roman Everose Gold Diamond President",
+  "total": 67995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801076302103",
+  "item_id": "v1|801076302103|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 Everose, bisel de diamantes, esfera rosa con numerales romanos, brazalete President",
+   "referencia": "279135RBR",
+   "precio_justo_usd": 40000,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de mercado secundario para una Everose con bisel de diamantes nueva; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de mercado secundario para una Everose con bisel de diamantes nueva; no es una oportunidad. (justo 40000)"
  }
 ]
