@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-21T09:18:21.899879+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Stainless Steel and 18K Yellow Gold Men's Watch 126613LBBLSO",
-  "total": 21892.5,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960335913091",
-  "item_id": "v1|960335913091|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date, dos tonos acero y oro amarillo de 18K, esfera azul, bisel azul Cerachrom",
-   "referencia": "126613LB",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Generación actual (2020+). Vendido nuevo con caja y papeles cerca o algo por encima de retail; el precio pedido queda en línea con el mercado secundario, sin descuento claro."
-  },
-  "motivo": "triage: Generación actual (2020+). Vendido nuevo con caja y papeles cerca o algo por encima de retail; el precio pedido queda en línea con el mercado secundario, sin descuento claro. (justo 22000)"
- },
- {
-  "fecha": "2026-12-21T09:18:21.899879+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph Daytona Chronograph Automatic Chronometer Men's Watch",
-  "total": 29583.75,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801067451065",
-  "item_id": "v1|801067451065|0",
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona bicolor (Oystersteel y oro amarillo), esfera champán con subcontadores negros",
-   "referencia": "126503 (probable; podría ser 116503 de la generación anterior)",
-   "precio_justo_usd": 40000,
-   "interesante": false,
-   "nota": "Precio unos 26 % por debajo del mercado para un Daytona nuevo con caja y papeles; tan bajo que sugiere réplica o listado engañoso. Verificar antes de comprar."
-  },
-  "motivo": "triage: Precio unos 26 % por debajo del mercado para un Daytona nuevo con caja y papeles; tan bajo que sugiere réplica o listado engañoso. Verificar antes de comprar. (justo 40000)"
- },
- {
-  "fecha": "2026-12-21T09:18:21.899879+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthère Large Model Cartier Quartz Watch W2PN0016",
   "total": 16100.0,
@@ -10882,5 +10848,39 @@
    "nota": "La imagen es el logo de Baker Street Timepieces, no el reloj; la identificación se basa solo en el título. Sin caja ni papeles, el descuento del 13 % no llega al umbral del 15 %."
   },
   "motivo": "triage: La imagen es el logo de Baker Street Timepieces, no el reloj; la identificación se basa solo en el título. Sin caja ni papeles, el descuento del 13 % no llega al umbral del 15 %. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-23T20:06:31.673692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 2026 DECEMBER UNWORN 228235 Slate Ombre President Rose Gold",
+  "total": 64100.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840245136757",
+  "item_id": "v1|840245136757|0",
+  "referencia": "228235",
+  "mercado": {
+   "n": 28,
+   "p25": 60845,
+   "mediana": 64584
+  },
+  "ratio_mercado": 1.053,
+  "motivo": "precio normal (105 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-23T20:06:31.673692+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 mm 2026 DECEMBER UNWORN 278274 Silver Diamonds Jubilee Steel",
+  "total": 15700.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840245110785",
+  "item_id": "v1|840245110785|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 45,
+   "p25": 14245,
+   "mediana": 15278
+  },
+  "ratio_mercado": 1.102,
+  "motivo": "precio normal (110 % del cuartil bajo de 278274)"
  }
 ]
