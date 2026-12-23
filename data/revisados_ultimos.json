@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T18:02:53.137145+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier W62020X6 Roadster Chronograph XL Stainless Steel Black Roman",
-  "total": 9999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117575964777",
-  "item_id": "v1|117575964777|0",
-  "triage": {
-   "modelo": "Cartier Roadster Chronograph XL (acero, esfera plateada con números romanos, correa de caucho negra)",
-   "referencia": "W62020X6",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "La foto muestra bisel con diamantes que el título no menciona; si es una modificación, no suma valor de reventa y el listado podría ser engañoso. Sin ese bisel, el precio pedido de US$9,999 está muy por encima del mercado."
-  },
-  "motivo": "triage: La foto muestra bisel con diamantes que el título no menciona; si es una modificación, no suma valor de reventa y el listado podría ser engañoso. Sin ese bisel, el precio pedido de US$9,999 está muy por encima del mercado. (justo 6500)"
- },
- {
   "fecha": "2026-12-20T18:17:53.230756+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Roadster S Automatic Stainless Steel Men's Luxury Wristwatch (No Box )",
@@ -10850,5 +10833,28 @@
    "nota": "Referencia de los años 80 en bicolor con caja. Su venta cerrada suele rondar US$900-1,100 según estado y si incluye papeles, y el precio pedido con envío (US$1,285) supera ese rango."
   },
   "motivo": "triage: Referencia de los años 80 en bicolor con caja. Su venta cerrada suele rondar US$900-1,100 según estado y si incluye papeles, y el precio pedido con envío (US$1,285) supera ese rango. (justo 1000)"
+ },
+ {
+  "fecha": "2026-12-23T12:36:17.529037+00:00",
+  "marca": "Tudor",
+  "titulo": "2021 Tudor Black Bay Fifty Eight Bronze 39mm Automatic Men's Watch 79012M",
+  "total": 4495.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/257912391919",
+  "item_id": "v1|257912391919|0",
+  "referencia": "79012M",
+  "mercado": {
+   "n": 2,
+   "p25": 4800,
+   "mediana": 4895
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Fifty-Eight Bronze 39mm (esfera marrón, bisel bronce, brazalete bronce)",
+   "referencia": "79012M",
+   "precio_justo_usd": 2900,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado para estado Fair; el bronce con patina y sin caja/papeles tiende a venderse bastante por debajo del retail de unos US$3.700."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado para estado Fair; el bronce con patina y sin caja/papeles tiende a venderse bastante por debajo del retail de unos US$3.700. (justo 2900)"
  }
 ]
