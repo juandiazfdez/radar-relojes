@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T08:17:15.102269+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must Quartz Burgundy Box & Papers WSTA0054",
-  "total": 4270.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801063433226",
-  "item_id": "v1|801063433226|0",
-  "referencia": "WSTA0054",
-  "mercado": {
-   "n": 2,
-   "p25": 5222,
-   "mediana": 5468
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must Quartz, esfera burdeos, correa de piel roja, tamaño pequeño",
-   "referencia": "WSTA0054",
-   "precio_justo_usd": 1700,
-   "interesante": false,
-   "nota": "Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$4270 muy por encima del valor de mercado de un Tank Must de cuarzo usado en buen estado, incluso con caja y papeles. (justo 1700)"
- },
- {
-  "fecha": "2026-12-20T09:17:15.130247+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Pelagos 25600TN Titanium Diver 42mm Full Set Excellent",
-  "total": 3824.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801063554111",
-  "item_id": "v1|801063554111|0",
-  "referencia": "25600TN",
-  "mercado": {
-   "n": 8,
-   "p25": 4350,
-   "mediana": 4400
-  },
-  "ratio_mercado": 0.879,
-  "motivo": "precio normal (88 % del cuartil bajo de 25600TN)"
- },
- {
-  "fecha": "2026-12-20T11:32:15.363554+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Cosmograph Daytona 2025 | 18K Yellow Gold | Meteorite | 116508 Full Set",
-  "total": 114995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257907011866",
-  "item_id": "v1|257907011866|0",
-  "referencia": "116508",
-  "mercado": {
-   "n": 38,
-   "p25": 57496,
-   "mediana": 64462
-  },
-  "ratio_mercado": 2.0,
-  "motivo": "precio normal (200 % del cuartil bajo de 116508)"
- },
- {
   "fecha": "2026-12-20T12:02:38.706324+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Tudor Oyster Prince 25 Jewels Automatic Gold Played Wristwatch",
@@ -10881,5 +10824,62 @@
   },
   "ratio_mercado": 0.895,
   "motivo": "precio normal (89 % del cuartil bajo de 79470-0001)"
+ },
+ {
+  "fecha": "2026-12-23T03:05:50.428194+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Submariner 124060 Full set  Excellent condition.",
+  "total": 12290.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840243184140",
+  "item_id": "v1|840243184140|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 58,
+   "p25": 13525,
+   "mediana": 13977
+  },
+  "ratio_mercado": 0.909,
+  "motivo": "precio normal (91 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-23T03:05:50.428194+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo de Cartier 42mm W6701010 Steel Swiss Watch ",
+  "total": 2995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168943626445",
+  "item_id": "v1|168943626445|0",
+  "referencia": "W6701010",
+  "mercado": {
+   "n": 3,
+   "p25": 2950,
+   "mediana": 3170
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Solo de Cartier 42 mm, acero, cuarzo, esfera blanca con números romanos y correa de piel negra",
+   "referencia": "W6701010 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$2995 con envío, por encima del valor de venta cerrada estimado para este modelo de acero en estado excelente. Sin ahorro suficiente para ser interesante."
+  },
+  "motivo": "triage: Precio pedido de US$2995 con envío, por encima del valor de venta cerrada estimado para este modelo de acero en estado excelente. Sin ahorro suficiente para ser interesante. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-23T03:05:50.428194+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Must de Cartier 21 W10050F4 Mid 90s Neo Vintage Womens Watch 34MM",
+  "total": 999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327522009789",
+  "item_id": "v1|327522009789|0",
+  "triage": {
+   "modelo": "Cartier Must de Cartier 21 (cuarzo, acero, esfera plateada)",
+   "referencia": "W10050F4",
+   "precio_justo_usd": 650,
+   "interesante": false,
+   "nota": "Must 21 de acero de los 90 en estado usado; el precio pedido de US$999 está muy por encima del valor de venta real, y el título menciona 34 mm, medida que no encaja con esta referencia."
+  },
+  "motivo": "triage: Must 21 de acero de los 90 en estado usado; el precio pedido de US$999 está muy por encima del valor de venta real, y el título menciona 34 mm, medida que no encaja con esta referencia. (justo 650)"
  }
 ]
