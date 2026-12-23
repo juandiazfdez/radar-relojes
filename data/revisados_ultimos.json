@@ -1,96 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T16:03:36.834601+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Daytona Cosmograph 126500 LN White Panda Steel 40mm Box Papers",
-  "total": 37928.5,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960336994560",
-  "item_id": "v1|960336994560|0",
-  "referencia": "126500",
-  "mercado": {
-   "n": 32,
-   "p25": 33258,
-   "mediana": 36074
-  },
-  "ratio_mercado": 1.14,
-  "motivo": "precio normal (114 % del cuartil bajo de 126500)"
- },
- {
-  "fecha": "2026-12-21T16:03:36.834601+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Pasha Seatimer Automatic Stainless Steel 40 Watch",
-  "total": 3540.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820509308987",
-  "item_id": "v1|820509308987|0",
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier Seatimer Automatic, acero, esfera plateada, 40 mm (identificación visual, sin confirmar)",
-   "referencia": "W31080M7 (probable; verificar caso y trasera)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$3,540 con envío queda ~4 % por encima de la estimación de venta cerrada para este modelo en estado Good; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de US$3,540 con envío queda ~4 % por encima de la estimación de venta cerrada para este modelo en estado Good; no cumple el umbral del 15 %. (justo 3400)"
- },
- {
-  "fecha": "2026-12-21T16:18:37.420009+00:00",
-  "marca": "Rolex",
-  "titulo": "2001 Rolex Explorer II 16570 40MM Black Oyster Steel Box Paper",
-  "total": 8399.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138022430052",
-  "item_id": "v1|138022430052|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 34,
-   "p25": 8525,
-   "mediana": 8999
-  },
-  "ratio_mercado": 0.985,
-  "motivo": "precio normal (99 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-12-21T16:18:37.420009+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 Rolex Oyster Perpetual 124300 41MM Celebration Smooth Oyster Steel B/p",
-  "total": 21399.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117576973675",
-  "item_id": "v1|117576973675|0",
-  "referencia": "124300",
-  "mercado": {
-   "n": 27,
-   "p25": 10000,
-   "mediana": 10710
-  },
-  "ratio_mercado": 2.14,
-  "motivo": "precio normal (214 % del cuartil bajo de 124300)"
- },
- {
-  "fecha": "2026-12-21T16:18:37.420009+00:00",
-  "marca": "Cartier",
-  "titulo": "New 2025 Cartier Santos-Dumont WGSA0096 31.5MM Green Arabic Platinum B/p",
-  "total": 23500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138022427466",
-  "item_id": "v1|138022427466|0",
-  "referencia": "WGSA0096",
-  "mercado": {
-   "n": 1,
-   "p25": 24995,
-   "mediana": 24995
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont (caja cuadrada grande, esfera verde con numerales arábigos, correa de piel)",
-   "referencia": "WGSA0096 (según el título, no verificable en la imagen)",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Precio pedido de US$23.500 para un modelo nuevo en plataino, con caja y papeles; ya está dentro del descuento normal del mercado gris y no muestra una oportunidad clara."
-  },
-  "motivo": "triage: Precio pedido de US$23.500 para un modelo nuevo en plataino, con caja y papeles; ya está dentro del descuento normal del mercado gris y no muestra una oportunidad clara. (justo 22000)"
- },
- {
   "fecha": "2026-12-21T16:34:04.114710+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex Datejust 36 \"Mint Green\" | Ref. 126234",
@@ -10882,5 +10791,102 @@
   },
   "ratio_mercado": 0.98,
   "motivo": "precio normal (98 % del cuartil bajo de 126660)"
+ },
+ {
+  "fecha": "2026-12-23T21:22:05.942999+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126067 Deepsea Challenge 50mm Titanium Watch",
+  "total": 37150.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307350182915",
+  "item_id": "v1|307350182915|0",
+  "referencia": "126067",
+  "mercado": {
+   "n": 2,
+   "p25": 46420,
+   "mediana": 47460
+  },
+  "triage": {
+   "modelo": "Rolex Sea-Dweller Deepsea 50 mm (acero, bisel cerámico, esfera negra)",
+   "referencia": "126067",
+   "precio_justo_usd": 18000,
+   "interesante": false,
+   "nota": "El título dice titanio y Deepsea Challenge, pero la foto muestra una 126067 de acero; el precio pedido (US$37,150) supera con creces el valor de mercado de ese modelo."
+  },
+  "motivo": "triage: El título dice titanio y Deepsea Challenge, pero la foto muestra una 126067 de acero; el precio pedido (US$37,150) supera con creces el valor de mercado de ese modelo. (justo 18000)"
+ },
+ {
+  "fecha": "2026-12-23T21:22:05.942999+00:00",
+  "marca": "Cartier",
+  "titulo": "Estate Cartier Francaise Women's Quartz Watch Ref#2384",
+  "total": 5057.47,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198888060033",
+  "item_id": "v1|198888060033|0",
+  "referencia": "2384",
+  "mercado": {
+   "n": 37,
+   "p25": 3884,
+   "mediana": 4395
+  },
+  "ratio_mercado": 1.302,
+  "motivo": "precio normal (130 % del cuartil bajo de 2384)"
+ },
+ {
+  "fecha": "2026-12-23T21:22:05.942999+00:00",
+  "marca": "Cartier",
+  "titulo": "Estate Cartier Tank Solo Men's Quartz Watch Ref#3169",
+  "total": 3159.97,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206787480087",
+  "item_id": "v1|206787480087|0",
+  "referencia": "3169",
+  "mercado": {
+   "n": 13,
+   "p25": 3170,
+   "mediana": 3265
+  },
+  "ratio_mercado": 0.997,
+  "motivo": "precio normal (100 % del cuartil bajo de 3169)"
+ },
+ {
+  "fecha": "2026-12-23T21:22:05.942999+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos De Cartier Gold Steel Watch W2SA0033",
+  "total": 10330.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287814137441",
+  "item_id": "v1|287814137441|0",
+  "referencia": "W2SA0033",
+  "mercado": {
+   "n": 1,
+   "p25": 9600,
+   "mediana": 9600
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier bicolor (acero y oro amarillo), esfera plateada con números romanos",
+   "referencia": "W2SA0033 (según el título; no verificable en la imagen)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio pedido de US$10.330 muy por encima del valor de venta cerrada de este modelo de cuarzo bicolor usado (aprox. US$3.500-5.000)."
+  },
+  "motivo": "triage: Precio pedido de US$10.330 muy por encima del valor de venta cerrada de este modelo de cuarzo bicolor usado (aprox. US$3.500-5.000). (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-23T21:22:05.942999+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Medium 2 Row 18k Yellow Gold/Steel Ladies 27mm Watch 839490",
+  "total": 8250.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117579735596",
+  "item_id": "v1|117579735596|0",
+  "triage": {
+   "modelo": "Cartier Panthère Medium (2 filas), acero y oro amarillo 18k, cuarzo, 27 mm",
+   "referencia": "839490 (según el título; no verificable en la imagen)",
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Precio pedido de US$8.250 está por encima del valor de venta cerrada estimado para este modelo bicolor en condición Good; no hay margen de oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$8.250 está por encima del valor de venta cerrada estimado para este modelo bicolor en condición Good; no hay margen de oportunidad. (justo 6000)"
  }
 ]

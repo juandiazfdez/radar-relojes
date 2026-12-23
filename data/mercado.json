@@ -4265,7 +4265,7 @@
   "max": 1240
  },
  "Cartier W2SA0033|usado": {
-  "fecha": "2026-11-04",
+  "fecha": "2026-12-23",
   "consulta": "Cartier W2SA0033",
   "n": 1,
   "mediana": 9600,
@@ -7255,7 +7255,7 @@
   "max": 7560
  },
  "Cartier 2384|usado": {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-23",
   "consulta": "Cartier 2384",
   "n": 37,
   "mediana": 4395,
@@ -11690,12 +11690,12 @@
   "max": 21475
  },
  "Cartier 3169|usado": {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-23",
   "consulta": "Cartier 3169",
-  "n": 12,
+  "n": 13,
   "mediana": 3265,
   "p25": 3170,
-  "p75": 3745,
+  "p75": 3755,
   "min": 2850,
   "max": 6309
  },
@@ -26288,5 +26288,15 @@
   "fecha": "2026-12-23",
   "consulta": "Tudor 79230R",
   "n": 0
+ },
+ "Rolex 126067|usado": {
+  "fecha": "2026-12-23",
+  "consulta": "Rolex 126067",
+  "n": 2,
+  "mediana": 47460,
+  "p25": 46420,
+  "p75": 48500,
+  "min": 46420,
+  "max": 48500
  }
 }
