@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-20T05:47:00.270168+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR GMT Pepsi Men's Watch - 79830RB",
-  "total": 4600.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880221792834",
-  "item_id": "v1|880221792834|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 6,
-   "p25": 4020,
-   "mediana": 4612
-  },
-  "ratio_mercado": 1.144,
-  "motivo": "precio normal (114 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-20T07:02:14.981162+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 126300 Automatic Mechanical Stainless Steel Case & Bracelet",
-  "total": 10250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860246436520",
-  "item_id": "v1|860246436520|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 24,
-   "p25": 9850,
-   "mediana": 10253
-  },
-  "ratio_mercado": 1.041,
-  "motivo": "precio normal (104 % del cuartil bajo de 126300)"
- },
- {
   "fecha": "2026-12-20T07:17:14.930559+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 54 M79000N-0001 37mm Bracelet 2023 Box, No Card — Please Read",
@@ -10881,5 +10847,45 @@
    "nota": "Pedido de US$4150 supera el precio de venta secundario estimado para un Pelagos FXD usado en excelente estado, aunque tenga garantía restante."
   },
   "motivo": "triage: Pedido de US$4150 supera el precio de venta secundario estimado para un Pelagos FXD usado en excelente estado, aunque tenga garantía restante. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-23T02:35:35.323364+00:00",
+  "marca": "Rolex",
+  "titulo": "The Rolex Submariner 16808",
+  "total": 15750.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/860257768464",
+  "item_id": "v1|860257768464|0",
+  "referencia": "16808",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Submariner en oro amarillo de 18k, esfera negra (sin fecha, según la referencia)",
+   "referencia": "16808",
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "Descuento aparente de ~17%, pero el listado dice 'New' y el precio es muy bajo para un oro de 18k; hay riesgo alto de réplica o listado engañoso. Verificar autenticidad y papeles antes de considerarlo."
+  },
+  "motivo": "triage: Descuento aparente de ~17%, pero el listado dice 'New' y el precio es muy bajo para un oro de 18k; hay riesgo alto de réplica o listado engañoso. Verificar autenticidad y papeles antes de considerarlo. (justo 19000)"
+ },
+ {
+  "fecha": "2026-12-23T02:35:35.323364+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Batman Oyster Box/Papers/Card 126710BLNR",
+  "total": 16500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198886504879",
+  "item_id": "v1|198886504879|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 66,
+   "p25": 18000,
+   "mediana": 18589
+  },
+  "ratio_mercado": 0.917,
+  "motivo": "precio normal (92 % del cuartil bajo de 126710BLNR)"
  }
 ]
