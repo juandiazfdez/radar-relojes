@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T06:33:22.423437+00:00",
-  "marca": "Tudor",
-  "titulo": "MINT Full Set Tudor Prince Date Day 76200 Black Arabic 36mm",
-  "total": 2895.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366896221640",
-  "item_id": "v1|366896221640|0",
-  "referencia": "76200",
-  "mercado": {
-   "n": 4,
-   "p25": 3450,
-   "mediana": 4560
-  },
-  "triage": {
-   "modelo": "Tudor Prince Date Day (esfera negra, números arábigos, bracelete Jubilee)",
-   "referencia": "76200",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$2895 supera la venta cerrada estimada para esta referencia con juego completo; no hay descuento claro. (justo 2400)"
- },
- {
-  "fecha": "2026-12-21T07:18:21.852108+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner",
-  "total": 21995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237263718486",
-  "item_id": "v1|237263718486|0",
-  "triage": {
-   "modelo": "Rolex Submariner (generación y referencia no indicadas)",
-   "referencia": null,
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "Título sin referencia ni año; el precio justo varía mucho según la referencia (de unos 8.000 a más de 14.000 USD en acero). Con US$21.995 queda por encima del valor estimado, y el listado es demasiado vago para verificarlo."
-  },
-  "motivo": "triage: Título sin referencia ni año; el precio justo varía mucho según la referencia (de unos 8.000 a más de 14.000 USD en acero). Con US$21.995 queda por encima del valor estimado, y el listado es demasiado vago para verificarlo. (justo 14000)"
- },
- {
   "fecha": "2026-12-21T07:18:21.852108+00:00",
   "marca": "Cartier",
   "titulo": "Cartier W7100056 Calibre de Cartier Diver Watch",
@@ -10887,5 +10847,39 @@
    "nota": "Precio pedido de US$6330 muy por encima del mercado de segunda mano para este modelo bicolor de cuarzo, que suele venderse en torno a US$2500-3800 según estado y papeles."
   },
   "motivo": "triage: Precio pedido de US$6330 muy por encima del mercado de segunda mano para este modelo bicolor de cuarzo, que suele venderse en torno a US$2500-3800 según estado y papeles. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-23T19:36:31.946215+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust NEW 2026 Chocolate Index Everose Gold Diamond President",
+  "total": 67995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801076148470",
+  "item_id": "v1|801076148470|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 Everose Gold, esfera chocolate, bisel de diamantes, brazalete President",
+   "referencia": "279135RBR (probable; verificar grabado en la caja)",
+   "precio_justo_usd": 36000,
+   "interesante": false,
+   "nota": "Precio pedido de US$67,995 muy por encima del valor de mercado para este modelo nuevo; probable error de listado o precio inflado, no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$67,995 muy por encima del valor de mercado para este modelo nuevo; probable error de listado o precio inflado, no es una oportunidad. (justo 36000)"
+ },
+ {
+  "fecha": "2026-12-23T19:36:31.946215+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Lady-Datejust NEW 2026 Aubergine Diamond Everose Gold Diamond President",
+  "total": 69995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801076138552",
+  "item_id": "v1|801076138552|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 28 Everose con bisel de diamantes, esfera aubergine con diamantes y brazalete President",
+   "referencia": "279135RBR",
+   "precio_justo_usd": 36000,
+   "interesante": false,
+   "nota": "El precio pedido de US$69,995 casi duplica el valor de mercado de esta referencia nueva, que ronda los US$33,000-38,000 (los Rolex de oro Everose se venden cerca o por encima de retail). El título menciona '2026', lo que no coincide con ninguna edición conocida. No hay señales de pieza, pero el precio no es competitivo."
+  },
+  "motivo": "triage: El precio pedido de US$69,995 casi duplica el valor de mercado de esta referencia nueva, que ronda los US$33,000-38,000 (los Rolex de oro Everose se venden cerca o por encima de retail). El título menciona '2026', lo que no coincide con ninguna edición conocida. No hay señales de pieza, pero el precio no es competitivo. (justo 36000)"
  }
 ]
