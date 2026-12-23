@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T01:18:08.037710+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos Ultra – 2543C1A7NU – Full Set – Minty",
-  "total": 5449.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267878078027",
-  "item_id": "v1|267878078027|0",
-  "triage": {
-   "modelo": "Tudor Pelagos (bisel negro, brazalete de acero, fecha a las 3)",
-   "referencia": null,
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "La referencia del título (2543C1A7NU) no tiene formato Tudor válido; el reloj parece un Pelagos, y a US$5449 está muy por encima del mercado secundario."
-  },
-  "motivo": "triage: La referencia del título (2543C1A7NU) no tiene formato Tudor válido; el reloj parece un Pelagos, y a US$5449 está muy por encima del mercado secundario. (justo 3800)"
- },
- {
-  "fecha": "2026-12-21T01:18:08.037710+00:00",
-  "marca": "Tudor",
-  "titulo": "Circa 1968 Tudor Submariner 7016/0 Cal 2483 Blue Vintage Automatic Watch",
-  "total": 6200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820506919945",
-  "item_id": "v1|820506919945|0",
-  "triage": {
-   "modelo": "Tudor Submariner 7016/0 (Cal. 2483, c. 1968-1970)",
-   "referencia": "7016/0",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Esfera azul envejecida con marcadores ámbar; el precio está cerca del mercado para esta referencia en buen estado, sin margen claro de compra. Verificar originalidad de esfera, agujas y estuche en la foto completa."
-  },
-  "motivo": "triage: Esfera azul envejecida con marcadores ámbar; el precio está cerca del mercado para esta referencia en buen estado, sin margen claro de compra. Verificar originalidad de esfera, agujas y estuche en la foto completa. (justo 6500)"
- },
- {
   "fecha": "2026-12-21T01:33:07.607420+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay 41 Monochrome Full Kit Jubilee.  Also, includes Oyster Bracelet",
@@ -10893,5 +10859,39 @@
   },
   "ratio_mercado": 0.972,
   "motivo": "precio normal (97 % del cuartil bajo de 226658)"
+ },
+ {
+  "fecha": "2026-12-23T17:36:32.232622+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm 126711CHNR Rootbeer 2025",
+  "total": 21399.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147741477663",
+  "item_id": "v1|147741477663|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 93,
+   "p25": 20250,
+   "mediana": 21499
+  },
+  "ratio_mercado": 1.057,
+  "motivo": "precio normal (106 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-23T17:36:32.232622+00:00",
+  "marca": "Cartier",
+  "titulo": "Panthere de Cartier Watch Jumbo Large One-Row 18K Yellow Gold & Steel 187957",
+  "total": 5999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880230977604",
+  "item_id": "v1|880230977604|0",
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier, tamaño Jumbo/Large, acero y oro amarillo 18K, dos tonos, cuarzo",
+   "referencia": "187957",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "El precio pedido de US$5999 supera con creces el valor de venta cerrada de esta referencia en estado excelente; no hay descuento aprovechable."
+  },
+  "motivo": "triage: El precio pedido de US$5999 supera con creces el valor de venta cerrada de esta referencia en estado excelente; no hay descuento aprovechable. (justo 4200)"
  }
 ]
