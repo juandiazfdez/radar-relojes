@@ -1,47 +1,6 @@
 [
  {
   "fecha": "2026-12-20T21:02:52.917990+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Steel/14K Mens ROLEX OYSTER DATE Automatic Watch c.1973 Ref 6694",
-  "total": 2540.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366895327248",
-  "item_id": "v1|366895327248|0",
-  "referencia": "6694",
-  "mercado": {
-   "n": 15,
-   "p25": 3499,
-   "mediana": 3950
-  },
-  "ratio_mercado": 0.726,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 2300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aceptable para su edad: esfera con manchas y marcas, caja posiblemente pulida, correa de cuero no original"
-  },
-  "ratio_justo": 1.104,
-  "motivo": "precio normal segun revision (110 % del justo 2300)"
- },
- {
-  "fecha": "2026-12-20T21:02:52.917990+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master Men's Swiss Made Date Analog Steel Watch w/ Box Papers ",
-  "total": 8400.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377750754718",
-  "item_id": "v1|377750754718|0",
-  "triage": {
-   "modelo": "Rolex Yacht-Master 37 acero con bisel de platino y esfera blanca (identificación aproximada por la imagen)",
-   "referencia": "268622 (probable)",
-   "precio_justo_usd": 8800,
-   "interesante": false,
-   "nota": "Precio pedido un 4-5 % bajo la estimación; no es una oportunidad clara. Confirmar referencia, tamaño y autenticidad antes de comprar."
-  },
-  "motivo": "triage: Precio pedido un 4-5 % bajo la estimación; no es una oportunidad clara. Confirmar referencia, tamaño y autenticidad antes de comprar. (justo 8800)"
- },
- {
-  "fecha": "2026-12-20T21:02:52.917990+00:00",
   "marca": "Cartier",
   "titulo": "*Large Cartier 39mm Tank Anglaise Steel Watch In Matte Finish. (Ref. 3511)",
   "total": 4995.0,
@@ -10889,5 +10848,39 @@
    "nota": "Precio pedido de US$3650 con envio, por encima del rango de venta cerrada estimado para este modelo en estado Good; no hay descuento claro frente al mercado."
   },
   "motivo": "triage: Precio pedido de US$3650 con envio, por encima del rango de venta cerrada estimado para este modelo en estado Good; no hay descuento claro frente al mercado. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-23T16:06:32.413498+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Yacht-Master 42mm Titanium 226627",
+  "total": 23525.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267880475227",
+  "item_id": "v1|267880475227|0",
+  "referencia": "226627",
+  "mercado": {
+   "n": 13,
+   "p25": 23750,
+   "mediana": 26019
+  },
+  "ratio_mercado": 0.991,
+  "motivo": "precio normal (99 % del cuartil bajo de 226627)"
+ },
+ {
+  "fecha": "2026-12-23T16:06:32.413498+00:00",
+  "marca": "Rolex",
+  "titulo": "2001 Rolex Yacht-Master 16622 Platinum Stainless Steel 40mm Watch Box Papers",
+  "total": 9368.86,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960343694303",
+  "item_id": "v1|960343694303|0",
+  "referencia": "16622",
+  "mercado": {
+   "n": 25,
+   "p25": 10404,
+   "mediana": 11465
+  },
+  "ratio_mercado": 0.901,
+  "motivo": "precio normal (90 % del cuartil bajo de 16622)"
  }
 ]
