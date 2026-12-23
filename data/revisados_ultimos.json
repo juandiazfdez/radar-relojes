@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 Steel Rose Gold Diamond Mens Watch 126201 Box Card",
-  "total": 15790.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257906271349",
-  "item_id": "v1|257906271349|0",
-  "referencia": "126201",
-  "mercado": {
-   "n": 6,
-   "p25": 13000,
-   "mediana": 13750
-  },
-  "ratio_mercado": 1.215,
-  "motivo": "precio normal (121 % del cuartil bajo de 126201)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day-Date Masterpiece Meteorite White Yellow Rose Gold Diamond Watch 18948",
-  "total": 59790.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257906271371",
-  "item_id": "v1|257906271371|0",
-  "referencia": "18948",
-  "mercado": {
-   "n": 14,
-   "p25": 51390,
-   "mediana": 53794
-  },
-  "ratio_mercado": 1.163,
-  "motivo": "precio normal (116 % del cuartil bajo de 18948)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Midsize Steel Rose Gold Mens Watch W20107X7",
-  "total": 7290.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257906271348",
-  "item_id": "v1|257906271348|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 Medium, acero y oro rosa",
-   "referencia": "W20107X7",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para este modelo bicolor de tamaño medio en estado excelente; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este modelo bicolor de tamaño medio en estado excelente; no hay descuento claro. (justo 5800)"
- },
- {
-  "fecha": "2026-12-20T01:16:59.829740+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Blue 28 Steel Rose Gold Diamond Watch WE902052",
   "total": 7920.0,
@@ -10905,5 +10854,56 @@
   },
   "ratio_mercado": 1.019,
   "motivo": "precio normal (102 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-23T00:05:35.550779+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31 NEW 2026 Black MOP Two Tone Scattered Diamond Oyster",
+  "total": 28995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801073344672",
+  "item_id": "v1|801073344672|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 acero y oro amarillo, esfera de madreperla negra con diamantes, brazalete Oyster",
+   "referencia": "278273 (probable; variante con esfera de diamantes, hay que verificar en el reloj)",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Nuevo con papeles, el mercado secundario ronda US$14.000-17.000. El pedido de US$28.995 está muy por encima del valor real, y el título 'NEW 2026' no encaja con un modelo de producción actual."
+  },
+  "motivo": "triage: Nuevo con papeles, el mercado secundario ronda US$14.000-17.000. El pedido de US$28.995 está muy por encima del valor real, y el título 'NEW 2026' no encaja con un modelo de producción actual. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-23T00:05:35.550779+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 67193 24mm 18K Yellow Gold Steel Jubilee Lady's Watch",
+  "total": 4995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/117578691487",
+  "item_id": "v1|117578691487|0",
+  "referencia": "67193",
+  "mercado": {
+   "n": 21,
+   "p25": 4778,
+   "mediana": 4995
+  },
+  "ratio_mercado": 1.045,
+  "motivo": "precio normal (105 % del cuartil bajo de 67193)"
+ },
+ {
+  "fecha": "2026-12-23T00:05:35.550779+00:00",
+  "marca": "Rolex",
+  "titulo": "New 2026 Rolex Datejust 41 126300 Mint Green Jubilee Box & Papers",
+  "total": 12895.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366897571007",
+  "item_id": "v1|366897571007|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 48,
+   "p25": 11890,
+   "mediana": 12017
+  },
+  "ratio_mercado": 1.085,
+  "motivo": "precio normal (108 % del cuartil bajo de 126300)"
  }
 ]
