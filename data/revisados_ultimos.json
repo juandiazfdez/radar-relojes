@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-21T02:48:08.490884+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Yellow Gold GMT Master 1675 Watch 1970s",
-  "total": 24500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960335023141",
-  "item_id": "v1|960335023141|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master 1675 en oro amarillo 18K (1970s), esfera marrón",
-   "referencia": "1675",
-   "precio_justo_usd": 28000,
-   "interesante": false,
-   "nota": "La foto solo muestra la caja y el bisel, sin brazalete ni movimiento visibles, así que no se puede verificar la autenticidad ni el estado completo. El precio está solo ~12% bajo la estimación, por debajo del umbral del 15%."
-  },
-  "motivo": "triage: La foto solo muestra la caja y el bisel, sin brazalete ni movimiento visibles, así que no se puede verificar la autenticidad ni el estado completo. El precio está solo ~12% bajo la estimación, por debajo del umbral del 15%. (justo 28000)"
- },
- {
-  "fecha": "2026-12-21T02:48:08.490884+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Must de Colisee 590002 Ladies 24mm Vermeil 925 Silver Quartz Watch",
   "total": 1201.99,
@@ -10887,5 +10870,22 @@
    "nota": "La referencia del listado no corresponde a una nomenclatura Tudor conocida y el nombre 'Ultra 2025' no coincide con la línea; el precio pedido supera el valor de mercado de un Pelagos de titanio usado."
   },
   "motivo": "triage: La referencia del listado no corresponde a una nomenclatura Tudor conocida y el nombre 'Ultra 2025' no coincide con la línea; el precio pedido supera el valor de mercado de un Pelagos de titanio usado. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-23T18:51:32.297904+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT \"2019 - Pepsi\" 79830RB",
+  "total": 4020.74,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336957817676",
+  "item_id": "v1|336957817676|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 48,
+   "p25": 3800,
+   "mediana": 4025
+  },
+  "ratio_mercado": 1.058,
+  "motivo": "precio normal (106 % del cuartil bajo de 79830RB)"
  }
 ]
