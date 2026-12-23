@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-20T18:32:52.903836+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust 26mm 179459 18k White Gold Pavé Diamond B&P 2001",
-  "total": 79900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840237183294",
-  "item_id": "v1|840237183294|0",
-  "referencia": "179459",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm, oro blanco 18k con bisel y esfera pavé de diamantes y brazalete pavé (B&P)",
-   "referencia": "179459",
-   "precio_justo_usd": 35000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor estimado; la esfera y el brazalete pavé pueden ser personalizaciones de joyería, lo que reduce el valor frente a la pieza de fábrica."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor estimado; la esfera y el brazalete pavé pueden ser personalizaciones de joyería, lo que reduce el valor frente a la pieza de fábrica. (justo 35000)"
- },
- {
-  "fecha": "2026-12-20T18:32:52.903836+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 116713LN Two Tone 2010 Yellow Rolesor Box and Card",
   "total": 13800.0,
   "condicion": "Pre-owned - Good",
@@ -10856,5 +10833,22 @@
   },
   "ratio_mercado": 0.96,
   "motivo": "precio normal (96 % del cuartil bajo de 25807KN)"
+ },
+ {
+  "fecha": "2026-12-23T13:51:17.675528+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Womens Panthere Ronde PM Kleines Two Tone Quartz Watch Pre-Owned",
+  "total": 1999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407452581102",
+  "item_id": "v1|407452581102|0",
+  "triage": {
+   "modelo": "Cartier Panthère Ronde PM vintage (cuarzo, bicolor), identificación visual no confirmada",
+   "referencia": null,
+   "precio_justo_usd": 900,
+   "interesante": false,
+   "nota": "Precio pedido de US$2000 muy por encima del valor de venta real estimado para un Cartier vintage de cuarzo bicolor de este tamaño y estado, sin caja ni papeles."
+  },
+  "motivo": "triage: Precio pedido de US$2000 muy por encima del valor de venta real estimado para un Cartier vintage de cuarzo bicolor de este tamaño y estado, sin caja ni papeles. (justo 900)"
  }
 ]
