@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-20T16:02:38.975356+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Oyster Perpetual 31mm Green - 277200 – Full Set / Unworn",
-  "total": 9450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366894990772",
-  "item_id": "v1|366894990772|0",
-  "referencia": "277200",
-  "mercado": {
-   "n": 21,
-   "p25": 8529,
-   "mediana": 11934
-  },
-  "ratio_mercado": 1.108,
-  "motivo": "precio normal (111 % del cuartil bajo de 277200)"
- },
- {
-  "fecha": "2026-12-20T16:02:38.975356+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 15505 Gold Capped Box and Paper Just Serviced",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336952028043",
-  "item_id": "v1|336952028043|0",
-  "referencia": "15505",
-  "mercado": {
-   "n": 2,
-   "p25": 4498,
-   "mediana": 8494
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date chapado en oro (gold-capped), esfera champagne, brazalete dorado, con caja y papeles",
-   "referencia": "15505 (según título; no verificable con seguridad en la imagen)",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Chapado en oro, no macizo, y en estado Good; el precio pedido de US$4500 está muy por encima del mercado para esta pieza. Verificar referencia y autenticidad antes de cualquier compra."
-  },
-  "motivo": "triage: Chapado en oro, no macizo, y en estado Good; el precio pedido de US$4500 está muy por encima del mercado para esta pieza. Verificar referencia y autenticidad antes de cualquier compra. (justo 2400)"
- },
- {
-  "fecha": "2026-12-20T16:02:38.975356+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Solo Medium 27mm x 35mm #W520003 Clean!",
   "total": 3165.0,
@@ -10868,5 +10828,39 @@
    "nota": "Título y foto indican moissanita pavé añadida sobre una caja de estilo Cartier; no es una pieza Cartier de serie, la caja parece genérica y el precio no compensa el riesgo de réplica o modificación."
   },
   "motivo": "triage: Título y foto indican moissanita pavé añadida sobre una caja de estilo Cartier; no es una pieza Cartier de serie, la caja parece genérica y el precio no compensa el riesgo de réplica o modificación. (justo 400)"
+ },
+ {
+  "fecha": "2026-12-23T05:20:50.382352+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II Green Arrow Yellow Gold and Steel116713LN Complete Set",
+  "total": 15385.28,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287812968896",
+  "item_id": "v1|287812968896|0",
+  "triage": {
+   "modelo": "Rolex GMT-Master II 'Green Arrow' en oro amarillo y acero (el título indica bicolor; la foto muestra brazalete Jubilee de oro macizo)",
+   "referencia": "116713LN",
+   "precio_justo_usd": 16500,
+   "interesante": false,
+   "nota": "El título dice bicolor 116713LN, pero la foto parece oro amarillo macizo con Jubilee, lo que no coincide. Con la referencia bicolor el precio no queda 15 % por debajo del mercado, y la discrepancia exige verificar el listado."
+  },
+  "motivo": "triage: El título dice bicolor 116713LN, pero la foto parece oro amarillo macizo con Jubilee, lo que no coincide. Con la referencia bicolor el precio no queda 15 % por debajo del mercado, y la discrepancia exige verificar el listado. (justo 16500)"
+ },
+ {
+  "fecha": "2026-12-23T05:20:50.382352+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II Green Arrow Oyster 116710LN Complete Set",
+  "total": 15007.5,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287812961828",
+  "item_id": "v1|287812961828|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 41,
+   "p25": 13627,
+   "mediana": 14699
+  },
+  "ratio_mercado": 1.101,
+  "motivo": "precio normal (110 % del cuartil bajo de 116710LN)"
  }
 ]
