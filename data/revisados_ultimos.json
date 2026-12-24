@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-21T20:19:02.540779+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Santos 100XL Fully Serviced March 2026",
-  "total": 5500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820510013642",
-  "item_id": "v1|820510013642|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier 100 XL (negro, caja de acero con PVD y correa de caucho)",
-   "referencia": null,
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Modelo identificable, pero la referencia exacta no se confirma en la foto. El precio pedido de US$5,500 queda solo ~8 % por debajo del valor estimado, menos del 15 % exigido; falta confirmar caja y papeles."
-  },
-  "motivo": "triage: Modelo identificable, pero la referencia exacta no se confirma en la foto. El precio pedido de US$5,500 queda solo ~8 % por debajo del valor estimado, menos del 15 % exigido; falta confirmar caja y papeles. (justo 6000)"
- },
- {
-  "fecha": "2026-12-21T20:19:02.540779+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Calibre de Cartier Chronograph Automatic 42mm Steel | Ref W7100061 | B&P",
   "total": 5295.0,
   "condicion": "Pre-owned - Excellent",
@@ -10873,5 +10856,22 @@
   },
   "ratio_mercado": 1.026,
   "motivo": "precio normal (103 % del cuartil bajo de 126619LB)"
+ },
+ {
+  "fecha": "2026-12-24T05:22:32.396240+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono Reverse Panda 79360N | Full Set | 2021",
+  "total": 4200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377760259783",
+  "item_id": "v1|377760259783|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 67,
+   "p25": 4600,
+   "mediana": 4965
+  },
+  "ratio_mercado": 0.913,
+  "motivo": "precio normal (91 % del cuartil bajo de 79360N)"
  }
 ]
