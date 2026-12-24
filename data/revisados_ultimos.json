@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-22T00:49:16.715147+00:00",
   "marca": "Rolex",
-  "titulo": "2024 40mm Yellow Gold Rolex Day-Date Presidential ",
-  "total": 57999.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960338127966",
-  "item_id": "v1|960338127966|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 40 Presidential en oro amarillo de 18k, esfera verde degradada con numerales romanos",
-   "referencia": "228238",
-   "precio_justo_usd": 55000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado de mercado para esta referencia con esfera verde; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado de mercado para esta referencia con esfera verde; no hay descuento suficiente. (justo 55000)"
- },
- {
-  "fecha": "2026-12-22T00:49:16.715147+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 40mm Oyster Bracelet 16610 w/Service Card - 46892",
-  "total": 10055.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128263696182",
-  "item_id": "v1|128263696182|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 75,
-   "p25": 9830,
-   "mediana": 10000
-  },
-  "ratio_mercado": 1.023,
-  "motivo": "precio normal (102 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-12-22T00:49:16.715147+00:00",
-  "marca": "Rolex",
   "titulo": "UNPOLISHED Rolex Submariner Yellow Gold \"Bluesy\" | 16618 | UNDER ROLEX WARRANTY",
   "total": 29970.0,
   "condicion": "Pre-owned - Good",
@@ -10905,5 +10871,51 @@
    "nota": "Precio pedido de US$24,950 supera con creces lo que este modelo de oro blanco con diamantes se vende en el mercado de segunda mano; no hay descuento."
   },
   "motivo": "triage: Precio pedido de US$24,950 supera con creces lo que este modelo de oro blanco con diamantes se vende en el mercado de segunda mano; no hay descuento. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-24T18:08:01.366364+00:00",
+  "marca": "Rolex",
+  "titulo": "$11000 ROLEX DATE 26mm Champagne REF 6916 14k Yellow Gold SS Ladies Watch PAPERS",
+  "total": 3759.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307351525725",
+  "item_id": "v1|307351525725|0",
+  "referencia": "11000",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (Lady-Date) 26 mm, acero y oro amarillo de 14k, esfera champán",
+   "referencia": "6916",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$3,759 por encima del valor de venta real estimado; el '$11000' del título no refleja el mercado. Estado 'Good' y papeles no justifican la prima."
+  },
+  "motivo": "triage: Precio pedido de US$3,759 por encima del valor de venta real estimado; el '$11000' del título no refleja el mercado. Estado 'Good' y papeles no justifican la prima. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-24T18:08:01.366364+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 36 Steel Rose Gold Pink Mother of Pearl Watch W6920033",
+  "total": 6660.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336959651216",
+  "item_id": "v1|336959651216|0",
+  "referencia": "W6920033",
+  "mercado": {
+   "n": 3,
+   "p25": 5798,
+   "mediana": 6888
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 36 automático acero y oro rosa, esfera de nácar rosa",
+   "referencia": "W6920033",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Precio pedido de US$6660 está muy por encima del valor de venta cerrada de esta referencia usada en buen estado."
+  },
+  "motivo": "triage: Precio pedido de US$6660 está muy por encima del valor de venta cerrada de esta referencia usada en buen estado. (justo 4200)"
  }
 ]
