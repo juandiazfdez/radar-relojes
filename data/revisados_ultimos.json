@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T21:34:03.233366+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor 'Black Bay 58' Blue Steel 39mm Watch Ref#79030B R$ 4700 (Box/Card)",
-  "total": 3549.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198884012919",
-  "item_id": "v1|198884012919|0",
-  "referencia": "79030B",
-  "mercado": {
-   "n": 17,
-   "p25": 3400,
-   "mediana": 3554
-  },
-  "ratio_mercado": 1.044,
-  "motivo": "precio normal (104 % del cuartil bajo de 79030B)"
- },
- {
   "fecha": "2026-12-21T21:49:02.636760+00:00",
   "marca": "Rolex",
   "titulo": "APRIL 2025 NEW PAPERS Rolex Daytona 126500LN White Panda Ceramic Steel Watch Box",
@@ -10849,5 +10832,22 @@
   },
   "ratio_mercado": 1.26,
   "motivo": "precio normal (126 % del cuartil bajo de 79540)"
+ },
+ {
+  "fecha": "2026-12-24T15:22:59.905829+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 36",
+  "total": 8515.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128268157540",
+  "item_id": "v1|128268157540|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 de acero, bisel liso, brazalete Oyster, esfera plateada",
+   "referencia": "116200 (probable; no se distingue bien si es 126200)",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Precio pedido de US$8.515 por encima del valor de venta cerrada estimado para esta referencia; la foto es pequeña y no confirma la referencia exacta, así que conviene verificarla."
+  },
+  "motivo": "triage: Precio pedido de US$8.515 por encima del valor de venta cerrada estimado para esta referencia; la foto es pequeña y no confirma la referencia exacta, así que conviene verificarla. (justo 7000)"
  }
 ]
