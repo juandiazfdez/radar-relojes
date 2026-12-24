@@ -1,120 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T10:50:00.840870+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 16800 Vintage 40MM 8.4 Million 1984 Watch. Period Correct Parts",
-  "total": 9425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840241481235",
-  "item_id": "v1|840241481235|0",
-  "referencia": "16800",
-  "mercado": {
-   "n": 14,
-   "p25": 11950,
-   "mediana": 12450
-  },
-  "ratio_mercado": 0.789,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 9600,
-   "riesgo_autenticidad": "medio",
-   "estado": "Aspecto vintage usado, pátina cremosa en lume, caja con desgaste, fotos borrosas y sin fondo ni movimiento"
-  },
-  "ratio_justo": 0.982,
-  "motivo": "precio normal segun revision (98 % del justo 9600)"
- },
- {
-  "fecha": "2026-12-22T12:05:00.656286+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos De Cartier Galbee Automatic Stainless Steel 24 Watch",
-  "total": 4742.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267879296825",
-  "item_id": "v1|267879296825|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Galbée (acero, 24 mm, esfera plateada con números romanos)",
-   "referencia": "W20044D6 (probable, según título automático; verificar en caja o en el reverso)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$4742 está muy por encima del valor de venta cerrada de este Galbée de acero usado, incluso en versión automática."
-  },
-  "motivo": "triage: Precio pedido de US$4742 está muy por encima del valor de venta cerrada de este Galbée de acero usado, incluso en versión automática. (justo 3300)"
- },
- {
-  "fecha": "2026-12-22T12:05:00.656286+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 Stainless Blue  37mm Automatic ",
-  "total": 3049.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307347879175",
-  "item_id": "v1|307347879175|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 54 Stainless Blue 37mm (automático)",
-   "referencia": null,
-   "precio_justo_usd": 3100,
-   "interesante": false,
-   "nota": "Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto."
-  },
-  "motivo": "triage: Precio cercano al mercado secundario para este modelo; no hay descuento de al menos 15%. El año 2026 del título no se puede verificar en la foto. (justo 3100)"
- },
- {
-  "fecha": "2026-12-22T12:20:00.791016+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 54 37mm M79000N 2026 Full Set Mint",
-  "total": 3845.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377755454206",
-  "item_id": "v1|377755454206|0",
-  "referencia": "M79000N",
-  "mercado": {
-   "n": 2,
-   "p25": 3700,
-   "mediana": 3900
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54 (bisel negro, brazalete de acero, esfera negra)",
-   "referencia": "M79000N",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de US$3845 está al nivel o por encima del retail (~US$3825), y el mercado secundario de esta referencia suele venderse 15-20% por debajo. Título dice 2026 pero figura como usado; verificar año y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$3845 está al nivel o por encima del retail (~US$3825), y el mercado secundario de esta referencia suele venderse 15-20% por debajo. Título dice 2026 pero figura como usado; verificar año y papeles. (justo 3200)"
- },
- {
-  "fecha": "2026-12-22T12:20:00.791016+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Pro GMT 39mm M79470-0001 2022 Full Set",
-  "total": 3400.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377755452684",
-  "item_id": "v1|377755452684|0",
-  "referencia": "M79470-0001",
-  "mercado": {
-   "n": 11,
-   "p25": 3510,
-   "mediana": 3600
-  },
-  "ratio_mercado": 0.969,
-  "motivo": "precio normal (97 % del cuartil bajo de M79470-0001)"
- },
- {
-  "fecha": "2026-12-22T12:20:00.791016+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor North Flag M9140G1A0U Full Set Unworn Unsized Factory Stickers",
-  "total": 6000.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/377755452303",
-  "item_id": "v1|377755452303|0",
-  "triage": {
-   "modelo": "Tudor North Flag (acero, esfera negra con acento amarillo)",
-   "referencia": "M9140G1A0U",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$6000 muy por encima del mercado gris para un North Flag de acero nuevo con papeles; no cumple el umbral de compra."
-  },
-  "motivo": "triage: Precio pedido de US$6000 muy por encima del mercado gris para un North Flag de acero nuevo con papeles; no cumple el umbral de compra. (justo 3900)"
- },
- {
   "fecha": "2026-12-22T14:05:01.839742+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Sky-Dweller 336934 Full Set 42mm Stainless steel",
@@ -10956,5 +10841,114 @@
   },
   "ratio_mercado": 1.378,
   "motivo": "precio normal (138 % del cuartil bajo de 2465)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Gent's Watch 16610 Submariner | Silver/Black | 7\"",
+  "total": 9519.98,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206789511010",
+  "item_id": "v1|206789511010|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 74,
+   "p25": 9875,
+   "mediana": 10320
+  },
+  "ratio_mercado": 0.964,
+  "motivo": "precio normal (96 % del cuartil bajo de 16610)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36, 116200, White Arabic Dial, Super Jubilee Bracelet FULL SET ",
+  "total": 6675.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820521807783",
+  "item_id": "v1|820521807783|0",
+  "referencia": "116200",
+  "mercado": {
+   "n": 56,
+   "p25": 8000,
+   "mediana": 8679
+  },
+  "ratio_mercado": 0.834,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 6000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, caja pulida con desgaste en bisel y brazalete; con caja interior y exterior, sin papeles"
+  },
+  "ratio_justo": 1.113,
+  "motivo": "precio normal segun revision (111 % del justo 6000)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 Medium W20106X8",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198890211061",
+  "item_id": "v1|198890211061|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 (talla mediana)",
+   "referencia": "W20106X8",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Caja cuadrada de acero con numerales romanos y correa de piel negra. El precio pedido de US$4,500 queda por encima del valor de venta estimado, no por debajo."
+  },
+  "motivo": "triage: Caja cuadrada de acero con numerales romanos y correa de piel negra. El precio pedido de US$4,500 queda por encima del valor de venta estimado, no por debajo. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 Medium W20106X8",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198890210763",
+  "item_id": "v1|198890210763|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 Medium (acero, cuarzo, esfera plateada con números romanos, correa de piel negra)",
+   "referencia": "W20106X8",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "El precio pedido de US$4500 está unos 29 % por encima de lo que este modelo de acero suele venderse usado en EE. UU. No hay señales de pieza ni replica en el listado, pero el precio no es atractivo."
+  },
+  "motivo": "triage: El precio pedido de US$4500 está unos 29 % por encima de lo que este modelo de acero suele venderse usado en EE. UU. No hay señales de pieza ni replica en el listado, pero el precio no es atractivo. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont Large ADLC Steel Mens Watch WSSA0039 Box Card",
+  "total": 8860.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257915042280",
+  "item_id": "v1|257915042280|0",
+  "referencia": "WSSA0039",
+  "mercado": {
+   "n": 8,
+   "p25": 7838,
+   "mediana": 8002
+  },
+  "ratio_mercado": 1.13,
+  "motivo": "precio normal (113 % del cuartil bajo de WSSA0039)"
+ },
+ {
+  "fecha": "2026-12-24T22:38:14.475205+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33 Steel Yellow Gold Ladies Watch W2BB0002 Box Card",
+  "total": 7500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940192601426",
+  "item_id": "v1|940192601426|0",
+  "referencia": "W2BB0002",
+  "mercado": {
+   "n": 8,
+   "p25": 7323,
+   "mediana": 7500
+  },
+  "ratio_mercado": 1.024,
+  "motivo": "precio normal (102 % del cuartil bajo de W2BB0002)"
  }
 ]
