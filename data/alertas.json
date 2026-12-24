@@ -3131,5 +3131,81 @@
    "precio_reventa_rd_usd": 8300
   },
   "ratio_justo": 0.847
+ },
+ {
+  "fecha": "2026-12-24T23:08:13.810452+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "precio": 1500.0,
+  "envio": 0.0,
+  "total": 1500.0,
+  "mercado": {
+   "fecha": "2026-12-24",
+   "consulta": "Tudor 9050",
+   "n": 6,
+   "mediana": 2921,
+   "p25": 2350,
+   "p75": 3153,
+   "min": 2157,
+   "max": 9710
+  },
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra con numerales arábigos)",
+   "referencia": "9050",
+   "precio_justo_usd": 2000,
+   "interesante": true,
+   "nota": "Precio pedido ~25% bajo una estimación conservadora para estado Good; verificar autenticidad, esfera, manecillas, movimiento y estado de la caja antes de comprar."
+  },
+  "vendedor": "wristwatch26",
+  "valoraciones": 14,
+  "pct_positivo": "100.0",
+  "url": "https://www.ebay.com/itm/920290083364",
+  "item_id": "v1|920290083364|0",
+  "info": {
+   "departamento": "Men",
+   "referencia": "9050",
+   "modelo_esp": "TUDOR Prince",
+   "caja_mm": "34 mm",
+   "material": "Stainless Steel",
+   "ano": null,
+   "movimiento": "Mechanical (Automatic)",
+   "caja_original": "No",
+   "papeles": "No",
+   "condicion": "Pre-owned - Good",
+   "condicion_id": "3000",
+   "condicion_desc": "",
+   "garantia_autenticidad": false,
+   "devoluciones": false,
+   "amarillas": [],
+   "imagenes": [
+    "https://i.ebayimg.com/images/g/8vMAAeSw1~Fqxude/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tqoAAeSwgA5qxudt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IcUAAeSwPNhqxugB/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JEUAAeSwJ7tq3RHR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/mbkAAeSwlxpqxukY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ApAAAeSwOoxqxumM/s-l1600.jpg"
+   ]
+  },
+  "claude": {
+   "veredicto": "alerta",
+   "modelo": "Tudor Prince Oysterdate Ranger ref. 9050 (vintage, acero, 34 mm, automático cal. 2834-2)",
+   "estado": "Buen estado vintage: esfera negra con pátina de lume pareja, caja con desgaste leve y correa de cocodrilo usada",
+   "riesgo_autenticidad": "medio",
+   "completo": false,
+   "razones": [
+    "Las fotos son consistentes con un Ranger auténtico. Tiene numerales 12-9-6 con lume color crema/tostado de pátina pareja, 'RANGER' en rojo y 'T SWISS T' (tritio) al pie. El logo de la rosa Tudor está bien impreso y las manecillas tipo Ranger y el segundero con bloque de lume son correctos.",
+    "El fondo de caja dice 'Case by Rolex Geneva – Original Oyster' y la corona está firmada Rolex, ambos correctos para la época. Se ve bien el fondo y la corona, pero falta foto del movimiento y del rotor Auto-Prince, y no hay foto del interior del fondo.",
+    "Los Ranger son muy falsificados y a menudo se les cambia la esfera (redial) o se les sustituyen las manecillas. Aquí no se ve nada evidente, pero con estas fotos no se descartan manecillas relumeadas o una esfera restaurada. Hay que pedir macro de la esfera y verificar el número de serie y la referencia entre los cuernos.",
+    "Los cuernos parecen tener el bisel y el acabado cepillado originales, sin pulido excesivo evidente. La caja se ve con rayones normales de uso.",
+    "El vendedor solo ofrece el reloj (sin caja ni papeles). El servicio es desconocido, no garantiza la hermeticidad y no acepta devoluciones. Habrá que presupuestar un servicio de unos US$300-500 y cambio de juntas.",
+    "El vendedor tiene solo 14 valoraciones, aunque son 100% positivas. Es solo informacion y no pesa en el veredicto.",
+    "Precio pedido de US$1500 frente a un valor de venta cerrada conservador de unos US$2200. Los comparables pedidos (mediana 2921, cuartil bajo 2350) están inflados, pero aun así el precio queda claramente por debajo del mercado. Hay margen para absorber el servicio y aun así revender con ganancia, siempre que la esfera y las manecillas sean originales.",
+    "Ranger 9050 en acero es una pieza coleccionable con demanda constante en EE. UU. y fácil de revender."
+   ],
+   "precio_fair_usd": 2200,
+   "precio_justo_usd": 2200,
+   "precio_reventa_rd_usd": 2700
+  },
+  "ratio_justo": 0.682
  }
 ]
