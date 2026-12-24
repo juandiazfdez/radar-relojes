@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T20:19:02.540779+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Calibre de Cartier Chronograph Automatic 42mm Steel | Ref W7100061 | B&P",
-  "total": 5295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801069166883",
-  "item_id": "v1|801069166883|0",
-  "referencia": "W7100061",
-  "mercado": {
-   "n": 1,
-   "p25": 4999,
-   "mediana": 4999
-  },
-  "triage": {
-   "modelo": "Cartier Calibre de Cartier Chronograph Automatic 42 mm acero, esfera negra",
-   "referencia": "W7100061",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido US$5295 con envío, por encima del rango de venta cerrada (~US$4000-4800) para este cronógrafo de acero con caja y papeles en estado excelente."
-  },
-  "motivo": "triage: Precio pedido US$5295 con envío, por encima del rango de venta cerrada (~US$4000-4800) para este cronógrafo de acero con caja y papeles en estado excelente. (justo 4500)"
- },
- {
   "fecha": "2026-12-21T20:34:03.265126+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 18K Gold Datejust President 6917",
@@ -10873,5 +10850,22 @@
   },
   "ratio_mercado": 0.913,
   "motivo": "precio normal (91 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-24T05:52:31.823134+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Datejust 36 126200 White Roman Complete 36mm",
+  "total": 9195.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/366902052496",
+  "item_id": "v1|366902052496|0",
+  "referencia": "126200",
+  "mercado": {
+   "n": 26,
+   "p25": 10999,
+   "mediana": 11955
+  },
+  "ratio_mercado": 0.836,
+  "motivo": "descripcion: franken"
  }
 ]
