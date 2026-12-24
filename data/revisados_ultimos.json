@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T14:50:01.626428+00:00",
   "marca": "Rolex",
-  "titulo": "MINT 1999 Rolex 16710BLRO GMT-Master II Pepsi Blue Red Steel Watch Black Watch",
-  "total": 14132.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187258428",
-  "item_id": "v1|940187258428|0",
-  "referencia": "16710BLRO",
-  "mercado": {
-   "n": 2,
-   "p25": 15142,
-   "mediana": 20066
-  },
-  "triage": {
-   "modelo": "Rolex GMT-Master II 'Pepsi' (bisel azul/rojo, acero, esfera negra)",
-   "referencia": "16710BLRO",
-   "precio_justo_usd": 10000,
-   "interesante": false,
-   "nota": "Referencia 16710 de 1999 en acero con bisel Pepsi; el precio con envío (US$14,132) está muy por encima de lo que se vende realmente en EE. UU."
-  },
-  "motivo": "triage: Referencia 16710 de 1999 en acero con bisel Pepsi; el precio con envío (US$14,132) está muy por encima de lo que se vende realmente en EE. UU. (justo 10000)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
   "titulo": "MINT PAPERS Ladies Rolex 78243 Two Tone 18k Yellow Gold Fluted 31mm White Roman",
   "total": 8779.05,
   "condicion": "Pre-owned - Excellent",
@@ -10976,5 +10953,22 @@
   },
   "ratio_justo": 0.682,
   "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-24T23:38:14.597332+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono 79360N “Panda” Box + Papers",
+  "total": 4550.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138029156898",
+  "item_id": "v1|138029156898|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 67,
+   "p25": 4600,
+   "mediana": 4965
+  },
+  "ratio_mercado": 0.989,
+  "motivo": "precio normal (99 % del cuartil bajo de 79360N)"
  }
 ]
