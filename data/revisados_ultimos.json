@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T02:04:16.142979+00:00",
-  "marca": "Rolex",
-  "titulo": "Renewed Rolex Day-Date 36, 18238, Yellow Gold, White Roman Dial, President Br...",
-  "total": 26549.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/801069938474",
-  "item_id": "v1|801069938474|0",
-  "referencia": "18238",
-  "mercado": {
-   "n": 29,
-   "p25": 15667,
-   "mediana": 20290
-  },
-  "ratio_mercado": 1.695,
-  "motivo": "precio normal (169 % del cuartil bajo de 18238)"
- },
- {
-  "fecha": "2026-12-22T02:19:16.114592+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 116610ln-0001 Pre-owned Box & Papers 2014",
-  "total": 11980.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138023322400",
-  "item_id": "v1|138023322400|0",
-  "referencia": "116610LN",
-  "mercado": {
-   "n": 64,
-   "p25": 12455,
-   "mediana": 12999
-  },
-  "ratio_mercado": 0.962,
-  "motivo": "precio normal (96 % del cuartil bajo de 116610LN)"
- },
- {
   "fecha": "2026-12-22T02:19:16.114592+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Rotonde de Cartier W1556368 | Mint Condition Full Set Box & Papers",
@@ -10918,5 +10884,39 @@
    "nota": "Precio cercano al mercado secundario para un Black Bay Chrono panda en acero usado; el descuento es menor al 15 % y depende de caja, papeles y estado real."
   },
   "motivo": "triage: Precio cercano al mercado secundario para un Black Bay Chrono panda en acero usado; el descuento es menor al 15 % y depende de caja, papeles y estado real. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-24T19:08:01.339622+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 18k SS Two-Tone Blue – Ref. 16613T – 2004  40mm ACT NOW!!!",
+  "total": 12995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117579639988",
+  "item_id": "v1|117579639988|0",
+  "referencia": "16613T",
+  "mercado": {
+   "n": 15,
+   "p25": 14000,
+   "mediana": 14200
+  },
+  "ratio_mercado": 0.928,
+  "motivo": "precio normal (93 % del cuartil bajo de 16613T)"
+ },
+ {
+  "fecha": "2026-12-24T19:08:01.339622+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Ronde W20026K1 White Roman Stainless Steel on Bracelet",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267881541161",
+  "item_id": "v1|267881541161|0",
+  "triage": {
+   "modelo": "Cartier Santos Ronde (cuarzo, acero, esfera blanca con numerales romanos, brazalete integrado)",
+   "referencia": "W20026K1 (según título; no verificable en la foto)",
+   "precio_justo_usd": 2000,
+   "interesante": false,
+   "nota": "Pieza de cuarzo de acero que suele venderse entre US$1,700 y 2,300 en EE. UU.; el pedido de US$3,400 queda muy por encima. La foto tiene una marca de agua de otro vendedor, así que conviene verificar la referencia."
+  },
+  "motivo": "triage: Pieza de cuarzo de acero que suele venderse entre US$1,700 y 2,300 en EE. UU.; el pedido de US$3,400 queda muy por encima. La foto tiene una marca de agua de otro vendedor, así que conviene verificar la referencia. (justo 2000)"
  }
 ]
