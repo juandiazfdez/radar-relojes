@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-21T21:19:03.600500+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 Automatic Dark RhodiumDial Men's Steel and 18kt Everose Gold",
-  "total": 17692.5,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801069260693",
-  "item_id": "v1|801069260693|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 acero y Everose (fluted, esfera gris pizarra/dark rhodium, brazalete Jubilee)",
-   "referencia": "126231",
-   "precio_justo_usd": 17000,
-   "interesante": false,
-   "nota": "Referencia de producción actual; en el mercado secundario se vende cerca o por encima de retail, y el precio pedido está en el rango normal, sin descuento significativo."
-  },
-  "motivo": "triage: Referencia de producción actual; en el mercado secundario se vende cerca o por encima de retail, y el precio pedido está en el rango normal, sin descuento significativo. (justo 17000)"
- },
- {
-  "fecha": "2026-12-21T21:19:03.600500+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Carbon 26 - New, early low double digit production number",
   "total": 8007.84,
@@ -10855,5 +10838,22 @@
    "nota": "El precio pedido de US$6260 está muy por encima del valor de reventa. El título menciona diamantes, pero en la foto no se ven, así que el listado puede ser engañoso."
   },
   "motivo": "triage: El precio pedido de US$6260 está muy por encima del valor de reventa. El título menciona diamantes, pero en la foto no se ven, así que el listado puede ser engañoso. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-24T14:37:59.865236+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex GMT-Master II \"Bruce Wayne\" 40mm 126710GRNR Jubilee",
+  "total": 21650.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147742489578",
+  "item_id": "v1|147742489578|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 85,
+   "p25": 21997,
+   "mediana": 23495
+  },
+  "ratio_mercado": 0.984,
+  "motivo": "precio normal (98 % del cuartil bajo de 126710GRNR)"
  }
 ]
