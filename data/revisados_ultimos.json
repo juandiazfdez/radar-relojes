@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-21T21:49:02.636760+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Yacht-Master RLX Titanium 226627 42mm Full Set",
-  "total": 22650.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880226382570",
-  "item_id": "v1|880226382570|0",
-  "referencia": "226627",
-  "mercado": {
-   "n": 13,
-   "p25": 23295,
-   "mediana": 26019
-  },
-  "ratio_mercado": 0.972,
-  "motivo": "precio normal (97 % del cuartil bajo de 226627)"
- },
- {
-  "fecha": "2026-12-21T21:49:02.636760+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex mens watch used ",
-  "total": 5008.4,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227672246491",
-  "item_id": "v1|227672246491|0",
-  "triage": {
-   "modelo": "Rolex Datejust (probable), esfera azul, brazalete jubilee de acero",
-   "referencia": null,
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Foto insuficiente para confirmar referencia o autenticidad; el título genérico y la falta de detalles hacen dudar. Aunque el precio está bajo, no lo consideraría sin verificar número de serie, papeles y fotos detalladas."
-  },
-  "motivo": "triage: Foto insuficiente para confirmar referencia o autenticidad; el título genérico y la falta de detalles hacen dudar. Aunque el precio está bajo, no lo consideraría sin verificar número de serie, papeles y fotos detalladas. (justo 6500)"
- },
- {
-  "fecha": "2026-12-21T21:49:02.636760+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 41mm Monochrome Jubilee Black Watch M7941A1A0NU-0003",
   "total": 3911.95,
@@ -10849,5 +10815,45 @@
   },
   "ratio_mercado": 0.946,
   "motivo": "precio normal (95 % del cuartil bajo de 278274)"
+ },
+ {
+  "fecha": "2026-12-24T16:08:00.266764+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex Datejust, 31mm, Pink Dial, Stainless Steel Watch W/Box & Paper",
+  "total": 8250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840247268644",
+  "item_id": "v1|840247268644|0",
+  "triage": {
+   "modelo": "Rolex Datejust 31 mm, esfera rosa (acero, bisel liso, brazalete Oyster)",
+   "referencia": "278240",
+   "precio_justo_usd": 7600,
+   "interesante": false,
+   "nota": "El precio pedido de US$8.250 está por encima del valor de venta estimado para esta referencia 2017 con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: El precio pedido de US$8.250 está por encima del valor de venta estimado para esta referencia 2017 con caja y papeles; no es una oportunidad. (justo 7600)"
+ },
+ {
+  "fecha": "2026-12-24T16:08:00.266764+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont Large Model Skeleton Automatic Watch WHSA0032",
+  "total": 44275.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/840247267282",
+  "item_id": "v1|840247267282|0",
+  "referencia": "WHSA0032",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont Large Skeleton automático, caja de acero, correa de cocodrilo gris",
+   "referencia": "WHSA0032",
+   "precio_justo_usd": 10500,
+   "interesante": false,
+   "nota": "Precio pedido de US$44,275 es varias veces el retail aproximado de este modelo (unos US$13,000); el listado parece erróneo o engañoso."
+  },
+  "motivo": "triage: Precio pedido de US$44,275 es varias veces el retail aproximado de este modelo (unos US$13,000); el listado parece erróneo o engañoso. (justo 10500)"
  }
 ]
