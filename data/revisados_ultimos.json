@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-21T19:19:02.614963+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Santos 1172961",
-  "total": 5700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147738968491",
-  "item_id": "v1|147738968491|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée acero y oro amarillo, esfera blanca con números romanos",
-   "referencia": null,
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "El número 1172961 no tiene formato de referencia Cartier; verificar la referencia real. Precio pedido alto para estado Good salvo que sea automático con caja y papeles."
-  },
-  "motivo": "triage: El número 1172961 no tiene formato de referencia Cartier; verificar la referencia real. Precio pedido alto para estado Good salvo que sea automático con caja y papeles. (justo 4200)"
- },
- {
-  "fecha": "2026-12-21T19:19:02.614963+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Watch 8191 Quartz Gold & Steel Lady Swiss Made Watch, 1776",
-  "total": 2000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128263376549",
-  "item_id": "v1|128263376549|0",
-  "referencia": "1776",
-  "mercado": {
-   "n": 1,
-   "p25": 13445,
-   "mediana": 13445
-  },
-  "triage": {
-   "modelo": "Cartier Must de Cartier (oro laminado/vermeil, cuarzo, esfera blanca con numerales romanos, correa de piel negra); el título dice Santos, pero la imagen no coincide",
-   "referencia": null,
-   "precio_justo_usd": 500,
-   "interesante": false,
-   "nota": "El título habla de Santos 8191, pero la caja redonda con bisel dorado y numerales romanos corresponde a un Must de Cartier, y el listado parece engañoso. Aun como Must de Cartier de cuarzo usado, US$2000 está muy por encima del precio de venta real."
-  },
-  "motivo": "triage: El título habla de Santos 8191, pero la caja redonda con bisel dorado y numerales romanos corresponde a un Must de Cartier, y el listado parece engañoso. Aun como Must de Cartier de cuarzo usado, US$2000 está muy por encima del precio de venta real. (justo 500)"
- },
- {
-  "fecha": "2026-12-21T19:19:02.614963+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Drive de Cartier WSNM0005",
   "total": 6529.99,
   "condicion": "Pre-owned - Excellent",
@@ -10880,5 +10840,39 @@
    "nota": "Precio pedido de US$26.515 muy por encima de lo que se vende realmente este modelo en oro 18K de cuarzo, en estado Good; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$26.515 muy por encima de lo que se vende realmente este modelo en oro 18K de cuarzo, en estado Good; no es una oportunidad. (justo 15000)"
+ },
+ {
+  "fecha": "2026-12-24T01:52:06.103235+00:00",
+  "marca": "Rolex",
+  "titulo": "1940’s Rolex Oyster Perpetual Chronometer Bubbleback Ref. 2940 Salmon Copper ",
+  "total": 2915.0,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/227675588948",
+  "item_id": "v1|227675588948|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Bubbleback (cuerpo Oyster, esfera salmón/cobre)",
+   "referencia": "2940",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Ref. 2940 de los años 40, con esfera salmón y caja de acero, pero el listado indica 'for parts' o no funciona, así que vale bastante menos que uno en marcha. La esfera parece envejecida y no se ven papeles ni caja; sin verificar autenticidad y estado de la esfera, el precio no tiene margen claro."
+  },
+  "motivo": "triage: Ref. 2940 de los años 40, con esfera salmón y caja de acero, pero el listado indica 'for parts' o no funciona, así que vale bastante menos que uno en marcha. La esfera parece envejecida y no se ven papeles ni caja; sin verificar autenticidad y estado de la esfera, el precio no tiene margen claro. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-24T01:52:06.103235+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Men’s 36mm Rolex Watch Stainless Oyster Perpetual ",
+  "total": 5999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128267254419",
+  "item_id": "v1|128267254419|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date (vintage, bisel liso, ventana de fecha a las 3, brazalete Oyster de acero)",
+   "referencia": "probablemente 1500 o 15000 (no verificable en la foto)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor estimado para un Oyster Perpetual Date vintage en buen estado. Sin caja ni papeles visibles; la referencia y el año deben confirmarse por número de serie y esfera."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor estimado para un Oyster Perpetual Date vintage en buen estado. Sin caja ni papeles visibles; la referencia y el año deben confirmarse por número de serie y esfera. (justo 3800)"
  }
 ]
