@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T04:04:48.089317+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Drive de Cartier WSNM0004 – 2019 Full Set",
-  "total": 4564.95,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801070245093",
-  "item_id": "v1|801070245093|0",
-  "referencia": "WSNM0004",
-  "mercado": {
-   "n": 2,
-   "p25": 5045,
-   "mediana": 5314
-  },
-  "triage": {
-   "modelo": "Cartier Drive de Cartier, 40 mm acero, esfera plateada, numerales romanos, segundero pequeño y fecha",
-   "referencia": "WSNM0004",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$4565 por encima del valor de venta estimado para un 2019 con caja y papeles en estado excelente; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$4565 por encima del valor de venta estimado para un 2019 con caja y papeles en estado excelente; no hay descuento claro. (justo 3900)"
- },
- {
-  "fecha": "2026-12-22T04:34:45.553019+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 16220 \"IBM Rolex Datejust\" Serviced",
-  "total": 7074.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128263930307",
-  "item_id": "v1|128263930307|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 36,
-   "p25": 5999,
-   "mediana": 6687
-  },
-  "ratio_mercado": 1.179,
-  "motivo": "precio normal (118 % del cuartil bajo de 16220)"
- },
- {
   "fecha": "2026-12-22T04:34:45.553019+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Must SolarBeat Large Stainless Steel Black Calfskin",
@@ -10948,5 +10908,39 @@
    "nota": "Precio pedido US$4,660 con envío, unos 15 % por encima de lo que este modelo usado en buen estado suele cerrar en EE. UU. No es una oportunidad."
   },
   "motivo": "triage: Precio pedido US$4,660 con envío, unos 15 % por encima de lo que este modelo usado en buen estado suele cerrar en EE. UU. No es una oportunidad. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-24T20:53:14.478397+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Roadster Chronograph 18K Rose Gold Watch W62042Y5",
+  "total": 25000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407455004908",
+  "item_id": "v1|407455004908|0",
+  "triage": {
+   "modelo": "Cartier Roadster Chronograph (oro rosa 18K)",
+   "referencia": "W62042Y5",
+   "precio_justo_usd": 21000,
+   "interesante": false,
+   "nota": "Precio pedido de US$25.000 supera el valor de venta real estimado (~US$19.000-23.000 según estado, caja y papeles); no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$25.000 supera el valor de venta real estimado (~US$19.000-23.000 según estado, caja y papeles); no hay descuento suficiente. (justo 21000)"
+ },
+ {
+  "fecha": "2026-12-24T20:53:14.478397+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier Automatic Watch Stainless Steel 33",
+  "total": 5165.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128268480603",
+  "item_id": "v1|128268480603|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 33 mm acero",
+   "referencia": "null",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "La esfera muestra 'Quartz' y el título dice automático; con esa ambigüedad, US$5165 queda por encima del valor de venta real de un 33 mm de acero usado en buen estado."
+  },
+  "motivo": "triage: La esfera muestra 'Quartz' y el título dice automático; con esa ambigüedad, US$5165 queda por encima del valor de venta real de un 33 mm de acero usado en buen estado. (justo 4200)"
  }
 ]
