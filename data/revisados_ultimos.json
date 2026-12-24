@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-21T20:49:02.985541+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 Stainless Steel - Everose - Fluted / White Roman / Oyster…",
-  "total": 18010.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840239942066",
-  "item_id": "v1|840239942066|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 acero/Everose, bisel acanalado, esfera blanca con índices romanos, pulsera Oyster",
-   "referencia": "126331 (probable, según título y apariencia)",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido de US$18,010 está muy por encima del valor de venta cerrada para esta referencia (aprox. US$12-14k con caja y papeles); no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$18,010 está muy por encima del valor de venta cerrada para esta referencia (aprox. US$12-14k con caja y papeles); no es oportunidad. (justo 13000)"
- },
- {
-  "fecha": "2026-12-21T20:49:02.985541+00:00",
-  "marca": "Rolex",
   "titulo": "Fully Factory Rolex ladies watch 💎 26mm 79174 Quickset Jubilee free ins Ship US",
   "total": 7500.0,
   "condicion": "Pre-owned - Good",
@@ -10879,5 +10862,22 @@
    "nota": "Precio pedido con envío (US$4,630) por encima del rango de venta cerrada estimado para este modelo en estado excelente; no está 15 % por debajo del mercado."
   },
   "motivo": "triage: Precio pedido con envío (US$4,630) por encima del rango de venta cerrada estimado para este modelo en estado excelente; no está 15 % por debajo del mercado. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-24T11:37:46.358515+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 6917 Watch 18K Yellow Gold 26mm Case 6 in Wrist Circa 1980",
+  "total": 10450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257914217379",
+  "item_id": "v1|257914217379|0",
+  "referencia": "6917",
+  "mercado": {
+   "n": 43,
+   "p25": 3965,
+   "mediana": 4067
+  },
+  "ratio_mercado": 2.636,
+  "motivo": "precio normal (264 % del cuartil bajo de 6917)"
  }
 ]
