@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-21T19:19:02.614963+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Drive de Cartier WSNM0005",
-  "total": 6529.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880226139283",
-  "item_id": "v1|880226139283|0",
-  "referencia": "WSNM0005",
-  "mercado": {
-   "n": 1,
-   "p25": 7180,
-   "mediana": 7180
-  },
-  "triage": {
-   "modelo": "Cartier Drive de Cartier (acero, esfera plateada, numerales romanos, subesferas)",
-   "referencia": "WSNM0005",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$6530 está por encima del valor de venta real estimado para esta referencia en acero, en estado excelente; no hay descuento significativo."
-  },
-  "motivo": "triage: Precio pedido de US$6530 está por encima del valor de venta real estimado para esta referencia en acero, en estado excelente; no hay descuento significativo. (justo 5000)"
- },
- {
-  "fecha": "2026-12-21T19:34:02.641271+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126711CHNR GMT-Master II 40 mm \"Root Beer\" Box and Papers 2025",
-  "total": 22500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801069048690",
-  "item_id": "v1|801069048690|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 94,
-   "p25": 20395,
-   "mediana": 21498
-  },
-  "ratio_mercado": 1.103,
-  "motivo": "precio normal (110 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-12-21T19:34:02.641271+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX Oyster Perpetual 100 Year Anniversary 134303 - NEW",
-  "total": 15500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/860253491356",
-  "item_id": "v1|860253491356|0",
-  "referencia": "134303",
-  "mercado": {
-   "n": 7,
-   "p25": 14249,
-   "mediana": 14846
-  },
-  "ratio_mercado": 1.088,
-  "motivo": "precio normal (109 % del cuartil bajo de 134303)"
- },
- {
   "fecha": "2026-12-21T19:49:02.573710+00:00",
   "marca": "Rolex",
   "titulo": "Renewed Rolex Datejust 31, 68273, Steel & Gold, Champagne Dial, Jubilee Bracelet",
@@ -10874,5 +10817,68 @@
    "nota": "Precio pedido muy por encima del valor estimado para un Oyster Perpetual Date vintage en buen estado. Sin caja ni papeles visibles; la referencia y el año deben confirmarse por número de serie y esfera."
   },
   "motivo": "triage: Precio pedido muy por encima del valor estimado para un Oyster Perpetual Date vintage en buen estado. Sin caja ni papeles visibles; la referencia y el año deben confirmarse por número de serie y esfera. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-24T02:22:32.730214+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Medium wssa0029 full set 8/2026 Excellent Condition",
+  "total": 7250.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336956515523",
+  "item_id": "v1|336956515523|0",
+  "referencia": "WSSA0029",
+  "mercado": {
+   "n": 8,
+   "p25": 7350,
+   "mediana": 7472
+  },
+  "ratio_mercado": 0.986,
+  "motivo": "precio normal (99 % del cuartil bajo de WSSA0029)"
+ },
+ {
+  "fecha": "2026-12-24T02:22:32.730214+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 1926 91550 39mm White Dial, 2022 Unworn, in Original Packaging, Full Set",
+  "total": 2185.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/307350498957",
+  "item_id": "v1|307350498957|0",
+  "referencia": "91550",
+  "mercado": {
+   "n": 2,
+   "p25": 2295,
+   "mediana": 2428
+  },
+  "triage": {
+   "modelo": "Tudor 1926 39 mm, esfera blanca, brazalete de acero",
+   "referencia": "91550 (según el listado; no verificable en la imagen)",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio pedido solo ~9 % bajo la estimación de venta real de un 1926 nuevo con caja y papeles de 2022; no llega al umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido solo ~9 % bajo la estimación de venta real de un 1926 nuevo con caja y papeles de 2022; no llega al umbral del 15 %. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-24T02:22:32.730214+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT Pepsi Opaline White NEW 2026 M79830RB",
+  "total": 4599.95,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/147741895645",
+  "item_id": "v1|147741895645|0",
+  "referencia": "M79830RB",
+  "mercado": {
+   "n": 3,
+   "p25": 3475,
+   "mediana": 3900
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay GMT (bisel Pepsi, esfera blanca opalina)",
+   "referencia": "M79830RB",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Precio pedido de US$4,600 supera el mercado gris para un M79830RB nuevo con caja y papeles; no hay descuento frente a la venta real."
+  },
+  "motivo": "triage: Precio pedido de US$4,600 supera el mercado gris para un M79830RB nuevo con caja y papeles; no hay descuento frente a la venta real. (justo 3700)"
  }
 ]
