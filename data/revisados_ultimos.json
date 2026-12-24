@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-21T20:34:03.265126+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Gold Datejust President 6917",
-  "total": 9440.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237265041086",
-  "item_id": "v1|237265041086|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 42,
-   "p25": 3965,
-   "mediana": 4000
-  },
-  "ratio_mercado": 2.381,
-  "motivo": "precio normal (238 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-21T20:34:03.265126+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT 79830RB Pepsi 41mm Steel Bracelet 2022 Box Papers",
-  "total": 3609.36,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168941404683",
-  "item_id": "v1|168941404683|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 52,
-   "p25": 3850,
-   "mediana": 4028
-  },
-  "ratio_mercado": 0.937,
-  "motivo": "precio normal (94 % del cuartil bajo de 79830RB)"
- },
- {
-  "fecha": "2026-12-21T20:34:03.265126+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Black Bay Chrono 79360N White Stainless Steel 41mm Watch Box Papers",
   "total": 6308.83,
@@ -10867,5 +10833,45 @@
   },
   "ratio_mercado": 0.836,
   "motivo": "descripcion: franken"
+ },
+ {
+  "fecha": "2026-12-24T06:07:31.978574+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 61711 BAS MEN'S STAINLESS STEEL AUTOMATIC DATE WRISTWATCH PAPERS RECORDS",
+  "total": 4500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900193729007",
+  "item_id": "v1|900193729007|0",
+  "referencia": "61711",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date o Datejust de acero, automático, vintage (años 70-80, aprox.)",
+   "referencia": null,
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "La referencia 61711 BAS del título no es verificable con la foto; el precio pedido de $4500 está por encima del rango de venta para un vintage de acero con papeles."
+  },
+  "motivo": "triage: La referencia 61711 BAS del título no es verificable con la foto; el precio pedido de $4500 está por encima del rango de venta para un vintage de acero con papeles. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-24T06:07:31.978574+00:00",
+  "marca": "Rolex",
+  "titulo": "NOS 90s ROLEX DATEJUST 68240 LADIES DATE JUST, DOCUMENTS. # 511.",
+  "total": 199.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227674281172",
+  "item_id": "v1|227674281172|0",
+  "referencia": "68240",
+  "mercado": {
+   "n": 18,
+   "p25": 6025,
+   "mediana": 6790
+  },
+  "ratio_mercado": 0.033,
+  "motivo": "demasiado barato (3 % del cuartil bajo): sospechoso"
  }
 ]
