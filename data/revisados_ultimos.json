@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T00:04:16.426693+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Calibre de Cartier Small - WSCA0003 Silver “Discontinued” - Full Set ",
-  "total": 5090.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377753932232",
-  "item_id": "v1|377753932232|0",
-  "referencia": "WSCA0003",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Calibre de Cartier Small (36 mm, acero, esfera plateada, fecha, automático)",
-   "referencia": "WSCA0003",
-   "precio_justo_usd": 4600,
-   "interesante": false,
-   "nota": "Referencia descatalogada con set completo y estado excelente; el precio pedido de US$5090 con envío está por encima del valor de venta cerrada y no ofrece descuento."
-  },
-  "motivo": "triage: Referencia descatalogada con set completo y estado excelente; el precio pedido de US$5090 con envío está por encima del valor de venta cerrada y no ofrece descuento. (justo 4600)"
- },
- {
   "fecha": "2026-12-22T00:19:16.064134+00:00",
   "marca": "Rolex",
   "titulo": "1973 Rolex Oyster Perpetual Date 1500 Box Papers Men's 14k Gold Vintage Watch",
@@ -10899,5 +10876,29 @@
   },
   "ratio_mercado": 1.02,
   "motivo": "precio normal (102 % del cuartil bajo de WSSA0029)"
+ },
+ {
+  "fecha": "2026-12-24T17:38:00.566532+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master Ref: 16750 40mm  no Paper, Pepsi 1981-1982. Vintage.",
+  "total": 10499.99,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/117580690322",
+  "item_id": "v1|117580690322|0",
+  "referencia": "16710, 16750",
+  "mercado": {
+   "n": 12,
+   "p25": 12538,
+   "mediana": 14243
+  },
+  "ratio_mercado": 0.837,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 8800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Desgastado (Fair): cristal acrílico muy rayado y con posible grieta, caja y brazalete con muchos rayones, sin fotos de fondo ni movimiento"
+  },
+  "ratio_justo": 1.193,
+  "motivo": "precio normal segun revision (119 % del justo 8800)"
  }
 ]
