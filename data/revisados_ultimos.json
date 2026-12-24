@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T04:34:45.553019+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must SolarBeat Large Stainless Steel Black Calfskin",
-  "total": 2500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801070314262",
-  "item_id": "v1|801070314262|0",
-  "triage": {
-   "modelo": "Cartier Tank Must SolarBeat Large (acero, correa de piel de becerro negra)",
-   "referencia": "WSTA0040 (probable, no verificable en la imagen)",
-   "precio_justo_usd": 2100,
-   "interesante": false,
-   "nota": "Reloj de cuarzo solar de acero; con caja y papeles se vende de forma habitual alrededor de US$1,900-2,300, así que US$2,500 queda por encima del mercado."
-  },
-  "motivo": "triage: Reloj de cuarzo solar de acero; con caja y papeles se vende de forma habitual alrededor de US$1,900-2,300, así que US$2,500 queda por encima del mercado. (justo 2100)"
- },
- {
-  "fecha": "2026-12-22T05:04:46.139173+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Chronograph W2SA0008 Two Tone",
-  "total": 11500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147737989080",
-  "item_id": "v1|147737989080|0",
-  "referencia": "W2SA0008",
-  "mercado": {
-   "n": 10,
-   "p25": 13015,
-   "mediana": 13772
-  },
-  "ratio_mercado": 0.884,
-  "motivo": "precio normal (88 % del cuartil bajo de W2SA0008)"
- },
- {
-  "fecha": "2026-12-22T05:19:46.255536+00:00",
-  "marca": "Rolex",
-  "titulo": "1960's Vintage Rolex Datejust 18k Rose Gold ref.1601 w/Rivet Bracelet",
-  "total": 12549.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336954792444",
-  "item_id": "v1|336954792444|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 mm, oro de 18k (rosa/amarillo), esfera champán con marcadores de barra y ventana de fecha",
-   "referencia": "1601",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para un 1601 de oro de 18k de los años 60 en estado bueno; la pulsera y la esfera no justifican el sobreprecio."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un 1601 de oro de 18k de los años 60 en estado bueno; la pulsera y la esfera no justifican el sobreprecio. (justo 8000)"
- },
- {
   "fecha": "2026-12-22T05:19:46.255536+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Deepsea Se",
@@ -10942,5 +10891,76 @@
    "nota": "La esfera muestra 'Quartz' y el título dice automático; con esa ambigüedad, US$5165 queda por encima del valor de venta real de un 33 mm de acero usado en buen estado."
   },
   "motivo": "triage: La esfera muestra 'Quartz' y el título dice automático; con esa ambigüedad, US$5165 queda por encima del valor de venta real de un 33 mm de acero usado en buen estado. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-24T21:08:13.710847+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cellini Danaos 18K White Gold Watch 4233",
+  "total": 6500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168946864902",
+  "item_id": "v1|168946864902|0",
+  "triage": {
+   "modelo": "Rolex Cellini Danaos (cushion, 18K oro blanco, según título)",
+   "referencia": "4233",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "La foto no permite confirmar la referencia ni el logo del cuadrante; la caja parece bicolor y el estado es 'Good'. Precio cercano al mercado, sin descuento de 15 % o más. Verificar autenticidad y papeles antes de comprar."
+  },
+  "motivo": "triage: La foto no permite confirmar la referencia ni el logo del cuadrante; la caja parece bicolor y el estado es 'Good'. Precio cercano al mercado, sin descuento de 15 % o más. Verificar autenticidad y papeles antes de comprar. (justo 6800)"
+ },
+ {
+  "fecha": "2026-12-24T21:08:13.710847+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Rotonde de Cartier 18k Rose Gold Leather Silver Men's Watch W1556203",
+  "total": 11405.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940192483761",
+  "item_id": "v1|940192483761|0",
+  "referencia": "W1556203",
+  "mercado": {
+   "n": 1,
+   "p25": 11064,
+   "mediana": 11064
+  },
+  "triage": {
+   "modelo": "Cartier Rotonde de Cartier Large Date Power Reserve (42 mm, oro rosa 18k, esfera plateada)",
+   "referencia": "W1556203",
+   "precio_justo_usd": 14000,
+   "interesante": true,
+   "nota": "Precio pedido ~18 % bajo el valor de venta cerrada estimado. Confirmar autenticidad, caja y papeles antes de comprar, ya que a este precio el riesgo de falsificación es alto."
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 10800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado bueno, rayones finos, sin caja ni papeles, aparentemente original"
+  },
+  "ratio_justo": 1.056,
+  "motivo": "precio normal segun revision (106 % del justo 10800)"
+ },
+ {
+  "fecha": "2026-12-24T21:08:13.710847+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier 3389",
+  "total": 3750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147742809672",
+  "item_id": "v1|147742809672|0",
+  "referencia": "3389",
+  "mercado": {
+   "n": 12,
+   "p25": 4565,
+   "mediana": 5070
+  },
+  "ratio_mercado": 0.821,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Uso visible: rayones en bisel y brazalete, caja interior sucia y desgastada, más cercano a 'Bueno' que a 'Excelente'"
+  },
+  "ratio_justo": 1.071,
+  "motivo": "precio normal segun revision (107 % del justo 3500)"
  }
 ]
