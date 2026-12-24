@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T08:49:45.780749+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX LADIES DATE 6917 BLUE DIAMOND 14K YELLOW GOLD STEEL BROWN LEATHER WATCH",
-  "total": 4999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880227543159",
-  "item_id": "v1|880227543159|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 42,
-   "p25": 3965,
-   "mediana": 4000
-  },
-  "ratio_mercado": 1.261,
-  "motivo": "precio normal (126 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-22T08:49:45.780749+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 41 134300 New Condition",
-  "total": 20400.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168942293637",
-  "item_id": "v1|168942293637|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 46,
-   "p25": 11249,
-   "mediana": 11652
-  },
-  "ratio_mercado": 1.813,
-  "motivo": "precio normal (181 % del cuartil bajo de 134300)"
- },
- {
   "fecha": "2026-12-22T09:04:45.735191+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 Automatic Diamond Ladies Watch 278384GYRDJ",
@@ -10968,5 +10934,39 @@
    "nota": "Precio pedido en línea con el mercado secundario para esta referencia en acero; no hay descuento claro del 15 % o más."
   },
   "motivo": "triage: Precio pedido en línea con el mercado secundario para esta referencia en acero; no hay descuento claro del 15 % o más. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-24T21:53:14.529275+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Men’s Diver Watch Black Dial/Bezel SS Bracelet Auto Date",
+  "total": 14000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920289959148",
+  "item_id": "v1|920289959148|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (esfera negra, bisel negro, brazalete de acero Oyster)",
+   "referencia": "116610LN (probable; no verificable en la foto)",
+   "precio_justo_usd": 11500,
+   "interesante": false,
+   "nota": "Precio pedido de US$14.000 supera unos US$2.500 el valor de venta cerrada estimado para esa referencia; no hay descuento. Si fuera 126610LN, el precio justo sería mayor, pero la foto no permite confirmar la referencia."
+  },
+  "motivo": "triage: Precio pedido de US$14.000 supera unos US$2.500 el valor de venta cerrada estimado para esa referencia; no hay descuento. Si fuera 126610LN, el precio justo sería mayor, pero la foto no permite confirmar la referencia. (justo 11500)"
+ },
+ {
+  "fecha": "2026-12-24T21:53:14.529275+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier 25mm Tank Française Medium 2301 W51006Q4 18K Yellow Gold& Steel Quartz",
+  "total": 5800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257914993284",
+  "item_id": "v1|257914993284|0",
+  "referencia": "2301",
+  "mercado": {
+   "n": 10,
+   "p25": 4110,
+   "mediana": 4734
+  },
+  "ratio_mercado": 1.411,
+  "motivo": "precio normal (141 % del cuartil bajo de 2301)"
  }
 ]
