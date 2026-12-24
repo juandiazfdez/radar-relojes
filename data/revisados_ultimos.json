@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-21T20:49:02.985541+00:00",
   "marca": "Rolex",
-  "titulo": "1979 Rolex Day-Date Bark Finish Ref. 18078 18K Solid Gold 36mm Wristwatch",
-  "total": 17899.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138022856372",
-  "item_id": "v1|138022856372|0",
-  "referencia": "18078",
-  "mercado": {
-   "n": 21,
-   "p25": 16314,
-   "mediana": 18039
-  },
-  "ratio_mercado": 1.097,
-  "motivo": "precio normal (110 % del cuartil bajo de 18078)"
- },
- {
-  "fecha": "2026-12-21T20:49:02.985541+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 18k Yellow Gold President Automatic White Midsize Watch 178278",
   "total": 30505.0,
   "condicion": "Pre-owned - Good",
@@ -10879,5 +10862,28 @@
    "nota": "Precio pedido de US$12,500 está por encima del valor de venta cerrada estimado para esta referencia en estado Good con papeles; no hay descuento."
   },
   "motivo": "triage: Precio pedido de US$12,500 está por encima del valor de venta cerrada estimado para esta referencia en estado Good con papeles; no hay descuento. (justo 10500)"
+ },
+ {
+  "fecha": "2026-12-24T07:07:31.648998+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Skeleton WHSA0009 Large Mens Watch",
+  "total": 19500.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/920288122210",
+  "item_id": "v1|920288122210|0",
+  "referencia": "WHSA0009",
+  "mercado": {
+   "n": 2,
+   "p25": 22699,
+   "mediana": 29228
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Skeleton (LM)",
+   "referencia": "WHSA0009",
+   "precio_justo_usd": 14000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario para estado Fair; la foto es borrosa y no permite verificar autenticidad."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario para estado Fair; la foto es borrosa y no permite verificar autenticidad. (justo 14000)"
  }
 ]
