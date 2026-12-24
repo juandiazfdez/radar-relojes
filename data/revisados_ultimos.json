@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T09:19:45.660471+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Stainless Steel Diamond Watch W4TA0021 Medium $11,800",
-  "total": 7995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198884969991",
-  "item_id": "v1|198884969991|0",
-  "referencia": "W4TA0021",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Française Medium, esfera plateada, bisel de diamantes, brazalete de acero (cuarzo)",
-   "referencia": "W4TA0021",
-   "precio_justo_usd": 8300,
-   "interesante": false,
-   "nota": "Precio pedido de US$7,995 solo ~4% por debajo de una estimación conservadora para versión nueva con caja y papeles; el MSRP de US$11,800 no es referencia de mercado."
-  },
-  "motivo": "triage: Precio pedido de US$7,995 solo ~4% por debajo de una estimación conservadora para versión nueva con caja y papeles; el MSRP de US$11,800 no es referencia de mercado. (justo 8300)"
- },
- {
-  "fecha": "2026-12-22T10:05:00.846458+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Yacht-Master 42 Titanium 226627 New Box and Papers",
-  "total": 24500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/168942400063",
-  "item_id": "v1|168942400063|0",
-  "referencia": "226627",
-  "mercado": {
-   "n": 12,
-   "p25": 23750,
-   "mediana": 26203
-  },
-  "ratio_mercado": 1.032,
-  "motivo": "precio normal (103 % del cuartil bajo de 226627)"
- },
- {
   "fecha": "2026-12-22T10:50:00.840870+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner 16800 Vintage 40MM 8.4 Million 1984 Watch. Period Correct Parts",
@@ -10962,5 +10922,39 @@
    "nota": "Nuevo con caja y papeles, el precio pedido de US$5617 supera el retail y el mercado secundario de esta referencia, así que no hay descuento."
   },
   "motivo": "triage: Nuevo con caja y papeles, el precio pedido de US$5617 supera el retail y el mercado secundario de esta referencia, así que no hay descuento. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-24T22:23:14.592479+00:00",
+  "marca": "Rolex",
+  "titulo": "1970s Ladies' Rolex Cellini 18K Yellow Gold watch w/Diamonds,Rubies Ref.6621",
+  "total": 14800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327525045261",
+  "item_id": "v1|327525045261|0",
+  "referencia": "6621",
+  "mercado": {
+   "n": 12,
+   "p25": 6899,
+   "mediana": 8780
+  },
+  "ratio_mercado": 2.145,
+  "motivo": "precio normal (215 % del cuartil bajo de 6621)"
+ },
+ {
+  "fecha": "2026-12-24T22:23:14.592479+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 18K Gold & SS Medium Ladies Watch Ref 2465 W51012Q4 B&P’s",
+  "total": 4995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801080028354",
+  "item_id": "v1|801080028354|0",
+  "referencia": "2465",
+  "mercado": {
+   "n": 26,
+   "p25": 3625,
+   "mediana": 4244
+  },
+  "ratio_mercado": 1.378,
+  "motivo": "precio normal (138 % del cuartil bajo de 2465)"
  }
 ]
