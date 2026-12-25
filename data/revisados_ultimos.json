@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 37 Moonphase Steel Mens Watch WSBB0021 Card",
-  "total": 6450.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336955753513",
-  "item_id": "v1|336955753513|0",
-  "referencia": "WSBB0021",
-  "mercado": {
-   "n": 3,
-   "p25": 5720,
-   "mediana": 6737
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 37 Moonphase, acero, esfera plateada con números romanos",
-   "referencia": "WSBB0021 (según título, no verificable en la imagen)",
-   "precio_justo_usd": 5800,
-   "interesante": false,
-   "nota": "Precio pedido de US$6450 está por encima de la estimación de venta real para acero pre-owned en excelente estado; no cumple el margen de 15%."
-  },
-  "motivo": "triage: Precio pedido de US$6450 está por encima de la estimación de venta real para acero pre-owned en excelente estado; no cumple el margen de 15%. (justo 5800)"
- },
- {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay 36 Blue Sunburst Dial, Chronometer, All Documentation Included",
   "total": 3000.0,
@@ -11026,5 +11003,22 @@
    "nota": "Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %."
   },
   "motivo": "triage: Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %. (justo 5200)"
+ },
+ {
+  "fecha": "2026-12-25T16:54:08.237462+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX 31MM Midsize Datejust 68273 MOP Diamond Oyster 31MM Circa 1986",
+  "total": 8147.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801082559296",
+  "item_id": "v1|801082559296|0",
+  "referencia": "68273",
+  "mercado": {
+   "n": 35,
+   "p25": 7995,
+   "mediana": 8550
+  },
+  "ratio_mercado": 1.019,
+  "motivo": "precio normal (102 % del cuartil bajo de 68273)"
  }
 ]
