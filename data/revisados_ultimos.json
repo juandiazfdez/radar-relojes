@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T15:50:20.371959+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 AUGUST Tudor Pelagos Black Titanium 25600TN 42mm Watch With Box and Papers",
-  "total": 4799.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267879415708",
-  "item_id": "v1|267879415708|0",
-  "referencia": "25600TN",
-  "mercado": {
-   "n": 7,
-   "p25": 4350,
-   "mediana": 4400
-  },
-  "ratio_mercado": 1.103,
-  "motivo": "precio normal (110 % del cuartil bajo de 25600TN)"
- },
- {
-  "fecha": "2026-12-22T16:05:20.322157+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710GRNR 40mm Bruce Wayne Jubilee Grey Black Box Papers",
-  "total": 22750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237267033324",
-  "item_id": "v1|237267033324|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 90,
-   "p25": 21850,
-   "mediana": 23394
-  },
-  "ratio_mercado": 1.041,
-  "motivo": "precio normal (104 % del cuartil bajo de 126710GRNR)"
- },
- {
   "fecha": "2026-12-22T16:05:20.322157+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Automatic Stainless Steel 34 Watch",
@@ -10995,5 +10961,45 @@
   },
   "ratio_mercado": 0.981,
   "motivo": "precio normal (98 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-25T13:39:08.228492+00:00",
+  "marca": "Cartier",
+  "titulo": "2018 Cartier Calibre de Cartier Diver W7100056 42mm Steel Rubber W/ Card",
+  "total": 4065.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820524240504",
+  "item_id": "v1|820524240504|0",
+  "referencia": "W7100056",
+  "mercado": {
+   "n": 2,
+   "p25": 3939,
+   "mediana": 4920
+  },
+  "triage": {
+   "modelo": "Cartier Calibre de Cartier Diver 42 mm, acero con bisel negro y correa de caucho, esfera negra",
+   "referencia": "W7100056",
+   "precio_justo_usd": 4700,
+   "interesante": false,
+   "nota": "Modelo correcto según la foto; el precio pedido queda unos 13-14 % por debajo de la estimación conservadora de venta real, sin llegar al umbral del 15 %."
+  },
+  "motivo": "triage: Modelo correcto según la foto; el precio pedido queda unos 13-14 % por debajo de la estimación conservadora de venta real, sin llegar al umbral del 15 %. (justo 4700)"
+ },
+ {
+  "fecha": "2026-12-25T13:39:08.228492+00:00",
+  "marca": "Cartier",
+  "titulo": "2019 Cartier Tank Solo Large 3167 W5200025 18k Rose Gold 27x35MM W/ Card",
+  "total": 6055.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820524224793",
+  "item_id": "v1|820524224793|0",
+  "referencia": "3167",
+  "mercado": {
+   "n": 9,
+   "p25": 5590,
+   "mediana": 6290
+  },
+  "ratio_mercado": 1.083,
+  "motivo": "precio normal (108 % del cuartil bajo de 3167)"
  }
 ]
