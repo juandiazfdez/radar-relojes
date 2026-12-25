@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T14:50:01.626428+00:00",
   "marca": "Rolex",
-  "titulo": "2025 NEW PAPERS Rolex 126710GRNR GMT Master II Bruce Wayne Oyster Watch Box",
-  "total": 19687.05,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307348063575",
-  "item_id": "v1|307348063575|0",
-  "referencia": "126710GRNR",
-  "mercado": {
-   "n": 64,
-   "p25": 20845,
-   "mediana": 21988
-  },
-  "ratio_mercado": 0.944,
-  "motivo": "precio normal (94 % del cuartil bajo de 126710GRNR)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
   "titulo": "MINT Rolex GMT-Master II Coke Red Black Steel 16710 40mm Watch Box",
   "total": 13627.05,
   "condicion": "Pre-owned - Excellent",
@@ -10983,5 +10966,28 @@
    "nota": "Modelo nuevo de produccion actual; el precio pedido de US$5,400 supera el mercado gris (aprox. US$4,000-4,500 nuevo con caja y papeles), asi que no hay descuento."
   },
   "motivo": "triage: Modelo nuevo de produccion actual; el precio pedido de US$5,400 supera el mercado gris (aprox. US$4,000-4,500 nuevo con caja y papeles), asi que no hay descuento. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-25T02:38:29.628198+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date Automatic Vintage 6916 ",
+  "total": 2459.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940192994523",
+  "item_id": "v1|940192994523|0",
+  "referencia": "6916",
+  "mercado": {
+   "n": 34,
+   "p25": 3750,
+   "mediana": 3829
+  },
+  "ratio_mercado": 0.656,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 2000,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Cristal acrílico agrietado, ciclope dañado, caja pulida con golpe en una asa, brazalete estirado, sin servicio ni pruebas."
+  },
+  "motivo": "Claude descarto: Las fotos son coherentes con un 6916 genuino: fondo de caja con 'Stainless Steel / Registered Design', cierre Rolex 'Steelinox' Swiss Made, esfera plateada con índices en barra y brazalete Jubilee. No veo señales claras de réplica.; Defectos visibles: grieta en el cristal, ciclope del date roto o dañado, y una mella o daño en el borde de la asa superior derecha."
  }
 ]
