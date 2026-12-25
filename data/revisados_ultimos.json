@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must 2026 Large",
-  "total": 3200.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147740060459",
-  "item_id": "v1|147740060459|0",
-  "triage": {
-   "modelo": "Cartier Tank Must (acero, cuarzo, correa de piel negra)",
-   "referencia": null,
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3200 muy por encima del valor de mercado usado de un Tank Must de acero; el listado no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$3200 muy por encima del valor de mercado usado de un Tank Must de acero; el listado no es una oportunidad. (justo 2000)"
- },
- {
   "fecha": "2026-12-22T15:05:00.769514+00:00",
   "marca": "Rolex",
   "titulo": "1966 Rolex Ref. 6466 Oysterdate Precision Midsize 30mm Stainless Steel Watch",
@@ -10989,5 +10972,28 @@
   },
   "ratio_mercado": 1.318,
   "motivo": "precio normal (132 % del cuartil bajo de M79000-0001)"
+ },
+ {
+  "fecha": "2026-12-25T03:53:30.457800+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Heritage Black Bay Chrono  41mm  Ref. 79350-0001 - Tudor Serviced",
+  "total": 4290.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267881826877",
+  "item_id": "v1|267881826877|0",
+  "referencia": "79350-0001",
+  "mercado": {
+   "n": 4,
+   "p25": 4045,
+   "mediana": 4482
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41mm (acero, brazalete de eslabones)",
+   "referencia": "79350 (el título menciona 'Heritage' con ref. 79350-0001, lo que no coincide del todo; verificar)",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta cerrada; el título mezcla nombre Heritage y ref. 79350, pedir fotos del caso, número de serie y papeles."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta cerrada; el título mezcla nombre Heritage y ref. 79350, pedir fotos del caso, número de serie y papeles. (justo 3600)"
  }
 ]
