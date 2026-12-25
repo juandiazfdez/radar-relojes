@@ -1,68 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T17:50:19.905569+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1950s Men's Rolex Oyster Precision Watch in Stainless Steel Ref.6480",
-  "total": 3900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327521319082",
-  "item_id": "v1|327521319082|0",
-  "referencia": "6480",
-  "mercado": {
-   "n": 1,
-   "p25": 4007,
-   "mediana": 4007
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Precision (años 1950)",
-   "referencia": "6480",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio pedido de US$3.900 por encima de lo que se vende esta referencia en estado Good; la bisel dorado sugiere una variante bicolor, sin verificar en fotos."
-  },
-  "motivo": "triage: Precio pedido de US$3.900 por encima de lo que se vende esta referencia en estado Good; la bisel dorado sugiere una variante bicolor, sin verificar en fotos. (justo 2800)"
- },
- {
-  "fecha": "2026-12-22T17:50:19.905569+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Ranger 36mm Stainless Steel M79930-0001",
-  "total": 3395.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880228466285",
-  "item_id": "v1|880228466285|0",
-  "referencia": "M79930-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 3395,
-   "mediana": 3545
-  },
-  "triage": {
-   "modelo": "Tudor Ranger 36mm (acero, esfera negra)",
-   "referencia": "M79930-0001",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Reloj nuevo de producción actual; el precio pedido de US$3395 está por encima del valor de mercado gris estimado, sin descuento suficiente."
-  },
-  "motivo": "triage: Reloj nuevo de producción actual; el precio pedido de US$3395 está por encima del valor de mercado gris estimado, sin descuento suficiente. (justo 3000)"
- },
- {
-  "fecha": "2026-12-22T18:05:20.924646+00:00",
-  "marca": "Rolex",
-  "titulo": "1968 Rolex GMT-Master 1675 Pepsi Jubilee 40mm Vintage",
-  "total": 10835.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237267311174",
-  "item_id": "v1|237267311174|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master (Pepsi) con brazalete Jubilee",
-   "referencia": "1675",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Referencia 1675 de los años 60 con bisel Pepsi y Jubilee, pero el precio está ~30% bajo mercado y la foto no permite verificar autenticidad ni piezas originales (esfera, manecillas, bisel). Descuento tan grande sugiere replica, piezas cambiadas o listado engañoso; requiere verificación presencial."
-  },
-  "motivo": "triage: Referencia 1675 de los años 60 con bisel Pepsi y Jubilee, pero el precio está ~30% bajo mercado y la foto no permite verificar autenticidad ni piezas originales (esfera, manecillas, bisel). Descuento tan grande sugiere replica, piezas cambiadas o listado engañoso; requiere verificación presencial. (justo 16000)"
- },
- {
   "fecha": "2026-12-22T18:05:20.924646+00:00",
   "marca": "Rolex",
   "titulo": "42311: Rolex Datejust 41, Ref. 126334, Full Set 2019",
@@ -11014,5 +10951,56 @@
   },
   "ratio_mercado": 1.204,
   "motivo": "precio normal (120 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-25T19:39:22.437675+00:00",
+  "marca": "Rolex",
+  "titulo": "18Kt Rolex PearlMaster Black Mother Of Pearl White Gold Diamond Watch #80299",
+  "total": 25875.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327526374769",
+  "item_id": "v1|327526374769|0",
+  "triage": {
+   "modelo": "Rolex Datejust/Pearlmaster de oro blanco de 18 kt con diamantes y esfera de nácar negro (Pearlmaster)",
+   "referencia": "80299",
+   "precio_justo_usd": 26000,
+   "interesante": false,
+   "nota": "Precio cercano al valor de mercado para esta referencia con caja y papeles; no hay margen de al menos 15 % y no puedo verificar bien la referencia ni la autenticidad en la foto."
+  },
+  "motivo": "triage: Precio cercano al valor de mercado para esta referencia con caja y papeles; no hay margen de al menos 15 % y no puedo verificar bien la referencia ni la autenticidad en la foto. (justo 26000)"
+ },
+ {
+  "fecha": "2026-12-25T19:39:22.437675+00:00",
+  "marca": "Cartier",
+  "titulo": "Vintage Cartier Tank Gents Trinity Glossy 3 Gold Colors Dial. Vermeil Case.",
+  "total": 2090.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257916584211",
+  "item_id": "v1|257916584211|0",
+  "triage": {
+   "modelo": "Cartier Tank Must de Cartier (vermeil, cuarzo), esfera Trinity de tres colores",
+   "referencia": null,
+   "precio_justo_usd": 1000,
+   "interesante": false,
+   "nota": "Modelo Tank Must en vermeil con esfera Trinity; sin referencia visible ni caja y papeles, el precio pedido de US$2090 está muy por encima del mercado de venta cerrada."
+  },
+  "motivo": "triage: Modelo Tank Must en vermeil con esfera Trinity; sin referencia visible ni caja y papeles, el precio pedido de US$2090 está muy por encima del mercado de venta cerrada. (justo 1000)"
+ },
+ {
+  "fecha": "2026-12-25T19:39:22.437675+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier 42mm W7100037 Black Box & Papers",
+  "total": 4100.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860265145875",
+  "item_id": "v1|860265145875|0",
+  "referencia": "W7100037",
+  "mercado": {
+   "n": 8,
+   "p25": 4195,
+   "mediana": 4352
+  },
+  "ratio_mercado": 0.977,
+  "motivo": "precio normal (98 % del cuartil bajo de W7100037)"
  }
 ]
