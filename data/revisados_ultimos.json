@@ -2,80 +2,6 @@
  {
   "fecha": "2026-12-22T14:50:01.626428+00:00",
   "marca": "Rolex",
-  "titulo": "2024 MINT Rolex DateJust 126334 White Roman Jubilee White Gold 41mm Watch",
-  "total": 13627.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307348063727",
-  "item_id": "v1|307348063727|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 2,
-   "p25": 10083,
-   "mediana": 10087
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (bisel acanalado, esfera blanca con números romanos, brazalete Jubilee)",
-   "referencia": "126334",
-   "precio_justo_usd": 10800,
-   "interesante": false,
-   "nota": "Precio pedido de US$13.627 está muy por encima del mercado secundario para una 126334 de 2024 seria con caja y papeles; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$13.627 está muy por encima del mercado secundario para una 126334 de 2024 seria con caja y papeles; no es una oportunidad. (justo 10800)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "MINT 2001 Rolex DateJust 36mm 16200 Steel Blue Stick Oyster 36mm Watch Box",
-  "total": 6557.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307348063699",
-  "item_id": "v1|307348063699|0",
-  "referencia": "16200",
-  "mercado": {
-   "n": 33,
-   "p25": 7000,
-   "mediana": 7481
-  },
-  "ratio_mercado": 0.937,
-  "motivo": "precio normal (94 % del cuartil bajo de 16200)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "2007 MINT Rolex 116233 DateJust Jubilee Two Tone Gold 36mm White Diamond Watch",
-  "total": 10597.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187258386",
-  "item_id": "v1|940187258386|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 66,
-   "p25": 10895,
-   "mediana": 11308
-  },
-  "ratio_mercado": 0.973,
-  "motivo": "precio normal (97 % del cuartil bajo de 116233)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "MINT 2019 Rolex Platinum President Day Date 40 Blue Motif 228206 Watch Box",
-  "total": 58067.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307348063683",
-  "item_id": "v1|307348063683|0",
-  "referencia": "228206",
-  "mercado": {
-   "n": 22,
-   "p25": 64430,
-   "mediana": 65268
-  },
-  "ratio_mercado": 0.901,
-  "motivo": "precio normal (90 % del cuartil bajo de 228206)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
   "titulo": "2023 NEW PAPERS Rolex 126000 Oyster Perpetual 36mm Blue Watch Box",
   "total": 7971.05,
   "condicion": "Pre-owned - Excellent",
@@ -10970,5 +10896,99 @@
    "nota": "Es un Tudor, no un Rolex, aunque el título diga 'Rolex Signed'. Precio justo estimado con estado 'Good'; el precio pedido de 899 no está al menos 15 % por debajo."
   },
   "motivo": "triage: Es un Tudor, no un Rolex, aunque el título diga 'Rolex Signed'. Precio justo estimado con estado 'Good'; el precio pedido de 899 no está al menos 15 % por debajo. (justo 750)"
+ },
+ {
+  "fecha": "2026-12-25T00:38:13.892454+00:00",
+  "marca": "Rolex",
+  "titulo": "*1971 Rolex 40mm Vintage Submariner Steel Watch with Black Dial. (Ref. 5513)",
+  "total": 7000.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/287815699419",
+  "item_id": "v1|287815699419|0",
+  "referencia": "5513",
+  "mercado": {
+   "n": 36,
+   "p25": 11250,
+   "mediana": 13222
+  },
+  "ratio_mercado": 0.622,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 8200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Regular a bueno: cristal plexi rayado, inserto de bisel desteñido sin perla, fondo muy rayado y grabado, sin brazalete"
+  },
+  "ratio_justo": 0.854,
+  "motivo": "precio normal segun revision (85 % del justo 8200)"
+ },
+ {
+  "fecha": "2026-12-25T00:38:13.892454+00:00",
+  "marca": "Rolex",
+  "titulo": "*1957 Rolex 37mm Vintage Submariner Steel Watch with Black Dial. (Ref. 6536-1)",
+  "total": 20000.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/287815699202",
+  "item_id": "v1|287815699202|0",
+  "referencia": "6536",
+  "mercado": {
+   "n": 2,
+   "p25": 18250,
+   "mediana": 20652
+  },
+  "triage": {
+   "modelo": "Rolex Submariner (estilo 6536, años 1950)",
+   "referencia": "6536-1",
+   "precio_justo_usd": 22000,
+   "interesante": false,
+   "nota": "Foto solo de la caja sin correa ni cristal visibles; el título dice 37 mm pero la 6536 mide unos 35 mm. Esfera muy patinada en estado Fair. Con autenticidad y movimiento sin verificar, el precio de US$20.000 no supera en 15 % el valor de mercado."
+  },
+  "motivo": "triage: Foto solo de la caja sin correa ni cristal visibles; el título dice 37 mm pero la 6536 mide unos 35 mm. Esfera muy patinada en estado Fair. Con autenticidad y movimiento sin verificar, el precio de US$20.000 no supera en 15 % el valor de mercado. (justo 22000)"
+ },
+ {
+  "fecha": "2026-12-25T00:38:13.892454+00:00",
+  "marca": "Cartier",
+  "titulo": "*MINT* CARTIER Délices de Cartier 18KWG w/ Diamonds Watch Model WG800004",
+  "total": 19799.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880234066057",
+  "item_id": "v1|880234066057|0",
+  "referencia": "WG800004",
+  "mercado": {
+   "n": 1,
+   "p25": 24950,
+   "mediana": 24950
+  },
+  "triage": {
+   "modelo": "Cartier Délices de Cartier (oval, cuarzo) en oro blanco 18k con diamantes",
+   "referencia": "WG800004",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "El precio pedido de US$19,800 está muy por encima del valor de reventa usado de este modelo. La foto muestra una pulsera de aspecto plateado que no permite confirmar oro blanco ni diamantes, así que conviene verificar la pieza antes de cualquier oferta."
+  },
+  "motivo": "triage: El precio pedido de US$19,800 está muy por encima del valor de reventa usado de este modelo. La foto muestra una pulsera de aspecto plateado que no permite confirmar oro blanco ni diamantes, así que conviene verificar la pieza antes de cualquier oferta. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-25T00:38:13.892454+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Calibre de Cartier 3389",
+  "total": 3750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147742991118",
+  "item_id": "v1|147742991118|0",
+  "referencia": "3389",
+  "mercado": {
+   "n": 12,
+   "p25": 4565,
+   "mediana": 5070
+  },
+  "ratio_mercado": 0.821,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3600,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado, sin pulir y con desgaste leve de uso; la caja tiene la bandeja interior muy deteriorada"
+  },
+  "ratio_justo": 1.042,
+  "motivo": "precio normal segun revision (104 % del justo 3600)"
  }
 ]
