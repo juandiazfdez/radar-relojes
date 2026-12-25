@@ -2,47 +2,6 @@
  {
   "fecha": "2026-12-22T14:50:01.626428+00:00",
   "marca": "Rolex",
-  "titulo": "2023 NEW PAPERS Rolex 126000 Oyster Perpetual 36mm Blue Watch Box",
-  "total": 7971.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187258375",
-  "item_id": "v1|940187258375|0",
-  "referencia": "126000",
-  "mercado": {
-   "n": 34,
-   "p25": 10364,
-   "mediana": 12421
-  },
-  "ratio_mercado": 0.769,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 8350,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Aspecto de reloj casi nuevo, sin desgaste visible; set completo con tarjeta de garantía"
-  },
-  "ratio_justo": 0.955,
-  "motivo": "precio normal segun revision (96 % del justo 8350)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "2018 MINT PAPERS Rolex GMT-Master II Pepsi White Gold Blue 116719BLRO Watch Box",
-  "total": 39382.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287811772049",
-  "item_id": "v1|287811772049|0",
-  "referencia": "116719BLRO",
-  "mercado": {
-   "n": 10,
-   "p25": 38949,
-   "mediana": 42202
-  },
-  "ratio_mercado": 1.011,
-  "motivo": "precio normal (101 % del cuartil bajo de 116719BLRO)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
   "titulo": "MINT Ladies Rolex 68273 Two Tone Yellow Gold Jubilee Fluted 31mm Blue Diamond",
   "total": 8880.05,
   "condicion": "Pre-owned - Excellent",
@@ -10990,5 +10949,39 @@
   },
   "ratio_justo": 1.042,
   "motivo": "precio normal segun revision (104 % del justo 3600)"
+ },
+ {
+  "fecha": "2026-12-25T00:53:13.882107+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Green Watch Presentation Box Creation Geneve Gold Trim Empty Case",
+  "total": 75.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237273338116",
+  "item_id": "v1|237273338116|0",
+  "triage": {
+   "modelo": "Caja de presentación Rolex verde vacía (sin reloj)",
+   "referencia": null,
+   "precio_justo_usd": 40,
+   "interesante": false,
+   "nota": "Es solo una caja vacía con logo de corona, no un reloj. El título menciona 'Creation Geneve', que no es una denominación habitual de Rolex, así que conviene verificarla."
+  },
+  "motivo": "triage: Es solo una caja vacía con logo de corona, no un reloj. El título menciona 'Creation Geneve', que no es una denominación habitual de Rolex, así que conviene verificarla. (justo 40)"
+ },
+ {
+  "fecha": "2026-12-25T00:53:13.882107+00:00",
+  "marca": "Rolex",
+  "titulo": "12/26 New Rolex Datejust 41mm - Olive Green Roman - Fluted Jubilee - Ref. 126333",
+  "total": 20575.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940192806274",
+  "item_id": "v1|940192806274|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 39,
+   "p25": 19500,
+   "mediana": 20400
+  },
+  "ratio_mercado": 1.055,
+  "motivo": "precio normal (106 % del cuartil bajo de 126333)"
  }
 ]
