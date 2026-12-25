@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 NEW PAPERS Rolex 326933 Sky-Dweller 42mm White Two Tone Gold Jubilee Watch",
-  "total": 21808.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187258243",
-  "item_id": "v1|940187258243|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller 42mm dos tonos (acero y oro amarillo), esfera blanca, bisel acanalado, brazalete Jubilee",
-   "referencia": "326933",
-   "precio_justo_usd": 29000,
-   "interesante": false,
-   "nota": "Precio ~25% por debajo del mercado para esta referencia; con descuento tan alto, verificar autenticidad (replica o listado enganoso) antes de considerar."
-  },
-  "motivo": "triage: Precio ~25% por debajo del mercado para esta referencia; con descuento tan alto, verificar autenticidad (replica o listado enganoso) antes de considerar. (justo 29000)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "2014 MINT Rolex 116233 DateJust Jubilee 36mm Two Tone Gold Champagne Watch Box",
-  "total": 10092.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307348063503",
-  "item_id": "v1|307348063503|0",
-  "referencia": "116233",
-  "mercado": {
-   "n": 66,
-   "p25": 10895,
-   "mediana": 11308
-  },
-  "ratio_mercado": 0.926,
-  "motivo": "precio normal (93 % del cuartil bajo de 116233)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 PAPERS Rolex DateJust 31mm MINT GREEN 18K Gold JUBILEE Steel 278274 BOX",
-  "total": 12232.97,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187258303",
-  "item_id": "v1|940187258303|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 25,
-   "p25": 13975,
-   "mediana": 14569
-  },
-  "ratio_mercado": 0.875,
-  "motivo": "precio normal (88 % del cuartil bajo de 278274)"
- },
- {
-  "fecha": "2026-12-22T14:50:01.626428+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Must 2026 Large",
   "total": 3200.0,
@@ -10989,5 +10938,56 @@
    "nota": "Nuevo con caja y papeles; el precio pedido de US$4700 supera el retail y el mercado gris. Año 2026 no verificable en la foto."
   },
   "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$4700 supera el retail y el mercado gris. Año 2026 no verificable en la foto. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-25T03:23:29.805469+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Day-Date 228235 Pink President Rose 18k Gold Olive Green Papers Box",
+  "total": 55500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940193061805",
+  "item_id": "v1|940193061805|0",
+  "referencia": "228235",
+  "mercado": {
+   "n": 48,
+   "p25": 52999,
+   "mediana": 56700
+  },
+  "ratio_mercado": 1.047,
+  "motivo": "precio normal (105 % del cuartil bajo de 228235)"
+ },
+ {
+  "fecha": "2026-12-25T03:23:29.805469+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex Daytona 116508 18k Gold Pikachu Papers Box Complete MINT CONDITION",
+  "total": 54780.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940193049382",
+  "item_id": "v1|940193049382|0",
+  "referencia": "116508",
+  "mercado": {
+   "n": 38,
+   "p25": 55753,
+   "mediana": 62593
+  },
+  "ratio_mercado": 0.983,
+  "motivo": "precio normal (98 % del cuartil bajo de 116508)"
+ },
+ {
+  "fecha": "2026-12-25T03:23:29.805469+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Lagoon Blue M79000-0001 37  New & Unworn Full Set",
+  "total": 5600.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/366903552170",
+  "item_id": "v1|366903552170|0",
+  "referencia": "M79000-0001",
+  "mercado": {
+   "n": 12,
+   "p25": 4248,
+   "mediana": 4876
+  },
+  "ratio_mercado": 1.318,
+  "motivo": "precio normal (132 % del cuartil bajo de M79000-0001)"
  }
 ]
