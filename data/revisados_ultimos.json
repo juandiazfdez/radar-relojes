@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T18:35:20.246041+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126713GRNR Zombie Bumblebee Two-Tone Jubilee 2026 Full Set",
-  "total": 22350.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198885866131",
-  "item_id": "v1|198885866131|0",
-  "referencia": "126713GRNR",
-  "mercado": {
-   "n": 35,
-   "p25": 23100,
-   "mediana": 23750
-  },
-  "ratio_mercado": 0.968,
-  "motivo": "precio normal (97 % del cuartil bajo de 126713GRNR)"
- },
- {
-  "fecha": "2026-12-22T18:35:20.246041+00:00",
-  "marca": "Rolex",
   "titulo": "42286: Rolex Submariner 40, Ref. 116610LN, Box and 2018 Card",
   "total": 13600.0,
   "condicion": "Pre-owned - Excellent",
@@ -11014,5 +10997,28 @@
    "nota": "Precio pedido de US$9,037 con envío, unos 13 % por encima de una estimación conservadora de venta real. Sin caja ni papeles visibles y sin poder verificar autenticidad ni estado de esfera y bisel desde la foto."
   },
   "motivo": "triage: Precio pedido de US$9,037 con envío, unos 13 % por encima de una estimación conservadora de venta real. Sin caja ni papeles visibles y sin poder verificar autenticidad ni estado de esfera y bisel desde la foto. (justo 8000)"
+ },
+ {
+  "fecha": "2026-12-25T23:39:22.365275+00:00",
+  "marca": "Cartier",
+  "titulo": "Blue Cartier Santos de Cartier Large WSSA0071 4072 Automatic 39.8mm Men's Watch",
+  "total": 8000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377764894052",
+  "item_id": "v1|377764894052|0",
+  "referencia": "WSSA0071",
+  "mercado": {
+   "n": 3,
+   "p25": 7500,
+   "mediana": 7919
+  },
+  "triage": {
+   "modelo": "Cartier Santos de Cartier Large (acero, esfera azul, numeros romanos, automatico)",
+   "referencia": "WSSA0071",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "Pedido de US$8,000 cerca del retail actual para un usado en estado Good; el precio justo de venta cerrada rondaria US$6,800-7,200, sin ventaja clara."
+  },
+  "motivo": "triage: Pedido de US$8,000 cerca del retail actual para un usado en estado Good; el precio justo de venta cerrada rondaria US$6,800-7,200, sin ventaja clara. (justo 7000)"
  }
 ]
