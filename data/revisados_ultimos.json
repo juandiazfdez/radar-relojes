@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T16:20:19.854395+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex President Day Date 36 Rose Gold Diamond Mens Watch 118205",
-  "total": 29970.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187423089",
-  "item_id": "v1|940187423089|0",
-  "referencia": "118205",
-  "mercado": {
-   "n": 17,
-   "p25": 26990,
-   "mediana": 28990
-  },
-  "ratio_mercado": 1.11,
-  "motivo": "precio normal (111 % del cuartil bajo de 118205)"
- },
- {
-  "fecha": "2026-12-22T16:20:19.854395+00:00",
-  "marca": "Cartier",
-  "titulo": "1930s Cartier Tank Obus LeCoultre 404 18K Yellow Gold Watch 19x25mm Watch",
-  "total": 8950.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/267878583347",
-  "item_id": "v1|267878583347|0",
-  "triage": {
-   "modelo": "Cartier Tank vintage en oro amarillo 18K (años 30, posible Tank Obus con movimiento LeCoultre 404)",
-   "referencia": null,
-   "precio_justo_usd": 5500,
-   "interesante": false,
-   "nota": "Descripcion inconsistente: el titulo dice Obus (caja curva) pero la foto muestra caja rectangular. Sin funcionar y para piezas, el precio pedido de US$8950 no esta 15% por debajo del valor real."
-  },
-  "motivo": "triage: Descripcion inconsistente: el titulo dice Obus (caja curva) pero la foto muestra caja rectangular. Sin funcionar y para piezas, el precio pedido de US$8950 no esta 15% por debajo del valor real. (justo 5500)"
- },
- {
   "fecha": "2026-12-22T16:35:20.698543+00:00",
   "marca": "Rolex",
   "titulo": "2026 Rolex GMT-Master II Bruce Wayne 40mm Jubilee Full Set Wood Card-126710GRNR",
@@ -11013,5 +10979,45 @@
   },
   "ratio_mercado": 1.151,
   "motivo": "precio normal (115 % del cuartil bajo de 25600TN)"
+ },
+ {
+  "fecha": "2026-12-25T14:54:07.549073+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust \"Champagne Dial\" 16233",
+  "total": 7119.34,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237274752513",
+  "item_id": "v1|237274752513|0",
+  "referencia": "16233",
+  "mercado": {
+   "n": 23,
+   "p25": 5699,
+   "mediana": 6170
+  },
+  "ratio_mercado": 1.249,
+  "motivo": "precio normal (125 % del cuartil bajo de 16233)"
+ },
+ {
+  "fecha": "2026-12-25T14:54:07.549073+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 \"2018\" 126334",
+  "total": 14473.54,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336961292498",
+  "item_id": "v1|336961292498|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10083,
+   "mediana": 10087
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, esfera plateada, brazalete Jubilee)",
+   "referencia": "126334",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido US$14,474 queda unos 11 % por encima de la venta estimada para esta referencia en estado Good; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido US$14,474 queda unos 11 % por encima de la venta estimada para esta referencia en estado Good; no hay descuento suficiente. (justo 13000)"
  }
 ]
