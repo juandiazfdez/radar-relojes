@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 36 Blue Sunburst Dial, Chronometer, All Documentation Included",
-  "total": 3000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227673378133",
-  "item_id": "v1|227673378133|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 36 (esfera azul sunburst, brazalete de eslabones tipo Jubilee)",
-   "referencia": null,
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$3000 está unos 9 % por debajo del valor estimado de mercado para un BB36 de acero usado con documentación completa; no cumple el umbral del 15 %. La referencia exacta no se distingue en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$3000 está unos 9 % por debajo del valor estimado de mercado para un BB36 de acero usado con documentación completa; no cumple el umbral del 15 %. La referencia exacta no se distingue en la foto. (justo 3300)"
- },
- {
   "fecha": "2026-12-22T17:05:20.405569+00:00",
   "marca": "Rolex",
   "titulo": "Vintage Rolex Datejust 16030 Black 36mm Steel Engine Turned Jubilee Watch",
@@ -11020,5 +11003,22 @@
   },
   "ratio_mercado": 1.019,
   "motivo": "precio normal (102 % del cuartil bajo de 68273)"
+ },
+ {
+  "fecha": "2026-12-25T17:24:07.851222+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Batman 116710BLNR 40mm Box Papers Rolex Serviced 2022",
+  "total": 15550.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336961497764",
+  "item_id": "v1|336961497764|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 48,
+   "p25": 15900,
+   "mediana": 16351
+  },
+  "ratio_mercado": 0.978,
+  "motivo": "precio normal (98 % del cuartil bajo de 116710BLNR)"
  }
 ]
