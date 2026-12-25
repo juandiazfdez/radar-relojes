@@ -1,63 +1,6 @@
 [
  {
   "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm Blue Dial, Fluted Jubilee, Stainless Steel (68274)",
-  "total": 7307.29,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860253176751",
-  "item_id": "v1|860253176751|0",
-  "referencia": "68274",
-  "mercado": {
-   "n": 30,
-   "p25": 8000,
-   "mediana": 9278
-  },
-  "ratio_mercado": 0.913,
-  "motivo": "precio normal (91 % del cuartil bajo de 68274)"
- },
- {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Galbee W20018D6 1564 29mm Silver Steel Roman Ladies Watch",
-  "total": 5025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257910865639",
-  "item_id": "v1|257910865639|0",
-  "referencia": "1564",
-  "mercado": {
-   "n": 4,
-   "p25": 5100,
-   "mediana": 5294
-  },
-  "triage": {
-   "modelo": "Cartier Santos Galbée (acero, cuarzo, esfera blanca con números romanos)",
-   "referencia": "W20018D6",
-   "precio_justo_usd": 2900,
-   "interesante": false,
-   "nota": "Precio pedido de US$5025 muy por encima del valor de venta cerrada de este modelo de 29 mm en acero usado; el \"1564\" del título no corresponde a la referencia Cartier."
-  },
-  "motivo": "triage: Precio pedido de US$5025 muy por encima del valor de venta cerrada de este modelo de 29 mm en acero usado; el \"1564\" del título no corresponde a la referencia Cartier. (justo 2900)"
- },
- {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier W20012C4 24mm Steel Yellow Gold Roman Ladies Watch",
-  "total": 5025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267879470357",
-  "item_id": "v1|267879470357|0",
-  "triage": {
-   "modelo": "Cartier Santos de Cartier 24 mm acero y oro amarillo, esfera romana (cuarzo)",
-   "referencia": "W20012C4",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5025 muy por encima del valor de venta cerrada de esta referencia de cuarzo bicolor, incluso con caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$5025 muy por encima del valor de venta cerrada de esta referencia de cuarzo bicolor, incluso con caja y papeles. (justo 3000)"
- },
- {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 37 Moonphase Steel Mens Watch WSBB0021 Card",
   "total": 6450.0,
@@ -11026,5 +10969,62 @@
    "nota": "Precio pedido por encima del valor estimado de reventa para esta referencia en estado Good; no hay descuento claro del 15 %."
   },
   "motivo": "triage: Precio pedido por encima del valor estimado de reventa para esta referencia en estado Good; no hay descuento claro del 15 %. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-25T16:24:08.472989+00:00",
+  "marca": "Rolex",
+  "titulo": "VINTAGE 1946 ROLEX OYSTER \"ARMY\" Reference  3139 STAINLESS STEEL Military Watch",
+  "total": 7033.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920292294674",
+  "item_id": "v1|920292294674|0",
+  "triage": {
+   "modelo": "No identificable como Rolex; la foto muestra un reloj de caja cojín con esfera negra y numerales romanos, con correa NATO",
+   "referencia": null,
+   "precio_justo_usd": 6500,
+   "interesante": false,
+   "nota": "La foto no muestra un Rolex y el listado afirma una referencia 3139 de 1946 que no encaja con la imagen. Posible listado engañoso; no lo compraría sin verificar el movimiento y la caja reales."
+  },
+  "motivo": "triage: La foto no muestra un Rolex y el listado afirma una referencia 3139 de 1946 que no encaja con la imagen. Posible listado engañoso; no lo compraría sin verificar el movimiento y la caja reales. (justo 6500)"
+ },
+ {
+  "fecha": "2026-12-25T16:24:08.472989+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1945 Rolex BubbleBack Oyster Perpetual Chronometer Men's Watch Ref.2940",
+  "total": 5033.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920292294678",
+  "item_id": "v1|920292294678|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Chronometer BubbleBack (años 1940)",
+   "referencia": "2940",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Referencia bubble-back de 1945 en estado Good; el precio pedido supera el valor estimado, y la esfera y la pulsera en la foto no confirman originalidad."
+  },
+  "motivo": "triage: Referencia bubble-back de 1945 en estado Good; el precio pedido supera el valor estimado, y la esfera y la pulsera en la foto no confirman originalidad. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-25T16:24:08.472989+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1953 Rolex Big Bubble Back Perpetual Chronometer Ref 6284 Stainless",
+  "total": 5028.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920292294683",
+  "item_id": "v1|920292294683|0",
+  "referencia": "6284",
+  "mercado": {
+   "n": 3,
+   "p25": 4245,
+   "mediana": 4995
+  },
+  "triage": {
+   "modelo": "Rolex Big Bubble Back (Oyster, década de 1950)",
+   "referencia": "6284",
+   "precio_justo_usd": 5200,
+   "interesante": false,
+   "nota": "Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %. (justo 5200)"
  }
 ]
