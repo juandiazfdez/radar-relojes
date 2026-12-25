@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T16:35:20.698543+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT Pepsi Opaline White NEW 2026 M79830RB",
-  "total": 4499.95,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147740145814",
-  "item_id": "v1|147740145814|0",
-  "referencia": "M79830RB",
-  "mercado": {
-   "n": 2,
-   "p25": 3475,
-   "mediana": 4338
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay GMT \"Pepsi\" esfera blanca opalina, bisel rojo/negro, brazalete de acero",
-   "referencia": "M79830RB",
-   "precio_justo_usd": 4400,
-   "interesante": false,
-   "nota": "Precio pedido cerca del valor de mercado para un nuevo con caja y papeles; no cumple el descuento de 15 % necesario."
-  },
-  "motivo": "triage: Precio pedido cerca del valor de mercado para un nuevo con caja y papeles; no cumple el descuento de 15 % necesario. (justo 4400)"
- },
- {
   "fecha": "2026-12-22T16:50:20.588708+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Date Automatic Vintage 6916 ",
@@ -11019,5 +10996,35 @@
   },
   "ratio_mercado": 0.898,
   "motivo": "precio normal (90 % del cuartil bajo de 277200)"
+ },
+ {
+  "fecha": "2026-12-25T15:24:08.012838+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 1680 Submariner Stainless Steelp Vintage Watch 1970s",
+  "total": 8995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960350284587",
+  "item_id": "v1|960350284587|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (ref. 1680), años 1970",
+   "referencia": "1680",
+   "precio_justo_usd": 11500,
+   "interesante": true,
+   "nota": "Precio ~22% bajo el valor de mercado para un 1680 en estado Good; verificar originalidad de esfera, bisel y manecillas, y el servicio previo."
+  },
+  "referencia": "1680",
+  "mercado": {
+   "n": 43,
+   "p25": 13900,
+   "mediana": 16400
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 9200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Desgastado: caja pulida, inserto de bisel gastado, acrílico dañado, brazalete posterior y estirado"
+  },
+  "ratio_justo": 0.978,
+  "motivo": "precio normal segun revision (98 % del justo 9200)"
  }
 ]
