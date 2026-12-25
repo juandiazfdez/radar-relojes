@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T16:50:20.588708+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Automatic Vintage 6916 ",
-  "total": 2960.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940187492870",
-  "item_id": "v1|940187492870|0",
-  "referencia": "6916",
-  "mercado": {
-   "n": 47,
-   "p25": 3020,
-   "mediana": 3750
-  },
-  "ratio_mercado": 0.98,
-  "motivo": "precio normal (98 % del cuartil bajo de 6916)"
- },
- {
-  "fecha": "2026-12-22T16:50:20.588708+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 126715CHNR Root Beer 18K Everose Gold Box & Papers Year 2023",
   "total": 42064.95,
   "condicion": "Pre-owned - Excellent",
@@ -11026,5 +11009,22 @@
   },
   "ratio_justo": 0.978,
   "motivo": "precio normal segun revision (98 % del justo 9200)"
+ },
+ {
+  "fecha": "2026-12-25T15:39:07.917522+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Française two tone automatic date roman numeral steel bracelet",
+  "total": 5200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206788937313",
+  "item_id": "v1|206788937313|0",
+  "triage": {
+   "modelo": "Cartier Tank Française bicolor (acero y oro amarillo), esfera plateada con números romanos y fecha",
+   "referencia": "Probablemente W51012Q4 (cuarzo, tamaño mediano); no verificable en la imagen y el título dice automático",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta cerrada de un Tank Française bicolor usado; el título menciona automático, pero el modelo habitual es de cuarzo, lo que reduce aún más el valor."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta cerrada de un Tank Française bicolor usado; el título menciona automático, pero el modelo habitual es de cuarzo, lo que reduce aún más el valor. (justo 3500)"
  }
 ]
