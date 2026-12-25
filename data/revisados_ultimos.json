@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-22T16:05:20.322157+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Automatic Stainless Steel 34 Watch",
-  "total": 3610.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820513047630",
-  "item_id": "v1|820513047630|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 34 mm (vintage, esfera plateada, brazalete Oyster)",
-   "referencia": "1002 o 1005 (probable, no confirmable en la foto)",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Pieza vintage de acero, con precio pedido unos 6 % por encima de la estimación; referencia y año deben verificarse en el número de serie y el estado de la esfera."
-  },
-  "motivo": "triage: Pieza vintage de acero, con precio pedido unos 6 % por encima de la estimación; referencia y año deben verificarse en el número de serie y el estado de la esfera. (justo 3400)"
- },
- {
-  "fecha": "2026-12-22T16:05:20.322157+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona Rose Gold Mens Watch 116515 Box Card",
-  "total": 45190.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940187383656",
-  "item_id": "v1|940187383656|0",
-  "referencia": "116515",
-  "mercado": {
-   "n": 19,
-   "p25": 40999,
-   "mediana": 42000
-  },
-  "ratio_mercado": 1.102,
-  "motivo": "precio normal (110 % del cuartil bajo de 116515)"
- },
- {
-  "fecha": "2026-12-22T16:05:20.322157+00:00",
-  "marca": "Rolex",
-  "titulo": "1987 Rolex Day-Date President 18078 36mm Blue Vignette Diamond 18K Bark Watch",
-  "total": 21922.98,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900189692258",
-  "item_id": "v1|900189692258|0",
-  "referencia": "18078",
-  "mercado": {
-   "n": 23,
-   "p25": 16823,
-   "mediana": 18840
-  },
-  "ratio_mercado": 1.303,
-  "motivo": "precio normal (130 % del cuartil bajo de 18078)"
- },
- {
-  "fecha": "2026-12-22T16:05:20.322157+00:00",
-  "marca": "Rolex",
   "titulo": "2025 Rolex GMT-Master II 126711 CHNR Root Beer Brown 18K Gold 40mm Box Papers",
   "total": 21667.98,
   "condicion": "Pre-owned - Excellent",
@@ -11001,5 +10950,68 @@
   },
   "ratio_mercado": 1.083,
   "motivo": "precio normal (108 % del cuartil bajo de 3167)"
+ },
+ {
+  "fecha": "2026-12-25T13:54:07.568012+00:00",
+  "marca": "Cartier",
+  "titulo": "2015 Cartier Roadster Large 37mm Automatic Stainless Steel Black Ref 2510 W/card",
+  "total": 4065.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820524259823",
+  "item_id": "v1|820524259823|0",
+  "referencia": "2510",
+  "mercado": {
+   "n": 21,
+   "p25": 3999,
+   "mediana": 4350
+  },
+  "ratio_mercado": 1.017,
+  "motivo": "precio normal (102 % del cuartil bajo de 2510)"
+ },
+ {
+  "fecha": "2026-12-25T13:54:07.568012+00:00",
+  "marca": "Cartier",
+  "titulo": "2016 Cartier Ronde Solo 3600 W6701007 18K Rose Gold Steel 29mm W/ CARD | MINT",
+  "total": 3855.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820524258016",
+  "item_id": "v1|820524258016|0",
+  "referencia": "3600",
+  "mercado": {
+   "n": 3,
+   "p25": 3962,
+   "mediana": 4025
+  },
+  "triage": {
+   "modelo": "Cartier Ronde Solo de Cartier 29 mm, cuarzo (calibre 3600), caja de oro rosa 18k (el título indica acero y oro rosa)",
+   "referencia": "W6701007",
+   "precio_justo_usd": 2500,
+   "interesante": false,
+   "nota": "Precio pedido US$3855 unos 50% por encima de la venta real estimada; si la caja es de oro macizo, el valor sería algo mayor, pero sigue sin ser una oportunidad."
+  },
+  "motivo": "triage: Precio pedido US$3855 unos 50% por encima de la venta real estimada; si la caja es de oro macizo, el valor sería algo mayor, pero sigue sin ser una oportunidad. (justo 2500)"
+ },
+ {
+  "fecha": "2026-12-25T13:54:07.568012+00:00",
+  "marca": "Cartier",
+  "titulo": "2017 CARTIER BALLON BLEU 28MM PINK ROMAN QUARTZ W6920038 W/ CARD",
+  "total": 3925.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820524254550",
+  "item_id": "v1|820524254550|0",
+  "referencia": "W6920038",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 28 mm, esfera rosa con numerales romanos, cuarzo, acero",
+   "referencia": "W6920038",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de venta real para esta referencia de 28 mm en acero con caja y papeles; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de venta real para esta referencia de 28 mm en acero con caja y papeles; no hay descuento de al menos 15 %. (justo 3400)"
  }
 ]
