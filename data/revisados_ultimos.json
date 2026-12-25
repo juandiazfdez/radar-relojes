@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-22T18:35:20.246041+00:00",
   "marca": "Rolex",
-  "titulo": "1994 Rolex Datejust 26mm Stainless Steel/Yellow Gold 69173",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880228544173",
-  "item_id": "v1|880228544173|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 85,
-   "p25": 160,
-   "mediana": 160
-  },
-  "ratio_mercado": 31.219,
-  "motivo": "precio normal (3122 % del cuartil bajo de 69173)"
- },
- {
-  "fecha": "2026-12-22T18:35:20.246041+00:00",
-  "marca": "Rolex",
-  "titulo": "2017 Rolex Cosmograph Daytona Champagne Diamond 2-tone 40mm 116503 Box/Papers",
-  "total": 21480.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257911020066",
-  "item_id": "v1|257911020066|0",
-  "referencia": "116503",
-  "mercado": {
-   "n": 17,
-   "p25": 20294,
-   "mediana": 22118
-  },
-  "ratio_mercado": 1.058,
-  "motivo": "precio normal (106 % del cuartil bajo de 116503)"
- },
- {
-  "fecha": "2026-12-22T18:35:20.246041+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Yachtmaster II Regatta Steel Rose Gold Mens Watch 116681 Box Card",
   "total": 25240.0,
   "condicion": "Pre-owned - Excellent",
@@ -11008,5 +10974,45 @@
    "nota": "Precio ~15 % bajo el mercado para un 124270 nuevo, sin caja ni papeles; sospechoso de replica o listado enganoso, verificar autenticidad antes de comprar."
   },
   "motivo": "triage: Precio ~15 % bajo el mercado para un 124270 nuevo, sin caja ni papeles; sospechoso de replica o listado enganoso, verificar autenticidad antes de comprar. (justo 9000)"
+ },
+ {
+  "fecha": "2026-12-25T21:24:21.968157+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 2384 Diamonds Stainless Steel 20MM Ladies Quartz Watch",
+  "total": 4035.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/206791112462",
+  "item_id": "v1|206791112462|0",
+  "referencia": "2384",
+  "mercado": {
+   "n": 38,
+   "p25": 3995,
+   "mediana": 4420
+  },
+  "ratio_mercado": 1.01,
+  "motivo": "precio normal (101 % del cuartil bajo de 2384)"
+ },
+ {
+  "fecha": "2026-12-25T21:24:21.968157+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha GMT 2388 Power Reserve 24 Hour Subdial Steel 38MM Unisex Automatic",
+  "total": 3935.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128269976540",
+  "item_id": "v1|128269976540|0",
+  "referencia": "2388",
+  "mercado": {
+   "n": 1,
+   "p25": 4500,
+   "mediana": 4500
+  },
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier 38 mm, acero, automático (variante con subesferas, según el listado)",
+   "referencia": "2388",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido cercano a valor de mercado para esta referencia en acero; la identificación exacta de la variante no es segura solo con la foto, y sin caja y papeles no hay margen claro de compra."
+  },
+  "motivo": "triage: Precio pedido cercano a valor de mercado para esta referencia en acero; la identificación exacta de la variante no es segura solo con la foto, y sin caja y papeles no hay margen claro de compra. (justo 3900)"
  }
 ]
