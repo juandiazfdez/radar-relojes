@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-22T22:20:34.689692+00:00",
   "marca": "Rolex",
-  "titulo": "1997 Rolex President Champagne Roman Yellow Gold 26mm Watch 69178 Box/Papers",
-  "total": 13850.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237267902312",
-  "item_id": "v1|237267902312|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 6,
-   "p25": 5450,
-   "mediana": 5856
-  },
-  "ratio_mercado": 2.541,
-  "motivo": "precio normal (254 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-22T22:20:34.689692+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 28, Lady-Datejust 279163 Watch 28 mm Stainless Steel Roman Cha...",
-  "total": 13824.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198886180319",
-  "item_id": "v1|198886180319|0",
-  "referencia": "279163",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 28 acero y oro amarillo, esfera champán con números romanos",
-   "referencia": "279163 (el listado indica 279163; en la foto el bisel parece liso, así que conviene verificar si es 279173)",
-   "precio_justo_usd": 9800,
-   "interesante": false,
-   "nota": "El precio pedido de US$13,824 está muy por encima del valor de venta cerrada de este modelo usado en EE. UU., aunque esté en buen estado."
-  },
-  "motivo": "triage: El precio pedido de US$13,824 está muy por encima del valor de venta cerrada de este modelo usado en EE. UU., aunque esté en buen estado. (justo 9800)"
- },
- {
-  "fecha": "2026-12-22T22:20:34.689692+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 28, Lady-Datejust 278243 Watch 31 mm Stainless Steel Roman Whi...",
   "total": 19332.0,
   "condicion": "New with box and papers",
@@ -11035,5 +10995,39 @@
   },
   "ratio_mercado": 1.022,
   "motivo": "precio normal (102 % del cuartil bajo de 216570)"
+ },
+ {
+  "fecha": "2026-12-26T21:25:28.874924+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 16610LN",
+  "total": 12000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138033001556",
+  "item_id": "v1|138033001556|0",
+  "referencia": "16610LN",
+  "mercado": {
+   "n": 8,
+   "p25": 10900,
+   "mediana": 11423
+  },
+  "ratio_mercado": 1.101,
+  "motivo": "precio normal (110 % del cuartil bajo de 16610LN)"
+ },
+ {
+  "fecha": "2026-12-26T21:25:28.874924+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise Men's Automatic Ref. W51002Q3 Stainless Steel Wristwatch",
+  "total": 3699.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138033007093",
+  "item_id": "v1|138033007093|0",
+  "triage": {
+   "modelo": "Cartier Tank Française (tamaño grande, acero, esfera plateada con números romanos)",
+   "referencia": "W51002Q3",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente."
+  },
+  "motivo": "triage: La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente. (justo 2400)"
  }
 ]
