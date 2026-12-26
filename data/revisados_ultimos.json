@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-22T18:50:20.083681+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 126300 Automatic Mechanical Stainless Steel Case & Bracelet",
-  "total": 10250.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/860253401296",
-  "item_id": "v1|860253401296|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 22,
-   "p25": 9850,
-   "mediana": 10245
-  },
-  "ratio_mercado": 1.041,
-  "motivo": "precio normal (104 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-22T18:50:20.083681+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph \"2021 - Panda\" 79360N-0002",
   "total": 4785.14,
@@ -11020,5 +11003,28 @@
   },
   "ratio_mercado": 0.851,
   "motivo": "precio normal (85 % del cuartil bajo de 16234)"
+ },
+ {
+  "fecha": "2026-12-26T02:54:35.067105+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex “Honeycomb 6284” Oyster Perpetual",
+  "total": 6825.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198892454077",
+  "item_id": "v1|198892454077|0",
+  "referencia": "6284",
+  "mercado": {
+   "n": 4,
+   "p25": 4995,
+   "mediana": 5012
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (dial crema 'honeycomb', acero, vintage)",
+   "referencia": "6284",
+   "precio_justo_usd": 5500,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor estimado para un 6284 honeycomb en estado Good; la foto es pequeña, verificar textura del dial y referencia en el caseback."
+  },
+  "motivo": "triage: Precio pedido por encima del valor estimado para un 6284 honeycomb en estado Good; la foto es pequeña, verificar textura del dial y referencia en el caseback. (justo 5500)"
  }
 ]
