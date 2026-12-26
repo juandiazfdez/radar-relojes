@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T21:20:36.578670+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm | Two Tone 18kt Gold Jubilee | Men's Steel Watch | 16233",
-  "total": 5970.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801073022189",
-  "item_id": "v1|801073022189|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 23,
-   "p25": 5695,
-   "mediana": 6170
-  },
-  "ratio_mercado": 1.048,
-  "motivo": "precio normal (105 % del cuartil bajo de 16233)"
- },
- {
-  "fecha": "2026-12-22T21:20:36.578670+00:00",
-  "marca": "Rolex",
   "titulo": "2017 Rolex Yacht-Master 268655 Black 18K Rose Gold Oysterflex 37mm Box Papers",
   "total": 23850.0,
   "condicion": "Pre-owned - Good",
@@ -11021,5 +11004,22 @@
   },
   "ratio_mercado": 1.01,
   "motivo": "precio normal (101 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-12-26T17:25:28.548321+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust Automatic Stainless Steel 36 Watch",
+  "total": 8063.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267883034534",
+  "item_id": "v1|267883034534|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Datejust 36 (acero, bisel acanalado, esfera negra con índices de bastón, brazalete jubilee)",
+   "referencia": "16220 (probable; no es visible con certeza, podría ser una 16030 o 1601 de época)",
+   "precio_justo_usd": 6800,
+   "interesante": false,
+   "nota": "Con el precio total de US$8063 está por encima del valor de venta cerrada estimado para este modelo en estado Good; la referencia exacta no es legible en la foto."
+  },
+  "motivo": "triage: Con el precio total de US$8063 está por encima del valor de venta cerrada estimado para este modelo en estado Good; la referencia exacta no es legible en la foto. (justo 6800)"
  }
 ]
