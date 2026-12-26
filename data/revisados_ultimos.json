@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T19:05:20.377637+00:00",
   "marca": "Rolex",
-  "titulo": "2009 Rolex Submariner 16610 Oyster Bracelet M SERIAL engraved Rehaut FULL SET",
-  "total": 10575.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820513518219",
-  "item_id": "v1|820513518219|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 75,
-   "p25": 9830,
-   "mediana": 10000
-  },
-  "ratio_mercado": 1.076,
-  "motivo": "precio normal (108 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-12-22T19:05:20.377637+00:00",
-  "marca": "Rolex",
   "titulo": "Renewed Rolex Datejust 36, 16233, Steel & Yellow Gold, Champagne Dial, Jubile...",
   "total": 10276.0,
   "condicion": "Seller refurbished",
@@ -11026,5 +11009,28 @@
   },
   "ratio_mercado": 0.855,
   "motivo": "precio normal (86 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-26T04:39:35.171235+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Ranger Dune/Beige 2026 Ref 79930 36mm",
+  "total": 3725.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147744405584",
+  "item_id": "v1|147744405584|0",
+  "referencia": "79930",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor Ranger (Dune/beige, 36 mm, brazalete de acero)",
+   "referencia": "79930",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado secundario para un 79930 usado en buen estado; el título menciona 2026, conviene verificar el año real."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado secundario para un 79930 usado en buen estado; el título menciona 2026, conviene verificar el año real. (justo 3000)"
  }
 ]
