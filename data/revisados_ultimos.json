@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T20:50:20.201595+00:00",
   "marca": "Rolex",
-  "titulo": "New Stickered 2009 Rolex Submariner 16610 40mm Black Steel Rehaut Box Papers",
-  "total": 15293.28,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/900190238027",
-  "item_id": "v1|900190238027|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 14,
-   "p25": 18073,
-   "mediana": 22389
-  },
-  "ratio_mercado": 0.846,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 13800,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Nuevo/NOS con stickers, set completo con caja interior y exterior, papeles y etiqueta"
-  },
-  "motivo": "Claude descarto: El reloj parece auténtico: esfera, agujas, rehaut grabado 'ROLEX' (serie V), bisel, corona y brazalete Oyster son coherentes con un 16610 de 2009. La tarjeta de garantía muestra estilo 16610, brazalete 93250 y esfera black index, y todo concuerda con la fecha de dic 2009.; Los stickers siguen en el cierre del brazalete. El set es completo: caja, tarjeta, booklets, etiqueta roja de Rolex Geneva-Bienne y cristal de protección. Esto justifica una prima sobre un 16610 usado."
- },
- {
-  "fecha": "2026-12-22T20:50:20.201595+00:00",
-  "marca": "Rolex",
   "titulo": "New Stickered 2011 Rolex Submariner 16610 LV 40mm Kermit Green Rehaut Box Papers",
   "total": 22432.98,
   "condicion": "New with box and papers",
@@ -11028,5 +11005,28 @@
    "nota": "Precio pedido de US$7935 supera el valor de venta cerrada de este modelo de segunda mano en acero; no hay descuento aparente. Referencia exacta no verificable en la foto."
   },
   "motivo": "triage: Precio pedido de US$7935 supera el valor de venta cerrada de este modelo de segunda mano en acero; no hay descuento aparente. Referencia exacta no verificable en la foto. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-26T14:55:12.730452+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Unworn Tudor Ranger Dune/Beige 11/26 Ref# 79930 36mm",
+  "total": 3948.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257917995890",
+  "item_id": "v1|257917995890|0",
+  "referencia": "79930",
+  "mercado": {
+   "n": 3,
+   "p25": 3225,
+   "mediana": 3495
+  },
+  "triage": {
+   "modelo": "Tudor Ranger 36 mm (dial crema/beige)",
+   "referencia": "79930",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Modelo nuevo de producción actual; el precio justo está 15-35 % bajo retail en el mercado gris, y US$3,948 se acerca o supera el retail, sin descuento suficiente."
+  },
+  "motivo": "triage: Modelo nuevo de producción actual; el precio justo está 15-35 % bajo retail en el mercado gris, y US$3,948 se acerca o supera el retail, sin descuento suficiente. (justo 3000)"
  }
 ]
