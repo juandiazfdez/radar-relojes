@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T22:05:35.413999+00:00",
   "marca": "Tudor",
-  "titulo": "Tudor Men's Watch 79180 Big Block Vintage 1990'S Swiss Automatic With Box Papers",
-  "total": 8799.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198886161392",
-  "item_id": "v1|198886161392|0",
-  "referencia": "79180",
-  "mercado": {
-   "n": 1,
-   "p25": 6560,
-   "mediana": 6560
-  },
-  "triage": {
-   "modelo": "Tudor Big Block Chronograph (bisel azul, esfera negra con contadores blancos, brazalete de acero)",
-   "referencia": "79180",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$8.800 muy por encima del valor de venta real de una 79180 de los años 90 en estado Good, aunque tenga caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$8.800 muy por encima del valor de venta real de una 79180 de los años 90 en estado Good, aunque tenga caja y papeles. (justo 4000)"
- },
- {
-  "fecha": "2026-12-22T22:05:35.413999+00:00",
-  "marca": "Tudor",
   "titulo": "Vintage Tudor Advisor Ref. 7926  Alarm Watch",
   "total": 3846.01,
   "condicion": "Pre-owned - Good",
@@ -11041,5 +11018,22 @@
    "nota": "Precio pedido unos 13 % por debajo de una estimación conservadora de venta cerrada en EE. UU. para W7100056 de segunda mano con caja y papeles; no llega al umbral del 15 %."
   },
   "motivo": "triage: Precio pedido unos 13 % por debajo de una estimación conservadora de venta cerrada en EE. UU. para W7100056 de segunda mano con caja y papeles; no llega al umbral del 15 %. (justo 5800)"
+ },
+ {
+  "fecha": "2026-12-26T20:55:29.650269+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Land Dweller 127234 36mm Stainless Steel Jubilee",
+  "total": 18199.98,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920295638244",
+  "item_id": "v1|920295638244|0",
+  "referencia": "127234",
+  "mercado": {
+   "n": 8,
+   "p25": 18999,
+   "mediana": 19262
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 127234)"
  }
 ]
