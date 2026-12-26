@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T18:50:20.083681+00:00",
   "marca": "Rolex",
-  "titulo": "1950s Men's Rolex Oyster Precision Watch Stainless Steel & 14K Gold Ref. 6410",
-  "total": 2800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327521393605",
-  "item_id": "v1|327521393605|0",
-  "referencia": "6410",
-  "mercado": {
-   "n": 1,
-   "p25": 4692,
-   "mediana": 4692
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Precision (acero, años 1950), esfera crema con indices de barra",
-   "referencia": "6410 (no verificable solo con la foto)",
-   "precio_justo_usd": 1400,
-   "interesante": false,
-   "nota": "La foto muestra caja de acero, no bicolor, y el titulo menciona oro 14K que no se ve; ademas la correa parece no original. Con esas caracteristicas, US$2800 esta muy por encima del precio de venta cerrada."
-  },
-  "motivo": "triage: La foto muestra caja de acero, no bicolor, y el titulo menciona oro 14K que no se ve; ademas la correa parece no original. Con esas caracteristicas, US$2800 esta muy por encima del precio de venta cerrada. (justo 1400)"
- },
- {
-  "fecha": "2026-12-22T18:50:20.083681+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 126300 Automatic Mechanical Stainless Steel Case & Bracelet",
   "total": 10250.0,
   "condicion": "Pre-owned - Good",
@@ -11026,5 +11003,22 @@
   },
   "ratio_mercado": 0.945,
   "motivo": "precio normal (94 % del cuartil bajo de 116200)"
+ },
+ {
+  "fecha": "2026-12-26T02:39:34.916499+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Oyster 16234 36 mm 18K White Gold Stainless Steel White Roman",
+  "total": 5700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267882572971",
+  "item_id": "v1|267882572971|0",
+  "referencia": "16234",
+  "mercado": {
+   "n": 38,
+   "p25": 6700,
+   "mediana": 7000
+  },
+  "ratio_mercado": 0.851,
+  "motivo": "precio normal (85 % del cuartil bajo de 16234)"
  }
 ]
