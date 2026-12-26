@@ -1,63 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T22:35:35.191930+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 W20073X8 2656 38mm Large Silver Roman Steel Mens Watch",
-  "total": 5325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267879780271",
-  "item_id": "v1|267879780271|0",
-  "referencia": "2656",
-  "mercado": {
-   "n": 26,
-   "p25": 5325,
-   "mediana": 5850
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 2656)"
- },
- {
-  "fecha": "2026-12-22T22:50:35.183585+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Submariner Snowflake 7021/0 Prince Oysterdate Automatic Running",
-  "total": 9500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377756795703",
-  "item_id": "v1|377756795703|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Submariner (estilo Snowflake), vintage",
-   "referencia": "7021/0",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado."
-  },
-  "motivo": "triage: Ref. 7021/0 real, pero en condición Good y con manecillas Snowflake no verificables en la foto; el precio de US$9.500 no queda 15 % o más por debajo del mercado. (justo 8500)"
- },
- {
-  "fecha": "2026-12-22T23:05:35.030794+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40 127334-0001 Box and Papers",
-  "total": 21995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227673770130",
-  "item_id": "v1|227673770130|0",
-  "referencia": "127334-0001",
-  "mercado": {
-   "n": 12,
-   "p25": 27315,
-   "mediana": 28852
-  },
-  "ratio_mercado": 0.805,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 22500,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Pre-owned bueno/muy bueno, aparentemente casi nuevo, con caja y papeles, modelo 2025-2026"
-  },
-  "ratio_justo": 0.978,
-  "motivo": "precio normal segun revision (98 % del justo 22500)"
- },
- {
   "fecha": "2026-12-22T23:05:35.030794+00:00",
   "marca": "Rolex",
   "titulo": "RARE 1920s/1930S ART DECO MENS UNICORN  BRAND ROLEX WATCH",
@@ -11030,5 +10972,56 @@
    "nota": "Precio pedido de US$3325 por encima del valor de venta cerrada estimado para esta referencia de cuarzo en acero usada, aunque esté en excelente estado."
   },
   "motivo": "triage: Precio pedido de US$3325 por encima del valor de venta cerrada estimado para esta referencia de cuarzo en acero usada, aunque esté en excelente estado. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-26T23:55:42.614667+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Datejust 36mm Stainless Steel Watch Eb1026wrxzsa",
+  "total": 6900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801086670521",
+  "item_id": "v1|801086670521|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Datejust 36 mm, acero, esfera azul, bisel acanalado, brazalete Jubilee",
+   "referencia": "16234 (probable, según bisel acanalado y brazalete Jubilee; el código del título no corresponde a una referencia Rolex)",
+   "precio_justo_usd": 7300,
+   "interesante": false,
+   "nota": "Precio 5-10 % bajo el mercado para esta referencia en estado Good, sin llegar al 15 %. El código del título es inválido y podría ser un listado confuso; verificar número de serie, papeles y autenticidad."
+  },
+  "motivo": "triage: Precio 5-10 % bajo el mercado para esta referencia en estado Good, sin llegar al 15 %. El código del título es inválido y podría ser un listado confuso; verificar número de serie, papeles y autenticidad. (justo 7300)"
+ },
+ {
+  "fecha": "2026-12-26T23:55:42.614667+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chronograph \"2021 - Panda\" 79360N-0002",
+  "total": 4785.14,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336963688231",
+  "item_id": "v1|336963688231|0",
+  "referencia": "79360N-0002",
+  "mercado": {
+   "n": 68,
+   "p25": 4550,
+   "mediana": 4847
+  },
+  "ratio_mercado": 1.052,
+  "motivo": "precio normal (105 % del cuartil bajo de 79360N-0002)"
+ },
+ {
+  "fecha": "2026-12-26T23:55:42.614667+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Ceramic 7941A1ACNU Brand new  Full Kit DECEMBER 2026",
+  "total": 6999.99,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/377767363773",
+  "item_id": "v1|377767363773|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Ceramic (esfera y bisel negros, brazalete negro)",
+   "referencia": "7941A1ACNU (no verificable con certeza en la foto)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado para un Black Bay Ceramic nuevo; el título con fecha 'DICIEMBRE 2026' es anómalo y la referencia no se puede confirmar."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado para un Black Bay Ceramic nuevo; el título con fecha 'DICIEMBRE 2026' es anómalo y la referencia no se puede confirmar. (justo 3800)"
  }
 ]
