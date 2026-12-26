@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T22:05:35.413999+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Advisor Ref. 7926  Alarm Watch",
-  "total": 3846.01,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/366899448796",
-  "item_id": "v1|366899448796|0",
-  "triage": {
-   "modelo": "Tudor Advisor (alarma vintage, caja de acero, brazalete de eslabones)",
-   "referencia": "7926",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Referencia plausible por la descripción, pero no puedo verificar el calibre ni la autenticidad desde la foto. Con estado Good y el precio total de US$3846, no queda por debajo del valor de venta cerrada."
-  },
-  "motivo": "triage: Referencia plausible por la descripción, pero no puedo verificar el calibre ni la autenticidad desde la foto. Con estado Good y el precio total de US$3846, no queda por debajo del valor de venta cerrada. (justo 3500)"
- },
- {
   "fecha": "2026-12-22T22:20:34.689692+00:00",
   "marca": "Rolex",
   "titulo": "1997 Rolex President Champagne Roman Yellow Gold 26mm Watch 69178 Box/Papers",
@@ -11035,5 +11018,22 @@
   },
   "ratio_mercado": 0.958,
   "motivo": "precio normal (96 % del cuartil bajo de 127234)"
+ },
+ {
+  "fecha": "2026-12-26T21:10:28.771601+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 42mm 216570 Box & Card ",
+  "total": 9300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257918470651",
+  "item_id": "v1|257918470651|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 6,
+   "p25": 9100,
+   "mediana": 9442
+  },
+  "ratio_mercado": 1.022,
+  "motivo": "precio normal (102 % del cuartil bajo de 216570)"
  }
 ]
