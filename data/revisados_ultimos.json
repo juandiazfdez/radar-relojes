@@ -2,46 +2,6 @@
  {
   "fecha": "2026-12-22T22:05:35.413999+00:00",
   "marca": "Rolex",
-  "titulo": "2020 Rolex Daytona Cosmograph 116500 LN White Panda Steel 40mm Watch Box Papers",
-  "total": 31297.89,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960341195613",
-  "item_id": "v1|960341195613|0",
-  "referencia": "116500",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Daytona Cosmograph (acero, bisel cerámico negro, esfera blanca 'panda')",
-   "referencia": "116500LN",
-   "precio_justo_usd": 28000,
-   "interesante": false,
-   "nota": "Referencia actual de acero con esfera blanca; el precio pedido de US$31.298 supera el valor de venta cerrada estimado para un 2020 usado en excelente estado con caja y papeles."
-  },
-  "motivo": "triage: Referencia actual de acero con esfera blanca; el precio pedido de US$31.298 supera el valor de venta cerrada estimado para un 2020 usado en excelente estado con caja y papeles. (justo 28000)"
- },
- {
-  "fecha": "2026-12-22T22:05:35.413999+00:00",
-  "marca": "Rolex",
-  "titulo": "2021 Rolex DateJust 31 278274 Aubergine Diamond Steel 31mm Watch Box Papers",
-  "total": 12938.07,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960341195614",
-  "item_id": "v1|960341195614|0",
-  "referencia": "278274",
-  "mercado": {
-   "n": 25,
-   "p25": 13975,
-   "mediana": 14569
-  },
-  "ratio_mercado": 0.926,
-  "motivo": "precio normal (93 % del cuartil bajo de 278274)"
- },
- {
-  "fecha": "2026-12-22T22:05:35.413999+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner 126619LB \"Cookie Monster\" 18k White Gold B&P '21",
   "total": 38900.0,
   "condicion": "Pre-owned - Excellent",
@@ -11035,5 +10995,39 @@
    "nota": "Precio pedido muy por encima del valor de venta real de esta referencia usada, aunque sea con caja; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de venta real de esta referencia usada, aunque sea con caja; no es una oportunidad. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-26T19:25:28.712577+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 1953 Oyster Perpetual Men's Wristwatch bubbleback 6084",
+  "total": 5500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336963340022",
+  "item_id": "v1|336963340022|0",
+  "referencia": "6084",
+  "mercado": {
+   "n": 10,
+   "p25": 3775,
+   "mediana": 4700
+  },
+  "ratio_mercado": 1.457,
+  "motivo": "precio normal (146 % del cuartil bajo de 6084)"
+ },
+ {
+  "fecha": "2026-12-26T19:25:28.712577+00:00",
+  "marca": "Tudor",
+  "titulo": "NEW DECEMBER 2026 Tudor Black Bay 58 GMT \"Coke\"  Steel 7939G1A0NRU 39mm B&P",
+  "total": 5089.99,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/267883106330",
+  "item_id": "v1|267883106330|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 'Coke' acero con brazalete jubilee",
+   "referencia": "7939G1A0NRU (según el título; no verificable en la foto)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido de US$5090 por encima del retail y del mercado gris de este modelo nuevo; el título tiene una fecha 'December 2026' anómala, así que conviene verificar el listado."
+  },
+  "motivo": "triage: Precio pedido de US$5090 por encima del retail y del mercado gris de este modelo nuevo; el título tiene una fecha 'December 2026' anómala, así que conviene verificar el listado. (justo 3900)"
  }
 ]
