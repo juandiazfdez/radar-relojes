@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T19:05:20.377637+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 1601",
-  "total": 4300.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407450843134",
-  "item_id": "v1|407450843134|0",
-  "triage": {
-   "modelo": "Rolex Datejust (acero y oro amarillo, bisel acanalado, esfera champán con indicador de fecha)",
-   "referencia": "1601",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Datejust bicolor vintage de los años 70; el precio pedido de US$4300 está por encima del valor de venta real para esta condición."
-  },
-  "motivo": "triage: Datejust bicolor vintage de los años 70; el precio pedido de US$4300 está por encima del valor de venta real para esta condición. (justo 3600)"
- },
- {
-  "fecha": "2026-12-22T19:05:20.377637+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 Stainless BLUE 37mm Automatic Fostner jubilee bracelet ",
-  "total": 3045.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307348403904",
-  "item_id": "v1|307348403904|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 54 (esfera azul, bisel azul, brazalete Jubilee, 37 mm)",
-   "referencia": "M79030B (probable; verificar en la caja y el reverso)",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido de 3045 USD a solo ~5 % por debajo de un valor estimado de 3200 USD para un usado excelente con caja y papeles; no alcanza el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de 3045 USD a solo ~5 % por debajo de un valor estimado de 3200 USD para un usado excelente con caja y papeles; no alcanza el umbral del 15 %. (justo 3200)"
- },
- {
-  "fecha": "2026-12-22T19:20:20.289602+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master II 44mm 116688 Yellow Gold (waiting on boxset)",
-  "total": 39999.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147740279464",
-  "item_id": "v1|147740279464|0",
-  "referencia": "116688",
-  "mercado": {
-   "n": 33,
-   "p25": 38990,
-   "mediana": 42000
-  },
-  "ratio_mercado": 1.026,
-  "motivo": "precio normal (103 % del cuartil bajo de 116688)"
- },
- {
   "fecha": "2026-12-22T19:20:20.289602+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust President Yellow Gold Diamond Dial/Bezel 26mm Watch L 69178",
@@ -11032,5 +10981,70 @@
    "nota": "Caja cojín de 9k de la década de 1920, esfera dorada con números arábigos. Sin referencia visible ni movimiento verificable; el precio pedido está en línea con el mercado, no 15 % por debajo."
   },
   "motivo": "triage: Caja cojín de 9k de la década de 1920, esfera dorada con números arábigos. Sin referencia visible ni movimiento verificable; el precio pedido está en línea con el mercado, no 15 % por debajo. (justo 2000)"
+ },
+ {
+  "fecha": "2026-12-26T05:09:34.757735+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 116610LN 40mm Black 2016 Mayors Receipt 1 Owner Unpolished",
+  "total": 10500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227678322269",
+  "item_id": "v1|227678322269|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 67,
+   "p25": 12500,
+   "mediana": 13316
+  },
+  "ratio_mercado": 0.84,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 10200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Muy buen estado, sin pulir, solo reloj con recibo de Mayors; sin caja ni papeles; brazalete con un eslabón menos"
+  },
+  "ratio_justo": 1.029,
+  "motivo": "precio normal segun revision (103 % del justo 10200)"
+ },
+ {
+  "fecha": "2026-12-26T05:09:34.757735+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must XL Automatic 31mm WSTA0053 Stainless Steel 4324",
+  "total": 4200.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198892619157",
+  "item_id": "v1|198892619157|0",
+  "referencia": "WSTA0053",
+  "mercado": {
+   "n": 8,
+   "p25": 4798,
+   "mediana": 5000
+  },
+  "ratio_mercado": 0.875,
+  "motivo": "precio normal (88 % del cuartil bajo de WSTA0053)"
+ },
+ {
+  "fecha": "2026-12-26T05:09:34.757735+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank W5310006 Anglaise XL Two Tone Rose Gold",
+  "total": 4800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198892616296",
+  "item_id": "v1|198892616296|0",
+  "referencia": "W5310006",
+  "mercado": {
+   "n": 6,
+   "p25": 5998,
+   "mediana": 6602
+  },
+  "ratio_mercado": 0.8,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5000,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Excelente según las fotos: sin marcas visibles en cristal ni caja, brazalete con desgaste leve. Solo el reloj, sin caja ni papeles"
+  },
+  "ratio_justo": 0.96,
+  "motivo": "precio normal segun revision (96 % del justo 5000)"
  }
 ]
