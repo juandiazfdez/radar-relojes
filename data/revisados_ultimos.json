@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T19:05:20.377637+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 18k Yellow Gold/Steel Jubilee Diamond Ladies 31mm Watch A 78273",
-  "total": 8950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147740272426",
-  "item_id": "v1|147740272426|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 mm dos tonos (acero y oro amarillo de 18k), bisel acanalado, esfera Jubilee con marcadores de diamante, brazalete Jubilee",
-   "referencia": "78273",
-   "precio_justo_usd": 6800,
-   "interesante": false,
-   "nota": "Precio pedido de US$8950 por encima del valor de venta cerrada estimado para esta referencia y estado; no cumple el umbral de descuento."
-  },
-  "motivo": "triage: Precio pedido de US$8950 por encima del valor de venta cerrada estimado para esta referencia y estado; no cumple el umbral de descuento. (justo 6800)"
- },
- {
-  "fecha": "2026-12-22T19:05:20.377637+00:00",
-  "marca": "Rolex",
   "titulo": "ROLEX SUBMARINER 114060 BLACK NO DATE STEEL CERAMIC 40MM OYSTER WATCH",
   "total": 10070.0,
   "condicion": "Pre-owned - Excellent",
@@ -11026,5 +11009,22 @@
   },
   "ratio_mercado": 1.325,
   "motivo": "precio normal (132 % del cuartil bajo de M79000-0001)"
+ },
+ {
+  "fecha": "2026-12-26T03:24:34.988792+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 58 39mm Burgundy Stainless Steel 7939A1A0RU",
+  "total": 4930.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900198176508",
+  "item_id": "v1|900198176508|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Burgundy 39mm (acero, bisel y esfera burdeos)",
+   "referencia": "7939A1A0RU",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4930 está por encima del valor de mercado usado para esta referencia, que ronda US$4000-4500 según estado y papeles; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$4930 está por encima del valor de mercado usado para esta referencia, que ronda US$4000-4500 según estado y papeles; no hay descuento. (justo 4300)"
  }
 ]
