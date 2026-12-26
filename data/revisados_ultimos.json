@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T22:20:34.689692+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 28, Lady-Datejust 278243 Watch 31 mm Stainless Steel Roman Whi...",
-  "total": 19332.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198886180321",
-  "item_id": "v1|198886180321|0",
-  "referencia": "278243",
-  "mercado": {
-   "n": 2,
-   "p25": 16999,
-   "mediana": 19228
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo, bisel liso, esfera blanca con números romanos",
-   "referencia": "278243",
-   "precio_justo_usd": 10000,
-   "interesante": false,
-   "nota": "Precio pedido de US$19,332 casi el doble del valor de mercado nuevo con caja y papeles. El título mezcla 'Datejust 28' con '31 mm', pero la imagen corresponde a un 31 mm."
-  },
-  "motivo": "triage: Precio pedido de US$19,332 casi el doble del valor de mercado nuevo con caja y papeles. El título mezcla 'Datejust 28' con '31 mm', pero la imagen corresponde a un 31 mm. (justo 10000)"
- },
- {
-  "fecha": "2026-12-22T22:20:34.689692+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31, Lady-Datejust 278381RBR Watch 31 mm Stainless Steel Diamon...",
   "total": 41904.0,
   "condicion": "New with box and papers",
@@ -11029,5 +11006,22 @@
    "nota": "La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente."
   },
   "motivo": "triage: La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente. (justo 2400)"
+ },
+ {
+  "fecha": "2026-12-26T21:40:28.658895+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Steel Rose Gold Ladies Watch 279171 Box Card",
+  "total": 14640.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336963523596",
+  "item_id": "v1|336963523596|0",
+  "referencia": "279171",
+  "mercado": {
+   "n": 13,
+   "p25": 14530,
+   "mediana": 16000
+  },
+  "ratio_mercado": 1.008,
+  "motivo": "precio normal (101 % del cuartil bajo de 279171)"
  }
 ]
