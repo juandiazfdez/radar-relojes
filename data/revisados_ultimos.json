@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T22:05:35.413999+00:00",
   "marca": "Rolex",
-  "titulo": "New 2022 Rolex Oyster Perpetual 126000 Candy Pink Steel 36mm Watch Box Papers",
-  "total": 11407.87,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267879758500",
-  "item_id": "v1|267879758500|0",
-  "referencia": "126000",
-  "mercado": {
-   "n": 42,
-   "p25": 11204,
-   "mediana": 12521
-  },
-  "ratio_mercado": 1.018,
-  "motivo": "precio normal (102 % del cuartil bajo de 126000)"
- },
- {
-  "fecha": "2026-12-22T22:05:35.413999+00:00",
-  "marca": "Rolex",
   "titulo": "2026 CPO Rolex GMT-Master II 116710 LN Black Steel 40mm Watch Box Papers",
   "total": 11917.97,
   "condicion": "Pre-owned - Excellent",
@@ -11027,5 +11010,22 @@
   },
   "ratio_mercado": 0.981,
   "motivo": "precio normal (98 % del cuartil bajo de 70330N)"
+ },
+ {
+  "fecha": "2026-12-26T18:25:29.413880+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36 Stainless Steel / Yellow Gold / Fluted / Olive Green Roman…",
+  "total": 18990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840252107428",
+  "item_id": "v1|840252107428|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 acero y oro amarillo, bisel acanalado, esfera verde oliva con índices romanos (según título)",
+   "referencia": "126233",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido de US$18,990 supera con holgura el valor de venta cerrada de esta referencia, incluso con caja y papeles; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido de US$18,990 supera con holgura el valor de venta cerrada de esta referencia, incluso con caja y papeles; no hay descuento. (justo 13000)"
  }
 ]
