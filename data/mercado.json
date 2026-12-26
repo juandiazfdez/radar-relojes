@@ -20235,10 +20235,10 @@
   "max": 25030
  },
  "Cartier 3517|usado": {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-26",
   "consulta": "Cartier 3517",
-  "n": 6,
-  "mediana": 3458,
+  "n": 5,
+  "mediana": 3650,
   "p25": 3170,
   "p75": 4070,
   "min": 3000,
@@ -24270,13 +24270,13 @@
   "n": 0
  },
  "Tudor 70330N|usado": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-26",
   "consulta": "Tudor 70330N",
-  "n": 8,
-  "mediana": 3497,
-  "p25": 3490,
-  "p75": 3750,
-  "min": 3365,
+  "n": 6,
+  "mediana": 3700,
+  "p25": 3500,
+  "p75": 4000,
+  "min": 3495,
   "max": 4295
  },
  "Tudor 79000B|nuevo": {
@@ -25285,14 +25285,14 @@
   "n": 0
  },
  "Cartier 2987|usado": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-26",
   "consulta": "Cartier 2987",
-  "n": 2,
-  "mediana": 3978,
-  "p25": 3930,
-  "p75": 4025,
-  "min": 3930,
-  "max": 4025
+  "n": 1,
+  "mediana": 4120,
+  "p25": 4120,
+  "p75": 4120,
+  "min": 4120,
+  "max": 4120
  },
  "Tudor 79430P|nuevo": {
   "fecha": "2026-12-13",
@@ -26428,5 +26428,30 @@
   "fecha": "2026-12-26",
   "consulta": "Cartier W4PN0007",
   "n": 0
+ },
+ "Cartier 3514|usado": {
+  "fecha": "2026-12-26",
+  "consulta": "Cartier 3514",
+  "n": 2,
+  "mediana": 6775,
+  "p25": 6050,
+  "p75": 7500,
+  "min": 6050,
+  "max": 7500
+ },
+ "Cartier WJBB0056|usado": {
+  "fecha": "2026-12-26",
+  "consulta": "Cartier WJBB0056",
+  "n": 0
+ },
+ "Cartier 2886|usado": {
+  "fecha": "2026-12-26",
+  "consulta": "Cartier 2886",
+  "n": 1,
+  "mediana": 7608,
+  "p25": 7608,
+  "p75": 7608,
+  "min": 7608,
+  "max": 7608
  }
 }
