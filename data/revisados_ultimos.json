@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T22:35:35.191930+00:00",
   "marca": "Rolex",
-  "titulo": "2005 Rolex Sea-Dweller 4000 Oyster Steel 40mm Watch 16600 Box/Papers/Tag",
-  "total": 10090.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336956229088",
-  "item_id": "v1|336956229088|0",
-  "referencia": "16600",
-  "mercado": {
-   "n": 53,
-   "p25": 9495,
-   "mediana": 10000
-  },
-  "ratio_mercado": 1.063,
-  "motivo": "precio normal (106 % del cuartil bajo de 16600)"
- },
- {
-  "fecha": "2026-12-22T22:35:35.191930+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Explorer II Black 16570 40mm 2006 Year",
   "total": 8100.0,
   "condicion": "Pre-owned - Excellent",
@@ -11024,5 +11007,22 @@
    "nota": "Precio pedido por encima del mercado gris para nuevo con caja y papeles; no hay descuento. El título 'Dated 10/2026' debe verificarse."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para nuevo con caja y papeles; no hay descuento. El título 'Dated 10/2026' debe verificarse. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-26T22:25:29.131565+00:00",
+  "marca": "Rolex",
+  "titulo": "$9000 ROLEX Oyster Perpetual PINK MOP Diamond 18k Yellow Gold SS Ladies Watch",
+  "total": 2959.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407458688347",
+  "item_id": "v1|407458688347|0",
+  "triage": {
+   "modelo": "Rolex Lady-Datejust 26 mm, acero y oro amarillo de 18k, bisel acanalado, esfera rosa nácar con diamantes (el título dice Oyster Perpetual, pero el bisel acanalado indica Datejust)",
+   "referencia": "69173 o 79173 (probable, no verificable en la foto)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "El precio está por debajo del rango de venta, pero el título menciona un modelo distinto al que se ve, lo que sugiere un listado poco fiable. Sin verificar número de serie, esfera y autenticidad, no lo consideraría."
+  },
+  "motivo": "triage: El precio está por debajo del rango de venta, pero el título menciona un modelo distinto al que se ve, lo que sugiere un listado poco fiable. Sin verificar número de serie, esfera y autenticidad, no lo consideraría. (justo 3500)"
  }
 ]
