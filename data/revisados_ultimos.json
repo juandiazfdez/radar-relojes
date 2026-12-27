@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T00:20:35.085340+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 278273 'Ladies' Yellow Gold Stainless Steel Silver Diamond",
-  "total": 18105.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/206785793017",
-  "item_id": "v1|206785793017|0",
-  "referencia": "278273",
-  "mercado": {
-   "n": 17,
-   "p25": 17999,
-   "mediana": 19495
-  },
-  "ratio_mercado": 1.006,
-  "motivo": "precio normal (101 % del cuartil bajo de 278273)"
- },
- {
-  "fecha": "2026-12-23T00:20:35.085340+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 58 GMT Coke 39mm Steel Full Set 2024 ",
-  "total": 4249.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198886325936",
-  "item_id": "v1|198886325936|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT 'Coke' 39 mm, acero, esfera negra, bisel negro/rojo",
-   "referencia": null,
-   "precio_justo_usd": 3850,
-   "interesante": false,
-   "nota": "Reloj de producción reciente con bisel Coke; el precio pedido queda cerca del valor de mercado gris para estado usado con caja y papeles, sin descuento de al menos 15 %. La referencia exacta no se distingue en la foto."
-  },
-  "motivo": "triage: Reloj de producción reciente con bisel Coke; el precio pedido queda cerca del valor de mercado gris para estado usado con caja y papeles, sin descuento de al menos 15 %. La referencia exacta no se distingue en la foto. (justo 3850)"
- },
- {
   "fecha": "2026-12-23T00:35:34.710142+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 NEW 2026 Champagne Index Diamond Two Tone Yellow Gold Oyster",
@@ -11029,5 +10995,39 @@
    "nota": "Precio pedido de US$4950 está muy por encima del valor de venta cerrada de la 69190 en estado Good (aprox. US$2800-3500 sin caja ni papeles). No es una oportunidad."
   },
   "motivo": "triage: Precio pedido de US$4950 está muy por encima del valor de venta cerrada de la 69190 en estado Good (aprox. US$2800-3500 sin caja ni papeles). No es una oportunidad. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-27T05:40:55.473176+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 58 “Coke” on Jubilee7939G1AONRU GMT ",
+  "total": 5350.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/407459175103",
+  "item_id": "v1|407459175103|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 \"Coke\" (esfera negra, bisel negro/rojo, pulsera Jubilee; el título menciona GMT, pero la foto muestra 3 agujas)",
+   "referencia": "M7939G1A0NRU (según el título)",
+   "precio_justo_usd": 3700,
+   "interesante": false,
+   "nota": "Precio pedido US$5,350 muy por encima del mercado secundario (~US$3,400-3,900 nuevo con caja y papeles); si fuera GMT real, el valor subiría algo, pero sigue lejos del precio pedido."
+  },
+  "motivo": "triage: Precio pedido US$5,350 muy por encima del mercado secundario (~US$3,400-3,900 nuevo con caja y papeles); si fuera GMT real, el valor subiría algo, pero sigue lejos del precio pedido. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-27T05:40:55.473176+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay GMT “Rootbeer” 79833MN Two-Tone  | Complete Set",
+  "total": 4799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407459171403",
+  "item_id": "v1|407459171403|0",
+  "referencia": "79833MN",
+  "mercado": {
+   "n": 10,
+   "p25": 4560,
+   "mediana": 4917
+  },
+  "ratio_mercado": 1.052,
+  "motivo": "precio normal (105 % del cuartil bajo de 79833MN)"
  }
 ]
