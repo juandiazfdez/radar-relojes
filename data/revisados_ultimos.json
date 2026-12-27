@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T01:05:35.514086+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Men's Black Watch - 16710",
-  "total": 13500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801073490801",
-  "item_id": "v1|801073490801|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 80,
-   "p25": 13380,
-   "mediana": 14378
-  },
-  "ratio_mercado": 1.009,
-  "motivo": "precio normal (101 % del cuartil bajo de 16710)"
- },
- {
-  "fecha": "2026-12-23T01:05:35.514086+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Silver Roman Diamond Two Tone Yellow Gold Oyster",
-  "total": 30995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073483395",
-  "item_id": "v1|801073483395|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor acero y oro amarillo con bisel de diamantes, esfera plateada con números romanos, brazalete Oyster",
-   "referencia": "178343 (probable; verificar número en el reverso de la caja y la hoja de papeles)",
-   "precio_justo_usd": 17500,
-   "interesante": false,
-   "nota": "El precio pedido de US$30.995 supera con holgura lo que se vende este modelo en el mercado secundario, aunque sea nuevo con caja y papeles."
-  },
-  "motivo": "triage: El precio pedido de US$30.995 supera con holgura lo que se vende este modelo en el mercado secundario, aunque sea nuevo con caja y papeles. (justo 17500)"
- },
- {
   "fecha": "2026-12-23T01:35:35.380147+00:00",
   "marca": "Rolex",
   "titulo": "2025 Rolex GMT-Master II Bruce Wayne on Jubilee 126710GRNR ",
@@ -11055,5 +11021,52 @@
    "nota": "Listado como 'case set' (posiblemente sin movimiento) en estado Fair; el precio pedido no está claramente por debajo del valor real. La foto muestra un dial tipo tapiz que hay que verificar, y el emblema de 12 no coincide con seguridad con Tudor."
   },
   "motivo": "triage: Listado como 'case set' (posiblemente sin movimiento) en estado Fair; el precio pedido no está claramente por debajo del valor real. La foto muestra un dial tipo tapiz que hay que verificar, y el emblema de 12 no coincide con seguridad con Tudor. (justo 450)"
+ },
+ {
+  "fecha": "2026-12-27T15:56:07.912387+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Steel/18K Mens ROLEX OYSTER DATE Automatic Watch c.1982 Ref 15053* EXLNT",
+  "total": 4555.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366907629575",
+  "item_id": "v1|366907629575|0",
+  "referencia": "15053",
+  "mercado": {
+   "n": 22,
+   "p25": 5700,
+   "mediana": 5895
+  },
+  "ratio_mercado": 0.799,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3700,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen aspecto general, pero la esfera, las agujas y la ventana de fecha no cuadran del todo; correa de cuero no original"
+  },
+  "ratio_justo": 1.231,
+  "motivo": "precio normal segun revision (123 % del justo 3700)"
+ },
+ {
+  "fecha": "2026-12-27T15:56:07.912387+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Must Solarbeat Large Stainless Steel WSTA0059 Box & Papers 2023",
+  "total": 3540.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327529040954",
+  "item_id": "v1|327529040954|0",
+  "referencia": "WSTA0059",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Tank Must Solarbeat (acero, esfera plateada, numerales romanos)",
+   "referencia": "WSTA0059",
+   "precio_justo_usd": 2700,
+   "interesante": false,
+   "nota": "Precio pedido de 3540 USD está por encima del valor de mercado para este modelo usado con caja y papeles de 2023; la correa de la foto parece no original."
+  },
+  "motivo": "triage: Precio pedido de 3540 USD está por encima del valor de mercado para este modelo usado con caja y papeles de 2023; la correa de la foto parece no original. (justo 2700)"
  }
 ]
