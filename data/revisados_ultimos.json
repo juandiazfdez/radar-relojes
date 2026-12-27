@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-23T02:05:34.642317+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Automatic Large Model w/ Box & Papers",
-  "total": 5600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227673998928",
-  "item_id": "v1|227673998928|0",
-  "triage": {
-   "modelo": "Cartier Tank tamaño grande (Française o Américaine), esfera plateada con caja y papeles; el título 'Tank Automatic' no coincide con una denominación oficial de Cartier",
-   "referencia": null,
-   "precio_justo_usd": 4800,
-   "interesante": false,
-   "nota": "Sin referencia exacta ni confirmación de calibre automático en las fotos; a US$5,600 queda por encima del rango de venta cerrada para acero con caja y papeles."
-  },
-  "motivo": "triage: Sin referencia exacta ni confirmación de calibre automático en las fotos; a US$5,600 queda por encima del rango de venta cerrada para acero con caja y papeles. (justo 4800)"
- },
- {
-  "fecha": "2026-12-23T02:05:34.642317+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Ronde MM – W20037R3 / Ref. 1551",
-  "total": 3699.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880229285116",
-  "item_id": "v1|880229285116|0",
-  "referencia": "1551",
-  "mercado": {
-   "n": 2,
-   "p25": 3445,
-   "mediana": 4070
-  },
-  "triage": {
-   "modelo": "Cartier Santos Ronde MM (acero, cuarzo, con caja y papeles)",
-   "referencia": null,
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "El título mezcla W20037R3 con 'Ref. 1551', que no son referencias compatibles; la foto solo muestra estuche, bolsa y papeles. Falta verificar referencia, número de serie y autenticidad antes de valorar."
-  },
-  "motivo": "triage: El título mezcla W20037R3 con 'Ref. 1551', que no son referencias compatibles; la foto solo muestra estuche, bolsa y papeles. Falta verificar referencia, número de serie y autenticidad antes de valorar. (justo 3500)"
- },
- {
-  "fecha": "2026-12-23T02:05:34.642317+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph M79377KN-0001 Pre-owned Box & Papers 2025",
   "total": 6630.0,
@@ -11056,5 +11016,39 @@
    "nota": "Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail."
   },
   "motivo": "triage: Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-27T19:11:22.099009+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea Dweller 126603 43mm 18k SS Black Minty B&P Original owner Unpolished",
+  "total": 19086.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198895906679",
+  "item_id": "v1|198895906679|0",
+  "referencia": "126603",
+  "mercado": {
+   "n": 32,
+   "p25": 17715,
+   "mediana": 18050
+  },
+  "ratio_mercado": 1.077,
+  "motivo": "precio normal (108 % del cuartil bajo de 126603)"
+ },
+ {
+  "fecha": "2026-12-27T19:11:22.099009+00:00",
+  "marca": "Cartier",
+  "titulo": "CARTIER SANTOS 100 XL AUTOMATIC STEEL BRACELET WATCH REF. 2656 W20076X8 B&Ps",
+  "total": 6295.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801089579813",
+  "item_id": "v1|801089579813|0",
+  "referencia": "2656",
+  "mercado": {
+   "n": 26,
+   "p25": 5325,
+   "mediana": 5997
+  },
+  "ratio_mercado": 1.182,
+  "motivo": "precio normal (118 % del cuartil bajo de 2656)"
  }
 ]
