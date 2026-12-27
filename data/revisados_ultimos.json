@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T02:50:35.171277+00:00",
-  "marca": "Rolex",
-  "titulo": "#W032 Rolex Oyster Perpetual 134303 41mm 2026 Yes Box Yes Papers Wrist 7.75",
-  "total": 15500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/407451529706",
-  "item_id": "v1|407451529706|0",
-  "referencia": "134303",
-  "mercado": {
-   "n": 8,
-   "p25": 14500,
-   "mediana": 15173
-  },
-  "ratio_mercado": 1.069,
-  "motivo": "precio normal (107 % del cuartil bajo de 134303)"
- },
- {
-  "fecha": "2026-12-23T02:50:35.171277+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Pro 79470-0001 Pre-owned Box & Papers 2022",
-  "total": 3130.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138025381122",
-  "item_id": "v1|138025381122|0",
-  "referencia": "79470-0001",
-  "mercado": {
-   "n": 25,
-   "p25": 3499,
-   "mediana": 3600
-  },
-  "ratio_mercado": 0.895,
-  "motivo": "precio normal (89 % del cuartil bajo de 79470-0001)"
- },
- {
-  "fecha": "2026-12-23T03:05:50.428194+00:00",
-  "marca": "Rolex",
-  "titulo": "2026 Rolex Submariner 124060 Full set  Excellent condition.",
-  "total": 12290.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840243184140",
-  "item_id": "v1|840243184140|0",
-  "referencia": "124060",
-  "mercado": {
-   "n": 58,
-   "p25": 13525,
-   "mediana": 13977
-  },
-  "ratio_mercado": 0.909,
-  "motivo": "precio normal (91 % del cuartil bajo de 124060)"
- },
- {
   "fecha": "2026-12-23T03:05:50.428194+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Ronde Solo de Cartier 42mm W6701010 Steel Swiss Watch ",
@@ -11045,5 +10994,56 @@
   },
   "ratio_mercado": 0.994,
   "motivo": "precio normal (99 % del cuartil bajo de WSSA0039)"
+ },
+ {
+  "fecha": "2026-12-27T21:11:22.027159+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona MOP Diamond Steel and 18K Yellow Gold Men's Watch",
+  "total": 29925.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960357633472",
+  "item_id": "v1|960357633472|0",
+  "triage": {
+   "modelo": "Rolex Cosmograph Daytona, dos tonos Oystersteel y oro amarillo de 18k, esfera de madreperla blanca con marcadores de diamante",
+   "referencia": "126503 (generación 2023, según el aspecto visible)",
+   "precio_justo_usd": 45000,
+   "interesante": false,
+   "nota": "Precio muy por debajo del mercado para esta referencia nueva; un precio tan bajo sugiere replica o listado engañoso. Verificar antes de considerarlo."
+  },
+  "motivo": "triage: Precio muy por debajo del mercado para esta referencia nueva; un precio tan bajo sugiere replica o listado engañoso. Verificar antes de considerarlo. (justo 45000)"
+ },
+ {
+  "fecha": "2026-12-27T21:11:22.027159+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 100 Large 2017 Box And Papers Reference W20073X8",
+  "total": 5900.0,
+  "condicion": "Seller refurbished",
+  "url": "https://www.ebay.com/itm/820532803549",
+  "item_id": "v1|820532803549|0",
+  "triage": {
+   "modelo": "Cartier Santos 100 (Large/XL) acero, esfera blanca, correa de cocodrilo negra",
+   "referencia": "W20073X8 (según el listado; verificar)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,900 por encima del rango de venta de un Santos 100 de acero de 2017 con caja y papeles; además el vendedor lo indica como refurbished, lo que reduce su valor."
+  },
+  "motivo": "triage: Precio pedido de US$5,900 por encima del rango de venta de un Santos 100 de acero de 2017 con caja y papeles; además el vendedor lo indica como refurbished, lo que reduce su valor. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-27T21:11:22.027159+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Pelagos 25407N",
+  "total": 4900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960357633344",
+  "item_id": "v1|960357633344|0",
+  "referencia": "25407N",
+  "mercado": {
+   "n": 9,
+   "p25": 4590,
+   "mediana": 4750
+  },
+  "ratio_mercado": 1.068,
+  "motivo": "precio normal (107 % del cuartil bajo de 25407N)"
  }
 ]
