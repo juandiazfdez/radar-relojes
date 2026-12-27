@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-23T00:35:34.710142+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40 \"2026\" 127334",
-  "total": 24423.34,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/237268191863",
-  "item_id": "v1|237268191863|0",
-  "referencia": "127334",
-  "mercado": {
-   "n": 15,
-   "p25": 24499,
-   "mediana": 24999
-  },
-  "ratio_mercado": 0.997,
-  "motivo": "precio normal (100 % del cuartil bajo de 127334)"
- },
- {
-  "fecha": "2026-12-23T00:35:34.710142+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41 \"2023\" 126610LV",
-  "total": 15771.34,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336956362021",
-  "item_id": "v1|336956362021|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 75,
-   "p25": 15455,
-   "mediana": 15990
-  },
-  "ratio_mercado": 1.02,
-  "motivo": "precio normal (102 % del cuartil bajo de 126610LV)"
- },
- {
-  "fecha": "2026-12-23T00:35:34.710142+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Explorer I \"2018 - MK 2\" 214270",
   "total": 9066.04,
   "condicion": "Pre-owned - Good",
@@ -11035,5 +11001,46 @@
   },
   "ratio_mercado": 1.072,
   "motivo": "precio normal (107 % del cuartil bajo de 79230B)"
+ },
+ {
+  "fecha": "2026-12-27T10:10:56.429551+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo XL 42mm Automatic W6701011 3517 Stainless Steel w/ Books",
+  "total": 2900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940197705089",
+  "item_id": "v1|940197705089|0",
+  "referencia": "W6701011",
+  "mercado": {
+   "n": 8,
+   "p25": 3650,
+   "mediana": 3964
+  },
+  "ratio_mercado": 0.795,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 3050,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Usado, desgaste visible: rayones en brazalete y bisel, esfera aparentemente original, sin caja ni papeles"
+  },
+  "ratio_justo": 0.951,
+  "motivo": "precio normal segun revision (95 % del justo 3050)"
+ },
+ {
+  "fecha": "2026-12-27T10:10:56.429551+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 79830RB",
+  "total": 5500.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/407459457809",
+  "item_id": "v1|407459457809|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 9,
+   "p25": 4390,
+   "mediana": 4475
+  },
+  "ratio_mercado": 1.253,
+  "motivo": "precio normal (125 % del cuartil bajo de 79830RB)"
  }
 ]
