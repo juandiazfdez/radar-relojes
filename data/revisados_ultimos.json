@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-23T00:50:35.638516+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31mm 2018 Black Roman Fluted Jubilee 178271",
-  "total": 14495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198886361730",
-  "item_id": "v1|198886361730|0",
-  "referencia": "178271",
-  "mercado": {
-   "n": 23,
-   "p25": 14795,
-   "mediana": 15295
-  },
-  "ratio_mercado": 0.98,
-  "motivo": "precio normal (98 % del cuartil bajo de 178271)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm UNWORN 2026 Wimbledon Slate Roman Domed Jubilee Wood 126200",
-  "total": 11295.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/198886361731",
-  "item_id": "v1|198886361731|0",
-  "referencia": "126200",
-  "mercado": {
-   "n": 24,
-   "p25": 11055,
-   "mediana": 11998
-  },
-  "ratio_mercado": 1.022,
-  "motivo": "precio normal (102 % del cuartil bajo de 126200)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 2017 Pikachu 40mm Champagne Black Yellow Gold Oysterflex 116518LN",
-  "total": 44995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198886361732",
-  "item_id": "v1|198886361732|0",
-  "referencia": "116518LN",
-  "mercado": {
-   "n": 22,
-   "p25": 46995,
-   "mediana": 50073
-  },
-  "ratio_mercado": 0.957,
-  "motivo": "precio normal (96 % del cuartil bajo de 116518LN)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 28mm 2020 Champagne Diamond Fluted Jubilee 279173",
   "total": 14895.0,
   "condicion": "Pre-owned - Excellent",
@@ -11042,5 +10991,56 @@
   },
   "ratio_mercado": 1.135,
   "motivo": "precio normal (114 % del cuartil bajo de M79360B-0002)"
+ },
+ {
+  "fecha": "2026-12-27T14:26:08.755790+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Gold Men's Watch - 1072",
+  "total": 8008.4,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168949775385",
+  "item_id": "v1|168949775385|0",
+  "triage": {
+   "modelo": "No identificable como Rolex; aparenta ser un reloj de moda con bisel de cristales y esfera azul nacarada",
+   "referencia": null,
+   "precio_justo_usd": 200,
+   "interesante": false,
+   "nota": "La foto no muestra ninguna marca Rolex (corona, logotipo ni caja compatibles) y el estilo se parece a un reloj de moda, posiblemente Michael Kors. El título es engañoso y el precio pedido de US$8008 está muy por encima de su valor real."
+  },
+  "motivo": "triage: La foto no muestra ninguna marca Rolex (corona, logotipo ni caja compatibles) y el estilo se parece a un reloj de moda, posiblemente Michael Kors. El título es engañoso y el precio pedido de US$8008 está muy por encima de su valor real. (justo 200)"
+ },
+ {
+  "fecha": "2026-12-27T14:26:08.755790+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Royal Men's Automatic 40mm Watch",
+  "total": 4578.22,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940198190684",
+  "item_id": "v1|940198190684|0",
+  "triage": {
+   "modelo": "Tudor Royal automático, esfera verde con numerales romanos, brazalete de acero",
+   "referencia": "28600 (probable)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido por encima del valor de mercado gris para un Royal nuevo con caja y papeles; no hay descuento significativo."
+  },
+  "motivo": "triage: Precio pedido por encima del valor de mercado gris para un Royal nuevo con caja y papeles; no hay descuento significativo. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-27T14:26:08.755790+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Men's Automatic 39mm Watch",
+  "total": 7083.77,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940198190539",
+  "item_id": "v1|940198190539|0",
+  "triage": {
+   "modelo": "Tudor Black Bay GMT 'Coke' (bisel negro y rojo), acero con brazalete Jubilee; el título dice Black Bay 58 39 mm, pero la imagen muestra un GMT de 41 mm",
+   "referencia": "M79830RB-0001 (probable)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del mercado secundario para un modelo nuevo; además el título no coincide con el reloj de la imagen."
+  },
+  "motivo": "triage: Precio pedido muy por encima del mercado secundario para un modelo nuevo; además el título no coincide con el reloj de la imagen. (justo 4300)"
  }
 ]
