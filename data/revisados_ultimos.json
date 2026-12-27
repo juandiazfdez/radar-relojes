@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-22T23:35:34.732283+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage 36mm 1996 Rolex Explorer 27J Automatic Wristwatch 3000 Swiss Steel 14270",
-  "total": 7119.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138025106726",
-  "item_id": "v1|138025106726|0",
-  "referencia": "14270",
-  "mercado": {
-   "n": 2,
-   "p25": 6500,
-   "mediana": 6950
-  },
-  "triage": {
-   "modelo": "Rolex Explorer 36 mm (serie 14xxx, Swiss Made)",
-   "referencia": "14270",
-   "precio_justo_usd": 6200,
-   "interesante": false,
-   "nota": "Precio pedido de US$7119 (con envío) está por encima de lo que suele cerrarse para un 14270 de 1996 en condición buena, aunque no se ven papeles ni caja."
-  },
-  "motivo": "triage: Precio pedido de US$7119 (con envío) está por encima de lo que suele cerrarse para un 14270 de 1996 en condición buena, aunque no se ven papeles ni caja. (justo 6200)"
- },
- {
-  "fecha": "2026-12-22T23:35:34.732283+00:00",
-  "marca": "Rolex",
   "titulo": "1960s Tudor British Rail Presentation Watch – Solid 9ct Gold Rolex Case",
   "total": 2156.01,
   "condicion": "Seller refurbished",
@@ -11029,5 +11006,22 @@
   },
   "ratio_mercado": 1.039,
   "motivo": "precio normal (104 % del cuartil bajo de 2302)"
+ },
+ {
+  "fecha": "2026-12-27T02:40:42.950873+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 Rolex Submariner 116613LN Black Ceramic 18k Yellow Gold Steel Box Paper",
+  "total": 14495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840242594198",
+  "item_id": "v1|840242594198|0",
+  "referencia": "116613LN",
+  "mercado": {
+   "n": 30,
+   "p25": 14468,
+   "mediana": 15295
+  },
+  "ratio_mercado": 1.002,
+  "motivo": "precio normal (100 % del cuartil bajo de 116613LN)"
  }
 ]
