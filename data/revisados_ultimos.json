@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-23T03:05:50.428194+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo de Cartier 42mm W6701010 Steel Swiss Watch ",
-  "total": 2995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168943626445",
-  "item_id": "v1|168943626445|0",
-  "referencia": "W6701010",
-  "mercado": {
-   "n": 3,
-   "p25": 2950,
-   "mediana": 3170
-  },
-  "triage": {
-   "modelo": "Cartier Ronde Solo de Cartier 42 mm, acero, cuarzo, esfera blanca con números romanos y correa de piel negra",
-   "referencia": "W6701010 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$2995 con envío, por encima del valor de venta cerrada estimado para este modelo de acero en estado excelente. Sin ahorro suficiente para ser interesante."
-  },
-  "motivo": "triage: Precio pedido de US$2995 con envío, por encima del valor de venta cerrada estimado para este modelo de acero en estado excelente. Sin ahorro suficiente para ser interesante. (justo 2300)"
- },
- {
-  "fecha": "2026-12-23T03:05:50.428194+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Must de Cartier 21 W10050F4 Mid 90s Neo Vintage Womens Watch 34MM",
   "total": 999.0,
   "condicion": "Pre-owned - Good",
@@ -11045,5 +11022,22 @@
   },
   "ratio_mercado": 1.068,
   "motivo": "precio normal (107 % del cuartil bajo de 25407N)"
+ },
+ {
+  "fecha": "2026-12-27T21:26:22.583592+00:00",
+  "marca": "Rolex",
+  "titulo": "Nice Rolex GMT-Master II Men's Gold & Stainless Black Face Watch - 16713 2004",
+  "total": 11494.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900202521278",
+  "item_id": "v1|900202521278|0",
+  "referencia": "16713",
+  "mercado": {
+   "n": 35,
+   "p25": 12000,
+   "mediana": 12500
+  },
+  "ratio_mercado": 0.958,
+  "motivo": "precio normal (96 % del cuartil bajo de 16713)"
  }
 ]
