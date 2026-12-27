@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-22T23:35:34.732283+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Silver Roman Two Tone Scattered Diamond Jubilee",
-  "total": 25995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073312285",
-  "item_id": "v1|801073312285|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor (acero y oro amarillo), esfera plateada con numerales romanos, bisel acanalado, brazalete Jubilee",
-   "referencia": "278273 (probable; el título menciona diamantes y 2026, pero la foto no muestra diamantes ni un año verificable)",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio muy por encima del mercado secundario para un 31 bicolor nuevo; el título (diamantes, 'NEW 2026') no coincide con la esfera de la foto."
-  },
-  "motivo": "triage: Precio muy por encima del mercado secundario para un 31 bicolor nuevo; el título (diamantes, 'NEW 2026') no coincide con la esfera de la foto. (justo 13000)"
- },
- {
-  "fecha": "2026-12-22T23:35:34.732283+00:00",
-  "marca": "Rolex",
   "titulo": "Vintage 39mm Rolex GMT-Master Men's Automatic Wristwatch 1570 Swiss Steel 1675/3",
   "total": 15820.0,
   "condicion": "Pre-owned - Good",
@@ -11029,5 +11012,22 @@
    "nota": "Precio pedido de US$8270 muy por encima del valor de venta cerrada de un Santos medium de acero usado en estado Good; la referencia exacta no se puede confirmar en la foto."
   },
   "motivo": "triage: Precio pedido de US$8270 muy por encima del valor de venta cerrada de un Santos medium de acero usado en estado Good; la referencia exacta no se puede confirmar en la foto. (justo 6000)"
+ },
+ {
+  "fecha": "2026-12-27T00:55:43.256091+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date 34mm Stainless Steel Watch Eb1126psxzsa",
+  "total": 8500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840252673020",
+  "item_id": "v1|840252673020|0",
+  "triage": {
+   "modelo": "Rolex Datejust 36 (bisel estriado, esfera plateada, pulsera Oyster)",
+   "referencia": "116234 probable (no verificable en la imagen)",
+   "precio_justo_usd": 7000,
+   "interesante": false,
+   "nota": "El título dice Oyster Perpetual 34mm con código 'EB1126PSXZSA', que no es formato Rolex; la imagen muestra un Datejust de ~36mm. Precio pedido por encima del estimado; faltan referencia y papeles verificables."
+  },
+  "motivo": "triage: El título dice Oyster Perpetual 34mm con código 'EB1126PSXZSA', que no es formato Rolex; la imagen muestra un Datejust de ~36mm. Precio pedido por encima del estimado; faltan referencia y papeles verificables. (justo 7000)"
  }
 ]
