@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T23:35:34.732283+00:00",
-  "marca": "Tudor",
-  "titulo": "Pre-Owned Modern 39mm Tudor Black Bay 58 Navy Blue Wristwatch MT5402 M79030B0002",
-  "total": 3277.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138025116073",
-  "item_id": "v1|138025116073|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Navy Blue 39mm (acero, esfera azul)",
-   "referencia": "M79030B-0002",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3277 con envío está por encima del valor de reventa estimado para estado bueno, sin confirmar caja ni papeles."
-  },
-  "motivo": "triage: Precio pedido de US$3277 con envío está por encima del valor de reventa estimado para estado bueno, sin confirmar caja ni papeles. (justo 3000)"
- },
- {
   "fecha": "2026-12-22T23:50:35.094229+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 NEW 2026 Black MOP Two Tone Scattered Diamond Jubilee",
@@ -11023,5 +11006,22 @@
   },
   "ratio_mercado": 1.1,
   "motivo": "precio normal (110 % del cuartil bajo de 114300)"
+ },
+ {
+  "fecha": "2026-12-27T03:40:43.714444+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Oyster 16234 36 mm 18K White Gold Stainless Steel White Roman",
+  "total": 6623.95,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267883387996",
+  "item_id": "v1|267883387996|0",
+  "referencia": "16234",
+  "mercado": {
+   "n": 38,
+   "p25": 6700,
+   "mediana": 7000
+  },
+  "ratio_mercado": 0.989,
+  "motivo": "precio normal (99 % del cuartil bajo de 16234)"
  }
 ]
