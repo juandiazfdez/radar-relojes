@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-22T23:35:34.732283+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage Cartier Paris Tank Quartz Argent 925 Silver Gold Vermeil 31813. 580005",
-  "total": 4962.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307348674688",
-  "item_id": "v1|307348674688|0",
-  "triage": {
-   "modelo": "Cartier Tank Must de Cartier vermeil (plata 925 con chapa de oro), cuarzo, esfera crema con numerales romanos, correa de cuero marrón",
-   "referencia": "null (el título sugiere 580005, pero no es verificable en la foto)",
-   "precio_justo_usd": 650,
-   "interesante": false,
-   "nota": "Modelo de cuarzo de vermeil, que se vende normalmente entre US$600 y 1,000 según estado. El precio pedido de US$4,962 está muy por encima del mercado."
-  },
-  "motivo": "triage: Modelo de cuarzo de vermeil, que se vende normalmente entre US$600 y 1,000 según estado. El precio pedido de US$4,962 está muy por encima del mercado. (justo 650)"
- },
- {
-  "fecha": "2026-12-22T23:35:34.732283+00:00",
   "marca": "Tudor",
   "titulo": "Pre-Owned Modern 39mm Tudor Black Bay 58 Navy Blue Wristwatch MT5402 M79030B0002",
   "total": 3277.0,
@@ -11023,5 +11006,22 @@
   },
   "ratio_mercado": 0.964,
   "motivo": "precio normal (96 % del cuartil bajo de 16233)"
+ },
+ {
+  "fecha": "2026-12-27T03:25:43.167543+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 114300 Stainless Steel 39mm auto watch",
+  "total": 9971.97,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206793337919",
+  "item_id": "v1|206793337919|0",
+  "referencia": "114300",
+  "mercado": {
+   "n": 22,
+   "p25": 9063,
+   "mediana": 9429
+  },
+  "ratio_mercado": 1.1,
+  "motivo": "precio normal (110 % del cuartil bajo de 114300)"
  }
 ]
