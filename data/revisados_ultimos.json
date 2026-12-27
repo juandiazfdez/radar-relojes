@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T23:05:35.030794+00:00",
-  "marca": "Rolex",
-  "titulo": "RARE 1920s/1930S ART DECO MENS UNICORN  BRAND ROLEX WATCH",
-  "total": 2500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960341315572",
-  "item_id": "v1|960341315572|0",
-  "triage": {
-   "modelo": "Reloj de pulsera Art Deco rectangular/tonneau, esfera blanca, caja de metal plateado, correa de cuero negro (marca no visible; el título 'Unicorn brand' no corresponde a Rolex)",
-   "referencia": null,
-   "precio_justo_usd": 1500,
-   "interesante": false,
-   "nota": "No se ven corona ni firma Rolex en la foto y 'Unicorn' no es una marca Rolex; el listado parece engañoso o una marca genérica. Sin verificar, no sería interesante a US$2500."
-  },
-  "motivo": "triage: No se ven corona ni firma Rolex en la foto y 'Unicorn' no es una marca Rolex; el listado parece engañoso o una marca genérica. Sin verificar, no sería interesante a US$2500. (justo 1500)"
- },
- {
-  "fecha": "2026-12-22T23:05:35.030794+00:00",
-  "marca": "Tudor",
-  "titulo": "1950'S TUDOR AUTOMATIC MENS WATCH/ SMALL ROSE / SCREW DOWN BACK / RUNNING WELL.",
-  "total": 2750.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960341313935",
-  "item_id": "v1|960341313935|0",
-  "triage": {
-   "modelo": "Tudor Oyster automático de los años 50 (posible Oyster Prince, esfera plateada con escudo Rose), caja chapada en oro",
-   "referencia": null,
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Sin referencia verificable ni fondo visible; el precio pedido de US$2750 está por encima de lo que suele cerrarse para un Tudor vintage de caja chapada en oro en estado Good."
-  },
-  "motivo": "triage: Sin referencia verificable ni fondo visible; el precio pedido de US$2750 está por encima de lo que suele cerrarse para un Tudor vintage de caja chapada en oro en estado Good. (justo 2000)"
- },
- {
-  "fecha": "2026-12-22T23:20:34.696157+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41mm 18k Yellow Gold & Steel Black Oyster Watch 126613LN",
-  "total": 15506.33,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227673784707",
-  "item_id": "v1|227673784707|0",
-  "referencia": "126613LN",
-  "mercado": {
-   "n": 19,
-   "p25": 17223,
-   "mediana": 17495
-  },
-  "ratio_mercado": 0.9,
-  "motivo": "precio normal (90 % del cuartil bajo de 126613LN)"
- },
- {
   "fecha": "2026-12-22T23:20:34.696157+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 NEW 2026 Aubergine Roman Two Tone Rose Gold Diamond Jubilee",
@@ -11023,5 +10972,62 @@
    "nota": "Precio pedido muy por encima del mercado para un Black Bay Ceramic nuevo; el título con fecha 'DICIEMBRE 2026' es anómalo y la referencia no se puede confirmar."
   },
   "motivo": "triage: Precio pedido muy por encima del mercado para un Black Bay Ceramic nuevo; el título con fecha 'DICIEMBRE 2026' es anómalo y la referencia no se puede confirmar. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-27T00:10:43.040369+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date \"Starbucks\" 126610LV — Excellent",
+  "total": 18384.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900200176534",
+  "item_id": "v1|900200176534|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 70,
+   "p25": 15394,
+   "mediana": 15950
+  },
+  "ratio_mercado": 1.194,
+  "motivo": "precio normal (119 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-27T00:10:43.040369+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier WSBB0026 42mm Steel Automatic Leather Excellent",
+  "total": 4625.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128271607358",
+  "item_id": "v1|128271607358|0",
+  "referencia": "WSBB0026",
+  "mercado": {
+   "n": 3,
+   "p25": 4950,
+   "mediana": 5750
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 42 mm acero, esfera plateada con numerales romanos, automático, correa de cuero",
+   "referencia": "WSBB0026",
+   "precio_justo_usd": 5300,
+   "interesante": false,
+   "nota": "Referencia coincide con lo visible; el precio pedido queda unos 13 % por debajo de la estimación de venta cerrada, por debajo del umbral del 15 %, y no se ven caja ni papeles."
+  },
+  "motivo": "triage: Referencia coincide con lo visible; el precio pedido queda unos 13 % por debajo de la estimación de venta cerrada, por debajo del umbral del 15 %, y no se ven caja ni papeles. (justo 5300)"
+ },
+ {
+  "fecha": "2026-12-27T00:10:43.040369+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR ROYAL 2026 40mm automatic black flawless condition box papers authentic",
+  "total": 2529.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960354626069",
+  "item_id": "v1|960354626069|0",
+  "triage": {
+   "modelo": "Tudor Royal (acero, esfera oscura, brazalete integrado, ventana de fecha)",
+   "referencia": "M28500 o M28600 (verificar en caja/papeles)",
+   "precio_justo_usd": 2700,
+   "interesante": false,
+   "nota": "Precio pedido de US$2529 solo unos 6 % por debajo de la estimación de venta real para Royal de acero con caja y papeles; no alcanza el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$2529 solo unos 6 % por debajo de la estimación de venta real para Royal de acero con caja y papeles; no alcanza el umbral del 15 %. (justo 2700)"
  }
 ]
