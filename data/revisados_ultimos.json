@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T00:05:35.550779+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Datejust 41 126300 Mint Green Jubilee Box & Papers",
-  "total": 12895.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366897571007",
-  "item_id": "v1|366897571007|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 48,
-   "p25": 11890,
-   "mediana": 12017
-  },
-  "ratio_mercado": 1.085,
-  "motivo": "precio normal (108 % del cuartil bajo de 126300)"
- },
- {
   "fecha": "2026-12-23T00:20:35.085340+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 278273 'Ladies' Yellow Gold Stainless Steel Silver Diamond",
@@ -11023,5 +11006,28 @@
    "nota": "El título dice 28 mm automático, pero la foto parece una Tank Française de cuarzo de tamaño pequeño/mediano, cuyo valor de reventa es menor. Sin referencia ni número de serie visibles, no se puede verificar; con el precio pedido no hay descuento claro."
   },
   "motivo": "triage: El título dice 28 mm automático, pero la foto parece una Tank Française de cuarzo de tamaño pequeño/mediano, cuyo valor de reventa es menor. Sin referencia ni número de serie visibles, no se puede verificar; con el precio pedido no hay descuento claro. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-27T05:25:56.276363+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 26mm Silver Sticks Oyster Perpetual Date 69190 (T Series) Quickset",
+  "total": 4950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267883453234",
+  "item_id": "v1|267883453234|0",
+  "referencia": "69190",
+  "mercado": {
+   "n": 3,
+   "p25": 4795,
+   "mediana": 5155
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date 26 mm (Lady Date), esfera plateada con marcadores de barra, brazalete Oyster",
+   "referencia": "69190 (serie T, Quickset)",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4950 está muy por encima del valor de venta cerrada de la 69190 en estado Good (aprox. US$2800-3500 sin caja ni papeles). No es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4950 está muy por encima del valor de venta cerrada de la 69190 en estado Good (aprox. US$2800-3500 sin caja ni papeles). No es una oportunidad. (justo 3000)"
  }
 ]
