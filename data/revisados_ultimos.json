@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-23T00:50:35.638516+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Dark Grey Diamond Two Tone Yellow Gold Oyster",
-  "total": 29995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073451525",
-  "item_id": "v1|801073451525|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo con bisel de diamantes y esfera gris oscuro con diamantes",
-   "referencia": "278383RBR (probable, sin confirmar en la foto)",
-   "precio_justo_usd": 20000,
-   "interesante": false,
-   "nota": "Precio pedido de US$29,995 está muy por encima del valor de mercado para esta configuración, incluso nueva; no es oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$29,995 está muy por encima del valor de mercado para esta configuración, incluso nueva; no es oportunidad. (justo 20000)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
   "titulo": "41mm Submariner Rolex ",
   "total": 12999.99,
   "condicion": "Pre-owned - Excellent",
@@ -11048,5 +11031,29 @@
    "estado": "Usado, desgaste visible: acero con rayones, bisel pulido o gastado, brazalete con holgura probable; sin caja ni papeles"
   },
   "motivo": "Claude descarto: A simple vista la estética es coherente con un 2319: 8 tornillos en el bisel, corona octogonal con cabujón azul, esfera guilloché con números romanos, manecillas de espada azules y fecha a las 3. No puedo confirmar autenticidad sin ver el fondo de caja y el movimiento.; Faltan fotos clave: fondo de caja (número de serie y grabados), corona de cerca, cierre desplegable con marca y número, y movimiento. En un Cartier eso es imprescindible, porque las réplicas de Santos son muy comunes."
+ },
+ {
+  "fecha": "2026-12-27T15:26:08.431689+00:00",
+  "marca": "Rolex",
+  "titulo": "Nice Vintage Rolex 6605 Large Bubbleback Datejust 36mm Watch 1066 Butterfly",
+  "total": 3440.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168951785953",
+  "item_id": "v1|168951785953|0",
+  "referencia": "6605",
+  "mercado": {
+   "n": 12,
+   "p25": 5368,
+   "mediana": 5447
+  },
+  "ratio_mercado": 0.641,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Vintage con desgaste normal; dial envejecido y cristal de la fecha amarillento; solo la caja, con correa de gamuza ajena"
+  },
+  "ratio_justo": 1.229,
+  "motivo": "precio normal segun revision (123 % del justo 2800)"
  }
 ]
