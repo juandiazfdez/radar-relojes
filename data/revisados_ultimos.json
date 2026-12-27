@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-12-23T03:20:49.931206+00:00",
-  "marca": "Cartier",
-  "titulo": "Genuine 18k Cartier Bleu Diamond Watch. Cartier Bleu Balloon WE900151",
-  "total": 11000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257911692857",
-  "item_id": "v1|257911692857|0",
-  "referencia": "WE900151",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de oro amarillo 18k con bisel de diamantes, esfera nácar y correa roja de cocodrilo",
-   "referencia": "WE900151 (según el listado; no verificable en la foto)",
-   "precio_justo_usd": 9500,
-   "interesante": false,
-   "nota": "Precio estimado a la baja para un Ballon Bleu de oro con diamantes usado; según el diámetro (28 mm cuarzo o 33 mm) el valor real varía mucho, y el precio pedido no está al menos 15 % por debajo."
-  },
-  "motivo": "triage: Precio estimado a la baja para un Ballon Bleu de oro con diamantes usado; según el diámetro (28 mm cuarzo o 33 mm) el valor real varía mucho, y el precio pedido no está al menos 15 % por debajo. (justo 9500)"
- },
- {
-  "fecha": "2026-12-23T03:20:49.931206+00:00",
   "marca": "Tudor",
   "titulo": "2026 TUDOR Black Bay 54 Blue Lagoon 37mm Full set",
   "total": 5250.0,
@@ -11039,5 +11016,22 @@
    "nota": "Referencia actual de 40 mm que se vende cerca o por encima de retail en el secundario; el precio pedido queda solo ~3 % debajo del estimado y no hay certeza de caja y papeles en el listado."
   },
   "motivo": "triage: Referencia actual de 40 mm que se vende cerca o por encima de retail en el secundario; el precio pedido queda solo ~3 % debajo del estimado y no hay certeza de caja y papeles en el listado. (justo 16500)"
+ },
+ {
+  "fecha": "2026-12-27T22:41:35.423024+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King Oyster Perpetual with box and papers Bracelet Airking 126900 2026",
+  "total": 9500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/327529619582",
+  "item_id": "v1|327529619582|0",
+  "referencia": "126900",
+  "mercado": {
+   "n": 31,
+   "p25": 9250,
+   "mediana": 9925
+  },
+  "ratio_mercado": 1.027,
+  "motivo": "precio normal (103 % del cuartil bajo de 126900)"
  }
 ]
