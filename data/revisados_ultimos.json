@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-23T00:50:35.638516+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Green Floral Diamond Two Tone Yellow Gold Jubilee",
-  "total": 32995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073468400",
-  "item_id": "v1|801073468400|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo, bisel de diamantes, esfera verde floral con diamantes, brazalete Jubilee",
-   "referencia": "278383RBR (probable, no verificable en la foto)",
-   "precio_justo_usd": 18500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del mercado secundario para esta variante nueva; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del mercado secundario para esta variante nueva; no es una oportunidad. (justo 18500)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31mm 2018 Black Roman Fluted Jubilee 178271",
   "total": 14495.0,
   "condicion": "Pre-owned - Excellent",
@@ -11042,5 +11025,22 @@
    "nota": "Precio cercano al mercado, pero con ~9 % de descuento no alcanza el 15 %. Falta verificar la referencia, la autenticidad de la esfera y las manecillas, y si hay restauración."
   },
   "motivo": "triage: Precio cercano al mercado, pero con ~9 % de descuento no alcanza el 15 %. Falta verificar la referencia, la autenticidad de la esfera y las manecillas, y si hay restauración. (justo 5500)"
+ },
+ {
+  "fecha": "2026-12-27T12:56:08.338571+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono Blue Boutique M79360B-0002 41mm Steel Bracelet Box Papers",
+  "total": 5900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801088588697",
+  "item_id": "v1|801088588697|0",
+  "referencia": "M79360B-0002",
+  "mercado": {
+   "n": 7,
+   "p25": 5197,
+   "mediana": 5299
+  },
+  "ratio_mercado": 1.135,
+  "motivo": "precio normal (114 % del cuartil bajo de M79360B-0002)"
  }
 ]
