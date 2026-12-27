@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-22T23:50:35.094229+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX 228235 Day-Date 40 President Rose Gold Sundust Baguette Diamond Mint B&P's",
-  "total": 53995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198886282794",
-  "item_id": "v1|198886282794|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 48,
-   "p25": 52999,
-   "mediana": 56700
-  },
-  "ratio_mercado": 1.019,
-  "motivo": "precio normal (102 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-23T00:05:35.550779+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Black MOP Two Tone Scattered Diamond Oyster",
-  "total": 28995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073344672",
-  "item_id": "v1|801073344672|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo, esfera de madreperla negra con diamantes, brazalete Oyster",
-   "referencia": "278273 (probable; variante con esfera de diamantes, hay que verificar en el reloj)",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Nuevo con papeles, el mercado secundario ronda US$14.000-17.000. El pedido de US$28.995 está muy por encima del valor real, y el título 'NEW 2026' no encaja con un modelo de producción actual."
-  },
-  "motivo": "triage: Nuevo con papeles, el mercado secundario ronda US$14.000-17.000. El pedido de US$28.995 está muy por encima del valor real, y el título 'NEW 2026' no encaja con un modelo de producción actual. (justo 16000)"
- },
- {
   "fecha": "2026-12-23T00:05:35.550779+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 67193 24mm 18K Yellow Gold Steel Jubilee Lady's Watch",
@@ -11023,5 +10989,39 @@
   },
   "ratio_mercado": 2.463,
   "motivo": "precio normal (246 % del cuartil bajo de 6917)"
+ },
+ {
+  "fecha": "2026-12-27T04:40:43.434873+00:00",
+  "marca": "Rolex",
+  "titulo": "1995 Rolex Submariner 14060 Unpolished Matching Tritium Patina w/ box & receipt",
+  "total": 10950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267883422700",
+  "item_id": "v1|267883422700|0",
+  "referencia": "14060",
+  "mercado": {
+   "n": 47,
+   "p25": 9700,
+   "mediana": 10700
+  },
+  "ratio_mercado": 1.129,
+  "motivo": "precio normal (113 % del cuartil bajo de 14060)"
+ },
+ {
+  "fecha": "2026-12-27T04:40:43.434873+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Pro 79470 Stainless Steel Watch 39mm Swiss Made with Box Papers",
+  "total": 3162.5,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960355272914",
+  "item_id": "v1|960355272914|0",
+  "referencia": "79470",
+  "mercado": {
+   "n": 26,
+   "p25": 3499,
+   "mediana": 3577
+  },
+  "ratio_mercado": 0.904,
+  "motivo": "precio normal (90 % del cuartil bajo de 79470)"
  }
 ]
