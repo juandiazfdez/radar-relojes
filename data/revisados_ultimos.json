@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-23T00:35:34.710142+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2026 Champagne Index Diamond Two Tone Yellow Gold Oyster",
-  "total": 28995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801073428908",
-  "item_id": "v1|801073428908|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor con bisel de diamantes, esfera champán con índices, pulsera Oyster",
-   "referencia": "278383RBR",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "Precio pedido de US$28.995 es casi el doble del valor de mercado para este modelo nuevo; el listado además es sospechoso por el año '2026'."
-  },
-  "motivo": "triage: Precio pedido de US$28.995 es casi el doble del valor de mercado para este modelo nuevo; el listado además es sospechoso por el año '2026'. (justo 16000)"
- },
- {
-  "fecha": "2026-12-23T00:35:34.710142+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Datejust 1601 1960s 18k Gold SS Mens 36mm Vintage Automatic RA800B",
   "total": 8820.0,
   "condicion": "Pre-owned - Good",
@@ -11029,5 +11012,28 @@
   },
   "ratio_mercado": 1.052,
   "motivo": "precio normal (105 % del cuartil bajo de 79833MN)"
+ },
+ {
+  "fecha": "2026-12-27T06:55:55.942362+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere WPN0006 / 22mm / Steel & Gold / Watch Only",
+  "total": 7795.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227679616491",
+  "item_id": "v1|227679616491|0",
+  "referencia": "WPN0006",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de cuarzo, acero y oro amarillo, caja rectangular mediana (22 mm)",
+   "referencia": "WPN0006 (según título; no verificable en la foto)",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Solo se ve la pulsera bicolor, sin caja ni papeles. Con reloj solo, el precio pedido de US$7,795 queda muy por encima del valor de venta cerrada de este modelo."
+  },
+  "motivo": "triage: Solo se ve la pulsera bicolor, sin caja ni papeles. Con reloj solo, el precio pedido de US$7,795 queda muy por encima del valor de venta cerrada de este modelo. (justo 4000)"
  }
 ]
