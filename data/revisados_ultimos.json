@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-23T02:05:34.642317+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sky-dweller Oystersteel & White Gold 42mm Self-winding Watch Fw0226lwxzxdu",
-  "total": 24500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920284249787",
-  "item_id": "v1|920284249787|0",
-  "triage": {
-   "modelo": "Rolex Sky-Dweller, Oystersteel y oro blanco, 42 mm, esfera azul",
-   "referencia": "326934",
-   "precio_justo_usd": 27000,
-   "interesante": false,
-   "nota": "El título cita un código 'Fw0226lwxzxdu' que no es una referencia Rolex válida; la referencia visible es 326934. El precio está unos 9 % por debajo de la estimación, por debajo del umbral del 15 %. Conviene verificar la referencia y los papeles."
-  },
-  "motivo": "triage: El título cita un código 'Fw0226lwxzxdu' que no es una referencia Rolex válida; la referencia visible es 326934. El precio está unos 9 % por debajo de la estimación, por debajo del umbral del 15 %. Conviene verificar la referencia y los papeles. (justo 27000)"
- },
- {
-  "fecha": "2026-12-23T02:05:34.642317+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Automatic Large Model w/ Box & Papers",
   "total": 5600.0,
@@ -11050,5 +11033,28 @@
    "nota": "Precio muy por debajo del mercado para un Santos nuevo con 3 ct de diamantes; sospecha de simulante, diamantes no naturales o pieza no genuina. Verificar referencia, diamantes y papeles antes de considerar."
   },
   "motivo": "triage: Precio muy por debajo del mercado para un Santos nuevo con 3 ct de diamantes; sospecha de simulante, diamantes no naturales o pieza no genuina. Verificar referencia, diamantes y papeles antes de considerar. (justo 11000)"
+ },
+ {
+  "fecha": "2026-12-27T18:56:22.126850+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 58 Blue M79030B-0001 - Rare - very good condition - check photos",
+  "total": 4020.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377769340726",
+  "item_id": "v1|377769340726|0",
+  "referencia": "M79030B-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 3700,
+   "mediana": 6850
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 58 39 mm, esfera azul, brazalete de acero",
+   "referencia": "M79030B-0001",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail."
+  },
+  "motivo": "triage: Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail. (justo 3500)"
  }
 ]
