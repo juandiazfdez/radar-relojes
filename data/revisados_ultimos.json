@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T02:35:35.323364+00:00",
-  "marca": "Rolex",
-  "titulo": "The Rolex Submariner 16808",
-  "total": 15750.0,
-  "condicion": "New with imperfections",
-  "url": "https://www.ebay.com/itm/860257768464",
-  "item_id": "v1|860257768464|0",
-  "referencia": "16808",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Submariner en oro amarillo de 18k, esfera negra (sin fecha, según la referencia)",
-   "referencia": "16808",
-   "precio_justo_usd": 19000,
-   "interesante": false,
-   "nota": "Descuento aparente de ~17%, pero el listado dice 'New' y el precio es muy bajo para un oro de 18k; hay riesgo alto de réplica o listado engañoso. Verificar autenticidad y papeles antes de considerarlo."
-  },
-  "motivo": "triage: Descuento aparente de ~17%, pero el listado dice 'New' y el precio es muy bajo para un oro de 18k; hay riesgo alto de réplica o listado engañoso. Verificar autenticidad y papeles antes de considerarlo. (justo 19000)"
- },
- {
-  "fecha": "2026-12-23T02:35:35.323364+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Batman Oyster Box/Papers/Card 126710BLNR",
-  "total": 16500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198886504879",
-  "item_id": "v1|198886504879|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 66,
-   "p25": 18000,
-   "mediana": 18589
-  },
-  "ratio_mercado": 0.917,
-  "motivo": "precio normal (92 % del cuartil bajo de 126710BLNR)"
- },
- {
   "fecha": "2026-12-23T02:50:35.171277+00:00",
   "marca": "Rolex",
   "titulo": "#W032 Rolex Oyster Perpetual 134303 41mm 2026 Yes Box Yes Papers Wrist 7.75",
@@ -11044,5 +11004,46 @@
   },
   "ratio_mercado": 1.044,
   "motivo": "precio normal (104 % del cuartil bajo de 3170)"
+ },
+ {
+  "fecha": "2026-12-27T20:41:22.231499+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 214270",
+  "total": 6700.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287820093719",
+  "item_id": "v1|287820093719|0",
+  "referencia": "214270",
+  "mercado": {
+   "n": 22,
+   "p25": 8000,
+   "mediana": 8688
+  },
+  "ratio_mercado": 0.838,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 7100,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, buen estado visible; con caja y sobre, sin papeles"
+  },
+  "ratio_justo": 0.944,
+  "motivo": "precio normal segun revision (94 % del justo 7100)"
+ },
+ {
+  "fecha": "2026-12-27T20:41:22.231499+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Men's Automatic Black Watch with Box WSSA0039",
+  "total": 7950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336965269945",
+  "item_id": "v1|336965269945|0",
+  "referencia": "WSSA0039",
+  "mercado": {
+   "n": 8,
+   "p25": 7999,
+   "mediana": 8252
+  },
+  "ratio_mercado": 0.994,
+  "motivo": "precio normal (99 % del cuartil bajo de WSSA0039)"
  }
 ]
