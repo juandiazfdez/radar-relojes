@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-23T00:35:34.710142+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer I \"2018 - MK 2\" 214270",
-  "total": 9066.04,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336956361742",
-  "item_id": "v1|336956361742|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 24,
-   "p25": 8290,
-   "mediana": 8821
-  },
-  "ratio_mercado": 1.094,
-  "motivo": "precio normal (109 % del cuartil bajo de 214270)"
- },
- {
-  "fecha": "2026-12-23T00:35:34.710142+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chrono 39 \"2026 - Bumblebee\" M79310N-0001",
   "total": 9282.34,
@@ -11042,5 +11025,22 @@
   },
   "ratio_mercado": 1.253,
   "motivo": "precio normal (125 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-27T12:26:07.842602+00:00",
+  "marca": "Rolex",
+  "titulo": "Tudor Princess Oysterdate 7606/0 Automatic Watch Rolex 6634 Rivet Bracelet Runs",
+  "total": 758.5,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/801085189547",
+  "item_id": "v1|801085189547|0",
+  "referencia": "6634",
+  "mercado": {
+   "n": 7,
+   "p25": 3549,
+   "mediana": 3889
+  },
+  "ratio_mercado": 0.214,
+  "motivo": "demasiado barato (21 % del cuartil bajo): sospechoso"
  }
 ]
