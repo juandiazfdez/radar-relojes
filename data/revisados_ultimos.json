@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-23T00:50:35.638516+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 28mm 2020 Champagne Diamond Fluted Jubilee 279173",
-  "total": 14895.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198886361733",
-  "item_id": "v1|198886361733|0",
-  "referencia": "279173",
-  "mercado": {
-   "n": 18,
-   "p25": 14295,
-   "mediana": 14922
-  },
-  "ratio_mercado": 1.042,
-  "motivo": "precio normal (104 % del cuartil bajo de 279173)"
- },
- {
-  "fecha": "2026-12-23T00:50:35.638516+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 NEW 2026 Dark Grey Diamond Two Tone Yellow Gold Oyster",
   "total": 29995.0,
   "condicion": "New with box and papers",
@@ -11042,5 +11025,28 @@
    "nota": "Precio pedido muy por encima del mercado secundario para un modelo nuevo; además el título no coincide con el reloj de la imagen."
   },
   "motivo": "triage: Precio pedido muy por encima del mercado secundario para un modelo nuevo; además el título no coincide con el reloj de la imagen. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-27T14:41:07.971654+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 2319 very cool beautiful watch.would be a great present for u",
+  "total": 3500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801088918433",
+  "item_id": "v1|801088918433|0",
+  "referencia": "2319",
+  "mercado": {
+   "n": 10,
+   "p25": 6344,
+   "mediana": 6707
+  },
+  "ratio_mercado": 0.552,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 3000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: acero con rayones, bisel pulido o gastado, brazalete con holgura probable; sin caja ni papeles"
+  },
+  "motivo": "Claude descarto: A simple vista la estética es coherente con un 2319: 8 tornillos en el bisel, corona octogonal con cabujón azul, esfera guilloché con números romanos, manecillas de espada azules y fecha a las 3. No puedo confirmar autenticidad sin ver el fondo de caja y el movimiento.; Faltan fotos clave: fondo de caja (número de serie y grabados), corona de cerca, cierre desplegable con marca y número, y movimiento. En un Cartier eso es imprescindible, porque las réplicas de Santos son muy comunes."
  }
 ]
