@@ -2,30 +2,6 @@
  {
   "fecha": "2026-12-23T15:51:32.551223+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner Date, 126610LN, 41mm, Steel, Black Dial, Oyster Bracelet",
-  "total": 11974.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/206787079550",
-  "item_id": "v1|206787079550|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 79,
-   "p25": 14264,
-   "mediana": 14850
-  },
-  "ratio_mercado": 0.839,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 12300,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Excelente, casi nuevo, set completo con caja y papeles de 2023"
-  },
-  "ratio_justo": 0.973,
-  "motivo": "precio normal segun revision (97 % del justo 12300)"
- },
- {
-  "fecha": "2026-12-23T15:51:32.551223+00:00",
-  "marca": "Rolex",
   "titulo": "2026 Rolex Daytona Cosmograph 126500 LN Black Steel Ceramic 40mm Box Papers",
   "total": 30278.8,
   "condicion": "Pre-owned - Excellent",
@@ -11032,5 +11008,22 @@
   },
   "ratio_mercado": 0.995,
   "motivo": "precio normal (100 % del cuartil bajo de W2BB0002)"
+ },
+ {
+  "fecha": "2026-12-28T15:57:22.299591+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust 179174 Silver Diamond Steel 18K Gold Jubilee 26mm Box Papers",
+  "total": 8348.85,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267884573595",
+  "item_id": "v1|267884573595|0",
+  "referencia": "179174",
+  "mercado": {
+   "n": 48,
+   "p25": 8300,
+   "mediana": 8984
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 179174)"
  }
 ]
