@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T15:36:32.521149+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Pelagos M25600TB-0001 Blue 42mm Titanium Automatic 500m Dive Watch Box",
-  "total": 3895.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860259457411",
-  "item_id": "v1|860259457411|0",
-  "referencia": "M25600TB-0001",
-  "mercado": {
-   "n": 3,
-   "p25": 3795,
-   "mediana": 4500
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos 42mm titanio, esfera y bisel azules, pulsera de titanio",
-   "referencia": "M25600TB-0001",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada estimado para este modelo con caja; no hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada estimado para este modelo con caja; no hay descuento claro. (justo 3300)"
- },
- {
-  "fecha": "2026-12-23T15:36:32.521149+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 Tudor Pelagos 39 39mm Titanium M25407N-0001",
-  "total": 4290.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168944632010",
-  "item_id": "v1|168944632010|0",
-  "referencia": "M25407N-0001",
-  "mercado": {
-   "n": 5,
-   "p25": 4590,
-   "mediana": 4699
-  },
-  "ratio_mercado": 0.935,
-  "motivo": "precio normal (93 % del cuartil bajo de M25407N-0001)"
- },
- {
-  "fecha": "2026-12-23T15:51:32.551223+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona 116519 LN Silver Ghost 18K White Gold Oysterflex Rubber 40mm Box",
-  "total": 39968.71,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267880469685",
-  "item_id": "v1|267880469685|0",
-  "referencia": "116519",
-  "mercado": {
-   "n": 26,
-   "p25": 38439,
-   "mediana": 42788
-  },
-  "ratio_mercado": 1.04,
-  "motivo": "precio normal (104 % del cuartil bajo de 116519)"
- },
- {
   "fecha": "2026-12-23T15:51:32.551223+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date, 126610LN, 41mm, Steel, Black Dial, Oyster Bracelet",
@@ -11032,5 +10975,62 @@
   },
   "ratio_mercado": 0.871,
   "motivo": "precio normal (87 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-28T15:42:22.229023+00:00",
+  "marca": "Rolex",
+  "titulo": "2003 ROLEX STAINLESS DATEJUST MANS WATCH 16200 F SERIAL",
+  "total": 5607.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920301498018",
+  "item_id": "v1|920301498018|0",
+  "referencia": "16200",
+  "mercado": {
+   "n": 34,
+   "p25": 7000,
+   "mediana": 7481
+  },
+  "ratio_mercado": 0.801,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 4100,
+   "riesgo_autenticidad": "medio",
+   "estado": "Caja y brazalete con rayones de uso visibles; esfera no original (personalizada/repintada)"
+  },
+  "motivo": "Claude descarto: La descripción dice 'Personalized dial'. La esfera turquesa estilo Tiffany no fue ofrecida por Rolex en el 16200, así que es repintada o de posventa. Eso baja mucho el valor y complica la reventa.; Los comparables de eBay (mediana 7481, cuartil bajo 7000) son casi todos de esfera original. Aquí no sirven como referencia directa, y un Datejust 16200 de 2003 en buen estado con esfera original se cierra en torno a US$5,000-6,000."
+ },
+ {
+  "fecha": "2026-12-28T15:42:22.229023+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 41mm 2024 Black Dial/Bezel Stainless Steel Watch w/ Papers",
+  "total": 12500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880243214987",
+  "item_id": "v1|880243214987|0",
+  "triage": {
+   "modelo": "Rolex Submariner No-Date 41 mm, esfera y bisel negros, acero",
+   "referencia": "124060",
+   "precio_justo_usd": 10900,
+   "interesante": false,
+   "nota": "Precio pedido unos US$1,600 (~15 %) por encima del valor de venta cerrada estimado para un 2024 de acero con papeles en EE. UU."
+  },
+  "motivo": "triage: Precio pedido unos US$1,600 (~15 %) por encima del valor de venta cerrada estimado para un 2024 de acero con papeles en EE. UU. (justo 10900)"
+ },
+ {
+  "fecha": "2026-12-28T15:42:22.229023+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33 Steel Yellow Gold Ladies Watch W2BB0002 Card",
+  "total": 7290.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336966741155",
+  "item_id": "v1|336966741155|0",
+  "referencia": "W2BB0002",
+  "mercado": {
+   "n": 9,
+   "p25": 7323,
+   "mediana": 7500
+  },
+  "ratio_mercado": 0.995,
+  "motivo": "precio normal (100 % del cuartil bajo de W2BB0002)"
  }
 ]
