@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T22:22:05.605881+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 58 39mm Stainless Steel M7939A1A0NU-0001",
-  "total": 4795.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880231444897",
-  "item_id": "v1|880231444897|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 39mm, acero, esfera negra, brazalete Jubilee",
-   "referencia": "M7939A1A0NU-0001",
-   "precio_justo_usd": 3400,
-   "interesante": false,
-   "nota": "Precio pedido de US$4795 está muy por encima del mercado secundario (retail aprox. US$3.700-3.800), por lo que no representa una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$4795 está muy por encima del mercado secundario (retail aprox. US$3.700-3.800), por lo que no representa una oportunidad. (justo 3400)"
- },
- {
-  "fecha": "2026-12-23T22:37:05.647816+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Sprite Stainless Steel Watch 126720VTNR",
-  "total": 15500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407453201009",
-  "item_id": "v1|407453201009|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 94,
-   "p25": 17800,
-   "mediana": 18455
-  },
-  "ratio_mercado": 0.871,
-  "motivo": "precio normal (87 % del cuartil bajo de 126720VTNR)"
- },
- {
   "fecha": "2026-12-23T22:37:05.647816+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust NEW 2026 Chocolate Star Two Tone Rose Gold Smooth Jubilee",
@@ -10983,5 +10949,39 @@
    "nota": "Precio pedido por encima del mercado gris para un modelo nuevo; la foto muestra un bisel y esfera azul, y la referencia debe verificarse en el listado."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris para un modelo nuevo; la foto muestra un bisel y esfera azul, y la referencia debe verificarse en el listado. (justo 3600)"
+ },
+ {
+  "fecha": "2026-12-28T21:42:36.895316+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Men's Datejust Oyster Perpetual Watch 41mm Two-Tone",
+  "total": 8800.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/257922044816",
+  "item_id": "v1|257922044816|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41mm acero y oro amarillo (dos tonos)",
+   "referencia": "126333 (probable, no verificable en la foto)",
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "El precio pedido no supera el umbral del 15% sobre el valor estimado, y la foto muestra eslabones sueltos y la cabeza del reloj con caja, por lo que hay que confirmar que el lote esté completo y sea auténtico."
+  },
+  "motivo": "triage: El precio pedido no supera el umbral del 15% sobre el valor estimado, y la foto muestra eslabones sueltos y la cabeza del reloj con caja, por lo que hay que confirmar que el lote esté completo y sea auténtico. (justo 10000)"
+ },
+ {
+  "fecha": "2026-12-28T21:42:36.895316+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX OYSTER PERPETUAL DATE 15200 WHITE ROMAN 34MM STEEL WATCH $5,580.00",
+  "total": 5580.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227682320922",
+  "item_id": "v1|227682320922|0",
+  "referencia": "15200",
+  "mercado": {
+   "n": 15,
+   "p25": 5250,
+   "mediana": 5625
+  },
+  "ratio_mercado": 1.063,
+  "motivo": "precio normal (106 % del cuartil bajo de 15200)"
  }
 ]
