@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T16:36:32.614053+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo 24mm Steel Cartier Serviced W1018255",
-  "total": 3695.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/117579515073",
-  "item_id": "v1|117579515073|0",
-  "referencia": "W1018255",
-  "mercado": {
-   "n": 1,
-   "p25": 3395,
-   "mediana": 3395
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo (acero, cuarzo, esfera plateada con números romanos, correa de cuero negro)",
-   "referencia": "W1018255 (según título; no verificable en la foto)",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de reventa estimado para un Tank Solo de acero usado o reacondicionado; el título menciona 24 mm, pero la referencia y el tamaño no se pueden confirmar en la imagen."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de reventa estimado para un Tank Solo de acero usado o reacondicionado; el título menciona 24 mm, pero la referencia y el tamaño no se pueden confirmar en la imagen. (justo 2300)"
- },
- {
-  "fecha": "2026-12-23T16:36:32.614053+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle Steel Yellow Gold Ladies Watch W25066Z6",
-  "total": 7180.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336957631495",
-  "item_id": "v1|336957631495|0",
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle acero y oro amarillo, cuarzo, esfera plateada con números romanos",
-   "referencia": "W25066Z6",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "El precio pedido de US$7180 está muy por encima de lo que se vende este modelo bicolor de cuarzo en el mercado de segunda mano, incluso en excelente estado."
-  },
-  "motivo": "triage: El precio pedido de US$7180 está muy por encima de lo que se vende este modelo bicolor de cuarzo en el mercado de segunda mano, incluso en excelente estado. (justo 3600)"
- },
- {
   "fecha": "2026-12-23T16:51:32.235570+00:00",
   "marca": "Rolex",
   "titulo": "Men's Rolex Date 34mm SS Model 15000 Serial 7021177 1994 VERY Gently Used",
@@ -11013,5 +10973,39 @@
   },
   "ratio_mercado": 0.81,
   "motivo": "descripcion: not authentic"
+ },
+ {
+  "fecha": "2026-12-28T17:42:22.005462+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II Pepsi 126710BLRO Oyster 2023",
+  "total": 21995.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/377772162763",
+  "item_id": "v1|377772162763|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 18,
+   "p25": 23138,
+   "mediana": 23587
+  },
+  "ratio_mercado": 0.951,
+  "motivo": "precio normal (95 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-28T17:42:22.005462+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex GMT-Master II Batgirl 126710BLNR 40mm Full Set",
+  "total": 18500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880243420205",
+  "item_id": "v1|880243420205|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 64,
+   "p25": 17990,
+   "mediana": 18589
+  },
+  "ratio_mercado": 1.028,
+  "motivo": "precio normal (103 % del cuartil bajo de 126710BLNR)"
  }
 ]
