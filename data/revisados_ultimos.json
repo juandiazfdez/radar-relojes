@@ -1,136 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T21:07:05.685989+00:00",
-  "marca": "Rolex",
-  "titulo": "Presidential Rolex Datejust 6917 Watch 18K Yellow Gold 26mm Anniversary Dail",
-  "total": 5940.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336957980105",
-  "item_id": "v1|336957980105|0",
-  "referencia": "6917",
-  "mercado": {
-   "n": 43,
-   "p25": 3990,
-   "mediana": 4067
-  },
-  "ratio_mercado": 1.489,
-  "motivo": "precio normal (149 % del cuartil bajo de 6917)"
- },
- {
-  "fecha": "2026-12-23T21:07:05.685989+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT II 40mm 126711CHNR RootBeer 2025",
-  "total": 21399.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147741646061",
-  "item_id": "v1|147741646061|0",
-  "referencia": "126711CHNR",
-  "mercado": {
-   "n": 93,
-   "p25": 20250,
-   "mediana": 21499
-  },
-  "ratio_mercado": 1.057,
-  "motivo": "precio normal (106 % del cuartil bajo de 126711CHNR)"
- },
- {
-  "fecha": "2026-12-23T21:07:05.685989+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 44mm 126660 James Cameron 2020",
-  "total": 12499.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147741643612",
-  "item_id": "v1|147741643612|0",
-  "referencia": "126660",
-  "mercado": {
-   "n": 66,
-   "p25": 12750,
-   "mediana": 13945
-  },
-  "ratio_mercado": 0.98,
-  "motivo": "precio normal (98 % del cuartil bajo de 126660)"
- },
- {
-  "fecha": "2026-12-23T21:22:05.942999+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126067 Deepsea Challenge 50mm Titanium Watch",
-  "total": 37150.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307350182915",
-  "item_id": "v1|307350182915|0",
-  "referencia": "126067",
-  "mercado": {
-   "n": 2,
-   "p25": 46420,
-   "mediana": 47460
-  },
-  "triage": {
-   "modelo": "Rolex Sea-Dweller Deepsea 50 mm (acero, bisel cerámico, esfera negra)",
-   "referencia": "126067",
-   "precio_justo_usd": 18000,
-   "interesante": false,
-   "nota": "El título dice titanio y Deepsea Challenge, pero la foto muestra una 126067 de acero; el precio pedido (US$37,150) supera con creces el valor de mercado de ese modelo."
-  },
-  "motivo": "triage: El título dice titanio y Deepsea Challenge, pero la foto muestra una 126067 de acero; el precio pedido (US$37,150) supera con creces el valor de mercado de ese modelo. (justo 18000)"
- },
- {
-  "fecha": "2026-12-23T21:22:05.942999+00:00",
-  "marca": "Cartier",
-  "titulo": "Estate Cartier Francaise Women's Quartz Watch Ref#2384",
-  "total": 5057.47,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198888060033",
-  "item_id": "v1|198888060033|0",
-  "referencia": "2384",
-  "mercado": {
-   "n": 37,
-   "p25": 3884,
-   "mediana": 4395
-  },
-  "ratio_mercado": 1.302,
-  "motivo": "precio normal (130 % del cuartil bajo de 2384)"
- },
- {
-  "fecha": "2026-12-23T21:22:05.942999+00:00",
-  "marca": "Cartier",
-  "titulo": "Estate Cartier Tank Solo Men's Quartz Watch Ref#3169",
-  "total": 3159.97,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206787480087",
-  "item_id": "v1|206787480087|0",
-  "referencia": "3169",
-  "mercado": {
-   "n": 13,
-   "p25": 3170,
-   "mediana": 3265
-  },
-  "ratio_mercado": 0.997,
-  "motivo": "precio normal (100 % del cuartil bajo de 3169)"
- },
- {
-  "fecha": "2026-12-23T21:22:05.942999+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos De Cartier Gold Steel Watch W2SA0033",
-  "total": 10330.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287814137441",
-  "item_id": "v1|287814137441|0",
-  "referencia": "W2SA0033",
-  "mercado": {
-   "n": 1,
-   "p25": 9600,
-   "mediana": 9600
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier bicolor (acero y oro amarillo), esfera plateada con números romanos",
-   "referencia": "W2SA0033 (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Precio pedido de US$10.330 muy por encima del valor de venta cerrada de este modelo de cuarzo bicolor usado (aprox. US$3.500-5.000)."
-  },
-  "motivo": "triage: Precio pedido de US$10.330 muy por encima del valor de venta cerrada de este modelo de cuarzo bicolor usado (aprox. US$3.500-5.000). (justo 4200)"
- },
- {
   "fecha": "2026-12-23T21:22:05.942999+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthere Medium 2 Row 18k Yellow Gold/Steel Ladies 27mm Watch 839490",
@@ -10983,5 +10852,136 @@
    "nota": "Precio pedido de US$4230 con envío, por encima de lo que se vende de forma habitual en el mercado secundario (aprox. US$3500-4300 según estado, caja y papeles). No hay descuento del 15 % o más."
   },
   "motivo": "triage: Precio pedido de US$4230 con envío, por encima de lo que se vende de forma habitual en el mercado secundario (aprox. US$3500-4300 según estado, caja y papeles). No hay descuento del 15 % o más. (justo 3800)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126500LN Cosmograph Daytona Panda 2024 White with Serial Tag Box & Papers",
+  "total": 35920.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377772520575",
+  "item_id": "v1|377772520575|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 23,
+   "p25": 34332,
+   "mediana": 36033
+  },
+  "ratio_mercado": 1.046,
+  "motivo": "precio normal (105 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Submariner 40 mm Black Matte Four Line Feet First Steel Watch 5512",
+  "total": 54500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801093533777",
+  "item_id": "v1|801093533777|0",
+  "referencia": "5512",
+  "mercado": {
+   "n": 11,
+   "p25": 17995,
+   "mediana": 25000
+  },
+  "ratio_mercado": 3.029,
+  "motivo": "precio normal (303 % del cuartil bajo de 5512)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Rolex",
+  "titulo": "1964 Rolex Oyster Perpetual Date 1500 34mm Steel Automatic Cal 1565 Watch Papers",
+  "total": 3399.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840257429348",
+  "item_id": "v1|840257429348|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Date",
+   "referencia": "1500",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Ref. 1500 de acero de 34 mm, años 60, esfera plateada con ventana de fecha; precio pedido ~13 % bajo estimación, sin alcanzar el umbral del 15 %. La correa no es original y la foto no permite verificar esfera, movimiento ni papeles."
+  },
+  "motivo": "triage: Ref. 1500 de acero de 34 mm, años 60, esfera plateada con ventana de fecha; precio pedido ~13 % bajo estimación, sin alcanzar el umbral del 15 %. La correa no es original y la foto no permite verificar esfera, movimiento ni papeles. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo Large Stainless Steel Bracelet 27mm W5200014",
+  "total": 4235.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820536900848",
+  "item_id": "v1|820536900848|0",
+  "referencia": "W5200014",
+  "mercado": {
+   "n": 3,
+   "p25": 3265,
+   "mediana": 3473
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo (acero, brazalete de eslabones, cuarzo)",
+   "referencia": "W5200014",
+   "precio_justo_usd": 3000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4235 supera retail (~US$3.700-3.900) y el mercado secundario de pre-owned (~US$2.800-3.200). El título dice 27 mm, pero la referencia W5200014 corresponde al tamaño grande; hay que verificar medidas y referencia."
+  },
+  "motivo": "triage: Precio pedido de US$4235 supera retail (~US$3.700-3.900) y el mercado secundario de pre-owned (~US$2.800-3.200). El título dice 27 mm, pero la referencia W5200014 corresponde al tamaño grande; hay que verificar medidas y referencia. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Bronze Bucherer Blue 79250BB 43mm Full Collector Set - RARE!",
+  "total": 4385.11,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168954303933",
+  "item_id": "v1|168954303933|0",
+  "referencia": "79250BB",
+  "mercado": {
+   "n": 1,
+   "p25": 5000,
+   "mediana": 5000
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay Bronze 'Bucherer Blue' (43 mm)",
+   "referencia": "79250BB",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$4385 está por encima del valor estimado de venta cerrada para esta variante con caja y papeles; no hay descuento suficiente."
+  },
+  "motivo": "triage: Precio pedido de US$4385 está por encima del valor estimado de venta cerrada para esta variante con caja y papeles; no hay descuento suficiente. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 79360N Black Bay and Black Bay 58 2025 White with Serial Tag Box & Papers",
+  "total": 4711.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377772520248",
+  "item_id": "v1|377772520248|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 65,
+   "p25": 4550,
+   "mediana": 4800
+  },
+  "ratio_mercado": 1.035,
+  "motivo": "precio normal (104 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-28T20:27:22.139645+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 7939A1A0NU Black Bay and Black Bay 58 NEW 202 with Serial Tag Box & Papers",
+  "total": 4752.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/377772502330",
+  "item_id": "v1|377772502330|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 (acero, esfera negra, brazalete Jubilee)",
+   "referencia": "7939A1A0NU (según título; verificar en la pieza)",
+   "precio_justo_usd": 3800,
+   "interesante": false,
+   "nota": "Nuevo con caja y papeles en mercado gris ronda ~US$3.600-4.000; el precio de US$4.752 con envío queda por encima del mercado secundario."
+  },
+  "motivo": "triage: Nuevo con caja y papeles en mercado gris ronda ~US$3.600-4.000; el precio de US$4.752 con envío queda por encima del mercado secundario. (justo 3800)"
  }
 ]
