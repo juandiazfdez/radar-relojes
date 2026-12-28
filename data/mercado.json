@@ -6730,7 +6730,7 @@
   "max": 15445
  },
  "Rolex 116713|usado": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-28",
   "consulta": "Rolex 116713",
   "n": 49,
   "mediana": 15110,
@@ -20625,9 +20625,14 @@
   "max": 4074
  },
  "Tudor M79000B|nuevo": {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-28",
   "consulta": "Tudor M79000B",
-  "n": 0
+  "n": 1,
+  "mediana": 3605,
+  "p25": 3605,
+  "p75": 3605,
+  "min": 3605,
+  "max": 3605
  },
  "Rolex 18338|usado": {
   "fecha": "2026-11-10",
@@ -26507,6 +26512,11 @@
  "Rolex 69166|usado": {
   "fecha": "2026-12-28",
   "consulta": "Rolex 69166",
+  "n": 0
+ },
+ "Rolex 278274GNSO|nuevo": {
+  "fecha": "2026-12-28",
+  "consulta": "Rolex 278274GNSO",
   "n": 0
  }
 }
