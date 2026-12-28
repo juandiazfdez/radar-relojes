@@ -1,29 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T14:51:32.276045+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller 116600 40mm Black Ceramic Stainless Steel SD4K - Watch Only",
-  "total": 10995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257912559173",
-  "item_id": "v1|257912559173|0",
-  "referencia": "116600",
-  "mercado": {
-   "n": 8,
-   "p25": 13958,
-   "mediana": 14096
-  },
-  "ratio_mercado": 0.788,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 10800,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, desgaste visible en brazalete y cristal; sin caja ni papeles"
-  },
-  "ratio_justo": 1.018,
-  "motivo": "precio normal segun revision (102 % del justo 10800)"
- },
- {
   "fecha": "2026-12-23T15:06:31.949169+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Panthere medium women",
@@ -11058,5 +11034,22 @@
    "nota": "Precio pedido muy por encima del valor de venta real de este modelo de segunda mano; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de venta real de este modelo de segunda mano; no es una oportunidad. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-28T11:42:05.677845+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos  987901 two tone 18k  and stainless steel 24mm Quartz 7 jewel",
+  "total": 2500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407459614918",
+  "item_id": "v1|407459614918|0",
+  "triage": {
+   "modelo": "Cartier Santos (Santos Galbée) bicolor acero y oro 18k, cuarzo",
+   "referencia": "987901",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Precio pedido de US$2,500 con envío queda por encima del rango de venta cerrada para esta referencia en estado Good; el título menciona '7 jewel', lo cual no encaja con un cuarzo, así que conviene verificar."
+  },
+  "motivo": "triage: Precio pedido de US$2,500 con envío queda por encima del rango de venta cerrada para esta referencia en estado Good; el título menciona '7 jewel', lo cual no encaja con un cuarzo, así que conviene verificar. (justo 2200)"
  }
 ]
