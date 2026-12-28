@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T05:35:49.630756+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Land-Dweller 40 127334 Full Set 40mm",
-  "total": 23095.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147740835497",
-  "item_id": "v1|147740835497|0",
-  "referencia": "127334",
-  "mercado": {
-   "n": 13,
-   "p25": 26080,
-   "mediana": 28500
-  },
-  "ratio_mercado": 0.886,
-  "motivo": "precio normal (89 % del cuartil bajo de 127334)"
- },
- {
-  "fecha": "2026-12-23T05:50:49.887439+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 44mm Stainless Steel 116660 2017 B&P",
-  "total": 9700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801074182917",
-  "item_id": "v1|801074182917|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 50,
-   "p25": 10325,
-   "mediana": 11997
-  },
-  "ratio_mercado": 0.939,
-  "motivo": "precio normal (94 % del cuartil bajo de 116660)"
- },
- {
-  "fecha": "2026-12-23T06:05:49.991297+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Deepsea James Cameron 136660 D-Blue 44mm 2026 Full Set Box Papers",
-  "total": 15800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840243541021",
-  "item_id": "v1|840243541021|0",
-  "referencia": "136660",
-  "mercado": {
-   "n": 57,
-   "p25": 15095,
-   "mediana": 15997
-  },
-  "ratio_mercado": 1.047,
-  "motivo": "precio normal (105 % del cuartil bajo de 136660)"
- },
- {
-  "fecha": "2026-12-23T07:20:50.599261+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 CARD ROLEX DAYTONA COSMOGRAPH 126500LN PANDA WHITE 40MM OYSTER STEEL WATCH",
-  "total": 37190.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801074415521",
-  "item_id": "v1|801074415521|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 23,
-   "p25": 34332,
-   "mediana": 35890
-  },
-  "ratio_mercado": 1.083,
-  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
- },
- {
   "fecha": "2026-12-23T07:20:50.599261+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX LADIES PRESIDENT DATEJUST 6917 WHITE 18K GOLD DIAMOND LUGS LEATHER WATCH",
@@ -11039,5 +10971,92 @@
   },
   "ratio_mercado": 0.983,
   "motivo": "precio normal (98 % del cuartil bajo de 126231)"
+ },
+ {
+  "fecha": "2026-12-28T02:56:36.266832+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 40mm Stainless Steel Hulk 116610LV No box/No papers",
+  "total": 16000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801090793321",
+  "item_id": "v1|801090793321|0",
+  "referencia": "116610LV",
+  "mercado": {
+   "n": 27,
+   "p25": 19250,
+   "mediana": 20988
+  },
+  "ratio_mercado": 0.831,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 17000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado con desgaste visible: rayones en el brazalete y el cierre, marcas en el bisel; sin caja ni papeles"
+  },
+  "ratio_justo": 0.941,
+  "motivo": "precio normal segun revision (94 % del justo 17000)"
+ },
+ {
+  "fecha": "2026-12-28T02:56:36.266832+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Pasha Skeleton WHPA0018 18K Rose Gold 41mm Full Set Warranty Until 2033",
+  "total": 31999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900203073088",
+  "item_id": "v1|900203073088|0",
+  "referencia": "WHPA0018",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Pasha de Cartier Skeleton 41 mm, oro rosa 18K",
+   "referencia": "WHPA0018",
+   "precio_justo_usd": 29000,
+   "interesante": false,
+   "nota": "Precio pedido de US$32.000 está por encima de la venta típica estimada (~US$29.000) para este modelo con set completo; no hay descuento de al menos 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$32.000 está por encima de la venta típica estimada (~US$29.000) para este modelo con set completo; no hay descuento de al menos 15 %. (justo 29000)"
+ },
+ {
+  "fecha": "2026-12-28T02:56:36.266832+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20mm Quartz Ladies Watch 2403",
+  "total": 15095.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138035479731",
+  "item_id": "v1|138035479731|0",
+  "referencia": "2403",
+  "mercado": {
+   "n": 10,
+   "p25": 6000,
+   "mediana": 9506
+  },
+  "ratio_mercado": 2.516,
+  "motivo": "precio normal (252 % del cuartil bajo de 2403)"
+ },
+ {
+  "fecha": "2026-12-28T02:56:36.266832+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 20mm Quartz Ladies Watch 2300",
+  "total": 5595.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138035478471",
+  "item_id": "v1|138035478471|0",
+  "referencia": "2300",
+  "mercado": {
+   "n": 3,
+   "p25": 3500,
+   "mediana": 4025
+  },
+  "triage": {
+   "modelo": "Cartier Tank Française 20mm cuarzo de dama, acero y oro amarillo",
+   "referencia": "2300",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Precio pedido de US$5595 muy por encima del valor de venta real de este modelo bicolor de cuarzo en condición Good; la referencia 2300 se vende por debajo de US$3000."
+  },
+  "motivo": "triage: Precio pedido de US$5595 muy por encima del valor de venta real de este modelo bicolor de cuarzo en condición Good; la referencia 2300 se vende por debajo de US$3000. (justo 2300)"
  }
 ]
