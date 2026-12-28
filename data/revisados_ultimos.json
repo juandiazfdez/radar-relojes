@@ -1,29 +1,6 @@
 [
  {
   "fecha": "2026-12-23T15:36:32.521149+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu Midsize 36 Steel Yellow Gold Mens Watch W2BB0012 Box Card",
-  "total": 7390.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257912613383",
-  "item_id": "v1|257912613383|0",
-  "referencia": "W2BB0012",
-  "mercado": {
-   "n": 2,
-   "p25": 5900,
-   "mediana": 6700
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu acero y oro amarillo, esfera plateada con números romanos",
-   "referencia": "W2BB0012 (según el título; verificar, el dial indica 'AUTOMATIC')",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado para un Ballon Bleu bicolor de esta referencia, con caja y tarjeta; el dial 'AUTOMATIC' no coincide del todo con el título 36 mm, así que conviene verificar la referencia exacta."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado para un Ballon Bleu bicolor de esta referencia, con caja y tarjeta; el dial 'AUTOMATIC' no coincide del todo con el título 36 mm, así que conviene verificar la referencia exacta. (justo 4200)"
- },
- {
-  "fecha": "2026-12-23T15:36:32.521149+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Pelagos M25600TB-0001 Blue 42mm Titanium Automatic 500m Dive Watch Box",
   "total": 3895.0,
@@ -11038,5 +11015,22 @@
    "nota": "Cuarzo bicolor de tamaño mediano; con base en ventas cerradas de usado en EE. UU., el precio pedido de US$5,200 está muy por encima del valor real. Sin confirmar estado, papeles ni autenticidad solo con la foto."
   },
   "motivo": "triage: Cuarzo bicolor de tamaño mediano; con base en ventas cerradas de usado en EE. UU., el precio pedido de US$5,200 está muy por encima del valor real. Sin confirmar estado, papeles ni autenticidad solo con la foto. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-28T15:12:06.610771+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex Cosmograph Daytona Reverse Panda 126500LN 40mm Full Set",
+  "total": 29900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880243160255",
+  "item_id": "v1|880243160255|0",
+  "referencia": "126500LN",
+  "mercado": {
+   "n": 23,
+   "p25": 34332,
+   "mediana": 36033
+  },
+  "ratio_mercado": 0.871,
+  "motivo": "precio normal (87 % del cuartil bajo de 126500LN)"
  }
 ]
