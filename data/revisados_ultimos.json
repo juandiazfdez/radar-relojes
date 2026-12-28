@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T07:35:50.528100+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono 41mm Reverse Panda | 2023 Full Set | Very Good Condition",
-  "total": 4355.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147740956680",
-  "item_id": "v1|147740956680|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono 41mm 'Reverse Panda' (esfera negra con subesferas blancas), acero",
-   "referencia": "M79363N (probable, no confirmada en la imagen)",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio pedido de 4355 USD supera el valor de reventa estimado (~3700 USD) para un Black Bay Chrono de acero de 2023 con caja y papeles en estado bueno."
-  },
-  "motivo": "triage: Precio pedido de 4355 USD supera el valor de reventa estimado (~3700 USD) para un Black Bay Chrono de acero de 2023 con caja y papeles en estado bueno. (justo 3700)"
- },
- {
-  "fecha": "2026-12-23T09:21:18.285758+00:00",
-  "marca": "Cartier",
-  "titulo": "2961 Cartier Santos Unisex 29mm Medium Two Tone Automatic Watch",
-  "total": 5000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198887060163",
-  "item_id": "v1|198887060163|0",
-  "referencia": "2961",
-  "mercado": {
-   "n": 13,
-   "p25": 5850,
-   "mediana": 6105
-  },
-  "ratio_mercado": 0.855,
-  "motivo": "precio normal (85 % del cuartil bajo de 2961)"
- },
- {
   "fecha": "2026-12-23T10:36:17.945020+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos de Cartier. 40mm. Purple Dial. 3ct Natural Diamonds.",
@@ -11064,5 +11030,39 @@
    "nota": "Imagen pequeña; no se distingue la referencia exacta ni el escudo del cuadrante. Precio cercano al mercado, sin descuento claro del 15 %."
   },
   "motivo": "triage: Imagen pequeña; no se distingue la referencia exacta ni el escudo del cuadrante. Precio cercano al mercado, sin descuento claro del 15 %. (justo 1200)"
+ },
+ {
+  "fecha": "2026-12-28T04:26:50.613856+00:00",
+  "marca": "Rolex",
+  "titulo": "ROLEX mens Datejust 16234 36mm White computer Stainless steel None WATCH",
+  "total": 7265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860270767940",
+  "item_id": "v1|860270767940|0",
+  "referencia": "16234",
+  "mercado": {
+   "n": 39,
+   "p25": 6680,
+   "mediana": 7000
+  },
+  "ratio_mercado": 1.088,
+  "motivo": "precio normal (109 % del cuartil bajo de 16234)"
+ },
+ {
+  "fecha": "2026-12-28T04:26:50.613856+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu Automatic Stainless Steel & Yellow Gold Date Watch W69009Z3 ",
+  "total": 5495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960358644991",
+  "item_id": "v1|960358644991|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 36 mm automático, acero y oro amarillo (esfera plateada, numerales romanos), en caja",
+   "referencia": "W69009Z3 (según el título; la foto parece mostrar solo acero, verificar)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "El precio pedido está cerca del valor de mercado, no 15 % por debajo. La foto muestra brazalete aparentemente de solo acero, no bicolor; confirmar referencia y materiales antes de comprar."
+  },
+  "motivo": "triage: El precio pedido está cerca del valor de mercado, no 15 % por debajo. La foto muestra brazalete aparentemente de solo acero, no bicolor; confirmar referencia y materiales antes de comprar. (justo 5000)"
  }
 ]
