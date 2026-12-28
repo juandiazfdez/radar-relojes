@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T01:37:06.346239+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere de Cartier 18K Solid Gold Watch 27mm",
-  "total": 26515.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820518524724",
-  "item_id": "v1|820518524724|0",
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, oro amarillo 18K, pulsera integrada, cuarzo (aspecto de modelo grande)",
-   "referencia": "1057930 (probable, no verificable en la imagen)",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "Precio pedido de US$26.515 muy por encima de lo que se vende realmente este modelo en oro 18K de cuarzo, en estado Good; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$26.515 muy por encima de lo que se vende realmente este modelo en oro 18K de cuarzo, en estado Good; no es una oportunidad. (justo 15000)"
- },
- {
   "fecha": "2026-12-24T01:52:06.103235+00:00",
   "marca": "Rolex",
   "titulo": "1940’s Rolex Oyster Perpetual Chronometer Bubbleback Ref. 2940 Salmon Copper ",
@@ -10998,5 +10981,22 @@
    "nota": "Modelo nuevo de producción actual; el precio de US$4595 supera ampliamente el retail (~US$3825) y el mercado gris (~US$3000-3300). Condición 'con imperfecciones' no justifica el sobreprecio."
   },
   "motivo": "triage: Modelo nuevo de producción actual; el precio de US$4595 supera ampliamente el retail (~US$3825) y el mercado gris (~US$3000-3300). Condición 'con imperfecciones' no justifica el sobreprecio. (justo 3000)"
+ },
+ {
+  "fecha": "2026-12-28T23:27:37.194960+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 31mm 2017 Red Grape Roman Smooth Oyster 177200",
+  "total": 7295.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198898504113",
+  "item_id": "v1|198898504113|0",
+  "referencia": "177200",
+  "mercado": {
+   "n": 13,
+   "p25": 7290,
+   "mediana": 8499
+  },
+  "ratio_mercado": 1.001,
+  "motivo": "precio normal (100 % del cuartil bajo de 177200)"
  }
 ]
