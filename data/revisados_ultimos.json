@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T16:51:32.235570+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Louis WGTA0010 / 22mm / Rose Gold / Full Set",
-  "total": 13250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/227675019819",
-  "item_id": "v1|227675019819|0",
-  "referencia": "WGTA0010",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Louis (oro rosa, esfera plateada con numerales romanos, cabujón azul en la corona, correa de piel marrón)",
-   "referencia": "WGTA0010 (según el título; la foto no permite confirmar la referencia ni el tamaño exacto)",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un Tank Louis en oro rosa nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportunidad."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un Tank Louis en oro rosa nuevo con caja y papeles; no hay descuento suficiente para considerarlo oportunidad. (justo 10500)"
- },
- {
-  "fecha": "2026-12-23T16:51:32.235570+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Northflag GMT 40mm Stainless Steel M9140G1A0U-0001 Mint Condition",
-  "total": 5449.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128266755571",
-  "item_id": "v1|128266755571|0",
-  "triage": {
-   "modelo": "Tudor Northflag 40mm (acero, esfera negra)",
-   "referencia": "M9140G1A0U-0001 (según el listado)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$5449 muy por encima de retail y del mercado gris de un Northflag nuevo; la foto no confirma el GMT y la referencia del título debe verificarse."
-  },
-  "motivo": "triage: Precio pedido de US$5449 muy por encima de retail y del mercado gris de un Northflag nuevo; la foto no confirma el GMT y la referencia del título debe verificarse. (justo 3300)"
- },
- {
   "fecha": "2026-12-23T17:06:32.121672+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 226627 Yachtmaster 42 Titanium",
@@ -10977,5 +10937,39 @@
    "nota": "Precio pedido de US$7.500 muy por encima del valor de venta real de este modelo bicolor usado en buen estado; la referencia y el año deben verificarse."
   },
   "motivo": "triage: Precio pedido de US$7.500 muy por encima del valor de venta real de este modelo bicolor usado en buen estado; la referencia y el año deben verificarse. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-28T18:42:21.794781+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 40 President 18K Yellow Gold Champagne Baguette Diamond 228238",
+  "total": 58495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840257248228",
+  "item_id": "v1|840257248228|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 33,
+   "p25": 45980,
+   "mediana": 48639
+  },
+  "ratio_mercado": 1.272,
+  "motivo": "precio normal (127 % del cuartil bajo de 228238)"
+ },
+ {
+  "fecha": "2026-12-28T18:42:21.794781+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ronde Solo de Cartier W6700355 2987 29mm Silver Yellow Gold Ladies Watch",
+  "total": 3825.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257921832018",
+  "item_id": "v1|257921832018|0",
+  "referencia": "W6700355",
+  "mercado": {
+   "n": 5,
+   "p25": 4035,
+   "mediana": 4075
+  },
+  "ratio_mercado": 0.948,
+  "motivo": "precio normal (95 % del cuartil bajo de W6700355)"
  }
 ]
