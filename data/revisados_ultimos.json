@@ -1,51 +1,5 @@
 [
  {
-  "fecha": "2026-12-23T23:52:06.488650+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor - M91650-0002 - 1926 - Automatic - Stainless Steel - Mens Watch ~#0562",
-  "total": 1424.98,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/860257394287",
-  "item_id": "v1|860257394287|0",
-  "referencia": "M91650-0002",
-  "mercado": {
-   "n": 3,
-   "p25": 2195,
-   "mediana": 2295
-  },
-  "triage": {
-   "modelo": "Tudor 1926 (automático, esfera negra, brazalete de acero, fecha a las 3)",
-   "referencia": "M91650-0002",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio de US$1425 muy por debajo del mercado para un 1926 nuevo; sospechoso de replica o listado enganoso, verificar autenticidad."
-  },
-  "motivo": "triage: Precio de US$1425 muy por debajo del mercado para un 1926 nuevo; sospechoso de replica o listado enganoso, verificar autenticidad. (justo 2600)"
- },
- {
-  "fecha": "2026-12-24T00:22:05.848126+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo Large Model WSTA0028 — FULL SET — Pristine MINT Condition",
-  "total": 3620.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307350362101",
-  "item_id": "v1|307350362101|0",
-  "referencia": "WSTA0028",
-  "mercado": {
-   "n": 2,
-   "p25": 3540,
-   "mediana": 3648
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo Large (acero, cuarzo, esfera plateada, correa de piel negra)",
-   "referencia": "WSTA0028",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3620 con envío, por encima del rango de venta cerrada (~US$2800-3200) para este modelo de segunda mano con caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$3620 con envío, por encima del rango de venta cerrada (~US$2800-3200) para este modelo de segunda mano con caja y papeles. (justo 3000)"
- },
- {
   "fecha": "2026-12-24T00:22:05.848126+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Watch  Panthere Cougar Diamond Stainless Steel Ladies Round",
@@ -11009,5 +10963,46 @@
    "nota": "Modelo de producción actual; el precio pedido de US$4265 supera el retail y el mercado gris suele estar bastante por debajo."
   },
   "motivo": "triage: Modelo de producción actual; el precio pedido de US$4265 supera el retail y el mercado gris suele estar bastante por debajo. (justo 3500)"
+ },
+ {
+  "fecha": "2026-12-28T22:42:37.329989+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 16610 (WATCH ONLY) PLEASE READ DESCRIPTION",
+  "total": 7998.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407462584123",
+  "item_id": "v1|407462584123|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 71,
+   "p25": 9860,
+   "mediana": 10295
+  },
+  "ratio_mercado": 0.811,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 7200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Caja sin pulir, con piezas no originales (esfera, brazalete, inserto de bisel) y aguja de minutos dañada"
+  },
+  "ratio_justo": 1.111,
+  "motivo": "precio normal segun revision (111 % del justo 7200)"
+ },
+ {
+  "fecha": "2026-12-28T22:42:37.329989+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1938 17J Rolex Wristwatch In 34mm 14K Case ~ Working",
+  "total": 3000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920302628466",
+  "item_id": "v1|920302628466|0",
+  "triage": {
+   "modelo": "Rolex vintage de caja de oro 14K, esfera plateada/champán y pulsera de malla dorada (posible Rolex de los años 30-50, según el título)",
+   "referencia": null,
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "No se ve la referencia ni el calibre, y la pulsera de malla podría no ser original. Con autenticidad y estado sin verificar, US$3000 queda por encima del precio de venta realista."
+  },
+  "motivo": "triage: No se ve la referencia ni el calibre, y la pulsera de malla podría no ser original. Con autenticidad y estado sin verificar, US$3000 queda por encima del precio de venta realista. (justo 2200)"
  }
 ]
