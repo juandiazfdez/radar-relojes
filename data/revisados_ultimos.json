@@ -1,166 +1,5 @@
 [
  {
-  "fecha": "2026-12-25T14:54:07.549073+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 \"2018\" 126334",
-  "total": 14473.54,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336961292498",
-  "item_id": "v1|336961292498|0",
-  "referencia": "126334",
-  "mercado": {
-   "n": 2,
-   "p25": 10083,
-   "mediana": 10087
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 41 (acero y oro blanco, bisel acanalado, esfera plateada, brazalete Jubilee)",
-   "referencia": "126334",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido US$14,474 queda unos 11 % por encima de la venta estimada para esta referencia en estado Good; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido US$14,474 queda unos 11 % por encima de la venta estimada para esta referencia en estado Good; no hay descuento suficiente. (justo 13000)"
- },
- {
-  "fecha": "2026-12-25T15:09:08.591141+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual. 31MM. Mint Green. NEW. 2026. 277200",
-  "total": 8500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/820520696235",
-  "item_id": "v1|820520696235|0",
-  "referencia": "277200",
-  "mercado": {
-   "n": 17,
-   "p25": 9465,
-   "mediana": 11900
-  },
-  "ratio_mercado": 0.898,
-  "motivo": "precio normal (90 % del cuartil bajo de 277200)"
- },
- {
-  "fecha": "2026-12-25T15:24:08.012838+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 1680 Submariner Stainless Steelp Vintage Watch 1970s",
-  "total": 8995.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960350284587",
-  "item_id": "v1|960350284587|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date (ref. 1680), años 1970",
-   "referencia": "1680",
-   "precio_justo_usd": 11500,
-   "interesante": true,
-   "nota": "Precio ~22% bajo el valor de mercado para un 1680 en estado Good; verificar originalidad de esfera, bisel y manecillas, y el servicio previo."
-  },
-  "referencia": "1680",
-  "mercado": {
-   "n": 43,
-   "p25": 13900,
-   "mediana": 16400
-  },
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 9200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Desgastado: caja pulida, inserto de bisel gastado, acrílico dañado, brazalete posterior y estirado"
-  },
-  "ratio_justo": 0.978,
-  "motivo": "precio normal segun revision (98 % del justo 9200)"
- },
- {
-  "fecha": "2026-12-25T15:39:07.917522+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Française two tone automatic date roman numeral steel bracelet",
-  "total": 5200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206788937313",
-  "item_id": "v1|206788937313|0",
-  "triage": {
-   "modelo": "Cartier Tank Française bicolor (acero y oro amarillo), esfera plateada con números romanos y fecha",
-   "referencia": "Probablemente W51012Q4 (cuarzo, tamaño mediano); no verificable en la imagen y el título dice automático",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de venta cerrada de un Tank Française bicolor usado; el título menciona automático, pero el modelo habitual es de cuarzo, lo que reduce aún más el valor."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de venta cerrada de un Tank Française bicolor usado; el título menciona automático, pero el modelo habitual es de cuarzo, lo que reduce aún más el valor. (justo 3500)"
- },
- {
-  "fecha": "2026-12-25T15:54:08.807922+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Anglaise XLW5310008",
-  "total": 4200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206790745594",
-  "item_id": "v1|206790745594|0",
-  "triage": {
-   "modelo": "Cartier Tank Anglaise XL (acero, esfera plateada, numerales romanos)",
-   "referencia": "W5310008",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado de reventa para esta referencia en estado Good; no hay descuento claro del 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado de reventa para esta referencia en estado Good; no hay descuento claro del 15 %. (justo 3600)"
- },
- {
-  "fecha": "2026-12-25T16:24:08.472989+00:00",
-  "marca": "Rolex",
-  "titulo": "VINTAGE 1946 ROLEX OYSTER \"ARMY\" Reference  3139 STAINLESS STEEL Military Watch",
-  "total": 7033.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920292294674",
-  "item_id": "v1|920292294674|0",
-  "triage": {
-   "modelo": "No identificable como Rolex; la foto muestra un reloj de caja cojín con esfera negra y numerales romanos, con correa NATO",
-   "referencia": null,
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "La foto no muestra un Rolex y el listado afirma una referencia 3139 de 1946 que no encaja con la imagen. Posible listado engañoso; no lo compraría sin verificar el movimiento y la caja reales."
-  },
-  "motivo": "triage: La foto no muestra un Rolex y el listado afirma una referencia 3139 de 1946 que no encaja con la imagen. Posible listado engañoso; no lo compraría sin verificar el movimiento y la caja reales. (justo 6500)"
- },
- {
-  "fecha": "2026-12-25T16:24:08.472989+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1945 Rolex BubbleBack Oyster Perpetual Chronometer Men's Watch Ref.2940",
-  "total": 5033.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920292294678",
-  "item_id": "v1|920292294678|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Chronometer BubbleBack (años 1940)",
-   "referencia": "2940",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Referencia bubble-back de 1945 en estado Good; el precio pedido supera el valor estimado, y la esfera y la pulsera en la foto no confirman originalidad."
-  },
-  "motivo": "triage: Referencia bubble-back de 1945 en estado Good; el precio pedido supera el valor estimado, y la esfera y la pulsera en la foto no confirman originalidad. (justo 4200)"
- },
- {
-  "fecha": "2026-12-25T16:24:08.472989+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1953 Rolex Big Bubble Back Perpetual Chronometer Ref 6284 Stainless",
-  "total": 5028.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920292294683",
-  "item_id": "v1|920292294683|0",
-  "referencia": "6284",
-  "mercado": {
-   "n": 3,
-   "p25": 4245,
-   "mediana": 4995
-  },
-  "triage": {
-   "modelo": "Rolex Big Bubble Back (Oyster, década de 1950)",
-   "referencia": "6284",
-   "precio_justo_usd": 5200,
-   "interesante": false,
-   "nota": "Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido en línea con el mercado para un 6284 en estado Good sin caja ni papeles; no hay descuento claro de al menos 15 %. (justo 5200)"
- },
- {
   "fecha": "2026-12-25T16:54:08.237462+00:00",
   "marca": "Rolex",
   "titulo": "ROLEX 31MM Midsize Datejust 68273 MOP Diamond Oyster 31MM Circa 1986",
@@ -10837,5 +10676,147 @@
   },
   "ratio_mercado": 0.97,
   "motivo": "precio normal (97 % del cuartil bajo de 226658)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 PAPERS Rolex Submariner Date 41mm Black Ceramic Watch 126610LN BOX",
+  "total": 13199.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168956380947",
+  "item_id": "v1|168956380947|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 77,
+   "p25": 14200,
+   "mediana": 14755
+  },
+  "ratio_mercado": 0.93,
+  "motivo": "precio normal (93 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "2018 PAPERS Rolex Sea-Dweller Black Red Letters Stainless Steel 43mm 126600 BOX",
+  "total": 11499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168956379184",
+  "item_id": "v1|168956379184|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 61,
+   "p25": 12625,
+   "mediana": 13856
+  },
+  "ratio_mercado": 0.911,
+  "motivo": "precio normal (91 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 PAPERS Rolex Submariner No Date Ceramic Stainless Steel 41mm 124060 BOX",
+  "total": 12399.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168956378211",
+  "item_id": "v1|168956378211|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 59,
+   "p25": 13590,
+   "mediana": 13958
+  },
+  "ratio_mercado": 0.912,
+  "motivo": "precio normal (91 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day Date 36 18238 White Roman Yellow Gold on President",
+  "total": 19800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267885570176",
+  "item_id": "v1|267885570176|0",
+  "referencia": "18238",
+  "mercado": {
+   "n": 30,
+   "p25": 15767,
+   "mediana": 20490
+  },
+  "ratio_mercado": 1.256,
+  "motivo": "precio normal (126 % del cuartil bajo de 18238)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "2019 Rolex Yacht-Master 126622 Rhodium Stainless Steel",
+  "total": 13800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257923535626",
+  "item_id": "v1|257923535626|0",
+  "referencia": "126622",
+  "mercado": {
+   "n": 26,
+   "p25": 14637,
+   "mediana": 15141
+  },
+  "ratio_mercado": 0.943,
+  "motivo": "precio normal (94 % del cuartil bajo de 126622)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "2014 PAPERS Rolex Explorer II Stainless Steel Black Orange 42mm Watch 216570 BOX",
+  "total": 9499.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168956374842",
+  "item_id": "v1|168956374842|0",
+  "referencia": "216570",
+  "mercado": {
+   "n": 4,
+   "p25": 9100,
+   "mediana": 9222
+  },
+  "triage": {
+   "modelo": "Rolex Explorer II 42 mm acero, esfera negra con manecilla naranja",
+   "referencia": "216570",
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "Referencia 216570 (2011-2021) con caja y papeles; el precio pedido queda solo unos 5 % bajo el valor de venta estimado, sin descuento suficiente."
+  },
+  "motivo": "triage: Referencia 216570 (2011-2021) con caja y papeles; el precio pedido queda solo unos 5 % bajo el valor de venta estimado, sin descuento suficiente. (justo 10000)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air King 34 14000 Black Index Steel Oyster Mens Watch Papers",
+  "total": 5725.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267885568039",
+  "item_id": "v1|267885568039|0",
+  "referencia": "14000",
+  "mercado": {
+   "n": 24,
+   "p25": 4778,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.198,
+  "motivo": "precio normal (120 % del cuartil bajo de 14000)"
+ },
+ {
+  "fecha": "2026-12-29T19:58:21.361403+00:00",
+  "marca": "Rolex",
+  "titulo": "Brand New 2026 Rolex 228235 Olive Green Day Date President Rose Gold Never Worn",
+  "total": 80600.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/880246337681",
+  "item_id": "v1|880246337681|0",
+  "referencia": "228235",
+  "mercado": {
+   "n": 27,
+   "p25": 60845,
+   "mediana": 64385
+  },
+  "ratio_mercado": 1.325,
+  "motivo": "precio normal (132 % del cuartil bajo de 228235)"
  }
 ]
