@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-24T17:07:59.747759+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master 42 Titanium Watch 226627",
-  "total": 26500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/407454779788",
-  "item_id": "v1|407454779788|0",
-  "referencia": "226627",
-  "mercado": {
-   "n": 15,
-   "p25": 23750,
-   "mediana": 26019
-  },
-  "ratio_mercado": 1.116,
-  "motivo": "precio normal (112 % del cuartil bajo de 226627)"
- },
- {
-  "fecha": "2026-12-24T17:07:59.747759+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Root Beer 126711 40mm Everose Gold & Steel – 2022 Full Set",
   "total": 21500.0,
   "condicion": "Pre-owned - Good",
@@ -11003,5 +10986,22 @@
   },
   "ratio_mercado": 0.909,
   "motivo": "precio normal (91 % del cuartil bajo de 126331)"
+ },
+ {
+  "fecha": "2026-12-29T09:28:05.503194+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos 25610TNL-0001 Matte Black Titanium 42mm Automatic LHD Watch",
+  "total": 4131.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/860274110985",
+  "item_id": "v1|860274110985|0",
+  "triage": {
+   "modelo": "Tudor Pelagos (titanio, bisel negro, LHD)",
+   "referencia": "25610TNL",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "La foto muestra un bisel azul y caja de acero, que no coincide con el titanio negro del título. El precio pedido de US$4131 queda por encima del valor de venta real de esta referencia usada en buen estado."
+  },
+  "motivo": "triage: La foto muestra un bisel azul y caja de acero, que no coincide con el titanio negro del título. El precio pedido de US$4131 queda por encima del valor de venta real de esta referencia usada en buen estado. (justo 3600)"
  }
 ]
