@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T18:38:01.479764+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Normale 18k Yellow Gold Quartz 20x38mm Small 82710553 *2026 Service",
-  "total": 8499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267881522862",
-  "item_id": "v1|267881522862|0",
-  "triage": {
-   "modelo": "Cartier Tank (Normale/Louis, caja pequeña de oro amarillo 18k, cuarzo, esfera blanca con números romanos, correa de cocodrilo negra)",
-   "referencia": "null",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "La referencia del título (82710553) y la medida 20x38 mm no cuadran bien con un Tank Normale; hay que verificarlo. Aun así, un Tank de oro 18k pequeño, de cuarzo, usado y en buen estado se vende en torno a US$4.500-5.500, así que US$8.499 está muy por encima."
-  },
-  "motivo": "triage: La referencia del título (82710553) y la medida 20x38 mm no cuadran bien con un Tank Normale; hay que verificarlo. Aun así, un Tank de oro 18k pequeño, de cuarzo, usado y en buen estado se vende en torno a US$4.500-5.500, así que US$8.499 está muy por encima. (justo 5000)"
- },
- {
-  "fecha": "2026-12-24T18:53:01.412549+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage 1988 Rolex Lady Datejust 69163 Two-Tone Champagne Tapestry Auto 26mm",
-  "total": 9299.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128268383650",
-  "item_id": "v1|128268383650|0",
-  "referencia": "69163",
-  "mercado": {
-   "n": 8,
-   "p25": 5445,
-   "mediana": 5770
-  },
-  "ratio_mercado": 1.708,
-  "motivo": "precio normal (171 % del cuartil bajo de 69163)"
- },
- {
   "fecha": "2026-12-24T18:53:01.412549+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date Two-Tone Blue – Ref. 16613T –2004-2005, 40mm size = 7.75",
@@ -10976,5 +10942,39 @@
   },
   "ratio_mercado": 0.905,
   "motivo": "precio normal (91 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-29T17:13:21.186683+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex DateJust Ladies 179160 White Roman 26mm",
+  "total": 7000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237284841599",
+  "item_id": "v1|237284841599|0",
+  "referencia": "179160",
+  "mercado": {
+   "n": 24,
+   "p25": 6500,
+   "mediana": 6950
+  },
+  "ratio_mercado": 1.077,
+  "motivo": "precio normal (108 % del cuartil bajo de 179160)"
+ },
+ {
+  "fecha": "2026-12-29T17:13:21.186683+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Jubilee 36mm Vintage and Beautiful year 1990 ref 16220",
+  "total": 6074.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147748737579",
+  "item_id": "v1|147748737579|0",
+  "referencia": "16220",
+  "mercado": {
+   "n": 35,
+   "p25": 6000,
+   "mediana": 6855
+  },
+  "ratio_mercado": 1.012,
+  "motivo": "precio normal (101 % del cuartil bajo de 16220)"
  }
 ]
