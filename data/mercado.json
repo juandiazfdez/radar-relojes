@@ -1400,13 +1400,13 @@
   "max": 4510
  },
  "Rolex 16030|usado": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "consulta": "Rolex 16030",
-  "n": 3,
-  "mediana": 710,
-  "p25": 660,
+  "n": 2,
+  "mediana": 2333,
+  "p25": 710,
   "p75": 3956,
-  "min": 660,
+  "min": 710,
   "max": 3956
  },
  "Rolex 1603|usado": {
@@ -24615,14 +24615,14 @@
   "max": 19233
  },
  "Rolex 6569|usado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-29",
   "consulta": "Rolex 6569",
-  "n": 4,
-  "mediana": 4204,
-  "p25": 4000,
-  "p75": 16575,
+  "n": 3,
+  "mediana": 3956,
+  "p25": 3395,
+  "p75": 6499,
   "min": 3395,
-  "max": 16575
+  "max": 6499
  },
  "Cartier 1720|usado": {
   "fecha": "2026-12-08",
@@ -26547,6 +26547,11 @@
  "Cartier W1003153|usado": {
   "fecha": "2026-12-29",
   "consulta": "Cartier W1003153",
+  "n": 0
+ },
+ "Rolex 278243CSO|nuevo": {
+  "fecha": "2026-12-29",
+  "consulta": "Rolex 278243CSO",
   "n": 0
  }
 }
