@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-24T02:22:32.730214+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Medium wssa0029 full set 8/2026 Excellent Condition",
-  "total": 7250.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336956515523",
-  "item_id": "v1|336956515523|0",
-  "referencia": "WSSA0029",
-  "mercado": {
-   "n": 8,
-   "p25": 7350,
-   "mediana": 7472
-  },
-  "ratio_mercado": 0.986,
-  "motivo": "precio normal (99 % del cuartil bajo de WSSA0029)"
- },
- {
-  "fecha": "2026-12-24T02:22:32.730214+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor 1926 91550 39mm White Dial, 2022 Unworn, in Original Packaging, Full Set",
-  "total": 2185.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307350498957",
-  "item_id": "v1|307350498957|0",
-  "referencia": "91550",
-  "mercado": {
-   "n": 2,
-   "p25": 2295,
-   "mediana": 2428
-  },
-  "triage": {
-   "modelo": "Tudor 1926 39 mm, esfera blanca, brazalete de acero",
-   "referencia": "91550 (según el listado; no verificable en la imagen)",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio pedido solo ~9 % bajo la estimación de venta real de un 1926 nuevo con caja y papeles de 2022; no llega al umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido solo ~9 % bajo la estimación de venta real de un 1926 nuevo con caja y papeles de 2022; no llega al umbral del 15 %. (justo 2400)"
- },
- {
-  "fecha": "2026-12-24T02:22:32.730214+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay GMT Pepsi Opaline White NEW 2026 M79830RB",
   "total": 4599.95,
@@ -10998,5 +10958,39 @@
    "nota": "Precio dentro del rango de mercado para un Oyster de acero de los años 40 sin caja ni papeles. Faltan pruebas de autenticidad de la esfera y del servicio; el descuento no llega al 15 %."
   },
   "motivo": "triage: Precio dentro del rango de mercado para un Oyster de acero de los años 40 sin caja ni papeles. Faltan pruebas de autenticidad de la esfera y del servicio; el descuento no llega al 15 %. (justo 5200)"
+ },
+ {
+  "fecha": "2026-12-29T00:12:37.242473+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex GMT-Master II Pepsi 126710BLRO 40MM Black Oyster Steel Box Paper",
+  "total": 23000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880244143865",
+  "item_id": "v1|880244143865|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 18,
+   "p25": 23060,
+   "mediana": 23485
+  },
+  "ratio_mercado": 0.997,
+  "motivo": "precio normal (100 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-29T00:12:37.242473+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor Black Bay 79210CNU 41MM Black Ceramic Box Paper",
+  "total": 4500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/138037396923",
+  "item_id": "v1|138037396923|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Ceramic (la foto muestra una caja negra tipo PVD con correa de cuero, no cerámica visible)",
+   "referencia": "79210CNU (según título, no verificable en la foto)",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título."
+  },
+  "motivo": "triage: Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título. (justo 3900)"
  }
 ]
