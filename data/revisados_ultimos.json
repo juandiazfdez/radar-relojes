@@ -1,63 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T17:07:59.747759+00:00",
-  "marca": "Tudor",
-  "titulo": "2025 Tudor Pelagos 39 39mm Titanium M25407N-0001",
-  "total": 4299.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168946603933",
-  "item_id": "v1|168946603933|0",
-  "referencia": "M25407N-0001",
-  "mercado": {
-   "n": 5,
-   "p25": 4590,
-   "mediana": 4699
-  },
-  "ratio_mercado": 0.937,
-  "motivo": "precio normal (94 % del cuartil bajo de M25407N-0001)"
- },
- {
-  "fecha": "2026-12-24T17:23:00.488098+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36mm Stainless Steel Oyster Watch 16200",
-  "total": 4450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117580678744",
-  "item_id": "v1|117580678744|0",
-  "referencia": "16200",
-  "mercado": {
-   "n": 34,
-   "p25": 7000,
-   "mediana": 7481
-  },
-  "ratio_mercado": 0.636,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 4300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Uso notable: rayones en cuernos y brazalete, esfera con pátina, cristal y ciclops con aspecto dudoso, caja pulida"
-  },
-  "ratio_justo": 1.035,
-  "motivo": "precio normal segun revision (103 % del justo 4300)"
- },
- {
-  "fecha": "2026-12-24T17:23:00.488098+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Yellow Gold GMT Master 1675 Watch 1970s",
-  "total": 22150.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960347331092",
-  "item_id": "v1|960347331092|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master 18K oro amarillo (cuerpo y bisel dorados, esfera marrón)",
-   "referencia": "1675 (posible 1675/8)",
-   "precio_justo_usd": 35000,
-   "interesante": false,
-   "nota": "La foto muestra solo la cabeza del reloj, sin corona, brazalete ni movimiento visibles; la esfera podría ser repintada. Con verificación de autenticidad y originalidad sería una oportunidad, pero sin ella no es concluyente."
-  },
-  "motivo": "triage: La foto muestra solo la cabeza del reloj, sin corona, brazalete ni movimiento visibles; la esfera podría ser repintada. Con verificación de autenticidad y originalidad sería una oportunidad, pero sin ella no es concluyente. (justo 35000)"
- },
- {
   "fecha": "2026-12-24T17:23:00.488098+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Stainless Steel 1680 Submariner Vintage Watch 1970s",
@@ -10997,5 +10939,56 @@
   },
   "ratio_mercado": 0.955,
   "motivo": "precio normal (96 % del cuartil bajo de 126613LN)"
+ },
+ {
+  "fecha": "2026-12-29T15:13:21.029959+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air King 34 14000 Vintage Silver Index Steel Oyster Automatic Mens Watch",
+  "total": 5025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257923235836",
+  "item_id": "v1|257923235836|0",
+  "referencia": "14000",
+  "mercado": {
+   "n": 24,
+   "p25": 4778,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.052,
+  "motivo": "precio normal (105 % del cuartil bajo de 14000)"
+ },
+ {
+  "fecha": "2026-12-29T15:13:21.029959+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master 40 16622 Silver Steel Oyster Automatic Mens Watch Card",
+  "total": 10725.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257923235600",
+  "item_id": "v1|257923235600|0",
+  "referencia": "16622",
+  "mercado": {
+   "n": 26,
+   "p25": 10389,
+   "mediana": 11324
+  },
+  "ratio_mercado": 1.032,
+  "motivo": "precio normal (103 % del cuartil bajo de 16622)"
+ },
+ {
+  "fecha": "2026-12-29T15:13:21.029959+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos 40mm Stainless Steel VS1 Diamond Set",
+  "total": 10000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198899810181",
+  "item_id": "v1|198899810181|0",
+  "triage": {
+   "modelo": "Cartier Santos (40 mm, acero, bisel con diamantes, esfera engastada según el listado)",
+   "referencia": null,
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "No puedo confirmar la referencia exacta ni la pureza de los diamantes (VS1) desde la foto; el precio está solo ~9 % por debajo de la estimación conservadora, por debajo del umbral del 15 %, y conviene verificar autenticidad y diamantes antes de comprar."
+  },
+  "motivo": "triage: No puedo confirmar la referencia exacta ni la pureza de los diamantes (VS1) desde la foto; el precio está solo ~9 % por debajo de la estimación conservadora, por debajo del umbral del 15 %, y conviene verificar autenticidad y diamantes antes de comprar. (justo 11000)"
  }
 ]
