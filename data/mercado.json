@@ -635,11 +635,11 @@
   "max": 5200
  },
  "Cartier 2656|usado": {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-29",
   "consulta": "Cartier 2656",
   "n": 26,
-  "mediana": 5997,
-  "p25": 5325,
+  "mediana": 6000,
+  "p25": 5400,
   "p75": 6795,
   "min": 3999,
   "max": 9590
@@ -1535,14 +1535,14 @@
   "max": 17710
  },
  "Rolex 16570|usado": {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-29",
   "consulta": "Rolex 16570",
-  "n": 36,
+  "n": 37,
   "mediana": 8990,
   "p25": 8395,
-  "p75": 9120,
+  "p75": 9165,
   "min": 7999,
-  "max": 9700
+  "max": 9885
  },
  "Rolex 16570T|usado": {
   "fecha": "2026-10-20",
@@ -26578,5 +26578,25 @@
   "fecha": "2026-12-29",
   "consulta": "Cartier WJ300250",
   "n": 0
+ },
+ "Cartier W2009451|usado": {
+  "fecha": "2026-12-29",
+  "consulta": "Cartier W2009451",
+  "n": 2,
+  "mediana": 8725,
+  "p25": 8200,
+  "p75": 9250,
+  "min": 8200,
+  "max": 9250
+ },
+ "Cartier 2741|usado": {
+  "fecha": "2026-12-29",
+  "consulta": "Cartier 2741",
+  "n": 2,
+  "mediana": 30000,
+  "p25": 29990,
+  "p75": 30010,
+  "min": 29990,
+  "max": 30010
  }
 }
