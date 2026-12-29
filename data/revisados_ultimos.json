@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T06:52:32.304514+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 41mm Black Dial/Bezel Stainless Steel Watch w/ Papers",
-  "total": 12500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880232333326",
-  "item_id": "v1|880232333326|0",
-  "triage": {
-   "modelo": "Rolex Submariner No-Date 41mm (acero, bisel cerámica negra)",
-   "referencia": "124060",
-   "precio_justo_usd": 10500,
-   "interesante": false,
-   "nota": "Precio pedido de US$12,500 está por encima del valor de venta cerrada estimado para esta referencia en estado Good con papeles; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$12,500 está por encima del valor de venta cerrada estimado para esta referencia en estado Good con papeles; no hay descuento. (justo 10500)"
- },
- {
   "fecha": "2026-12-24T07:07:31.648998+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Skeleton WHSA0009 Large Mens Watch",
@@ -10986,5 +10969,22 @@
    "nota": "Precio cercano al mercado para un 2023 usado en estado Good; la caja visible ayuda, pero el descuento es menor al 15 %."
   },
   "motivo": "triage: Precio cercano al mercado para un 2023 usado en estado Good; la caja visible ayuda, pero el descuento es menor al 15 %. (justo 3700)"
+ },
+ {
+  "fecha": "2026-12-29T02:12:37.238647+00:00",
+  "marca": "Rolex",
+  "titulo": "*Excellent* 2022 Rolex Datejust 36mm Mint Green Fluted Jubilee Watch 126234 B&P",
+  "total": 13445.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840258011554",
+  "item_id": "v1|840258011554|0",
+  "referencia": "126234",
+  "mercado": {
+   "n": 37,
+   "p25": 12500,
+   "mediana": 13799
+  },
+  "ratio_mercado": 1.076,
+  "motivo": "precio normal (108 % del cuartil bajo de 126234)"
  }
 ]
