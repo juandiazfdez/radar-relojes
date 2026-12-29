@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-24T17:23:00.488098+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Tank Louis XL 40x32mm W1560017 18K Rose Gold Men's Watch",
-  "total": 15544.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960347315412",
-  "item_id": "v1|960347315412|0",
-  "referencia": "W1560017",
-  "mercado": {
-   "n": 4,
-   "p25": 13199,
-   "mediana": 13548
-  },
-  "triage": {
-   "modelo": "Cartier Tank Louis Cartier XL 40x32 mm, oro rosa 18K, esfera plateada con numerales romanos, correa de cocodrilo gris",
-   "referencia": "W1560017",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "Precio pedido por debajo del valor estimado, pero el descuento es menor al 15 %. Estado 'Good' y falta confirmar caja y papeles."
-  },
-  "motivo": "triage: Precio pedido por debajo del valor estimado, pero el descuento es menor al 15 %. Estado 'Good' y falta confirmar caja y papeles. (justo 16500)"
- },
- {
-  "fecha": "2026-12-24T17:23:00.488098+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Ballon Bleu 28mm W6900256 18K Rose Gold Women's Watch",
   "total": 7695.0,
   "condicion": "Pre-owned - Good",
@@ -10996,5 +10973,22 @@
   },
   "ratio_mercado": 1.029,
   "motivo": "precio normal (103 % del cuartil bajo de W2BB0002)"
+ },
+ {
+  "fecha": "2026-12-29T15:58:21.399538+00:00",
+  "marca": "Rolex",
+  "titulo": "Ladies Rolex Date 26mm CHAMPAGNE 18K Yellow Gold Steel JUBILEE Fluted 69173",
+  "total": 4778.31,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960364257224",
+  "item_id": "v1|960364257224|0",
+  "referencia": "69173",
+  "mercado": {
+   "n": 28,
+   "p25": 4195,
+   "mediana": 4720
+  },
+  "ratio_mercado": 1.139,
+  "motivo": "precio normal (114 % del cuartil bajo de 69173)"
  }
 ]
