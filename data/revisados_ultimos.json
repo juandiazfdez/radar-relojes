@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T02:52:31.552371+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 26mm Oyster Perpetual 6719 Two Tone 14K Gold Stainless Ladies Watch",
-  "total": 3600.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168945442701",
-  "item_id": "v1|168945442701|0",
-  "referencia": "6719",
-  "mercado": {
-   "n": 15,
-   "p25": 3990,
-   "mediana": 6120
-  },
-  "ratio_mercado": 0.902,
-  "motivo": "precio normal (90 % del cuartil bajo de 6719)"
- },
- {
-  "fecha": "2026-12-24T02:52:31.552371+00:00",
-  "marca": "Rolex",
-  "titulo": "Unworn 2019 NOS Rolex GMT-Master II 40mm Oystersteel 116710LN B&P and Stickers",
-  "total": 15995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820518749401",
-  "item_id": "v1|820518749401|0",
-  "referencia": "116710LN",
-  "mercado": {
-   "n": 42,
-   "p25": 13750,
-   "mediana": 14824
-  },
-  "ratio_mercado": 1.163,
-  "motivo": "precio normal (116 % del cuartil bajo de 116710LN)"
- },
- {
   "fecha": "2026-12-24T03:07:31.803339+00:00",
   "marca": "Rolex",
   "titulo": "Rolex \"Precision\" Elegant Dress Watch ca 1950 Rose Gold And Steel",
@@ -10992,5 +10958,45 @@
    "nota": "Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%."
   },
   "motivo": "triage: Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%. (justo 4600)"
+ },
+ {
+  "fecha": "2026-12-29T00:42:36.862566+00:00",
+  "marca": "Tudor",
+  "titulo": "New Tudor 1926 Automatic White Opaline Gold Dial, 36mm,  91450 Excellent Conditi",
+  "total": 1755.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287822224882",
+  "item_id": "v1|287822224882|0",
+  "referencia": "91450",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Tudor 1926 Automatic (acero, esfera blanca opalina, 36 mm)",
+   "referencia": "91450",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio ~33% bajo un valor de mercado gris de ~2.600 USD, pero el listado es contradictorio (dice 'New' y 'Pre-owned'; 'Gold Dial' no coincide con la esfera blanca) y el descuento tan grande sugiere replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo."
+  },
+  "motivo": "triage: Precio ~33% bajo un valor de mercado gris de ~2.600 USD, pero el listado es contradictorio (dice 'New' y 'Pre-owned'; 'Gold Dial' no coincide con la esfera blanca) y el descuento tan grande sugiere replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-29T00:42:36.862566+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay 58 39mm",
+  "total": 3100.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820537695400",
+  "item_id": "v1|820537695400|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 Navy Blue 39mm",
+   "referencia": "M79030B-0001",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio cercano al valor de mercado para esta referencia en estado Good; sin margen de 15 % y sin confirmar caja y papeles."
+  },
+  "motivo": "triage: Precio cercano al valor de mercado para esta referencia en estado Good; sin margen de 15 % y sin confirmar caja y papeles. (justo 3200)"
  }
 ]
