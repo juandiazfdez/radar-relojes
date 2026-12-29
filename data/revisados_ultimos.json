@@ -1,621 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T22:23:14.592479+00:00",
-  "marca": "Rolex",
-  "titulo": "1970s Ladies' Rolex Cellini 18K Yellow Gold watch w/Diamonds,Rubies Ref.6621",
-  "total": 14800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327525045261",
-  "item_id": "v1|327525045261|0",
-  "referencia": "6621",
-  "mercado": {
-   "n": 12,
-   "p25": 6899,
-   "mediana": 8780
-  },
-  "ratio_mercado": 2.145,
-  "motivo": "precio normal (215 % del cuartil bajo de 6621)"
- },
- {
-  "fecha": "2026-12-24T22:23:14.592479+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise 18K Gold & SS Medium Ladies Watch Ref 2465 W51012Q4 B&P’s",
-  "total": 4995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801080028354",
-  "item_id": "v1|801080028354|0",
-  "referencia": "2465",
-  "mercado": {
-   "n": 26,
-   "p25": 3625,
-   "mediana": 4244
-  },
-  "ratio_mercado": 1.378,
-  "motivo": "precio normal (138 % del cuartil bajo de 2465)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Gent's Watch 16610 Submariner | Silver/Black | 7\"",
-  "total": 9519.98,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206789511010",
-  "item_id": "v1|206789511010|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 74,
-   "p25": 9875,
-   "mediana": 10320
-  },
-  "ratio_mercado": 0.964,
-  "motivo": "precio normal (96 % del cuartil bajo de 16610)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36, 116200, White Arabic Dial, Super Jubilee Bracelet FULL SET ",
-  "total": 6675.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820521807783",
-  "item_id": "v1|820521807783|0",
-  "referencia": "116200",
-  "mercado": {
-   "n": 56,
-   "p25": 8000,
-   "mediana": 8679
-  },
-  "ratio_mercado": 0.834,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 6000,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, caja pulida con desgaste en bisel y brazalete; con caja interior y exterior, sin papeles"
-  },
-  "ratio_justo": 1.113,
-  "motivo": "precio normal segun revision (111 % del justo 6000)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Medium W20106X8",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198890211061",
-  "item_id": "v1|198890211061|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 (talla mediana)",
-   "referencia": "W20106X8",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Caja cuadrada de acero con numerales romanos y correa de piel negra. El precio pedido de US$4,500 queda por encima del valor de venta estimado, no por debajo."
-  },
-  "motivo": "triage: Caja cuadrada de acero con numerales romanos y correa de piel negra. El precio pedido de US$4,500 queda por encima del valor de venta estimado, no por debajo. (justo 3800)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Medium W20106X8",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198890210763",
-  "item_id": "v1|198890210763|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 Medium (acero, cuarzo, esfera plateada con números romanos, correa de piel negra)",
-   "referencia": "W20106X8",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "El precio pedido de US$4500 está unos 29 % por encima de lo que este modelo de acero suele venderse usado en EE. UU. No hay señales de pieza ni replica en el listado, pero el precio no es atractivo."
-  },
-  "motivo": "triage: El precio pedido de US$4500 está unos 29 % por encima de lo que este modelo de acero suele venderse usado en EE. UU. No hay señales de pieza ni replica en el listado, pero el precio no es atractivo. (justo 3500)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Dumont Large ADLC Steel Mens Watch WSSA0039 Box Card",
-  "total": 8860.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257915042280",
-  "item_id": "v1|257915042280|0",
-  "referencia": "WSSA0039",
-  "mercado": {
-   "n": 8,
-   "p25": 7838,
-   "mediana": 8002
-  },
-  "ratio_mercado": 1.13,
-  "motivo": "precio normal (113 % del cuartil bajo de WSSA0039)"
- },
- {
-  "fecha": "2026-12-24T22:38:14.475205+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33 Steel Yellow Gold Ladies Watch W2BB0002 Box Card",
-  "total": 7500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940192601426",
-  "item_id": "v1|940192601426|0",
-  "referencia": "W2BB0002",
-  "mercado": {
-   "n": 8,
-   "p25": 7323,
-   "mediana": 7500
-  },
-  "ratio_mercado": 1.024,
-  "motivo": "precio normal (102 % del cuartil bajo de W2BB0002)"
- },
- {
-  "fecha": "2026-12-24T22:53:13.733404+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner date 16610 no holes case",
-  "total": 8000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307351797955",
-  "item_id": "v1|307351797955|0",
-  "referencia": "16610",
-  "mercado": {
-   "n": 74,
-   "p25": 9875,
-   "mediana": 10320
-  },
-  "ratio_mercado": 0.81,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 8300,
-   "riesgo_autenticidad": "medio",
-   "estado": "Bueno, uso normal, solo reloj, sin caja ni papeles"
-  },
-  "ratio_justo": 0.964,
-  "motivo": "precio normal segun revision (96 % del justo 8300)"
- },
- {
-  "fecha": "2026-12-24T22:53:13.733404+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Model 6536/1 1958 Vintage ",
-  "total": 23055.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147742905335",
-  "item_id": "v1|147742905335|0",
-  "referencia": "6536",
-  "mercado": {
-   "n": 1,
-   "p25": 18250,
-   "mediana": 18250
-  },
-  "triage": {
-   "modelo": "Rolex Submariner (ref. 6536/1, años 1950), según el título; la foto no permite confirmar la referencia",
-   "referencia": "6536/1",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un 6536/1 en estado Good, pero la foto es pequeña y no confirma la referencia ni el dial original; hay que verificar en persona o con certificado de autenticidad antes de cerrar."
-  },
-  "motivo": "triage: Precio cercano al mercado para un 6536/1 en estado Good, pero la foto es pequeña y no confirma la referencia ni el dial original; hay que verificar en persona o con certificado de autenticidad antes de cerrar. (justo 22000)"
- },
- {
-  "fecha": "2026-12-24T22:53:13.733404+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Stainless Steel Santos Medium Size WSSA0029 4075 New Dec 2026 Box Papers",
-  "total": 7880.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/327525088880",
-  "item_id": "v1|327525088880|0",
-  "referencia": "WSSA0029",
-  "mercado": {
-   "n": 4,
-   "p25": 8292,
-   "mediana": 8393
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Medium (acero, cuarzo o automático según variante, esfera blanca)",
-   "referencia": "WSSA0029",
-   "precio_justo_usd": 6200,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un Santos Medium nuevo con caja y papeles. El título menciona 'Dec 2026', fecha futura e inconsistente, así que conviene verificar el listado."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un Santos Medium nuevo con caja y papeles. El título menciona 'Dec 2026', fecha futura e inconsistente, así que conviene verificar el listado. (justo 6200)"
- },
- {
-  "fecha": "2026-12-24T22:53:13.733404+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Royal 36mm Stainless Steel M2836C1A0-0102",
-  "total": 2995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880233931273",
-  "item_id": "v1|880233931273|0",
-  "triage": {
-   "modelo": "Tudor Royal (esfera azul, bisel acanalado, brazalete de acero, fecha a las 3)",
-   "referencia": "M2836C1A0-0102 (no verificable en la imagen)",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Precio cercano al mercado gris para un Royal nuevo con caja y papeles; no hay descuento de al menos 15 %. La referencia del título no se puede confirmar con la foto."
-  },
-  "motivo": "triage: Precio cercano al mercado gris para un Royal nuevo con caja y papeles; no hay descuento de al menos 15 %. La referencia del título no se puede confirmar con la foto. (justo 2800)"
- },
- {
-  "fecha": "2026-12-24T23:08:13.810452+00:00",
-  "marca": "Cartier",
-  "titulo": "en's 1990s Cartier Pasha Day-Date Power Reserve Stainless Steel watch Ref.2388",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327525113796",
-  "item_id": "v1|327525113796|0",
-  "referencia": "2388",
-  "mercado": {
-   "n": 1,
-   "p25": 3550,
-   "mediana": 3550
-  },
-  "triage": {
-   "modelo": "Cartier Pasha de Cartier (acero, esfera plateada con subesferas, correa de cuero negro); la foto parece un Pasha cronógrafo, no el Day-Date Power Reserve del título",
-   "referencia": "2388 según el título, no verificable en la foto",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor estimado para un Pasha de acero de los 90 en estado Good, y el título no coincide con lo que se ve en la imagen."
-  },
-  "motivo": "triage: Precio pedido por encima del valor estimado para un Pasha de acero de los 90 en estado Good, y el título no coincide con lo que se ve en la imagen. (justo 3300)"
- },
- {
-  "fecha": "2026-12-24T23:08:13.810452+00:00",
-  "marca": "Tudor",
-  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
-  "total": 1500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920290083364",
-  "item_id": "v1|920290083364|0",
-  "triage": {
-   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra con numerales arábigos)",
-   "referencia": "9050",
-   "precio_justo_usd": 2000,
-   "interesante": true,
-   "nota": "Precio pedido ~25% bajo una estimación conservadora para estado Good; verificar autenticidad, esfera, manecillas, movimiento y estado de la caja antes de comprar."
-  },
-  "referencia": "9050",
-  "mercado": {
-   "n": 6,
-   "p25": 2350,
-   "mediana": 2921
-  },
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 2200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado vintage: esfera negra con pátina de lume pareja, caja con desgaste leve y correa de cocodrilo usada"
-  },
-  "ratio_justo": 0.682,
-  "motivo": "ALERTA"
- },
- {
-  "fecha": "2026-12-24T23:38:14.597332+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono 79360N “Panda” Box + Papers",
-  "total": 4550.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138029156898",
-  "item_id": "v1|138029156898|0",
-  "referencia": "79360N",
-  "mercado": {
-   "n": 67,
-   "p25": 4600,
-   "mediana": 4965
-  },
-  "ratio_mercado": 0.989,
-  "motivo": "precio normal (99 % del cuartil bajo de 79360N)"
- },
- {
-  "fecha": "2026-12-25T00:23:14.006878+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Tudor Rose 9 Carat Solid Gold 29mm Cushion Case 15J Rolex Signed 7217",
-  "total": 899.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940192764247",
-  "item_id": "v1|940192764247|0",
-  "triage": {
-   "modelo": "Tudor Rose vintage, caja cojín de oro 9k (15 rubíes/jewels), esfera con números arábigos y segundero pequeño",
-   "referencia": "7217 (según el título, no verificable en la foto)",
-   "precio_justo_usd": 750,
-   "interesante": false,
-   "nota": "Es un Tudor, no un Rolex, aunque el título diga 'Rolex Signed'. Precio justo estimado con estado 'Good'; el precio pedido de 899 no está al menos 15 % por debajo."
-  },
-  "motivo": "triage: Es un Tudor, no un Rolex, aunque el título diga 'Rolex Signed'. Precio justo estimado con estado 'Good'; el precio pedido de 899 no está al menos 15 % por debajo. (justo 750)"
- },
- {
-  "fecha": "2026-12-25T00:38:13.892454+00:00",
-  "marca": "Rolex",
-  "titulo": "*1971 Rolex 40mm Vintage Submariner Steel Watch with Black Dial. (Ref. 5513)",
-  "total": 7000.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/287815699419",
-  "item_id": "v1|287815699419|0",
-  "referencia": "5513",
-  "mercado": {
-   "n": 36,
-   "p25": 11250,
-   "mediana": 13222
-  },
-  "ratio_mercado": 0.622,
-  "claude": {
-   "veredicto": "alerta",
-   "precio_justo_usd": 8200,
-   "riesgo_autenticidad": "medio",
-   "estado": "Regular a bueno: cristal plexi rayado, inserto de bisel desteñido sin perla, fondo muy rayado y grabado, sin brazalete"
-  },
-  "ratio_justo": 0.854,
-  "motivo": "precio normal segun revision (85 % del justo 8200)"
- },
- {
-  "fecha": "2026-12-25T00:38:13.892454+00:00",
-  "marca": "Rolex",
-  "titulo": "*1957 Rolex 37mm Vintage Submariner Steel Watch with Black Dial. (Ref. 6536-1)",
-  "total": 20000.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/287815699202",
-  "item_id": "v1|287815699202|0",
-  "referencia": "6536",
-  "mercado": {
-   "n": 2,
-   "p25": 18250,
-   "mediana": 20652
-  },
-  "triage": {
-   "modelo": "Rolex Submariner (estilo 6536, años 1950)",
-   "referencia": "6536-1",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Foto solo de la caja sin correa ni cristal visibles; el título dice 37 mm pero la 6536 mide unos 35 mm. Esfera muy patinada en estado Fair. Con autenticidad y movimiento sin verificar, el precio de US$20.000 no supera en 15 % el valor de mercado."
-  },
-  "motivo": "triage: Foto solo de la caja sin correa ni cristal visibles; el título dice 37 mm pero la 6536 mide unos 35 mm. Esfera muy patinada en estado Fair. Con autenticidad y movimiento sin verificar, el precio de US$20.000 no supera en 15 % el valor de mercado. (justo 22000)"
- },
- {
-  "fecha": "2026-12-25T00:38:13.892454+00:00",
-  "marca": "Cartier",
-  "titulo": "*MINT* CARTIER Délices de Cartier 18KWG w/ Diamonds Watch Model WG800004",
-  "total": 19799.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880234066057",
-  "item_id": "v1|880234066057|0",
-  "referencia": "WG800004",
-  "mercado": {
-   "n": 1,
-   "p25": 24950,
-   "mediana": 24950
-  },
-  "triage": {
-   "modelo": "Cartier Délices de Cartier (oval, cuarzo) en oro blanco 18k con diamantes",
-   "referencia": "WG800004",
-   "precio_justo_usd": 11000,
-   "interesante": false,
-   "nota": "El precio pedido de US$19,800 está muy por encima del valor de reventa usado de este modelo. La foto muestra una pulsera de aspecto plateado que no permite confirmar oro blanco ni diamantes, así que conviene verificar la pieza antes de cualquier oferta."
-  },
-  "motivo": "triage: El precio pedido de US$19,800 está muy por encima del valor de reventa usado de este modelo. La foto muestra una pulsera de aspecto plateado que no permite confirmar oro blanco ni diamantes, así que conviene verificar la pieza antes de cualquier oferta. (justo 11000)"
- },
- {
-  "fecha": "2026-12-25T00:38:13.892454+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Calibre de Cartier 3389",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/147742991118",
-  "item_id": "v1|147742991118|0",
-  "referencia": "3389",
-  "mercado": {
-   "n": 12,
-   "p25": 4565,
-   "mediana": 5070
-  },
-  "ratio_mercado": 0.821,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3600,
-   "riesgo_autenticidad": "medio",
-   "estado": "Buen estado, sin pulir y con desgaste leve de uso; la caja tiene la bandeja interior muy deteriorada"
-  },
-  "ratio_justo": 1.042,
-  "motivo": "precio normal segun revision (104 % del justo 3600)"
- },
- {
-  "fecha": "2026-12-25T00:53:13.882107+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Green Watch Presentation Box Creation Geneve Gold Trim Empty Case",
-  "total": 75.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237273338116",
-  "item_id": "v1|237273338116|0",
-  "triage": {
-   "modelo": "Caja de presentación Rolex verde vacía (sin reloj)",
-   "referencia": null,
-   "precio_justo_usd": 40,
-   "interesante": false,
-   "nota": "Es solo una caja vacía con logo de corona, no un reloj. El título menciona 'Creation Geneve', que no es una denominación habitual de Rolex, así que conviene verificarla."
-  },
-  "motivo": "triage: Es solo una caja vacía con logo de corona, no un reloj. El título menciona 'Creation Geneve', que no es una denominación habitual de Rolex, así que conviene verificarla. (justo 40)"
- },
- {
-  "fecha": "2026-12-25T00:53:13.882107+00:00",
-  "marca": "Rolex",
-  "titulo": "12/26 New Rolex Datejust 41mm - Olive Green Roman - Fluted Jubilee - Ref. 126333",
-  "total": 20575.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940192806274",
-  "item_id": "v1|940192806274|0",
-  "referencia": "126333",
-  "mercado": {
-   "n": 39,
-   "p25": 19500,
-   "mediana": 20400
-  },
-  "ratio_mercado": 1.055,
-  "motivo": "precio normal (106 % del cuartil bajo de 126333)"
- },
- {
-  "fecha": "2026-12-25T01:38:30.194902+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Green Dial/Bezel Date Auto Steel Bracelet 300m Box Papers",
-  "total": 13570.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/900195639398",
-  "item_id": "v1|900195639398|0",
-  "triage": {
-   "modelo": "Rolex Submariner Date 'Hulk' (esfera y bisel verdes), acero, pulsera Oyster",
-   "referencia": "126610LV (probable; la caja no permite confirmarla)",
-   "precio_justo_usd": 14500,
-   "interesante": false,
-   "nota": "La foto solo muestra la caja verde, no el reloj ni los papeles. Precio justo estimado para 126610LV nuevo con caja y papeles; el pedido está ~6% por debajo, sin descuento suficiente. Verificar referencia, número de serie y papeles antes de comprar."
-  },
-  "motivo": "triage: La foto solo muestra la caja verde, no el reloj ni los papeles. Precio justo estimado para 126610LV nuevo con caja y papeles; el pedido está ~6% por debajo, sin descuento suficiente. Verificar referencia, número de serie y papeles antes de comprar. (justo 14500)"
- },
- {
-  "fecha": "2026-12-25T01:38:30.194902+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must Large WSTA0109 Steel Quartz Box Warranty to 2033",
-  "total": 3308.4,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227675581839",
-  "item_id": "v1|227675581839|0",
-  "referencia": "WSTA0109",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must Large (LM) acero, cuarzo, esfera blanca con numeración romana, correa de piel negra",
-   "referencia": "WSTA0109",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "Precio pedido cercano al retail actual y por encima del valor de reventa del mercado secundario para este modelo, incluso con caja y garantía."
-  },
-  "motivo": "triage: Precio pedido cercano al retail actual y por encima del valor de reventa del mercado secundario para este modelo, incluso con caja y garantía. (justo 2400)"
- },
- {
-  "fecha": "2026-12-25T02:08:30.556848+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 58 GMT \"Coke\" M7939G1A0NRU-0003 39mm New & Unworn Full Set",
-  "total": 5400.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366903474761",
-  "item_id": "v1|366903474761|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT 'Coke' (bisel negro/rojo), acero con brazalete Jubilee",
-   "referencia": "M7939G1A0NRU",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Modelo nuevo de produccion actual; el precio pedido de US$5,400 supera el mercado gris (aprox. US$4,000-4,500 nuevo con caja y papeles), asi que no hay descuento."
-  },
-  "motivo": "triage: Modelo nuevo de produccion actual; el precio pedido de US$5,400 supera el mercado gris (aprox. US$4,000-4,500 nuevo con caja y papeles), asi que no hay descuento. (justo 4300)"
- },
- {
-  "fecha": "2026-12-25T02:38:29.628198+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date Automatic Vintage 6916 ",
-  "total": 2459.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940192994523",
-  "item_id": "v1|940192994523|0",
-  "referencia": "6916",
-  "mercado": {
-   "n": 34,
-   "p25": 3750,
-   "mediana": 3829
-  },
-  "ratio_mercado": 0.656,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 2000,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Cristal acrílico agrietado, ciclope dañado, caja pulida con golpe en una asa, brazalete estirado, sin servicio ni pruebas."
-  },
-  "motivo": "Claude descarto: Las fotos son coherentes con un 6916 genuino: fondo de caja con 'Stainless Steel / Registered Design', cierre Rolex 'Steelinox' Swiss Made, esfera plateada con índices en barra y brazalete Jubilee. No veo señales claras de réplica.; Defectos visibles: grieta en el cristal, ciclope del date roto o dañado, y una mella o daño en el borde de la asa superior derecha."
- },
- {
-  "fecha": "2026-12-25T02:53:29.734968+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 58 Burgundy M7939A1A0RU-0001 39mm New Unworn Full Set",
-  "total": 4700.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366903526679",
-  "item_id": "v1|366903526679|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Burgundy (bisel burdeos, brazalete Jubilee)",
-   "referencia": "M7939A1A0RU-0001",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Nuevo con caja y papeles; el precio pedido de US$4700 supera el retail y el mercado gris. Año 2026 no verificable en la foto."
-  },
-  "motivo": "triage: Nuevo con caja y papeles; el precio pedido de US$4700 supera el retail y el mercado gris. Año 2026 no verificable en la foto. (justo 3500)"
- },
- {
-  "fecha": "2026-12-25T03:23:29.805469+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 Rolex Day-Date 228235 Pink President Rose 18k Gold Olive Green Papers Box",
-  "total": 55500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940193061805",
-  "item_id": "v1|940193061805|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 48,
-   "p25": 52999,
-   "mediana": 56700
-  },
-  "ratio_mercado": 1.047,
-  "motivo": "precio normal (105 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-25T03:23:29.805469+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex Daytona 116508 18k Gold Pikachu Papers Box Complete MINT CONDITION",
-  "total": 54780.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940193049382",
-  "item_id": "v1|940193049382|0",
-  "referencia": "116508",
-  "mercado": {
-   "n": 38,
-   "p25": 55753,
-   "mediana": 62593
-  },
-  "ratio_mercado": 0.983,
-  "motivo": "precio normal (98 % del cuartil bajo de 116508)"
- },
- {
-  "fecha": "2026-12-25T03:23:29.805469+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay 54 Lagoon Blue M79000-0001 37  New & Unworn Full Set",
-  "total": 5600.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/366903552170",
-  "item_id": "v1|366903552170|0",
-  "referencia": "M79000-0001",
-  "mercado": {
-   "n": 12,
-   "p25": 4248,
-   "mediana": 4876
-  },
-  "ratio_mercado": 1.318,
-  "motivo": "precio normal (132 % del cuartil bajo de M79000-0001)"
- },
- {
-  "fecha": "2026-12-25T03:53:30.457800+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Heritage Black Bay Chrono  41mm  Ref. 79350-0001 - Tudor Serviced",
-  "total": 4290.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267881826877",
-  "item_id": "v1|267881826877|0",
-  "referencia": "79350-0001",
-  "mercado": {
-   "n": 4,
-   "p25": 4045,
-   "mediana": 4482
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay Chrono 41mm (acero, brazalete de eslabones)",
-   "referencia": "79350 (el título menciona 'Heritage' con ref. 79350-0001, lo que no coincide del todo; verificar)",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de venta cerrada; el título mezcla nombre Heritage y ref. 79350, pedir fotos del caso, número de serie y papeles."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de venta cerrada; el título mezcla nombre Heritage y ref. 79350, pedir fotos del caso, número de serie y papeles. (justo 3600)"
- },
- {
   "fecha": "2026-12-25T04:23:30.037851+00:00",
   "marca": "Rolex",
   "titulo": "1996 Rolex Submariner Bluesy 40mm Two Tone Bracelet Card Holder with Papers.",
@@ -10938,5 +10322,532 @@
    "nota": "El listado es solo caja y papeles, no incluye reloj. Con US$226 está muy por encima de lo que se paga por este accesorio suelto."
   },
   "motivo": "triage: El listado es solo caja y papeles, no incluye reloj. Con US$226 está muy por encima de lo que se paga por este accesorio suelto. (justo 90)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 16203 Stainless Steel & 18K Yellow Gold 36mm Watch 1999",
+  "total": 7090.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117586570937",
+  "item_id": "v1|117586570937|0",
+  "referencia": "16203",
+  "mercado": {
+   "n": 12,
+   "p25": 7950,
+   "mediana": 8658
+  },
+  "ratio_mercado": 0.892,
+  "motivo": "precio normal (89 % del cuartil bajo de 16203)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner 16613LN Stainless Steel & 18K Yellow Gold 40mm Watch 2004",
+  "total": 11990.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117586566090",
+  "item_id": "v1|117586566090|0",
+  "referencia": "16613LN",
+  "mercado": {
+   "n": 5,
+   "p25": 11770,
+   "mediana": 12000
+  },
+  "ratio_mercado": 1.019,
+  "motivo": "precio normal (102 % del cuartil bajo de 16613LN)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 6605 18K Yellow Gold 36mm Watch",
+  "total": 7850.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276180533",
+  "item_id": "v1|128276180533|0",
+  "referencia": "6605",
+  "mercado": {
+   "n": 10,
+   "p25": 5369,
+   "mediana": 5397
+  },
+  "ratio_mercado": 1.462,
+  "motivo": "precio normal (146 % del cuartil bajo de 6605)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Land-Dweller 40mm Stainless Steel Bracelet 127334 B&P 2026 - 49601",
+  "total": 27815.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128276181509",
+  "item_id": "v1|128276181509|0",
+  "referencia": "127334",
+  "mercado": {
+   "n": 11,
+   "p25": 26080,
+   "mediana": 28500
+  },
+  "ratio_mercado": 1.067,
+  "motivo": "precio normal (107 % del cuartil bajo de 127334)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 40mm Oyster Bracelet 126900 B&P 2026 - 49573",
+  "total": 11105.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128276181608",
+  "item_id": "v1|128276181608|0",
+  "referencia": "126900",
+  "mercado": {
+   "n": 30,
+   "p25": 9025,
+   "mediana": 9500
+  },
+  "ratio_mercado": 1.23,
+  "motivo": "precio normal (123 % del cuartil bajo de 126900)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 36mm Oyster Bracelet 124270 B&P 2021 - 47671",
+  "total": 10355.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181589",
+  "item_id": "v1|128276181589|0",
+  "referencia": "124270",
+  "mercado": {
+   "n": 23,
+   "p25": 8858,
+   "mediana": 9174
+  },
+  "ratio_mercado": 1.169,
+  "motivo": "precio normal (117 % del cuartil bajo de 124270)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 40mm Oyster Bracelet 224270 B&P 2025 - 47627",
+  "total": 10955.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181512",
+  "item_id": "v1|128276181512|0",
+  "referencia": "224270",
+  "mercado": {
+   "n": 12,
+   "p25": 9369,
+   "mediana": 9985
+  },
+  "ratio_mercado": 1.169,
+  "motivo": "precio normal (117 % del cuartil bajo de 224270)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Oyster Bracelet 116710BLNR B&P 2017 - 47608",
+  "total": 20005.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276185887",
+  "item_id": "v1|128276185887|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 48,
+   "p25": 15900,
+   "mediana": 16351
+  },
+  "ratio_mercado": 1.258,
+  "motivo": "precio normal (126 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner No Date 41mm Oyster Bracelet 124060 B&P 2022 - 47661",
+  "total": 14765.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128276181586",
+  "item_id": "v1|128276181586|0",
+  "referencia": "124060",
+  "mercado": {
+   "n": 59,
+   "p25": 13590,
+   "mediana": 13958
+  },
+  "ratio_mercado": 1.086,
+  "motivo": "precio normal (109 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster Bracelet 126711CHNR - 46700",
+  "total": 21885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276188001",
+  "item_id": "v1|128276188001|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.073,
+  "motivo": "precio normal (107 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Oyster Bracelet 126710BLNR B&P 2025 - 48492",
+  "total": 19605.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181663",
+  "item_id": "v1|128276181663|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.09,
+  "motivo": "precio normal (109 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Oyster Bracelet 126710BLNR B&P 2025 - 48493",
+  "total": 19605.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181650",
+  "item_id": "v1|128276181650|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.09,
+  "motivo": "precio normal (109 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR B&P 2021 - 46270",
+  "total": 22105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181604",
+  "item_id": "v1|128276181604|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.229,
+  "motivo": "precio normal (123 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR B&P 2021 - 48486",
+  "total": 22105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181658",
+  "item_id": "v1|128276181658|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.229,
+  "motivo": "precio normal (123 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR B&P 2021 - 48510",
+  "total": 22105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181568",
+  "item_id": "v1|128276181568|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.229,
+  "motivo": "precio normal (123 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2020 - 48565",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181579",
+  "item_id": "v1|128276181579|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR B&P 2025 - 48520",
+  "total": 22105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181557",
+  "item_id": "v1|128276181557|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.229,
+  "motivo": "precio normal (123 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2022 - 48518",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181597",
+  "item_id": "v1|128276181597|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2024 - 48558",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181610",
+  "item_id": "v1|128276181610|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2024 - 48487",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181609",
+  "item_id": "v1|128276181609|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2024 - 48482",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181652",
+  "item_id": "v1|128276181652|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR B&P 2026 - 46714",
+  "total": 22105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181655",
+  "item_id": "v1|128276181655|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 63,
+   "p25": 17990,
+   "mediana": 18595
+  },
+  "ratio_mercado": 1.229,
+  "motivo": "precio normal (123 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2026 - 48483",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181613",
+  "item_id": "v1|128276181613|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Root Beer Two Tone Oyster 126711CHNR B&P 2026 - 48542",
+  "total": 22885.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181534",
+  "item_id": "v1|128276181534|0",
+  "referencia": "126711CHNR",
+  "mercado": {
+   "n": 95,
+   "p25": 20400,
+   "mediana": 21497
+  },
+  "ratio_mercado": 1.122,
+  "motivo": "precio normal (112 % del cuartil bajo de 126711CHNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Bruce Wayne Jubilee 126710GRNR B&P 2025 - 48446",
+  "total": 24985.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128276181540",
+  "item_id": "v1|128276181540|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 85,
+   "p25": 21950,
+   "mediana": 23495
+  },
+  "ratio_mercado": 1.138,
+  "motivo": "precio normal (114 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Bruce Wayne Jubilee 126710GRNR B&P 2026 - 48567",
+  "total": 24985.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181569",
+  "item_id": "v1|128276181569|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 85,
+   "p25": 21950,
+   "mediana": 23495
+  },
+  "ratio_mercado": 1.138,
+  "motivo": "precio normal (114 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm Bruce Wayne Jubilee 126710GRNR B&P 2026 - 48519",
+  "total": 26205.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128276181542",
+  "item_id": "v1|128276181542|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 85,
+   "p25": 21950,
+   "mediana": 23495
+  },
+  "ratio_mercado": 1.194,
+  "motivo": "precio normal (119 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41mm Starbucks Oyster Bracelet 126610LV - 46969",
+  "total": 15245.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181556",
+  "item_id": "v1|128276181556|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 71,
+   "p25": 15440,
+   "mediana": 15999
+  },
+  "ratio_mercado": 0.987,
+  "motivo": "precio normal (99 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41mm Starbucks Oyster Bracelet 126610LV B&P 2025 - 48559",
+  "total": 16705.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181560",
+  "item_id": "v1|128276181560|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 71,
+   "p25": 15440,
+   "mediana": 15999
+  },
+  "ratio_mercado": 1.082,
+  "motivo": "precio normal (108 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41mm Kermit Oyster Bracelet 126610LV B&P 2026 - 48511",
+  "total": 16945.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276181623",
+  "item_id": "v1|128276181623|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 71,
+   "p25": 15440,
+   "mediana": 15999
+  },
+  "ratio_mercado": 1.097,
+  "motivo": "precio normal (110 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-29T18:58:20.834403+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II 40mm Pepsi Oyster Bracelet 126710BLRO B&P 2020",
+  "total": 25095.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128276183844",
+  "item_id": "v1|128276183844|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 18,
+   "p25": 23060,
+   "mediana": 23485
+  },
+  "ratio_mercado": 1.088,
+  "motivo": "precio normal (109 % del cuartil bajo de 126710BLRO)"
  }
 ]
