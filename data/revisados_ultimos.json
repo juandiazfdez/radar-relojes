@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T07:07:31.648998+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Skeleton WHSA0009 Large Mens Watch",
-  "total": 19500.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/920288122210",
-  "item_id": "v1|920288122210|0",
-  "referencia": "WHSA0009",
-  "mercado": {
-   "n": 2,
-   "p25": 22699,
-   "mediana": 29228
-  },
-  "triage": {
-   "modelo": "Cartier Santos de Cartier Skeleton (LM)",
-   "referencia": "WHSA0009",
-   "precio_justo_usd": 14000,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado secundario para estado Fair; la foto es borrosa y no permite verificar autenticidad."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado secundario para estado Fair; la foto es borrosa y no permite verificar autenticidad. (justo 14000)"
- },
- {
-  "fecha": "2026-12-24T09:07:46.042670+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Roadster Timepiece Automatic Swiss Watch Men's Luxury Watch Date Silver",
-  "total": 4629.98,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/237271740131",
-  "item_id": "v1|237271740131|0",
-  "triage": {
-   "modelo": "Cartier Roadster XL Automático (acero, esfera plateada, correa de caucho negra)",
-   "referencia": "W62000V3 (probable; no confirmable solo con la foto)",
-   "precio_justo_usd": 4200,
-   "interesante": false,
-   "nota": "Precio pedido con envío (US$4,630) por encima del rango de venta cerrada estimado para este modelo en estado excelente; no está 15 % por debajo del mercado."
-  },
-  "motivo": "triage: Precio pedido con envío (US$4,630) por encima del rango de venta cerrada estimado para este modelo en estado excelente; no está 15 % por debajo del mercado. (justo 4200)"
- },
- {
   "fecha": "2026-12-24T11:37:46.358515+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 6917 Watch 18K Yellow Gold 26mm Case 6 in Wrist Circa 1980",
@@ -10986,5 +10946,45 @@
   },
   "ratio_mercado": 1.076,
   "motivo": "precio normal (108 % del cuartil bajo de 126234)"
+ },
+ {
+  "fecha": "2026-12-29T02:27:37.601184+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex OP 31mm 177210 - Midnight Blue",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900205763382",
+  "item_id": "v1|900205763382|0",
+  "referencia": "177210",
+  "mercado": {
+   "n": 1,
+   "p25": 5775,
+   "mediana": 5775
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 31 mm, esfera azul Midnight, brazalete de acero",
+   "referencia": "177210 (no verificable con certeza en la foto; podría ser 177200 u otra variante)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio pedido de US$6000 por encima de la estimación para un OP 31 usado de esta generación; la referencia y la autenticidad no se pueden confirmar solo con la foto."
+  },
+  "motivo": "triage: Precio pedido de US$6000 por encima de la estimación para un OP 31 usado de esta generación; la referencia y la autenticidad no se pueden confirmar solo con la foto. (justo 5000)"
+ },
+ {
+  "fecha": "2026-12-29T02:27:37.601184+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Air-King 14000 Silver",
+  "total": 5050.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257922391667",
+  "item_id": "v1|257922391667|0",
+  "referencia": "14000",
+  "mercado": {
+   "n": 24,
+   "p25": 4778,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.057,
+  "motivo": "precio normal (106 % del cuartil bajo de 14000)"
  }
 ]
