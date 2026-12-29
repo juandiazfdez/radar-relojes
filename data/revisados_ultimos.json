@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T16:52:59.921906+00:00",
-  "marca": "Rolex",
-  "titulo": "New December 2026 Rolex Submariner Date Kermit 126610LV Green Black Box Papers",
-  "total": 17333.48,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307351443605",
-  "item_id": "v1|307351443605|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 38,
-   "p25": 15998,
-   "mediana": 16645
-  },
-  "ratio_mercado": 1.083,
-  "motivo": "precio normal (108 % del cuartil bajo de 126610LV)"
- },
- {
-  "fecha": "2026-12-24T16:52:59.921906+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu 33 Steel Rose Gold Diamond Ladies Watch WE902077 Box Card",
-  "total": 11700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257914645854",
-  "item_id": "v1|257914645854|0",
-  "referencia": "WE902077",
-  "mercado": {
-   "n": 2,
-   "p25": 11700,
-   "mediana": 11700
-  },
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 33 mm automático, acero y oro rosa, bisel de diamantes, esfera plateada con marcadores de diamantes",
-   "referencia": "WE902077",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Precio pedido de US$11,700 con envío está por encima del valor de reventa estimado para este modelo usado con caja y tarjeta, aunque el estado sea excelente. No hay descuento claro."
-  },
-  "motivo": "triage: Precio pedido de US$11,700 con envío está por encima del valor de reventa estimado para este modelo usado con caja y tarjeta, aunque el estado sea excelente. No hay descuento claro. (justo 8500)"
- },
- {
   "fecha": "2026-12-24T17:07:59.747759+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Yacht-Master 42 Titanium Watch 226627",
@@ -11003,5 +10963,45 @@
    "nota": "La foto muestra una caja redonda acanalada, numerales romanos y brazalete integrado, no la caja característica del Cougar; posible listado engañoso. Verificar marca y modelo antes de pagar."
   },
   "motivo": "triage: La foto muestra una caja redonda acanalada, numerales romanos y brazalete integrado, no la caja característica del Cougar; posible listado engañoso. Verificar marca y modelo antes de pagar. (justo 1800)"
+ },
+ {
+  "fecha": "2026-12-29T09:13:04.743027+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Yacht-Master 42 mm 18kt White Gold Men's Watch 226659-0002",
+  "total": 36697.5,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/801095250875",
+  "item_id": "v1|801095250875|0",
+  "referencia": "226659",
+  "mercado": {
+   "n": 1,
+   "p25": 41000,
+   "mediana": 41000
+  },
+  "triage": {
+   "modelo": "Rolex Yacht-Master 42 mm, oro blanco 18 kt, esfera negra, bisel cerámico negro, pulsera Oysterflex",
+   "referencia": "226659",
+   "precio_justo_usd": 35500,
+   "interesante": false,
+   "nota": "Precio pedido cerca del valor de mercado para 226659 nuevo con caja y papeles; no hay descuento de al menos 15%."
+  },
+  "motivo": "triage: Precio pedido cerca del valor de mercado para 226659 nuevo con caja y papeles; no hay descuento de al menos 15%. (justo 35500)"
+ },
+ {
+  "fecha": "2026-12-29T09:13:04.743027+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Wimbledon 126331 Two Tone Steel and 18K Yellow Gold Watch",
+  "total": 14500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307358621418",
+  "item_id": "v1|307358621418|0",
+  "referencia": "126331",
+  "mercado": {
+   "n": 44,
+   "p25": 15950,
+   "mediana": 16504
+  },
+  "ratio_mercado": 0.909,
+  "motivo": "precio normal (91 % del cuartil bajo de 126331)"
  }
 ]
