@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T02:22:32.730214+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT Pepsi Opaline White NEW 2026 M79830RB",
-  "total": 4599.95,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147741895645",
-  "item_id": "v1|147741895645|0",
-  "referencia": "M79830RB",
-  "mercado": {
-   "n": 3,
-   "p25": 3475,
-   "mediana": 3900
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay GMT (bisel Pepsi, esfera blanca opalina)",
-   "referencia": "M79830RB",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio pedido de US$4,600 supera el mercado gris para un M79830RB nuevo con caja y papeles; no hay descuento frente a la venta real."
-  },
-  "motivo": "triage: Precio pedido de US$4,600 supera el mercado gris para un M79830RB nuevo con caja y papeles; no hay descuento frente a la venta real. (justo 3700)"
- },
- {
-  "fecha": "2026-12-24T02:37:32.609709+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 116710 LN Black Stainless Steel Ceramic Oyster 40mm Watch",
-  "total": 12427.97,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267880927842",
-  "item_id": "v1|267880927842|0",
-  "referencia": "116710",
-  "mercado": {
-   "n": 42,
-   "p25": 13310,
-   "mediana": 13774
-  },
-  "ratio_mercado": 0.934,
-  "motivo": "precio normal (93 % del cuartil bajo de 116710)"
- },
- {
-  "fecha": "2026-12-24T02:52:31.552371+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Ladies 69173 26mm Jubilee Two Tone Watch JUST SERVICED 12/2026",
-  "total": 4320.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336958419072",
-  "item_id": "v1|336958419072|0",
-  "referencia": "69173",
-  "mercado": {
-   "n": 21,
-   "p25": 4195,
-   "mediana": 4695
-  },
-  "ratio_mercado": 1.03,
-  "motivo": "precio normal (103 % del cuartil bajo de 69173)"
- },
- {
   "fecha": "2026-12-24T02:52:31.552371+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 26mm Oyster Perpetual 6719 Two Tone 14K Gold Stainless Ladies Watch",
@@ -10992,5 +10935,62 @@
    "nota": "Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título."
   },
   "motivo": "triage: Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-29T00:27:36.889034+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master",
+  "total": 17900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168954573067",
+  "item_id": "v1|168954573067|0",
+  "triage": {
+   "modelo": "Rolex GMT-Master (bisel Pepsi rojo/azul, posible vintage)",
+   "referencia": "1675 (probable, sin confirmar)",
+   "precio_justo_usd": 16500,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para un Pepsi vintage en estado Good; los Pepsi vintage tienen alto riesgo de replica, verificar autenticidad, esferas y datos de caja antes de pagar."
+  },
+  "motivo": "triage: Precio cercano al mercado para un Pepsi vintage en estado Good; los Pepsi vintage tienen alto riesgo de replica, verificar autenticidad, esferas y datos de caja antes de pagar. (justo 16500)"
+ },
+ {
+  "fecha": "2026-12-29T00:27:36.889034+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 41 \"2025\" 126610LV",
+  "total": 15987.64,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237283215875",
+  "item_id": "v1|237283215875|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 71,
+   "p25": 15440,
+   "mediana": 15999
+  },
+  "ratio_mercado": 1.035,
+  "motivo": "precio normal (104 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-29T00:27:36.889034+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2026 Tudor Pelagos Fxd Chrono Alinghi Red Bull 25807KN 43MM Blue Carbon B/p",
+  "total": 4250.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/138037410271",
+  "item_id": "v1|138037410271|0",
+  "referencia": "25807KN",
+  "mercado": {
+   "n": 2,
+   "p25": 3985,
+   "mediana": 4190
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing (titanio, esfera azul, correa de tela azul)",
+   "referencia": "M25807KN",
+   "precio_justo_usd": 4600,
+   "interesante": false,
+   "nota": "Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%."
+  },
+  "motivo": "triage: Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%. (justo 4600)"
  }
 ]
