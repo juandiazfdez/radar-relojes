@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-24T15:07:59.620335+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79540",
-  "total": 3150.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/366902802984",
-  "item_id": "v1|366902802984|0",
-  "referencia": "79540",
-  "mercado": {
-   "n": 7,
-   "p25": 2500,
-   "mediana": 3299
-  },
-  "ratio_mercado": 1.26,
-  "motivo": "precio normal (126 % del cuartil bajo de 79540)"
- },
- {
   "fecha": "2026-12-24T15:22:59.905829+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual Datejust Automatic Watch Stainless Steel 36",
@@ -10998,5 +10981,28 @@
    "nota": "Precio pedido de 3540 USD queda por encima del rango de mercado gris para un Prince Oysterdate nuevo con caja y papeles; verificar referencia exacta con el número en el reverso."
   },
   "motivo": "triage: Precio pedido de 3540 USD queda por encima del rango de mercado gris para un Prince Oysterdate nuevo con caja y papeles; verificar referencia exacta con el número en el reverso. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-29T04:57:50.988512+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 (79000N), 37mm dial, full set - Pre Owned, Fair Condition",
+  "total": 2900.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/206797562298",
+  "item_id": "v1|206797562298|0",
+  "referencia": "79000N",
+  "mercado": {
+   "n": 2,
+   "p25": 3899,
+   "mediana": 4150
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54",
+   "referencia": "79000N",
+   "precio_justo_usd": 2700,
+   "interesante": false,
+   "nota": "Referencia 79000N de 37 mm en acero con caja; en estado Fair el precio de US$2900 está cerca del mercado y no supera el umbral del 15 %."
+  },
+  "motivo": "triage: Referencia 79000N de 37 mm en acero con caja; en estado Fair el precio de US$2900 está cerca del mercado y no supera el umbral del 15 %. (justo 2700)"
  }
 ]
