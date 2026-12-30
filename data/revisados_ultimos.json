@@ -1,80 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T20:41:22.231499+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer 214270",
-  "total": 6700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287820093719",
-  "item_id": "v1|287820093719|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 22,
-   "p25": 8000,
-   "mediana": 8688
-  },
-  "ratio_mercado": 0.838,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 7100,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, buen estado visible; con caja y sobre, sin papeles"
-  },
-  "ratio_justo": 0.944,
-  "motivo": "precio normal segun revision (94 % del justo 7100)"
- },
- {
-  "fecha": "2026-12-27T20:41:22.231499+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Men's Automatic Black Watch with Box WSSA0039",
-  "total": 7950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336965269945",
-  "item_id": "v1|336965269945|0",
-  "referencia": "WSSA0039",
-  "mercado": {
-   "n": 8,
-   "p25": 7999,
-   "mediana": 8252
-  },
-  "ratio_mercado": 0.994,
-  "motivo": "precio normal (99 % del cuartil bajo de WSSA0039)"
- },
- {
-  "fecha": "2026-12-27T21:11:22.027159+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Cosmograph Daytona MOP Diamond Steel and 18K Yellow Gold Men's Watch",
-  "total": 29925.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960357633472",
-  "item_id": "v1|960357633472|0",
-  "triage": {
-   "modelo": "Rolex Cosmograph Daytona, dos tonos Oystersteel y oro amarillo de 18k, esfera de madreperla blanca con marcadores de diamante",
-   "referencia": "126503 (generación 2023, según el aspecto visible)",
-   "precio_justo_usd": 45000,
-   "interesante": false,
-   "nota": "Precio muy por debajo del mercado para esta referencia nueva; un precio tan bajo sugiere replica o listado engañoso. Verificar antes de considerarlo."
-  },
-  "motivo": "triage: Precio muy por debajo del mercado para esta referencia nueva; un precio tan bajo sugiere replica o listado engañoso. Verificar antes de considerarlo. (justo 45000)"
- },
- {
-  "fecha": "2026-12-27T21:11:22.027159+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 Large 2017 Box And Papers Reference W20073X8",
-  "total": 5900.0,
-  "condicion": "Seller refurbished",
-  "url": "https://www.ebay.com/itm/820532803549",
-  "item_id": "v1|820532803549|0",
-  "triage": {
-   "modelo": "Cartier Santos 100 (Large/XL) acero, esfera blanca, correa de cocodrilo negra",
-   "referencia": "W20073X8 (según el listado; verificar)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5,900 por encima del rango de venta de un Santos 100 de acero de 2017 con caja y papeles; además el vendedor lo indica como refurbished, lo que reduce su valor."
-  },
-  "motivo": "triage: Precio pedido de US$5,900 por encima del rango de venta de un Santos 100 de acero de 2017 con caja y papeles; además el vendedor lo indica como refurbished, lo que reduce su valor. (justo 5000)"
- },
- {
   "fecha": "2026-12-27T21:11:22.027159+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Pelagos 25407N",
@@ -10771,5 +10696,73 @@
   },
   "ratio_mercado": 1.071,
   "motivo": "precio normal (107 % del cuartil bajo de 126715CHNR)"
+ },
+ {
+  "fecha": "2026-12-30T15:59:54.728470+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 Rolex Submariner Date 41 126619 LB Blueberry 18K White Gold Blue Box Papers",
+  "total": 35888.3,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960368120382",
+  "item_id": "v1|960368120382|0",
+  "referencia": "126619",
+  "mercado": {
+   "n": 23,
+   "p25": 38900,
+   "mediana": 39970
+  },
+  "ratio_mercado": 0.923,
+  "motivo": "precio normal (92 % del cuartil bajo de 126619)"
+ },
+ {
+  "fecha": "2026-12-30T15:59:54.728470+00:00",
+  "marca": "Rolex",
+  "titulo": "2015 Rolex Datejust 116233 Champagne Roman 2-tone Jubilee 36mm Watch Box/Papers",
+  "total": 12000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336970384423",
+  "item_id": "v1|336970384423|0",
+  "referencia": "116233",
+  "mercado": {
+   "n": 66,
+   "p25": 10895,
+   "mediana": 11372
+  },
+  "ratio_mercado": 1.101,
+  "motivo": "precio normal (110 % del cuartil bajo de 116233)"
+ },
+ {
+  "fecha": "2026-12-30T15:59:54.728470+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Daytona Cosmograph 126500 LN Black Steel Ceramic 40mm Box Papers",
+  "total": 30074.8,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960368106549",
+  "item_id": "v1|960368106549|0",
+  "referencia": "126500",
+  "mercado": {
+   "n": 28,
+   "p25": 34332,
+   "mediana": 35834
+  },
+  "ratio_mercado": 0.876,
+  "motivo": "precio normal (88 % del cuartil bajo de 126500)"
+ },
+ {
+  "fecha": "2026-12-30T15:59:54.728470+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33 Steel Yellow Gold Ladies Watch W2BB0002 Box Papers",
+  "total": 7500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336970389802",
+  "item_id": "v1|336970389802|0",
+  "referencia": "W2BB0002",
+  "mercado": {
+   "n": 10,
+   "p25": 7323,
+   "mediana": 7500
+  },
+  "ratio_mercado": 1.024,
+  "motivo": "precio normal (102 % del cuartil bajo de W2BB0002)"
  }
 ]
