@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T05:10:56.047511+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise  28mm Automatic Date SS Bracelet box/papers",
-  "total": 3500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267883432494",
-  "item_id": "v1|267883432494|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (caja pequeña/mediana, acero, esfera plateada, brazalete integrado)",
-   "referencia": null,
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "El título dice 28 mm automático, pero la foto parece una Tank Française de cuarzo de tamaño pequeño/mediano, cuyo valor de reventa es menor. Sin referencia ni número de serie visibles, no se puede verificar; con el precio pedido no hay descuento claro."
-  },
-  "motivo": "triage: El título dice 28 mm automático, pero la foto parece una Tank Française de cuarzo de tamaño pequeño/mediano, cuyo valor de reventa es menor. Sin referencia ni número de serie visibles, no se puede verificar; con el precio pedido no hay descuento claro. (justo 2300)"
- },
- {
   "fecha": "2026-12-27T05:25:56.276363+00:00",
   "marca": "Rolex",
   "titulo": "Rolex 26mm Silver Sticks Oyster Perpetual Date 69190 (T Series) Quickset",
@@ -10773,5 +10756,22 @@
    "nota": "Precio pedido unos 13% bajo mi estimación conservadora de venta real, por debajo del umbral del 15%. La foto parece de catálogo, así que conviene pedir fotos reales del estado antes de comprar."
   },
   "motivo": "triage: Precio pedido unos 13% bajo mi estimación conservadora de venta real, por debajo del umbral del 15%. La foto parece de catálogo, así que conviene pedir fotos reales del estado antes de comprar. (justo 1250)"
+ },
+ {
+  "fecha": "2026-12-30T04:59:08.050089+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II 126720VTNR Silver Oyster Bracelet Complete Set",
+  "total": 15875.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336969419798",
+  "item_id": "v1|336969419798|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 95,
+   "p25": 17750,
+   "mediana": 18485
+  },
+  "ratio_mercado": 0.894,
+  "motivo": "precio normal (89 % del cuartil bajo de 126720VTNR)"
  }
 ]
