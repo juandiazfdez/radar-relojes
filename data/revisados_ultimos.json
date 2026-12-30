@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-27T14:26:08.755790+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Gold Men's Watch - 1072",
-  "total": 8008.4,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168949775385",
-  "item_id": "v1|168949775385|0",
-  "triage": {
-   "modelo": "No identificable como Rolex; aparenta ser un reloj de moda con bisel de cristales y esfera azul nacarada",
-   "referencia": null,
-   "precio_justo_usd": 200,
-   "interesante": false,
-   "nota": "La foto no muestra ninguna marca Rolex (corona, logotipo ni caja compatibles) y el estilo se parece a un reloj de moda, posiblemente Michael Kors. El título es engañoso y el precio pedido de US$8008 está muy por encima de su valor real."
-  },
-  "motivo": "triage: La foto no muestra ninguna marca Rolex (corona, logotipo ni caja compatibles) y el estilo se parece a un reloj de moda, posiblemente Michael Kors. El título es engañoso y el precio pedido de US$8008 está muy por encima de su valor real. (justo 200)"
- },
- {
-  "fecha": "2026-12-27T14:26:08.755790+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Royal Men's Automatic 40mm Watch",
   "total": 4578.22,
@@ -10766,5 +10749,28 @@
    "nota": "Precio pedido unos 10% bajo el valor estimado; no alcanza el umbral del 15%. El título menciona marcadores de diamante, pero la esfera parece tener numerales, así que conviene verificar la esfera y la autenticidad."
   },
   "motivo": "triage: Precio pedido unos 10% bajo el valor estimado; no alcanza el umbral del 15%. El título menciona marcadores de diamante, pero la esfera parece tener numerales, así que conviene verificar la esfera y la autenticidad. (justo 1900)"
+ },
+ {
+  "fecha": "2026-12-30T12:29:21.696264+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier WSBB0026 42mm Steel Automatic Leather",
+  "total": 4625.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128277349851",
+  "item_id": "v1|128277349851|0",
+  "referencia": "WSBB0026",
+  "mercado": {
+   "n": 3,
+   "p25": 4950,
+   "mediana": 5750
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier 42 mm automático, acero, esfera plateada con números romanos, correa de cuero",
+   "referencia": "WSBB0026",
+   "precio_justo_usd": 5200,
+   "interesante": false,
+   "nota": "Precio ~11 % por debajo de lo que se vende este modelo en buen estado; no alcanza el umbral del 15 %. Sin caja ni papeles confirmados, lo que pesa en el precio."
+  },
+  "motivo": "triage: Precio ~11 % por debajo de lo que se vende este modelo en buen estado; no alcanza el umbral del 15 %. Sin caja ni papeles confirmados, lo que pesa en el precio. (justo 5200)"
  }
 ]
