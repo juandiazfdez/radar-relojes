@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-26T23:40:42.714140+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthère Ruban Stainless Steel Pink MOP Ladies WatchW61003T9",
-  "total": 3325.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820529319776",
-  "item_id": "v1|820529319776|0",
-  "triage": {
-   "modelo": "Cartier Panthère Ruban, cuarzo, acero, esfera de nácar rosa, formato damas",
-   "referencia": "W61003T9",
-   "precio_justo_usd": 2300,
-   "interesante": false,
-   "nota": "Precio pedido de US$3325 por encima del valor de venta cerrada estimado para esta referencia de cuarzo en acero usada, aunque esté en excelente estado."
-  },
-  "motivo": "triage: Precio pedido de US$3325 por encima del valor de venta cerrada estimado para esta referencia de cuarzo en acero usada, aunque esté en excelente estado. (justo 2300)"
- },
- {
-  "fecha": "2026-12-26T23:55:42.614667+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust 36mm Stainless Steel Watch Eb1026wrxzsa",
-  "total": 6900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/801086670521",
-  "item_id": "v1|801086670521|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Datejust 36 mm, acero, esfera azul, bisel acanalado, brazalete Jubilee",
-   "referencia": "16234 (probable, según bisel acanalado y brazalete Jubilee; el código del título no corresponde a una referencia Rolex)",
-   "precio_justo_usd": 7300,
-   "interesante": false,
-   "nota": "Precio 5-10 % bajo el mercado para esta referencia en estado Good, sin llegar al 15 %. El código del título es inválido y podría ser un listado confuso; verificar número de serie, papeles y autenticidad."
-  },
-  "motivo": "triage: Precio 5-10 % bajo el mercado para esta referencia en estado Good, sin llegar al 15 %. El código del título es inválido y podría ser un listado confuso; verificar número de serie, papeles y autenticidad. (justo 7300)"
- },
- {
   "fecha": "2026-12-26T23:55:42.614667+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Chronograph \"2021 - Panda\" 79360N-0002",
@@ -10735,5 +10701,39 @@
   },
   "ratio_mercado": 1.445,
   "motivo": "precio normal (144 % del cuartil bajo de 6718)"
+ },
+ {
+  "fecha": "2026-12-30T01:43:36.282420+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 126710GRNR Bruce Wayne Jubilee Full Set 2026",
+  "total": 22500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227684142648",
+  "item_id": "v1|227684142648|0",
+  "referencia": "126710GRNR",
+  "mercado": {
+   "n": 87,
+   "p25": 21700,
+   "mediana": 23393
+  },
+  "ratio_mercado": 1.037,
+  "motivo": "precio normal (104 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2026-12-30T01:43:36.282420+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 “Lagoon Blue” 37mm 2025 Full Set",
+  "total": 5105.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920306511208",
+  "item_id": "v1|920306511208|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 54 \"Lagoon Blue\" 37mm (2025)",
+   "referencia": null,
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido US$5105 muy por encima del mercado secundario para un modelo nuevo de produccion actual; la referencia exacta no se confirma en la foto."
+  },
+  "motivo": "triage: Precio pedido US$5105 muy por encima del mercado secundario para un modelo nuevo de produccion actual; la referencia exacta no se confirma en la foto. (justo 3200)"
  }
 ]
