@@ -1,96 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T18:56:22.126850+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 58 Blue M79030B-0001 - Rare - very good condition - check photos",
-  "total": 4020.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/377769340726",
-  "item_id": "v1|377769340726|0",
-  "referencia": "M79030B-0001",
-  "mercado": {
-   "n": 2,
-   "p25": 3700,
-   "mediana": 6850
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 58 39 mm, esfera azul, brazalete de acero",
-   "referencia": "M79030B-0001",
-   "precio_justo_usd": 3500,
-   "interesante": false,
-   "nota": "Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail."
-  },
-  "motivo": "triage: Por encima del mercado secundario para esta referencia con caja y papeles; el precio pedido queda cerca o por encima del retail. (justo 3500)"
- },
- {
-  "fecha": "2026-12-27T19:11:22.099009+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Sea Dweller 126603 43mm 18k SS Black Minty B&P Original owner Unpolished",
-  "total": 19086.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198895906679",
-  "item_id": "v1|198895906679|0",
-  "referencia": "126603",
-  "mercado": {
-   "n": 32,
-   "p25": 17715,
-   "mediana": 18050
-  },
-  "ratio_mercado": 1.077,
-  "motivo": "precio normal (108 % del cuartil bajo de 126603)"
- },
- {
-  "fecha": "2026-12-27T19:11:22.099009+00:00",
-  "marca": "Cartier",
-  "titulo": "CARTIER SANTOS 100 XL AUTOMATIC STEEL BRACELET WATCH REF. 2656 W20076X8 B&Ps",
-  "total": 6295.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801089579813",
-  "item_id": "v1|801089579813|0",
-  "referencia": "2656",
-  "mercado": {
-   "n": 26,
-   "p25": 5325,
-   "mediana": 5997
-  },
-  "ratio_mercado": 1.182,
-  "motivo": "precio normal (118 % del cuartil bajo de 2656)"
- },
- {
-  "fecha": "2026-12-27T20:11:21.757353+00:00",
-  "marca": "Rolex",
-  "titulo": "rolex submariner 116613LB Card Dated February 2019. Full Set B/P",
-  "total": 17912.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307356101756",
-  "item_id": "v1|307356101756|0",
-  "referencia": "116613LB",
-  "mercado": {
-   "n": 59,
-   "p25": 15200,
-   "mediana": 15995
-  },
-  "ratio_mercado": 1.178,
-  "motivo": "precio normal (118 % del cuartil bajo de 116613LB)"
- },
- {
-  "fecha": "2026-12-27T20:11:21.757353+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo 3170 Small Stainless Steel Bracelet 24mm Ladies Quartz Watch",
-  "total": 3200.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820532686392",
-  "item_id": "v1|820532686392|0",
-  "referencia": "3170",
-  "mercado": {
-   "n": 6,
-   "p25": 3065,
-   "mediana": 3155
-  },
-  "ratio_mercado": 1.044,
-  "motivo": "precio normal (104 % del cuartil bajo de 3170)"
- },
- {
   "fecha": "2026-12-27T20:41:22.231499+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Explorer 214270",
@@ -10765,5 +10674,102 @@
    "nota": "La referencia del título (M7936ON-0002) no parece válida y el nombre 'Fifty-Eight Chronograph' no coincide con lo que se ve; precio cercano al mercado sin descuento claro."
   },
   "motivo": "triage: La referencia del título (M7936ON-0002) no parece válida y el nombre 'Fifty-Eight Chronograph' no coincide con lo que se ve; precio cercano al mercado sin descuento claro. (justo 4300)"
+ },
+ {
+  "fecha": "2026-12-30T15:44:55.394444+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Day-Date President 128238 Champagne 18K Gold 36mm Watch Box Papers",
+  "total": 42007.9,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940205482237",
+  "item_id": "v1|940205482237|0",
+  "referencia": "128238",
+  "mercado": {
+   "n": 9,
+   "p25": 52204,
+   "mediana": 55570
+  },
+  "ratio_mercado": 0.805,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 37500,
+   "riesgo_autenticidad": "bajo",
+   "estado": "Preowned excelente según las fotos: caja y brazalete sin daños visibles y bisel estriado sin desgaste notable. Faltan fotos del fondo de caja y del movimiento."
+  },
+  "motivo": "Claude descarto: Precio de US$42,008. Una 128238 champagne de 2020 con caja y papeles se cierra hoy en torno a US$36-39k entre dealers y particulares. Pagar 42k deja margen de reventa nulo o negativo.; Los comparables de eBay (mediana 55.6k, cuartil bajo 52.2k) son precios pedidos e inflados, y probablemente incluyen variantes con diamantes o piezas más nuevas. No justifican el precio."
+ },
+ {
+  "fecha": "2026-12-30T15:44:55.394444+00:00",
+  "marca": "Rolex",
+  "titulo": "1959 Rolex Oyster Perpetual 6548 Oyster Bracelet 31mm Watch p34729",
+  "total": 2999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820544088796",
+  "item_id": "v1|820544088796|0",
+  "referencia": "6548",
+  "mercado": {
+   "n": 2,
+   "p25": 3990,
+   "mediana": 4195
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (vintage, acero, esfera plateada, brazalete Oyster)",
+   "referencia": "6548",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Referencia 6548 de los años 50-60 en acero con brazalete Oyster y estado Good; el precio pedido de US$2,999 está por encima del mercado para esta pieza."
+  },
+  "motivo": "triage: Referencia 6548 de los años 50-60 en acero con brazalete Oyster y estado Good; el precio pedido de US$2,999 está por encima del mercado para esta pieza. (justo 2200)"
+ },
+ {
+  "fecha": "2026-12-30T15:44:55.394444+00:00",
+  "marca": "Rolex",
+  "titulo": "New Dec 2026 Rolex Land-Dweller 127334 White Stainless Steel 40mm Box Papers",
+  "total": 22627.98,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/960368090750",
+  "item_id": "v1|960368090750|0",
+  "referencia": "127334",
+  "mercado": {
+   "n": 16,
+   "p25": 23999,
+   "mediana": 24799
+  },
+  "ratio_mercado": 0.943,
+  "motivo": "precio normal (94 % del cuartil bajo de 127334)"
+ },
+ {
+  "fecha": "2026-12-30T15:44:55.394444+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 136660 Deepsea D-Blue",
+  "total": 19925.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/920308873338",
+  "item_id": "v1|920308873338|0",
+  "referencia": "136660",
+  "mercado": {
+   "n": 20,
+   "p25": 17750,
+   "mediana": 18000
+  },
+  "ratio_mercado": 1.123,
+  "motivo": "precio normal (112 % del cuartil bajo de 136660)"
+ },
+ {
+  "fecha": "2026-12-30T15:44:55.394444+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126715CHNR GMT Master II 18K Rose Gold",
+  "total": 45925.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920308873085",
+  "item_id": "v1|920308873085|0",
+  "referencia": "126715CHNR",
+  "mercado": {
+   "n": 36,
+   "p25": 42900,
+   "mediana": 45475
+  },
+  "ratio_mercado": 1.071,
+  "motivo": "precio normal (107 % del cuartil bajo de 126715CHNR)"
  }
 ]
