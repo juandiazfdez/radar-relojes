@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T06:55:55.942362+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere WPN0006 / 22mm / Steel & Gold / Watch Only",
-  "total": 7795.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227679616491",
-  "item_id": "v1|227679616491|0",
-  "referencia": "WPN0006",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de cuarzo, acero y oro amarillo, caja rectangular mediana (22 mm)",
-   "referencia": "WPN0006 (según título; no verificable en la foto)",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Solo se ve la pulsera bicolor, sin caja ni papeles. Con reloj solo, el precio pedido de US$7,795 queda muy por encima del valor de venta cerrada de este modelo."
-  },
-  "motivo": "triage: Solo se ve la pulsera bicolor, sin caja ni papeles. Con reloj solo, el precio pedido de US$7,795 queda muy por encima del valor de venta cerrada de este modelo. (justo 4000)"
- },
- {
   "fecha": "2026-12-27T09:10:56.379575+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 Automatic Chronometer Ladies Watch 278240RRO",
@@ -10773,5 +10750,22 @@
   },
   "ratio_mercado": 0.869,
   "motivo": "precio normal (87 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2026-12-30T06:29:08.124276+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay Fifty-Eight 58 925 Sterling Silver 39mm 79010SG",
+  "total": 3914.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960366412221",
+  "item_id": "v1|960366412221|0",
+  "referencia": "79010SG",
+  "mercado": {
+   "n": 8,
+   "p25": 4065,
+   "mediana": 4322
+  },
+  "ratio_mercado": 0.963,
+  "motivo": "precio normal (96 % del cuartil bajo de 79010SG)"
  }
 ]
