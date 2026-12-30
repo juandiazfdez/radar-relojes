@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T04:40:43.434873+00:00",
-  "marca": "Rolex",
-  "titulo": "1995 Rolex Submariner 14060 Unpolished Matching Tritium Patina w/ box & receipt",
-  "total": 10950.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267883422700",
-  "item_id": "v1|267883422700|0",
-  "referencia": "14060",
-  "mercado": {
-   "n": 47,
-   "p25": 9700,
-   "mediana": 10700
-  },
-  "ratio_mercado": 1.129,
-  "motivo": "precio normal (113 % del cuartil bajo de 14060)"
- },
- {
-  "fecha": "2026-12-27T04:40:43.434873+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Pro 79470 Stainless Steel Watch 39mm Swiss Made with Box Papers",
-  "total": 3162.5,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960355272914",
-  "item_id": "v1|960355272914|0",
-  "referencia": "79470",
-  "mercado": {
-   "n": 26,
-   "p25": 3499,
-   "mediana": 3577
-  },
-  "ratio_mercado": 0.904,
-  "motivo": "precio normal (90 % del cuartil bajo de 79470)"
- },
- {
   "fecha": "2026-12-27T05:10:56.047511+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise  28mm Automatic Date SS Bracelet box/papers",
@@ -10767,5 +10733,45 @@
   },
   "ratio_mercado": 1.001,
   "motivo": "precio normal (100 % del cuartil bajo de 79230B)"
+ },
+ {
+  "fecha": "2026-12-30T04:44:07.806358+00:00",
+  "marca": "Rolex",
+  "titulo": "2026 Rolex GMT-Master II 126720VTNR \"Sprite\" 40mm Black & Green Jubilee Full Set",
+  "total": 17850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820542376315",
+  "item_id": "v1|820542376315|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 95,
+   "p25": 17750,
+   "mediana": 18485
+  },
+  "ratio_mercado": 1.006,
+  "motivo": "precio normal (101 % del cuartil bajo de 126720VTNR)"
+ },
+ {
+  "fecha": "2026-12-30T04:44:07.806358+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Classic Date 21013 38mm Two Tone Auto",
+  "total": 1085.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267885895063",
+  "item_id": "v1|267885895063|0",
+  "referencia": "21013",
+  "mercado": {
+   "n": 1,
+   "p25": 1750,
+   "mediana": 1750
+  },
+  "triage": {
+   "modelo": "Tudor Classic Date, acero y oro amarillo, bisel acanalado, esfera champán, automático",
+   "referencia": "21013",
+   "precio_justo_usd": 1250,
+   "interesante": false,
+   "nota": "Precio pedido unos 13% bajo mi estimación conservadora de venta real, por debajo del umbral del 15%. La foto parece de catálogo, así que conviene pedir fotos reales del estado antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 13% bajo mi estimación conservadora de venta real, por debajo del umbral del 15%. La foto parece de catálogo, así que conviene pedir fotos reales del estado antes de comprar. (justo 1250)"
  }
 ]
