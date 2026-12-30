@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T12:56:08.338571+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay Chrono Blue Boutique M79360B-0002 41mm Steel Bracelet Box Papers",
-  "total": 5900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801088588697",
-  "item_id": "v1|801088588697|0",
-  "referencia": "M79360B-0002",
-  "mercado": {
-   "n": 7,
-   "p25": 5197,
-   "mediana": 5299
-  },
-  "ratio_mercado": 1.135,
-  "motivo": "precio normal (114 % del cuartil bajo de M79360B-0002)"
- },
- {
   "fecha": "2026-12-27T14:26:08.755790+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Gold Men's Watch - 1072",
@@ -10760,5 +10743,28 @@
    "estado": "Regular: esfera con manchas, agujas oscurecidas, rayones en caja, cristal y brazalete, y un eslabón sin tapa de oro"
   },
   "motivo": "Claude descarto: El precio de US$5,932 es demasiado alto para un 6827 en estado regular. Los precios de venta cerrada de este midsize bicolor andan en torno a US$2,800-3,800 incluso en buen estado. Los comparables de eBay (mediana US$12,995) son precios pedidos e inflados, así que no sirven de referencia.; Defectos que bajan el valor: esfera con manchas (spotting), agujas oscurecidas, rayones en cristal, caja y brazalete, marcas en la corona y un eslabón del brazalete sin la tapa de oro."
+ },
+ {
+  "fecha": "2026-12-30T11:44:22.295302+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Prince 74033 34mm Beautiful Excellent Condition Diamonds Markers",
+  "total": 1700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/327533614263",
+  "item_id": "v1|327533614263|0",
+  "referencia": "74033",
+  "mercado": {
+   "n": 3,
+   "p25": 2031,
+   "mediana": 2320
+  },
+  "triage": {
+   "modelo": "Tudor Prince Date (Oyster Prince Date), acero con bisel acanalado, brazalete Jubilee, esfera blanca",
+   "referencia": "74033",
+   "precio_justo_usd": 1900,
+   "interesante": false,
+   "nota": "Precio pedido unos 10% bajo el valor estimado; no alcanza el umbral del 15%. El título menciona marcadores de diamante, pero la esfera parece tener numerales, así que conviene verificar la esfera y la autenticidad."
+  },
+  "motivo": "triage: Precio pedido unos 10% bajo el valor estimado; no alcanza el umbral del 15%. El título menciona marcadores de diamante, pero la esfera parece tener numerales, así que conviene verificar la esfera y la autenticidad. (justo 1900)"
  }
 ]
