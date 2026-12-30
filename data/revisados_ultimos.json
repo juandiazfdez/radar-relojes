@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-26T21:55:29.480487+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Daytona",
-  "total": 25920.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880238324057",
-  "item_id": "v1|880238324057|0",
-  "triage": {
-   "modelo": "Rolex Daytona bicolor acero y oro amarillo, esfera negra",
-   "referencia": "126503 (probable; verificar con fotos del caso y número de serie)",
-   "precio_justo_usd": 28000,
-   "interesante": false,
-   "nota": "Precio pedido ligeramente por debajo del valor estimado, pero el descuento no llega al 15 %. El título genérico y la falta de referencia exacta exigen verificar autenticidad, papeles y estado antes de considerarlo."
-  },
-  "motivo": "triage: Precio pedido ligeramente por debajo del valor estimado, pero el descuento no llega al 15 %. El título genérico y la falta de referencia exacta exigen verificar autenticidad, papeles y estado antes de considerarlo. (justo 28000)"
- },
- {
-  "fecha": "2026-12-26T21:55:29.480487+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 124060 Men's Diver Automatic Stainless Steel Watch Box Papers",
-  "total": 12800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/198894049025",
-  "item_id": "v1|198894049025|0",
-  "referencia": "124060",
-  "mercado": {
-   "n": 59,
-   "p25": 13495,
-   "mediana": 13958
-  },
-  "ratio_mercado": 0.948,
-  "motivo": "precio normal (95 % del cuartil bajo de 124060)"
- },
- {
-  "fecha": "2026-12-26T21:55:29.480487+00:00",
   "marca": "Cartier",
   "titulo": "Calibre de Cartier 42mm Watch Stainless Steel, Black Roman Dial, 3389",
   "total": 3500.0,
@@ -10748,5 +10714,45 @@
    "nota": "Precio pedido de US$3400 está solo ~10% por debajo de un precio de venta realista (~US$3100-3300) para esta referencia de 2023 con caja y papeles; no cumple el umbral del 15%."
   },
   "motivo": "triage: Precio pedido de US$3400 está solo ~10% por debajo de un precio de venta realista (~US$3100-3300) para esta referencia de 2023 con caja y papeles; no cumple el umbral del 15%. (justo 3100)"
+ },
+ {
+  "fecha": "2026-12-30T00:58:35.754374+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Midsize 31 mm Champagne Sunburst Watch 6748 Circa 1973",
+  "total": 4450.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801097504615",
+  "item_id": "v1|801097504615|0",
+  "referencia": "6748",
+  "mercado": {
+   "n": 1,
+   "p25": 3888,
+   "mediana": 3888
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual Midsize 31 mm bicolor (acero y oro amarillo), esfera champán sunburst",
+   "referencia": "6748",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Modelo vintage de ~1973 en acero con bisel dorado. Con condición excelente, el precio de venta cerrada suele rondar US$2,800-3,500 sin papeles. El listado de US$4,450 con envío está muy por encima del mercado."
+  },
+  "motivo": "triage: Modelo vintage de ~1973 en acero con bisel dorado. Con condición excelente, el precio de venta cerrada suele rondar US$2,800-3,500 sin papeles. El listado de US$4,450 con envío está muy por encima del mercado. (justo 3200)"
+ },
+ {
+  "fecha": "2026-12-30T00:58:35.754374+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Wimbledon 126333 Two Tone Steel and 18K Yellow Gold Watch",
+  "total": 14500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307359739775",
+  "item_id": "v1|307359739775|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 27,
+   "p25": 14499,
+   "mediana": 15000
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 126333)"
  }
 ]
