@@ -1,56 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T00:41:36.450213+00:00",
-  "marca": "Tudor",
-  "titulo": "*** Tudor Black Bay 58 79030N Box & Papers 39mm ***",
-  "total": 3827.51,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168952501038",
-  "item_id": "v1|168952501038|0",
-  "referencia": "79030N",
-  "mercado": {
-   "n": 8,
-   "p25": 3995,
-   "mediana": 4063
-  },
-  "ratio_mercado": 0.958,
-  "motivo": "precio normal (96 % del cuartil bajo de 79030N)"
- },
- {
-  "fecha": "2026-12-28T00:56:36.371499+00:00",
-  "marca": "Cartier",
-  "titulo": "2026 Cartier Tank Must LARGE Quartz. Box and papers + cleaning kit GWP",
-  "total": 2700.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147746534038",
-  "item_id": "v1|147746534038|0",
-  "triage": {
-   "modelo": "Cartier Tank Must (cuarzo, tamaño grande, esfera plateada, correa de cuero negra)",
-   "referencia": null,
-   "precio_justo_usd": 1900,
-   "interesante": false,
-   "nota": "Precio pedido de US$2,700 está por encima del valor de mercado secundario para un Tank Must de cuarzo usado con caja y papeles; la referencia exacta no se puede confirmar en la foto."
-  },
-  "motivo": "triage: Precio pedido de US$2,700 está por encima del valor de mercado secundario para un Tank Must de cuarzo usado con caja y papeles; la referencia exacta no se puede confirmar en la foto. (justo 1900)"
- },
- {
-  "fecha": "2026-12-28T01:26:36.501341+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 2023 Datejust 126231 Two-Tone 18K Rose Gold Steel Box Papers 36mm",
-  "total": 15725.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900202903552",
-  "item_id": "v1|900202903552|0",
-  "referencia": "126231",
-  "mercado": {
-   "n": 30,
-   "p25": 16000,
-   "mediana": 16950
-  },
-  "ratio_mercado": 0.983,
-  "motivo": "precio normal (98 % del cuartil bajo de 126231)"
- },
- {
   "fecha": "2026-12-28T02:56:36.266832+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Submariner Date 40mm Stainless Steel Hulk 116610LV No box/No papers",
@@ -10776,5 +10725,56 @@
   },
   "ratio_mercado": 0.924,
   "motivo": "precio normal (92 % del cuartil bajo de 79360B)"
+ },
+ {
+  "fecha": "2026-12-30T16:44:54.981322+00:00",
+  "marca": "Rolex",
+  "titulo": " Clone Rolex Sea dweller And Oyster Perpetual Daytona, Just Date,",
+  "total": 2000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/336970426629",
+  "item_id": "v1|336970426629|0",
+  "triage": {
+   "modelo": "Réplica (clon) estilo Rolex Sea-Dweller / Oyster Perpetual Daytona, con fecha",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "El listado se anuncia como 'Clone', es decir, una réplica sin valor de reventa como Rolex auténtico. Además, el precio de US$2000 está muy por encima de lo que vale una réplica."
+  },
+  "motivo": "triage: El listado se anuncia como 'Clone', es decir, una réplica sin valor de reventa como Rolex auténtico. Además, el precio de US$2000 está muy por encima de lo que vale una réplica. (justo 150)"
+ },
+ {
+  "fecha": "2026-12-30T16:44:54.981322+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Monarch 2639W1A0U 39mm Steel Complete Set Box and Papers",
+  "total": 7149.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/900210292481",
+  "item_id": "v1|900210292481|0",
+  "triage": {
+   "modelo": "Tudor Monarch 39 mm acero, esfera salmón con numerales arábigos y subesfera de segundos",
+   "referencia": "2639W1A0U (según listado, no verificable en la imagen)",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Precio pedido de US$7149 muy por encima del valor de mercado secundario para un Monarch de acero con caja y papeles; no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$7149 muy por encima del valor de mercado secundario para un Monarch de acero con caja y papeles; no es una oportunidad. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-30T16:44:54.981322+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 41mm 7941A1A0RU Red / Burgundy Jubilee 2025 {MSRP $5,250}",
+  "total": 3499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147750098989",
+  "item_id": "v1|147750098989|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 Burgundy (bisel rojo, esfera negra, brazalete Jubilee de acero)",
+   "referencia": "7941A1A0RU",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "Precio pedido unos 10% por debajo de un estimado conservador para 2025 con caja y papeles; el MSRP de $5,250 del título no cuadra con la referencia, conviene verificar la configuración."
+  },
+  "motivo": "triage: Precio pedido unos 10% por debajo de un estimado conservador para 2025 con caja y papeles; el MSRP de $5,250 del título no cuadra con la referencia, conviene verificar la configuración. (justo 3900)"
  }
 ]
