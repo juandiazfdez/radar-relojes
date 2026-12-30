@@ -1,73 +1,5 @@
 [
  {
-  "fecha": "2026-12-26T21:10:28.771601+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 42mm 216570 Box & Card ",
-  "total": 9300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257918470651",
-  "item_id": "v1|257918470651|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 6,
-   "p25": 9100,
-   "mediana": 9442
-  },
-  "ratio_mercado": 1.022,
-  "motivo": "precio normal (102 % del cuartil bajo de 216570)"
- },
- {
-  "fecha": "2026-12-26T21:25:28.874924+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 16610LN",
-  "total": 12000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138033001556",
-  "item_id": "v1|138033001556|0",
-  "referencia": "16610LN",
-  "mercado": {
-   "n": 8,
-   "p25": 10900,
-   "mediana": 11423
-  },
-  "ratio_mercado": 1.101,
-  "motivo": "precio normal (110 % del cuartil bajo de 16610LN)"
- },
- {
-  "fecha": "2026-12-26T21:25:28.874924+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Francaise Men's Automatic Ref. W51002Q3 Stainless Steel Wristwatch",
-  "total": 3699.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/138033007093",
-  "item_id": "v1|138033007093|0",
-  "triage": {
-   "modelo": "Cartier Tank Française (tamaño grande, acero, esfera plateada con números romanos)",
-   "referencia": "W51002Q3",
-   "precio_justo_usd": 2400,
-   "interesante": false,
-   "nota": "La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente."
-  },
-  "motivo": "triage: La ref. W51002Q3 es de cuarzo, no automática como indica el título; el precio pedido de US$3699 está muy por encima del mercado para acero usado en estado excelente. (justo 2400)"
- },
- {
-  "fecha": "2026-12-26T21:40:28.658895+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Steel Rose Gold Ladies Watch 279171 Box Card",
-  "total": 14640.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/336963523596",
-  "item_id": "v1|336963523596|0",
-  "referencia": "279171",
-  "mercado": {
-   "n": 13,
-   "p25": 14530,
-   "mediana": 16000
-  },
-  "ratio_mercado": 1.008,
-  "motivo": "precio normal (101 % del cuartil bajo de 279171)"
- },
- {
   "fecha": "2026-12-26T21:55:29.480487+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Daytona",
@@ -10748,5 +10680,73 @@
   },
   "ratio_mercado": 1.0,
   "motivo": "precio normal (100 % del cuartil bajo de 278278)"
+ },
+ {
+  "fecha": "2026-12-30T00:43:36.272047+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Ref. 18038 Day-Date with Leather President Box, Rolex Servicing Papers",
+  "total": 8775.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227684093284",
+  "item_id": "v1|227684093284|0",
+  "referencia": "18038",
+  "mercado": {
+   "n": 19,
+   "p25": 9165,
+   "mediana": 10509
+  },
+  "ratio_mercado": 0.957,
+  "motivo": "precio normal (96 % del cuartil bajo de 18038)"
+ },
+ {
+  "fecha": "2026-12-30T00:43:36.272047+00:00",
+  "marca": "Rolex",
+  "titulo": "Antique 9ct Gold Rolex Women's Watch PROJECT 1920's Wristwatch",
+  "total": 1003.95,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/198900565692",
+  "item_id": "v1|198900565692|0",
+  "triage": {
+   "modelo": "Reloj de pulsera de dama vintage, caja de oro de 9 quilates, estilo años 1920 (no se distingue logo Rolex en la foto)",
+   "referencia": null,
+   "precio_justo_usd": 450,
+   "interesante": false,
+   "nota": "Sin funcionar y para piezas, con esfera desgastada y sin logo Rolex visible; el precio pedido de US$1004 supera con holgura su valor real."
+  },
+  "motivo": "triage: Sin funcionar y para piezas, con esfera desgastada y sin logo Rolex visible; el precio pedido de US$1004 supera con holgura su valor real. (justo 450)"
+ },
+ {
+  "fecha": "2026-12-30T00:43:36.272047+00:00",
+  "marca": "Rolex",
+  "titulo": "W/Service Papers Rolex Oyster Perpetual Ladies 26 mm Salmon Jubilee Watch 67180",
+  "total": 4900.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147749171765",
+  "item_id": "v1|147749171765|0",
+  "referencia": "67180",
+  "mercado": {
+   "n": 19,
+   "p25": 3999,
+   "mediana": 4065
+  },
+  "ratio_mercado": 1.225,
+  "motivo": "precio normal (123 % del cuartil bajo de 67180)"
+ },
+ {
+  "fecha": "2026-12-30T00:43:36.272047+00:00",
+  "marca": "Tudor",
+  "titulo": "2023 Tudor Black Bay Stainless Steel Auto 41mm Watch 7941A1A0RU B+P #WI304",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407464912779",
+  "item_id": "v1|407464912779|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 41 (bisel rojo, esfera negra, brazalete de acero)",
+   "referencia": "M7941A1A0RU",
+   "precio_justo_usd": 3100,
+   "interesante": false,
+   "nota": "Precio pedido de US$3400 está solo ~10% por debajo de un precio de venta realista (~US$3100-3300) para esta referencia de 2023 con caja y papeles; no cumple el umbral del 15%."
+  },
+  "motivo": "triage: Precio pedido de US$3400 está solo ~10% por debajo de un precio de venta realista (~US$3100-3300) para esta referencia de 2023 con caja y papeles; no cumple el umbral del 15%. (justo 3100)"
  }
 ]
