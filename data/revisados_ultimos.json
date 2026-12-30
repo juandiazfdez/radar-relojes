@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T10:10:56.429551+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 79830RB",
-  "total": 5500.0,
-  "condicion": "New without box or papers",
-  "url": "https://www.ebay.com/itm/407459457809",
-  "item_id": "v1|407459457809|0",
-  "referencia": "79830RB",
-  "mercado": {
-   "n": 9,
-   "p25": 4390,
-   "mediana": 4475
-  },
-  "ratio_mercado": 1.253,
-  "motivo": "precio normal (125 % del cuartil bajo de 79830RB)"
- },
- {
   "fecha": "2026-12-27T12:26:07.842602+00:00",
   "marca": "Rolex",
   "titulo": "Tudor Princess Oysterdate 7606/0 Automatic Watch Rolex 6634 Rivet Bracelet Runs",
@@ -10754,5 +10737,22 @@
   },
   "ratio_mercado": 0.912,
   "motivo": "precio normal (91 % del cuartil bajo de 14000)"
+ },
+ {
+  "fecha": "2026-12-30T08:29:21.789790+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust vintage, referencia 1603, automático, de aproximadamente 1972",
+  "total": 4720.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840258760256",
+  "item_id": "v1|840258760256|0",
+  "triage": {
+   "modelo": "Rolex Datejust vintage (acero, 36 mm, automático)",
+   "referencia": "1603",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "La foto es de baja resolución y no permite confirmar la esfera ni el logo. El pedido de US$4720 está por encima del valor estimado para un 1603 de acero de ~1972 en buen estado, y la correa de cuero no es la original."
+  },
+  "motivo": "triage: La foto es de baja resolución y no permite confirmar la esfera ni el logo. El pedido de US$4720 está por encima del valor estimado para un 1603 de acero de ~1972 en buen estado, y la correa de cuero no es la original. (justo 4500)"
  }
 ]
