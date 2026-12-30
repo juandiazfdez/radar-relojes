@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T02:55:43.018386+00:00",
-  "marca": "Rolex",
-  "titulo": "11/8/25 Rolex Datejust 126300 “Mint Green” White Tag (41MM).",
-  "total": 11900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/960355029079",
-  "item_id": "v1|960355029079|0",
-  "referencia": "126300",
-  "mercado": {
-   "n": 22,
-   "p25": 9878,
-   "mediana": 10350
-  },
-  "ratio_mercado": 1.205,
-  "motivo": "precio normal (120 % del cuartil bajo de 126300)"
- },
- {
-  "fecha": "2026-12-27T03:10:43.082120+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Champagne Men's Watch - 16233",
-  "total": 5495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840250559688",
-  "item_id": "v1|840250559688|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 23,
-   "p25": 5699,
-   "mediana": 6170
-  },
-  "ratio_mercado": 0.964,
-  "motivo": "precio normal (96 % del cuartil bajo de 16233)"
- },
- {
   "fecha": "2026-12-27T03:25:43.167543+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 114300 Stainless Steel 39mm auto watch",
@@ -10767,5 +10733,39 @@
   },
   "ratio_justo": 0.806,
   "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-30T04:14:07.779843+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 79230B / M79230B-0008), featuring stainless steel bracelet",
+  "total": 3500.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840261054084",
+  "item_id": "v1|840261054084|0",
+  "referencia": "79230B",
+  "mercado": {
+   "n": 5,
+   "p25": 3495,
+   "mediana": 3745
+  },
+  "ratio_mercado": 1.001,
+  "motivo": "precio normal (100 % del cuartil bajo de 79230B)"
+ },
+ {
+  "fecha": "2026-12-30T04:14:07.779843+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Black Bay Chrono Panda 41mm Automatic Stainless Steel Bracelet Box Papers",
+  "total": 5800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/237285969988",
+  "item_id": "v1|237285969988|0",
+  "triage": {
+   "modelo": "Tudor Black Bay Chrono 41 \"Panda\" (esfera blanca, subesferas negras, bisel negro, brazalete de acero)",
+   "referencia": "M79360N (probable, sin confirmar en la imagen)",
+   "precio_justo_usd": 4600,
+   "interesante": false,
+   "nota": "Pedido por encima de retail (~US$5,575) y del mercado de segunda mano con caja y papeles (~4.300-4.800). No hay descuento."
+  },
+  "motivo": "triage: Pedido por encima de retail (~US$5,575) y del mercado de segunda mano con caja y papeles (~4.300-4.800). No hay descuento. (justo 4600)"
  }
 ]
