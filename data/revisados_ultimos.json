@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T11:42:05.677845+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos  987901 two tone 18k  and stainless steel 24mm Quartz 7 jewel",
-  "total": 2500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407459614918",
-  "item_id": "v1|407459614918|0",
-  "triage": {
-   "modelo": "Cartier Santos (Santos Galbée) bicolor acero y oro 18k, cuarzo",
-   "referencia": "987901",
-   "precio_justo_usd": 2200,
-   "interesante": false,
-   "nota": "Precio pedido de US$2,500 con envío queda por encima del rango de venta cerrada para esta referencia en estado Good; el título menciona '7 jewel', lo cual no encaja con un cuarzo, así que conviene verificar."
-  },
-  "motivo": "triage: Precio pedido de US$2,500 con envío queda por encima del rango de venta cerrada para esta referencia en estado Good; el título menciona '7 jewel', lo cual no encaja con un cuarzo, así que conviene verificar. (justo 2200)"
- },
- {
-  "fecha": "2026-12-28T13:27:06.699615+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere Midsize 187949 One Row Steel & 18k Gold Quartz Ladies Watch",
-  "total": 5499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/206795990460",
-  "item_id": "v1|206795990460|0",
-  "triage": {
-   "modelo": "Cartier Panthère Midsize (cuarzo, acero y oro amarillo de 18k, bisel y brazalete de dos tonos, eslabones de una fila)",
-   "referencia": "187949",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "El precio pedido de US$5,499 supera con amplia diferencia lo que este modelo bicolor de cuarzo se vende realmente en EE. UU., aunque sea una referencia reconocible."
-  },
-  "motivo": "triage: El precio pedido de US$5,499 supera con amplia diferencia lo que este modelo bicolor de cuarzo se vende realmente en EE. UU., aunque sea una referencia reconocible. (justo 3300)"
- },
- {
   "fecha": "2026-12-28T14:42:06.662229+00:00",
   "marca": "Rolex",
   "titulo": "11/15/26 Rolex Datejust 126234 “Mint Color\" (36MM) Unworn Jubilee",
@@ -10769,5 +10735,39 @@
    "nota": "Precio pedido de US$7,885 muy por encima de lo que se vende este modelo (retail aprox. US$4,500-5,500 según versión). No es una oportunidad; además la referencia y los 42 mm del título no coinciden con la medida habitual de la Black Bay Chrono (41 mm)."
   },
   "motivo": "triage: Precio pedido de US$7,885 muy por encima de lo que se vende este modelo (retail aprox. US$4,500-5,500 según versión). No es una oportunidad; además la referencia y los 42 mm del título no coinciden con la medida habitual de la Black Bay Chrono (41 mm). (justo 4600)"
+ },
+ {
+  "fecha": "2026-12-30T17:44:54.963070+00:00",
+  "marca": "Rolex",
+  "titulo": "2015 Rolex Sea-Dweller 116600 'SD4K' Black Stainless Steel 40mm Watch Box Papers",
+  "total": 13958.18,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940205733636",
+  "item_id": "v1|940205733636|0",
+  "referencia": "116600",
+  "mercado": {
+   "n": 6,
+   "p25": 13958,
+   "mediana": 14278
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 116600)"
+ },
+ {
+  "fecha": "2026-12-30T17:44:54.963070+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Yacht-Master 226659 Black 18K White Gold Oysterflex 42mm Box Papers",
+  "total": 27728.49,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960368428767",
+  "item_id": "v1|960368428767|0",
+  "referencia": "226659",
+  "mercado": {
+   "n": 26,
+   "p25": 29999,
+   "mediana": 31248
+  },
+  "ratio_mercado": 0.924,
+  "motivo": "precio normal (92 % del cuartil bajo de 226659)"
  }
 ]
