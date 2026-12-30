@@ -1,30 +1,6 @@
 [
  {
   "fecha": "2026-12-27T10:10:56.429551+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ronde Solo XL 42mm Automatic W6701011 3517 Stainless Steel w/ Books",
-  "total": 2900.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940197705089",
-  "item_id": "v1|940197705089|0",
-  "referencia": "W6701011",
-  "mercado": {
-   "n": 8,
-   "p25": 3650,
-   "mediana": 3964
-  },
-  "ratio_mercado": 0.795,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 3050,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Usado, desgaste visible: rayones en brazalete y bisel, esfera aparentemente original, sin caja ni papeles"
-  },
-  "ratio_justo": 0.951,
-  "motivo": "precio normal segun revision (95 % del justo 3050)"
- },
- {
-  "fecha": "2026-12-27T10:10:56.429551+00:00",
   "marca": "Tudor",
   "titulo": "TUDOR Black Bay 79830RB",
   "total": 5500.0,
@@ -10761,5 +10737,22 @@
   },
   "ratio_mercado": 1.842,
   "motivo": "precio normal (184 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-30T08:14:22.317960+00:00",
+  "marca": "Rolex",
+  "titulo": "$14000 ROLEX MIDSIZE Oyster Perpetual Tiffany & Co BLUE SS Ladies Watch SERVICED",
+  "total": 4359.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/307354379040",
+  "item_id": "v1|307354379040|0",
+  "referencia": "14000",
+  "mercado": {
+   "n": 27,
+   "p25": 4778,
+   "mediana": 5000
+  },
+  "ratio_mercado": 0.912,
+  "motivo": "precio normal (91 % del cuartil bajo de 14000)"
  }
 ]
