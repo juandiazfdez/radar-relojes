@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-26T19:25:28.712577+00:00",
-  "marca": "Tudor",
-  "titulo": "NEW DECEMBER 2026 Tudor Black Bay 58 GMT \"Coke\"  Steel 7939G1A0NRU 39mm B&P",
-  "total": 5089.99,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/267883106330",
-  "item_id": "v1|267883106330|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 GMT 'Coke' acero con brazalete jubilee",
-   "referencia": "7939G1A0NRU (según el título; no verificable en la foto)",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido de US$5090 por encima del retail y del mercado gris de este modelo nuevo; el título tiene una fecha 'December 2026' anómala, así que conviene verificar el listado."
-  },
-  "motivo": "triage: Precio pedido de US$5090 por encima del retail y del mercado gris de este modelo nuevo; el título tiene una fecha 'December 2026' anómala, así que conviene verificar el listado. (justo 3900)"
- },
- {
-  "fecha": "2026-12-26T19:40:29.516389+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono Reverse Panda 41mm 79360N New Full Set Box Papers",
-  "total": 4820.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307354229472",
-  "item_id": "v1|307354229472|0",
-  "referencia": "79360N, M79360N-0001",
-  "mercado": {
-   "n": 41,
-   "p25": 6510,
-   "mediana": 9448
-  },
-  "ratio_mercado": 0.74,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 4400,
-   "riesgo_autenticidad": "medio",
-   "estado": "Presentado como nuevo sin uso con caja y papeles, pero las fotos no lo confirman y el vendedor no ofrece ninguna garantía"
-  },
-  "motivo": "Claude descarto: El precio de US$4,820 no es una ganga. Un 79360N nuevo con caja y papeles se vende hoy en el mercado gris (Chrono24 y dealers de eBay) por unos US$4,300-4,900, así que está en el precio normal o algo por encima. La mediana de US$9,448 de los comparables son precios pedidos inflados y no sirven de referencia.; Los papeles están 'fechados el 2 de diciembre de 2026'. Un año 2026 en el título, junto con esa fecha, es incoherente o muy sospechoso si la fecha aún no ha llegado. Puede ser un error de redacción, una tarjeta alterada o un anuncio copiado."
- },
- {
   "fecha": "2026-12-26T20:10:29.554614+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Calibre de Cartier Diver 42mm Black Rubber W7100056 2014 FULL SET ",
@@ -10754,5 +10714,45 @@
   },
   "ratio_mercado": 1.059,
   "motivo": "precio normal (106 % del cuartil bajo de 76213)"
+ },
+ {
+  "fecha": "2026-12-30T00:13:35.633403+00:00",
+  "marca": "Tudor",
+  "titulo": "2025 Tudor Black Bay Chrono 79360N Reverse Panda 41mm Steel Full Set Warranty",
+  "total": 4495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407464874751",
+  "item_id": "v1|407464874751|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 62,
+   "p25": 4650,
+   "mediana": 4982
+  },
+  "ratio_mercado": 0.967,
+  "motivo": "precio normal (97 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-30T00:13:35.633403+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR 1926 LUNA Reference: M91560-0002 MOON PHASE with papers and original box",
+  "total": 2199.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801097388676",
+  "item_id": "v1|801097388676|0",
+  "referencia": "M91560-0002",
+  "mercado": {
+   "n": 3,
+   "p25": 2730,
+   "mediana": 2795
+  },
+  "triage": {
+   "modelo": "Tudor 1926 Luna (fase lunar), acero, esfera plateada, brazalete de eslabones",
+   "referencia": "M91560-0002 (no verificada)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "El precio está unos 30% por debajo del mercado para un modelo reciente con caja y papeles, pero la referencia no pude confirmarla y la foto solo muestra la caja, así que hay que verificar autenticidad y número de serie antes de considerarlo."
+  },
+  "motivo": "triage: El precio está unos 30% por debajo del mercado para un modelo reciente con caja y papeles, pero la referencia no pude confirmarla y la foto solo muestra la caja, así que hay que verificar autenticidad y número de serie antes de considerarlo. (justo 3200)"
  }
 ]
