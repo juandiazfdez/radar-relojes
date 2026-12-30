@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T15:56:07.912387+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Must Solarbeat Large Stainless Steel WSTA0059 Box & Papers 2023",
-  "total": 3540.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327529040954",
-  "item_id": "v1|327529040954|0",
-  "referencia": "WSTA0059",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Tank Must Solarbeat (acero, esfera plateada, numerales romanos)",
-   "referencia": "WSTA0059",
-   "precio_justo_usd": 2700,
-   "interesante": false,
-   "nota": "Precio pedido de 3540 USD está por encima del valor de mercado para este modelo usado con caja y papeles de 2023; la correa de la foto parece no original."
-  },
-  "motivo": "triage: Precio pedido de 3540 USD está por encima del valor de mercado para este modelo usado con caja y papeles de 2023; la correa de la foto parece no original. (justo 2700)"
- },
- {
-  "fecha": "2026-12-27T16:26:22.115303+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 41mm Monochrome M7941A1A0NU-0002 Nov 2026 Full Set Warranty 2031",
-  "total": 4095.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307355804865",
-  "item_id": "v1|307355804865|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Monochrome 41 mm (bisel negro, esfera negra)",
-   "referencia": "M7941A1A0NU",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado secundario para esta referencia; la fecha 'Nov 2026' y la garantía 2031 del título son inusuales y conviene verificarlas."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado secundario para esta referencia; la fecha 'Nov 2026' y la garantía 2031 del título son inusuales y conviene verificarlas. (justo 3200)"
- },
- {
-  "fecha": "2026-12-27T16:41:22.462709+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oysterdate Precision 6694 + 34 mm Circa 1969",
-  "total": 3805.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/198895662902",
-  "item_id": "v1|198895662902|0",
-  "referencia": "6694",
-  "mercado": {
-   "n": 14,
-   "p25": 3499,
-   "mediana": 3950
-  },
-  "ratio_mercado": 1.087,
-  "motivo": "precio normal (109 % del cuartil bajo de 6694)"
- },
- {
   "fecha": "2026-12-27T16:56:21.835796+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Calibre 42mm W7100037 Flawless Condition w/ Box and Authentication",
@@ -10759,5 +10702,62 @@
   },
   "ratio_mercado": 0.893,
   "motivo": "precio normal (89 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-30T14:44:54.493589+00:00",
+  "marca": "Rolex",
+  "titulo": "2013 Rolex GMT-Master II Batman 40mm 116710BLNR Oyster",
+  "total": 15350.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801099856814",
+  "item_id": "v1|801099856814|0",
+  "referencia": "116710BLNR",
+  "mercado": {
+   "n": 51,
+   "p25": 15900,
+   "mediana": 16500
+  },
+  "ratio_mercado": 0.965,
+  "motivo": "precio normal (97 % del cuartil bajo de 116710BLNR)"
+ },
+ {
+  "fecha": "2026-12-30T14:44:54.493589+00:00",
+  "marca": "Rolex",
+  "titulo": "1999 Men's Rolex GMT Master II 16710 Wrist Watch",
+  "total": 9865.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/117587535851",
+  "item_id": "v1|117587535851|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 78,
+   "p25": 13448,
+   "mediana": 14497
+  },
+  "ratio_mercado": 0.734,
+  "motivo": "descripcion: as is"
+ },
+ {
+  "fecha": "2026-12-30T14:44:54.493589+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Galbee W20018D6 1564 29mm Silver Steel Roman Ladies Watch",
+  "total": 5025.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257924926684",
+  "item_id": "v1|257924926684|0",
+  "referencia": "1564",
+  "mercado": {
+   "n": 3,
+   "p25": 4475,
+   "mediana": 5100
+  },
+  "triage": {
+   "modelo": "Cartier Santos Galbée (acero, cuarzo, esfera plateada con números romanos)",
+   "referencia": "W20018D6",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de US$5,025 muy por encima del valor de venta cerrada para este modelo en estado usado; el título menciona '1564', que no coincide con la referencia indicada."
+  },
+  "motivo": "triage: Precio pedido de US$5,025 muy por encima del valor de venta cerrada para este modelo en estado usado; el título menciona '1564', que no coincide con la referencia indicada. (justo 3200)"
  }
 ]
