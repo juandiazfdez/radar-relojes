@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-27T02:40:42.950873+00:00",
-  "marca": "Rolex",
-  "titulo": "2019 Rolex Submariner 116613LN Black Ceramic 18k Yellow Gold Steel Box Paper",
-  "total": 14495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840242594198",
-  "item_id": "v1|840242594198|0",
-  "referencia": "116613LN",
-  "mercado": {
-   "n": 30,
-   "p25": 14468,
-   "mediana": 15295
-  },
-  "ratio_mercado": 1.002,
-  "motivo": "precio normal (100 % del cuartil bajo de 116613LN)"
- },
- {
-  "fecha": "2026-12-27T02:55:43.018386+00:00",
-  "marca": "Rolex",
-  "titulo": "2006 D Rolex CPO Warranty GMT-Master II Black 16710 16710T 16710LN Box Papers",
-  "total": 15800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267883364140",
-  "item_id": "v1|267883364140|0",
-  "referencia": "16710",
-  "mercado": {
-   "n": 79,
-   "p25": 13244,
-   "mediana": 14410
-  },
-  "ratio_mercado": 1.193,
-  "motivo": "precio normal (119 % del cuartil bajo de 16710)"
- },
- {
   "fecha": "2026-12-27T02:55:43.018386+00:00",
   "marca": "Rolex",
   "titulo": "11/8/25 Rolex Datejust 126300 “Mint Green” White Tag (41MM).",
@@ -10747,5 +10713,59 @@
    "nota": "Precio ~37 % bajo retail para un Tudor nuevo con papeles; demasiado bueno para ser cierto. Verificar autenticidad antes de comprar."
   },
   "motivo": "triage: Precio ~37 % bajo retail para un Tudor nuevo con papeles; demasiado bueno para ser cierto. Verificar autenticidad antes de comprar. (justo 2500)"
+ },
+ {
+  "fecha": "2026-12-30T03:59:07.252945+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Ladies 1967 Rolex Oyster Perpetual Date Ref. 6517 - 25mm - Black Tritium",
+  "total": 2880.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/267885864498",
+  "item_id": "v1|267885864498|0",
+  "referencia": "6517",
+  "mercado": {
+   "n": 22,
+   "p25": 3950,
+   "mediana": 4212
+  },
+  "ratio_mercado": 0.729,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2600,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto vintage de uso normal, con rayones en caja y brazalete. No hay fotos del fondo ni del movimiento."
+  },
+  "ratio_justo": 1.108,
+  "motivo": "precio normal segun revision (111 % del justo 2600)"
+ },
+ {
+  "fecha": "2026-12-30T03:59:07.252945+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+  "total": 1450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/407465190943",
+  "item_id": "v1|407465190943|0",
+  "triage": {
+   "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra)",
+   "referencia": "9050",
+   "precio_justo_usd": 1800,
+   "interesante": true,
+   "nota": "Precio pedido ~19% bajo estimacion conservadora; verificar autenticidad, esfera, movimiento y estado en foto nitida antes de comprar."
+  },
+  "referencia": "9050",
+  "mercado": {
+   "n": 6,
+   "p25": 2157,
+   "mediana": 3116
+  },
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 1800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto bueno y original en fotos, pero sin servicio, sin caja ni papeles, y sin devoluciones"
+  },
+  "ratio_justo": 0.806,
+  "motivo": "ALERTA"
  }
 ]

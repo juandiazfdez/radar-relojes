@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:44:07.392444+00:00",
+ "actualizado": "2026-12-30T03:59:07.252945+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -7,13 +7,88 @@
   "Tudor"
  ],
  "corrida": {
-  "nuevos_vistos": 5,
+  "nuevos_vistos": 2,
   "descartes": {
-   "titulo": 5
+   "precio_justo": 1
   },
-  "alertas_nuevas": 0,
-  "llamadas_ebay": 3,
+  "alertas_nuevas": 1,
+  "llamadas_ebay": 7,
   "cuota_agotada": false
  },
- "alertas_hoy": []
+ "alertas_hoy": [
+  {
+   "fecha": "2026-12-30T03:59:07.252945+00:00",
+   "marca": "Tudor",
+   "titulo": "Vintage Tudor Prince Oysterdate Ranger 9050",
+   "precio": 1450.0,
+   "envio": 0.0,
+   "total": 1450.0,
+   "mercado": {
+    "fecha": "2026-12-30",
+    "consulta": "Tudor 9050",
+    "n": 6,
+    "mediana": 3116,
+    "p25": 2157,
+    "p75": 3153,
+    "min": 2115,
+    "max": 9710
+   },
+   "triage": {
+    "modelo": "Tudor Prince Oysterdate Ranger (vintage, esfera negra)",
+    "referencia": "9050",
+    "precio_justo_usd": 1800,
+    "interesante": true,
+    "nota": "Precio pedido ~19% bajo estimacion conservadora; verificar autenticidad, esfera, movimiento y estado en foto nitida antes de comprar."
+   },
+   "vendedor": "mrtsupply",
+   "valoraciones": 2,
+   "pct_positivo": "100.0",
+   "url": "https://www.ebay.com/itm/407465190943",
+   "item_id": "v1|407465190943|0",
+   "info": {
+    "departamento": "Men",
+    "referencia": "9050",
+    "modelo_esp": "TUDOR Prince",
+    "caja_mm": "34 mm",
+    "material": "Stainless Steel",
+    "ano": null,
+    "movimiento": "Mechanical (Automatic)",
+    "caja_original": "No",
+    "papeles": "No",
+    "condicion": "Pre-owned - Good",
+    "condicion_id": "3000",
+    "condicion_desc": "",
+    "garantia_autenticidad": false,
+    "devoluciones": false,
+    "amarillas": [],
+    "imagenes": [
+     "https://i.ebayimg.com/images/g/v6kAAeSw0nBrNH~H/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/tBYAAeSwen5rNH~H/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/9F0AAeSwNQ1rNH~H/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/5OgAAeSwv6RrNH~H/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/sHgAAeSwPKxrNH~H/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/xYcAAeSw9HFrNH~H/s-l1600.jpg"
+    ]
+   },
+   "claude": {
+    "veredicto": "dudoso",
+    "modelo": "Tudor Prince Oysterdate Ranger ref. 9050 (34 mm, acero, esfera negra, cal. 2834-2)",
+    "estado": "Aspecto bueno y original en fotos, pero sin servicio, sin caja ni papeles, y sin devoluciones",
+    "riesgo_autenticidad": "medio",
+    "completo": false,
+    "razones": [
+     "La esfera Ranger parece coherente: 6-9-12 arábigos, 'T SWISS T' abajo, tipografía limpia y lume cremoso uniforme con las agujas. No hay señales claras de repintado, pero la Ranger es una esfera muy redialada y falsificada, y las fotos no bastan para descartarlo.",
+     "El segundero con bloque de lume y las agujas en forma de flecha son típicos del Ranger. Hay que confirmar que las agujas y la esfera hagan juego en edad y patina, y que no sean repuestos.",
+     "La corona Rolex y el fondo 'Original Oyster Case by Rolex Geneva' son correctos para un Tudor Oyster de la época. Falta foto del interior del fondo (referencia y serie) y del movimiento, así que no se puede verificar el cal. 2834-2 ni el rotor Auto-Prince.",
+     "La caja parece algo pulida: el bisel está muy brillante y las aristas de las asas, algo suavizadas. Es un defecto menor, pero resta valor a un vintage.",
+     "El vendedor tiene solo 2 valoraciones (se toma solo como información). Pesa más que el listing no ofrece garantía de autenticidad ni devoluciones, avisa de que no garantiza la originalidad de todos los componentes y no da año ni historial de servicio.",
+     "Hay que descontar un servicio completo, de unos US$300-450, porque el mantenimiento es desconocido y la hermeticidad no está garantizada. La correa de cuero es genérica y el reloj va sin caja ni papeles.",
+     "Los comparables pedidos (cuartil bajo 2157, mediana 3116) están inflados. Los cierres reales para un 9050 Ranger en buen estado rondan US$1,800-2,200. A US$1,450 el precio es atractivo, pero el margen tras el servicio y el riesgo sin devoluciones es moderado."
+    ],
+    "precio_justo_usd": 1800,
+    "precio_reventa_rd_usd": 2100
+   },
+   "ratio_justo": 0.806
+  }
+ ]
 }
