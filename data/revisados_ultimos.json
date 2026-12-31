@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-28T20:57:22.447413+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust Stainless Steel & Yellow Gold White 36mm R16263350b7836 Full Set",
-  "total": 7750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/307357914584",
-  "item_id": "v1|307357914584|0",
-  "triage": {
-   "modelo": "Rolex Datejust 36 acero y oro amarillo, esfera blanca, bisel acanalado dorado, brazalete Oyster",
-   "referencia": "16263 (según el título; verificar con número de serie y dial)",
-   "precio_justo_usd": 8000,
-   "interesante": false,
-   "nota": "Precio pedido de US$7.750 solo unos 3 % bajo el valor estimado de venta cerrada para este bicolor en buen estado con caja y papeles; no cumple el umbral del 15 %."
-  },
-  "motivo": "triage: Precio pedido de US$7.750 solo unos 3 % bajo el valor estimado de venta cerrada para este bicolor en buen estado con caja y papeles; no cumple el umbral del 15 %. (justo 8000)"
- },
- {
-  "fecha": "2026-12-28T20:57:22.447413+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 Wimbledon Two-Tone Rose Gold Fluted Jubilee 2021 Box/Papers",
-  "total": 24520.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/128274641058",
-  "item_id": "v1|128274641058|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41 Wimbledon, oro Everose y Oystersteel, bisel acanalado, brazalete Jubilee",
-   "referencia": "126331",
-   "precio_justo_usd": 22000,
-   "interesante": false,
-   "nota": "Precio pedido algo por encima del mercado secundario para esta referencia; el título dice 2021 pero el estado es 'nuevo', así que conviene verificar la fecha del papel."
-  },
-  "motivo": "triage: Precio pedido algo por encima del mercado secundario para esta referencia; el título dice 2021 pero el estado es 'nuevo', así que conviene verificar la fecha del papel. (justo 22000)"
- },
- {
-  "fecha": "2026-12-28T20:57:22.447413+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Ref. 16613 Submariner Automatic Stainless Steel & 18k Gold Watch 40 MM",
   "total": 10024.99,
   "condicion": "Pre-owned - Good",
@@ -10814,5 +10780,39 @@
    "nota": "Solo reloj sin caja ni papeles, estado Good. El precio pedido de US$5400 está por encima de lo que se vende realmente este modelo usado."
   },
   "motivo": "triage: Solo reloj sin caja ni papeles, estado Good. El precio pedido de US$5400 está por encima de lo que se vende realmente este modelo usado. (justo 4500)"
+ },
+ {
+  "fecha": "2026-12-31T04:22:49.093208+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 GMT M7939G1A0NRU-0002 Coke 39mm Rubber Unworn 2026 Box",
+  "total": 4300.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/128278465921",
+  "item_id": "v1|128278465921|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT 'Coke' 39mm, acero con correa de caucho",
+   "referencia": "M7939G1A0NRU-0002",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Pedido de US$4300 cerca del retail; el mercado secundario de nuevo con caja suele estar 15-35 % abajo, y la condición 'Pre-owned' con 'Unworn' es contradictoria."
+  },
+  "motivo": "triage: Pedido de US$4300 cerca del retail; el mercado secundario de nuevo con caja suele estar 15-35 % abajo, y la condición 'Pre-owned' con 'Unworn' es contradictoria. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-31T04:22:49.093208+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Pro | 79470",
+  "total": 3495.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377779465689",
+  "item_id": "v1|377779465689|0",
+  "referencia": "79470",
+  "mercado": {
+   "n": 25,
+   "p25": 3425,
+   "mediana": 3600
+  },
+  "ratio_mercado": 1.02,
+  "motivo": "precio normal (102 % del cuartil bajo de 79470)"
  }
 ]
