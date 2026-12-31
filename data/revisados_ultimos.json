@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T00:12:37.242473+00:00",
-  "marca": "Tudor",
-  "titulo": "New 2026 Tudor Black Bay 79210CNU 41MM Black Ceramic Box Paper",
-  "total": 4500.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138037396923",
-  "item_id": "v1|138037396923|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Ceramic (la foto muestra una caja negra tipo PVD con correa de cuero, no cerámica visible)",
-   "referencia": "79210CNU (según título, no verificable en la foto)",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris nuevo con caja y papeles; la foto no coincide claramente con la referencia del título. (justo 3900)"
- },
- {
   "fecha": "2026-12-29T00:27:36.889034+00:00",
   "marca": "Rolex",
   "titulo": "Rolex GMT Master",
@@ -10800,5 +10783,22 @@
    "nota": "Precio de ~40% bajo el mercado para cualquier Submariner Date moderno; muy probable replica o listado engañoso. Sin referencia verificable en la foto; exigir número de serie, papeles y verificación independiente."
   },
   "motivo": "triage: Precio de ~40% bajo el mercado para cualquier Submariner Date moderno; muy probable replica o listado engañoso. Sin referencia verificable en la foto; exigir número de serie, papeles y verificación independiente. (justo 10000)"
+ },
+ {
+  "fecha": "2026-12-31T15:23:14.624445+00:00",
+  "marca": "Rolex",
+  "titulo": "2022 Rolex Datejust 41 Rose Index Rose Gold/Steel Oyster 126301 Box/Papers/Tag",
+  "total": 15660.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257926497732",
+  "item_id": "v1|257926497732|0",
+  "referencia": "126301",
+  "mercado": {
+   "n": 15,
+   "p25": 15690,
+   "mediana": 16000
+  },
+  "ratio_mercado": 0.998,
+  "motivo": "precio normal (100 % del cuartil bajo de 126301)"
  }
 ]
