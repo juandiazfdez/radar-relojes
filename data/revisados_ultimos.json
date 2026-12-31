@@ -2,30 +2,6 @@
  {
   "fecha": "2026-12-28T22:12:36.824948+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Santos XL WSSA0037 Automatic Stainless Steel Watch Only",
-  "total": 6495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227682360737",
-  "item_id": "v1|227682360737|0",
-  "referencia": "WSSA0037",
-  "mercado": {
-   "n": 12,
-   "p25": 7900,
-   "mediana": 8462
-  },
-  "ratio_mercado": 0.822,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 5900,
-   "riesgo_autenticidad": "medio",
-   "estado": "Usado, desgaste visible: rayones en eslabones y bisel, suciedad/oxidación en los bordes del bisel y la caja; sin caja ni papeles"
-  },
-  "ratio_justo": 1.101,
-  "motivo": "precio normal segun revision (110 % del justo 5900)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos Galbee 1567 Two Tone Quartz with Papers 1990",
   "total": 4495.0,
   "condicion": "Pre-owned - Good",
@@ -10826,5 +10802,22 @@
    "nota": "Referencia correcta para una Panthère Midsize bicolor de cuarzo, pero US$4,999 queda unos 25 % por encima de lo que se vende realmente en estado Good, salvo que incluya caja y papeles completos."
   },
   "motivo": "triage: Referencia correcta para una Panthère Midsize bicolor de cuarzo, pero US$4,999 queda unos 25 % por encima de lo que se vende realmente en estado Good, salvo que incluya caja y papeles completos. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-31T13:38:13.950938+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41 Wimbledon Two-Tone Rose Gold Fluted Jubilee 2024 Box/Papers",
+  "total": 20020.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/128279116284",
+  "item_id": "v1|128279116284|0",
+  "triage": {
+   "modelo": "Rolex Datejust 41 Wimbledon bicolor oro rosa con bisel acanalado y brazalete Jubilee",
+   "referencia": "126331",
+   "precio_justo_usd": 19000,
+   "interesante": false,
+   "nota": "Precio pedido de US$20,020 está unos 5 % por encima de la estimación de mercado para un 126331 nuevo con caja y papeles; no alcanza el umbral de 15 % por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$20,020 está unos 5 % por encima de la estimación de mercado para un 126331 nuevo con caja y papeles; no alcanza el umbral de 15 % por debajo. (justo 19000)"
  }
 ]
