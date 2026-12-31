@@ -1,57 +1,6 @@
 [
  {
   "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710 BLNR Blue Black Stainless Steel Batman 40mm Watch",
-  "total": 15692.38,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201233633",
-  "item_id": "v1|940201233633|0",
-  "referencia": "126710",
-  "mercado": {
-   "n": 24,
-   "p25": 16999,
-   "mediana": 17458
-  },
-  "ratio_mercado": 0.923,
-  "motivo": "precio normal (92 % del cuartil bajo de 126710)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Date 1501 Silver Steel Engine-Turned Oyster 34mm Watch",
-  "total": 3860.4,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960361372549",
-  "item_id": "v1|960361372549|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date (acero, bisel engine-turned, esfera plateada, brazalete Oyster, 34 mm)",
-   "referencia": "1501",
-   "precio_justo_usd": 4100,
-   "interesante": false,
-   "nota": "Ref. 1501 vintage en acero, estado excelente; precio pedido solo ~6% bajo el valor estimado, sin margen de 15%. Verificar autenticidad y estado de la esfera y el movimiento."
-  },
-  "motivo": "triage: Ref. 1501 vintage en acero, estado excelente; precio pedido solo ~6% bajo el valor estimado, sin margen de 15%. Verificar autenticidad y estado de la esfera y el movimiento. (justo 4100)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Ballon Bleu de Cartier W69005Z2 42mm 18K Yellow Gold Automatic ",
-  "total": 24999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117585537647",
-  "item_id": "v1|117585537647|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu de Cartier 42 mm oro amarillo 18K, automático",
-   "referencia": "W69005Z2",
-   "precio_justo_usd": 19500,
-   "interesante": false,
-   "nota": "Precio pedido por encima del valor de mercado secundario para oro amarillo 42 mm en estado Good; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido por encima del valor de mercado secundario para oro amarillo 42 mm en estado Good; no hay descuento de al menos 15 %. (justo 19500)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
   "marca": "Cartier",
   "titulo": "2024 Cartier Ballon Bleu de Cartier 36mm Gemstone Index Complete Set",
   "total": 6300.0,
@@ -10826,5 +10775,56 @@
   },
   "ratio_mercado": 1.178,
   "motivo": "precio normal (118 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-31T13:08:13.825918+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Deepsea Sea-Dweller \"2023 - James Cameron\" 126660",
+  "total": 15230.59,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237289083135",
+  "item_id": "v1|237289083135|0",
+  "referencia": "126660",
+  "mercado": {
+   "n": 64,
+   "p25": 12850,
+   "mediana": 13898
+  },
+  "ratio_mercado": 1.185,
+  "motivo": "precio normal (119 % del cuartil bajo de 126660)"
+ },
+ {
+  "fecha": "2026-12-31T13:08:13.825918+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 43 \"2025\" 126600",
+  "total": 13608.34,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237289083013",
+  "item_id": "v1|237289083013|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 59,
+   "p25": 12625,
+   "mediana": 13760
+  },
+  "ratio_mercado": 1.078,
+  "motivo": "precio normal (108 % del cuartil bajo de 126600)"
+ },
+ {
+  "fecha": "2026-12-31T13:08:13.825918+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona \"2015 - Unpolished - Partially Stickered\" 116520",
+  "total": 28208.59,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/237289082532",
+  "item_id": "v1|237289082532|0",
+  "referencia": "116520",
+  "mercado": {
+   "n": 17,
+   "p25": 20589,
+   "mediana": 23605
+  },
+  "ratio_mercado": 1.37,
+  "motivo": "precio normal (137 % del cuartil bajo de 116520)"
  }
 ]
