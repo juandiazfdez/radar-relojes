@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-28T20:42:21.766272+00:00",
-  "marca": "Cartier",
-  "titulo": "Vintage 1990s Cartier Ladies Santos Galbee W20012C4 Two-Tone Ivory Quartz 24mm",
-  "total": 6999.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128274627360",
-  "item_id": "v1|128274627360|0",
-  "triage": {
-   "modelo": "Cartier Santos Galbée Ladies (dos tonos acero y oro, cuarzo)",
-   "referencia": "W20012C4",
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "Referencia de cuarzo de los años 90 que se vende en torno a US$2,500-3,000; el listado pide US$7,000, muy por encima del mercado."
-  },
-  "motivo": "triage: Referencia de cuarzo de los años 90 que se vende en torno a US$2,500-3,000; el listado pide US$7,000, muy por encima del mercado. (justo 2800)"
- },
- {
-  "fecha": "2026-12-28T20:42:21.766272+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Colisee 18k Yellow Gold Watch Vintage with Factory Diamonds",
-  "total": 15000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840257463290",
-  "item_id": "v1|840257463290|0",
-  "triage": {
-   "modelo": "Cartier Colisée (versión dama, oro amarillo 18k con pavé de diamantes en bisel y brazalete)",
-   "referencia": null,
-   "precio_justo_usd": 9000,
-   "interesante": false,
-   "nota": "Precio pedido de 15.000 USD muy por encima del valor de venta; el valor está en el oro y los diamantes, sin referencia verificable. Sin peso ni número de diamantes confirmados, la estimación es conservadora."
-  },
-  "motivo": "triage: Precio pedido de 15.000 USD muy por encima del valor de venta; el valor está en el oro y los diamantes, sin referencia verificable. Sin peso ni número de diamantes confirmados, la estimación es conservadora. (justo 9000)"
- },
- {
-  "fecha": "2026-12-28T20:42:21.766272+00:00",
   "marca": "Tudor",
   "titulo": "2026 Tudor Ranger 79950 Dune Beige 39mm Full Set Warranty until 9/2031!",
   "total": 3849.0,
@@ -10814,5 +10780,45 @@
   },
   "ratio_mercado": 1.276,
   "motivo": "precio normal (128 % del cuartil bajo de 126333)"
+ },
+ {
+  "fecha": "2026-12-31T03:52:48.738562+00:00",
+  "marca": "Rolex",
+  "titulo": "New Rolex Oyster Perpetual 41 OP41 Beige 134300 New Wood Card",
+  "total": 10460.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257925777187",
+  "item_id": "v1|257925777187|0",
+  "referencia": "134300",
+  "mercado": {
+   "n": 42,
+   "p25": 11250,
+   "mediana": 11550
+  },
+  "ratio_mercado": 0.93,
+  "motivo": "precio normal (93 % del cuartil bajo de 134300)"
+ },
+ {
+  "fecha": "2026-12-31T03:52:48.738562+00:00",
+  "marca": "Tudor",
+  "titulo": "2020 Tudor Pelagos M25600TN-0001 Black Complete 42mm",
+  "total": 4125.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366914122655",
+  "item_id": "v1|366914122655|0",
+  "referencia": "M25600TN-0001",
+  "mercado": {
+   "n": 2,
+   "p25": 4400,
+   "mediana": 4732
+  },
+  "triage": {
+   "modelo": "Tudor Pelagos 42mm titanio, esfera negra, bisel negro, brazalete de titanio",
+   "referencia": "M25600TN-0001",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido de US$4125 con envío supera el rango de venta real de esta referencia de segunda mano (aprox. US$3300-3800); no es una oportunidad."
+  },
+  "motivo": "triage: Precio pedido de US$4125 con envío supera el rango de venta real de esta referencia de segunda mano (aprox. US$3300-3800); no es una oportunidad. (justo 3500)"
  }
 ]
