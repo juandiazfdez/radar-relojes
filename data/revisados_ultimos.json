@@ -1,22 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T20:57:22.447413+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Anglaise 34.7mm x 26mm W5310044 Silver Steel Quartz Ladies Watch",
-  "total": 3750.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257921983175",
-  "item_id": "v1|257921983175|0",
-  "referencia": "W5310044",
-  "mercado": {
-   "n": 5,
-   "p25": 3894,
-   "mediana": 3925
-  },
-  "ratio_mercado": 0.963,
-  "motivo": "precio normal (96 % del cuartil bajo de W5310044)"
- },
- {
   "fecha": "2026-12-28T21:12:37.351471+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust 31 Tahitian Mother Of Pearl Diamond Two Tone Yellow Gold Diamond",
@@ -10814,5 +10797,28 @@
   },
   "ratio_mercado": 0.959,
   "motivo": "precio normal (96 % del cuartil bajo de 79950)"
+ },
+ {
+  "fecha": "2026-12-31T04:52:49.278727+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Ranger M79950-0001",
+  "total": 2390.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/138042230387",
+  "item_id": "v1|138042230387|0",
+  "referencia": "M79950-0001",
+  "mercado": {
+   "n": 3,
+   "p25": 2956,
+   "mediana": 3594
+  },
+  "triage": {
+   "modelo": "Tudor Ranger (acero, esfera negra)",
+   "referencia": "M79950-0001",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido unos 8 % por debajo de la estimación para este estado con caja y papeles; no alcanza el umbral del 15 %."
+  },
+  "motivo": "triage: Precio pedido unos 8 % por debajo de la estimación para este estado con caja y papeles; no alcanza el umbral del 15 %. (justo 2600)"
  }
 ]
