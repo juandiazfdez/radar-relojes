@@ -1,153 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T01:42:37.305936+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos de Cartier Large WSSA0018 Automatic in Stainless Steel Large Z",
-  "total": 7515.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257922352576",
-  "item_id": "v1|257922352576|0",
-  "referencia": "WSSA0018",
-  "mercado": {
-   "n": 29,
-   "p25": 8285,
-   "mediana": 10000
-  },
-  "ratio_mercado": 0.907,
-  "motivo": "precio normal (91 % del cuartil bajo de WSSA0018)"
- },
- {
-  "fecha": "2026-12-29T01:42:37.305936+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay GMT 79833MN-0001 Pre-owned Box & Papers 2022",
-  "total": 4510.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138037559699",
-  "item_id": "v1|138037559699|0",
-  "referencia": "79833MN-0001",
-  "mercado": {
-   "n": 11,
-   "p25": 4560,
-   "mediana": 4900
-  },
-  "ratio_mercado": 0.989,
-  "motivo": "precio normal (99 % del cuartil bajo de 79833MN-0001)"
- },
- {
-  "fecha": "2026-12-29T01:42:37.305936+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Chrono Reverse Panda 41mm 79360N New Full Set Box Papers",
-  "total": 4820.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/307358229138",
-  "item_id": "v1|307358229138|0",
-  "referencia": "79360N, M79360N-0001",
-  "mercado": {
-   "n": 39,
-   "p25": 6495,
-   "mediana": 9500
-  },
-  "ratio_mercado": 0.742,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 4500,
-   "riesgo_autenticidad": "medio",
-   "estado": "Anunciado como nuevo sin uso, pero las fotos no lo demuestran y el brazalete muestra marcas de roce"
-  },
-  "motivo": "Claude descarto: El precio de US$4,820 no es una ganga. El nuevo con caja y papeles en mercado gris ronda US$4,400-4,900, así que está en el precio normal o un poco por encima. La mediana de comparables (9,500) son precios pedidos inflados y no sirven de referencia.; El vendedor tiene solo 2 valoraciones, sin garantía de autenticidad y sin devoluciones. Eso es mucho riesgo para un reloj de casi US$5,000. La valoración del vendedor es solo información, pero aquí se suma a la falta de protección."
- },
- {
-  "fecha": "2026-12-29T01:57:37.147560+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Bruce Wayne GMT Master II  [Wood Card] ",
-  "total": 18199.99,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960358269242",
-  "item_id": "v1|960358269242|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master II 'Bruce Wayne' (acero, bisel cerámica bicolor negro/gris)",
-   "referencia": "126710 (serie probable; no verificable en la foto)",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "Precio pedido de US$18,200 está por encima del valor secundario estimado para un GMT-Master II de acero nuevo con caja y papeles; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido de US$18,200 está por encima del valor secundario estimado para un GMT-Master II de acero nuevo con caja y papeles; no hay descuento de al menos 15 %. (justo 16500)"
- },
- {
-  "fecha": "2026-12-29T01:57:37.147560+00:00",
-  "marca": "Tudor",
-  "titulo": "2023 Tudor Black Bay Pro",
-  "total": 3495.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/920303090854",
-  "item_id": "v1|920303090854|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Pro (aparenta ser la generación de 39 mm, con bisel de 24 horas)",
-   "referencia": "M79470 (probable, no verificable en la imagen)",
-   "precio_justo_usd": 3700,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un 2023 usado en estado Good; la caja visible ayuda, pero el descuento es menor al 15 %."
-  },
-  "motivo": "triage: Precio cercano al mercado para un 2023 usado en estado Good; la caja visible ayuda, pero el descuento es menor al 15 %. (justo 3700)"
- },
- {
-  "fecha": "2026-12-29T02:12:37.238647+00:00",
-  "marca": "Rolex",
-  "titulo": "*Excellent* 2022 Rolex Datejust 36mm Mint Green Fluted Jubilee Watch 126234 B&P",
-  "total": 13445.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840258011554",
-  "item_id": "v1|840258011554|0",
-  "referencia": "126234",
-  "mercado": {
-   "n": 37,
-   "p25": 12500,
-   "mediana": 13799
-  },
-  "ratio_mercado": 1.076,
-  "motivo": "precio normal (108 % del cuartil bajo de 126234)"
- },
- {
-  "fecha": "2026-12-29T02:27:37.601184+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex OP 31mm 177210 - Midnight Blue",
-  "total": 6000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900205763382",
-  "item_id": "v1|900205763382|0",
-  "referencia": "177210",
-  "mercado": {
-   "n": 1,
-   "p25": 5775,
-   "mediana": 5775
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 31 mm, esfera azul Midnight, brazalete de acero",
-   "referencia": "177210 (no verificable con certeza en la foto; podría ser 177200 u otra variante)",
-   "precio_justo_usd": 5000,
-   "interesante": false,
-   "nota": "Precio pedido de US$6000 por encima de la estimación para un OP 31 usado de esta generación; la referencia y la autenticidad no se pueden confirmar solo con la foto."
-  },
-  "motivo": "triage: Precio pedido de US$6000 por encima de la estimación para un OP 31 usado de esta generación; la referencia y la autenticidad no se pueden confirmar solo con la foto. (justo 5000)"
- },
- {
-  "fecha": "2026-12-29T02:27:37.601184+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Air-King 14000 Silver",
-  "total": 5050.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257922391667",
-  "item_id": "v1|257922391667|0",
-  "referencia": "14000",
-  "mercado": {
-   "n": 24,
-   "p25": 4778,
-   "mediana": 5000
-  },
-  "ratio_mercado": 1.057,
-  "motivo": "precio normal (106 % del cuartil bajo de 14000)"
- },
- {
   "fecha": "2026-12-29T02:42:38.427629+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Heritage 79230R Black 41mm",
@@ -10824,5 +10676,166 @@
   },
   "ratio_mercado": 1.219,
   "motivo": "precio normal (122 % del cuartil bajo de 116710)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "2017 Rolex GMT-Master II 116710LN Green Arrow Silver Oyster Bracelet B+P",
+  "total": 12575.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/168960379191",
+  "item_id": "v1|168960379191|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 43,
+   "p25": 13799,
+   "mediana": 14995
+  },
+  "ratio_mercado": 0.911,
+  "motivo": "precio normal (91 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II Pepsi Steel Watch 16710",
+  "total": 17388.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198904138942",
+  "item_id": "v1|198904138942|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 81,
+   "p25": 13448,
+   "mediana": 14495
+  },
+  "ratio_mercado": 1.293,
+  "motivo": "precio normal (129 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex Datejust 41 126333 Champagne Diamond Oyster B + P",
+  "total": 14975.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/168960372810",
+  "item_id": "v1|168960372810|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 27,
+   "p25": 14499,
+   "mediana": 14978
+  },
+  "ratio_mercado": 1.033,
+  "motivo": "precio normal (103 % del cuartil bajo de 126333)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "2005 Rolex DateJust Turn-O-Graph 116263 Yellow 18K Gold Two Tone Jubilee",
+  "total": 8000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/960371937608",
+  "item_id": "v1|960371937608|0",
+  "referencia": "116263",
+  "mercado": {
+   "n": 9,
+   "p25": 10990,
+   "mediana": 11295
+  },
+  "ratio_mercado": 0.728,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 8800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Aspecto casi sin uso, con caja y etiquetas; sin papeles ni tarjeta de garantía"
+  },
+  "ratio_justo": 0.909,
+  "motivo": "precio normal segun revision (91 % del justo 8800)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36, 116200, White Arabic Dial, Super Jubilee Bracelet FULL SET ",
+  "total": 6800.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548380761",
+  "item_id": "v1|820548380761|0",
+  "referencia": "116200",
+  "mercado": {
+   "n": 57,
+   "p25": 8000,
+   "mediana": 8679
+  },
+  "ratio_mercado": 0.85,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 5600,
+   "riesgo_autenticidad": "medio",
+   "estado": "Buen estado con desgaste visible: bisel y caja pulidos o rayados, brazalete algo estirado y con marcas"
+  },
+  "motivo": "Claude descarto: El precio de US$6,800 está por encima de lo que se vende de verdad. Un 116200 de acero con esfera blanca árabe cierra normalmente en US$5,500-6,300 con caja y papeles. Sin papeles, el rango real baja a unos US$5,300-5,900. La mediana de eBay (8,679) es de precios pedidos e inflados, así que no sirve de referencia.; La publicación se contradice en el año: las especificaciones dicen 'circa 2013' y la descripción dice '2006–2007'. El 116200 con rehaut grabado 'ROLEX ROLEX' encaja con la época 2006-2007, y 2013 no cuadra. Esto indica un vendedor poco riguroso o piezas mezcladas."
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date SILVER Two-Tone Gold Stainless Steel 34mm 1500 Watch",
+  "total": 4268.81,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267887185039",
+  "item_id": "v1|267887185039|0",
+  "triage": {
+   "modelo": "Rolex Datejust (bisel acanalado, dos tonos acero/oro amarillo, brazalete jubilee, esfera champagne)",
+   "referencia": "1601/16013 (probable, no verificable en la foto; el título dice 1500, que tiene bisel liso)",
+   "precio_justo_usd": 2800,
+   "interesante": false,
+   "nota": "El título no coincide con lo visible: el bisel acanalado corresponde a un Datejust, no a un 1500 liso. Aun así, US$4.269 supera con holgura el precio de venta cerrada de esta configuración."
+  },
+  "motivo": "triage: El título no coincide con lo visible: el bisel acanalado corresponde a un Datejust, no a un 1500 liso. Aun así, US$4.269 supera con holgura el precio de venta cerrada de esta configuración. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Privé Tortue Platinum Watch WGTO0008",
+  "total": 30976.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960371936156",
+  "item_id": "v1|960371936156|0",
+  "referencia": "WGTO0008",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Privé Tortue Platinum (esfera plateada, numerales romanos, correa de cocodrilo granate)",
+   "referencia": "WGTO0008",
+   "precio_justo_usd": 25000,
+   "interesante": false,
+   "nota": "Precio pedido por encima de la estimación de venta real para platino usado en estado Good; la referencia y el año no se pueden confirmar solo con la foto."
+  },
+  "motivo": "triage: Precio pedido por encima de la estimación de venta real para platino usado en estado Good; la referencia y el año no se pueden confirmar solo con la foto. (justo 25000)"
+ },
+ {
+  "fecha": "2026-12-31T16:23:14.451407+00:00",
+  "marca": "Tudor",
+  "titulo": "New 2023 Tudor Black Bay Harrods 79230G 41MM Black Steel Box Paper",
+  "total": 4850.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/138043223481",
+  "item_id": "v1|138043223481|0",
+  "referencia": "79230G",
+  "mercado": {
+   "n": 1,
+   "p25": 7977,
+   "mediana": 7977
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay, bisel verde (posible edición Harrods)",
+   "referencia": "79230G (según título, no verificable en la foto)",
+   "precio_justo_usd": 4600,
+   "interesante": false,
+   "nota": "El precio pedido está en línea con el mercado gris para un modelo Black Bay nuevo con caja y papeles; el bisel verde no coincide con la descripción 'Black Steel', así que conviene verificar la referencia exacta antes de comprar."
+  },
+  "motivo": "triage: El precio pedido está en línea con el mercado gris para un modelo Black Bay nuevo con caja y papeles; el bisel verde no coincide con la descripción 'Black Steel', así que conviene verificar la referencia exacta antes de comprar. (justo 4600)"
  }
 ]
