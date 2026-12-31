@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-28T22:12:36.824948+00:00",
   "marca": "Rolex",
-  "titulo": "Vintage 33mm 1977 Rolex Oyster Perpetual 1505 Wristwatch Case Steel & Gold Swiss",
-  "total": 1130.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/407462534876",
-  "item_id": "v1|407462534876|0",
-  "triage": {
-   "modelo": "Caja suelta Rolex Datejust/Oyster Perpetual de acero y oro (fluted bezel bicolor), solo carcasa",
-   "referencia": "null",
-   "precio_justo_usd": 250,
-   "interesante": false,
-   "nota": "Solo se ve la carcasa sin movimiento, esfera, manecillas ni cristal; es una pieza suelta y el precio de US$1130 es muy alto para ella. El título 'Oyster Perpetual 1505' no coincide con un reloj completo."
-  },
-  "motivo": "triage: Solo se ve la carcasa sin movimiento, esfera, manecillas ni cristal; es una pieza suelta y el precio de US$1130 es muy alto para ella. El título 'Oyster Perpetual 1505' no coincide con un reloj completo. (justo 250)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner Date 16800 Black Matte Stainless Steel Oyster 40mm Watch",
   "total": 9878.36,
   "condicion": "Pre-owned - Excellent",
@@ -10833,5 +10816,22 @@
    "nota": "Precio pedido muy por encima del mercado de usados para esta referencia; la foto no permite verificar el estado, la caja ni los papeles."
   },
   "motivo": "triage: Precio pedido muy por encima del mercado de usados para esta referencia; la foto no permite verificar el estado, la caja ni los papeles. (justo 2800)"
+ },
+ {
+  "fecha": "2026-12-31T08:38:02.552819+00:00",
+  "marca": "Rolex",
+  "titulo": "2021 CARD ROLEX GMT MASTER II 126710BLRO PEPSI STEEL JUBILEE 40MM WATCH",
+  "total": 26500.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/801102292421",
+  "item_id": "v1|801102292421|0",
+  "referencia": "126710BLRO",
+  "mercado": {
+   "n": 23,
+   "p25": 23138,
+   "mediana": 23655
+  },
+  "ratio_mercado": 1.145,
+  "motivo": "precio normal (115 % del cuartil bajo de 126710BLRO)"
  }
 ]
