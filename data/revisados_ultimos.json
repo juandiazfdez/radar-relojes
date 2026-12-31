@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-28T21:42:36.895316+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Men's Datejust Oyster Perpetual Watch 41mm Two-Tone",
-  "total": 8800.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/257922044816",
-  "item_id": "v1|257922044816|0",
-  "triage": {
-   "modelo": "Rolex Datejust 41mm acero y oro amarillo (dos tonos)",
-   "referencia": "126333 (probable, no verificable en la foto)",
-   "precio_justo_usd": 10000,
-   "interesante": false,
-   "nota": "El precio pedido no supera el umbral del 15% sobre el valor estimado, y la foto muestra eslabones sueltos y la cabeza del reloj con caja, por lo que hay que confirmar que el lote esté completo y sea auténtico."
-  },
-  "motivo": "triage: El precio pedido no supera el umbral del 15% sobre el valor estimado, y la foto muestra eslabones sueltos y la cabeza del reloj con caja, por lo que hay que confirmar que el lote esté completo y sea auténtico. (justo 10000)"
- },
- {
-  "fecha": "2026-12-28T21:42:36.895316+00:00",
-  "marca": "Rolex",
   "titulo": "ROLEX OYSTER PERPETUAL DATE 15200 WHITE ROMAN 34MM STEEL WATCH $5,580.00",
   "total": 5580.0,
   "condicion": "Pre-owned - Excellent",
@@ -10815,5 +10798,28 @@
   },
   "ratio_mercado": 1.021,
   "motivo": "precio normal (102 % del cuartil bajo de WSSA0039)"
+ },
+ {
+  "fecha": "2026-12-31T06:53:01.975187+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu de Cartier 42mm, Ref. WSBB0025 Box&Papers",
+  "total": 4520.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138042386350",
+  "item_id": "v1|138042386350|0",
+  "referencia": "WSBB0025",
+  "mercado": {
+   "n": 3,
+   "p25": 4620,
+   "mediana": 5999
+  },
+  "triage": {
+   "modelo": "Cartier Ballon Bleu de Cartier automático, acero, esfera azul, correa de cocodrilo negra",
+   "referencia": "WSBB0025 (según título, verificar; la foto parece un modelo de 36 mm)",
+   "precio_justo_usd": 5200,
+   "interesante": false,
+   "nota": "Precio pedido unos 13% bajo la estimación, sin llegar al umbral del 15%. El título dice 42 mm pero la foto sugiere otra talla; conviene confirmar referencia y medidas antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 13% bajo la estimación, sin llegar al umbral del 15%. El título dice 42 mm pero la foto sugiere otra talla; conviene confirmar referencia y medidas antes de comprar. (justo 5200)"
  }
 ]
