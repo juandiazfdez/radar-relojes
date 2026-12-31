@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-28T19:42:21.969169+00:00",
   "marca": "Rolex",
-  "titulo": "MINT Rolex DateJust 16233 Two Tone Yellow Gold Jubilee White Diamond Watch",
-  "total": 7466.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201034596",
-  "item_id": "v1|940201034596|0",
-  "referencia": "16233",
-  "mercado": {
-   "n": 22,
-   "p25": 5785,
-   "mediana": 6085
-  },
-  "ratio_mercado": 1.291,
-  "motivo": "precio normal (129 % del cuartil bajo de 16233)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
-  "titulo": "DIAMOND Rolex DateJust 16013 Two-Tone Yellow Gold Jubilee Champagne Watch",
-  "total": 6557.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201034295",
-  "item_id": "v1|940201034295|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4531
-  },
-  "ratio_mercado": 4.331,
-  "motivo": "precio normal (433 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
-  "titulo": "MINT PAPERS 2018 Rolex 116400GV Milgauss Green 40mm Anniversary Black Steel",
-  "total": 11607.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287821750131",
-  "item_id": "v1|287821750131|0",
-  "referencia": "116400GV",
-  "mercado": {
-   "n": 14,
-   "p25": 11918,
-   "mediana": 12120
-  },
-  "ratio_mercado": 0.974,
-  "motivo": "precio normal (97 % del cuartil bajo de 116400GV)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
   "titulo": "MINT 2018 Rolex 214270 Explorer Black Arabic Lume Steel 39mm Mark 2 Mk2 Oyster",
   "total": 8072.05,
   "condicion": "Pre-owned - Excellent",
@@ -10837,5 +10786,62 @@
    "nota": "Precio pedido muy por encima del valor de mercado secundario para esta referencia; el listado no parece una oportunidad."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de mercado secundario para esta referencia; el listado no parece una oportunidad. (justo 14000)"
+ },
+ {
+  "fecha": "2026-12-31T00:07:48.764925+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Burgundy 41mm – 79230R – Full Set Plus OEM NATO - Excellent Cond",
+  "total": 3249.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/267886652697",
+  "item_id": "v1|267886652697|0",
+  "referencia": "79230R",
+  "mercado": {
+   "n": 7,
+   "p25": 3250,
+   "mediana": 3495
+  },
+  "ratio_mercado": 1.0,
+  "motivo": "precio normal (100 % del cuartil bajo de 79230R)"
+ },
+ {
+  "fecha": "2026-12-31T00:07:48.764925+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 1926 M91650-0005",
+  "total": 2352.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206801163657",
+  "item_id": "v1|206801163657|0",
+  "referencia": "M91650-0005",
+  "mercado": {
+   "n": 4,
+   "p25": 1850,
+   "mediana": 2005
+  },
+  "triage": {
+   "modelo": "Tudor 1926 (esfera blanca con numerales arábigos y agujas azules, ventana de fecha a las 3, brazalete de acero tipo Jubilee)",
+   "referencia": "M91650-0005",
+   "precio_justo_usd": 2600,
+   "interesante": false,
+   "nota": "Precio pedido de US$2352 con envío, unos 10 % por debajo de un estimado conservador de venta real para estado usado bueno; no alcanza el umbral de 15 %."
+  },
+  "motivo": "triage: Precio pedido de US$2352 con envío, unos 10 % por debajo de un estimado conservador de venta real para estado usado bueno; no alcanza el umbral de 15 %. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-31T00:07:48.764925+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Prince Date-Day Roman Numerical Gold case 76213 36mm ETA 2834-2 Automatic ",
+  "total": 1390.0,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/880246817581",
+  "item_id": "v1|880246817581|0",
+  "referencia": "76213",
+  "mercado": {
+   "n": 6,
+   "p25": 3039,
+   "mediana": 3175
+  },
+  "ratio_mercado": 0.457,
+  "motivo": "descripcion: aftermarket bezel"
  }
 ]
