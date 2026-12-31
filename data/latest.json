@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:23:02.348830+00:00",
+ "actualizado": "2026-12-31T05:38:02.564185+00:00",
  "ventana_horas": 2.0,
  "marcas": [
   "Rolex",
@@ -9,11 +9,85 @@
  "corrida": {
   "nuevos_vistos": 3,
   "descartes": {
-   "titulo": 3
+   "titulo": 2
   },
-  "alertas_nuevas": 0,
-  "llamadas_ebay": 3,
+  "alertas_nuevas": 1,
+  "llamadas_ebay": 5,
   "cuota_agotada": false
  },
- "alertas_hoy": []
+ "alertas_hoy": [
+  {
+   "fecha": "2026-12-31T05:38:02.564185+00:00",
+   "marca": "Tudor",
+   "titulo": "2021 Tudor Black Bay GMT Pepsi 41mm M79830RB-0001 Full Set Steel Auto",
+   "precio": 2780.0,
+   "envio": 100.0,
+   "total": 2880.0,
+   "mercado": {
+    "fecha": "2026-12-31",
+    "consulta": "Tudor M79830RB",
+    "n": 18,
+    "mediana": 4177,
+    "p25": 4025,
+    "p75": 4900,
+    "min": 3550,
+    "max": 5625
+   },
+   "triage": null,
+   "vendedor": "johar_3498",
+   "valoraciones": 31,
+   "pct_positivo": "100.0",
+   "url": "https://www.ebay.com/itm/366914263685",
+   "item_id": "v1|366914263685|0",
+   "info": {
+    "departamento": "Men",
+    "referencia": "M79830RB-0001",
+    "modelo_esp": "TUDOR Black Bay GMT",
+    "caja_mm": "41 mm",
+    "material": "Stainless Steel",
+    "ano": "2021",
+    "movimiento": "Mechanical (Automatic)",
+    "caja_original": "Yes",
+    "papeles": "Yes",
+    "condicion": "Pre-owned - Good",
+    "condicion_id": "3000",
+    "condicion_desc": "",
+    "garantia_autenticidad": false,
+    "devoluciones": false,
+    "amarillas": [
+     "scratch",
+     "scratches",
+     "wear"
+    ],
+    "imagenes": [
+     "https://i.ebayimg.com/images/g/3kYAAeSwaLJrNeZw/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/IDUAAeSwB29rNWfH/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/91wAAeSwwKRrNeYT/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/90wAAeSwU0lrNeYL/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/IyEAAeSwy7xrNeX5/s-l1600.jpg",
+     "https://i.ebayimg.com/images/g/AfMAAeSwertrNWeH/s-l1600.jpg"
+    ]
+   },
+   "claude": {
+    "veredicto": "alerta",
+    "modelo": "Tudor Black Bay GMT 'Pepsi' M79830RB-0001, 41mm, acero, brazalete de remaches, 2021",
+    "estado": "Usado en buen estado, rayones normales de uso, set completo",
+    "riesgo_autenticidad": "medio",
+    "completo": true,
+    "razones": [
+     "El precio de US$2,880 está unos 18-20% por debajo del mercado cerrado real de esta referencia (aprox. US$3,400-3,800 con caja y papeles en 2025). Los comparables de eBay (mediana 4,177) están inflados, pero aun descontándolos hay margen.",
+     "El set parece coherente: caja Tudor, tarjeta de garantía con fecha 27/04/2021, modelo 79830RB y serie 13F79Q5 que coincide con la tarjeta de autenticación. También incluye manual, folleto de garantía y un eslabón extra.",
+     "La esfera se ve correcta: texto 'GT Chronometer Officially Certified', fecha 30, lume uniforme, manecilla GMT roja con rombo y bisel Pepsi con buen contraste. No veo señales evidentes de réplica ni de redial.",
+     "La tarjeta de 'Authenticated' fechada 10/01/2024 es de un tercero, no de Tudor, y no prueba nada por sí sola. La tarjeta de garantía no es verificable desde las fotos.",
+     "Faltan fotos claras del fondo de caja (con grabados nítidos), del movimiento MT5652, del cierre con su marcaje y del grosor de las asas. Las fotos del brazalete y del fondo son oscuras y poco concluyentes.",
+     "Riesgos de la venta: sin devoluciones, sin garantía de autenticidad, precio firme, pago inmediato exigido y vendedor con solo 31 valoraciones. Esto exige verificar antes de pagar.",
+     "El estado 'Good' no detalla defectos. Hay que pedir fotos de las asas (pulidos), del juego del brazalete (estiramiento), del cristal y de la precisión. El bisel parece limpio y sin desvanecimiento.",
+     "Estimación de reventa en RD cerca de US$3,700, con margen bruto de unos US$600-800 si resulta auténtico y sin problemas. Conviene comprar solo tras pedir fotos adicionales y, si es posible, con verificación por un relojero o un servicio de autenticación."
+    ],
+    "precio_justo_usd": 3500,
+    "precio_reventa_rd_usd": 3750
+   },
+   "ratio_justo": 0.823
+  }
+ ]
 }

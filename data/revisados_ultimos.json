@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-28T21:12:37.351471+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 Tahitian Mother Of Pearl Diamond Two Tone Yellow Gold Diamond",
-  "total": 31495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801093641228",
-  "item_id": "v1|801093641228|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor acero y oro amarillo, bisel de diamantes, esfera de nácar Tahitian, brazalete Jubilee",
-   "referencia": "178383 (probable; confirmar en el reverso de la caja)",
-   "precio_justo_usd": 12500,
-   "interesante": false,
-   "nota": "El precio pedido de US$31.495 está muy por encima de lo que se vende este modelo; no es una oportunidad."
-  },
-  "motivo": "triage: El precio pedido de US$31.495 está muy por encima de lo que se vende este modelo; no es una oportunidad. (justo 12500)"
- },
- {
-  "fecha": "2026-12-28T21:12:37.351471+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 Automatic Ladies Watch 278274GNSO",
   "total": 14857.5,
   "condicion": "New with box and papers",
@@ -10820,5 +10803,29 @@
    "nota": "Precio pedido unos 8 % por debajo de la estimación para este estado con caja y papeles; no alcanza el umbral del 15 %."
   },
   "motivo": "triage: Precio pedido unos 8 % por debajo de la estimación para este estado con caja y papeles; no alcanza el umbral del 15 %. (justo 2600)"
+ },
+ {
+  "fecha": "2026-12-31T05:38:02.564185+00:00",
+  "marca": "Tudor",
+  "titulo": "2021 Tudor Black Bay GMT Pepsi 41mm M79830RB-0001 Full Set Steel Auto",
+  "total": 2880.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366914263685",
+  "item_id": "v1|366914263685|0",
+  "referencia": "M79830RB-0001",
+  "mercado": {
+   "n": 18,
+   "p25": 4025,
+   "mediana": 4177
+  },
+  "ratio_mercado": 0.716,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 3500,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado en buen estado, rayones normales de uso, set completo"
+  },
+  "ratio_justo": 0.823,
+  "motivo": "ALERTA"
  }
 ]
