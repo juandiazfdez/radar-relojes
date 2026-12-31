@@ -1,62 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T17:58:20.782456+00:00",
-  "marca": "Rolex",
-  "titulo": "UNWORN WOOD CARD Rolex Daytona 40mm 126500LN 2026",
-  "total": 35499.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147748771710",
-  "item_id": "v1|147748771710|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 29,
-   "p25": 33000,
-   "mediana": 35499
-  },
-  "ratio_mercado": 1.076,
-  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-29T17:58:20.782456+00:00",
-  "marca": "Rolex",
-  "titulo": "UNWORN WOOD CARD Rolex Daytona 40mm 126500LN 2026",
-  "total": 35499.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/147748771079",
-  "item_id": "v1|147748771079|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 29,
-   "p25": 33000,
-   "mediana": 35499
-  },
-  "ratio_mercado": 1.076,
-  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-29T17:58:20.782456+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Must de Cartier Tank Vermeil Small W1003153 Gold Watch",
-  "total": 4500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287823555943",
-  "item_id": "v1|287823555943|0",
-  "referencia": "W1003153",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Must de Cartier Tank Vermeil (talla pequeña, cuarzo, chapado en oro sobre plata, esfera crema con números romanos, correa de piel negra)",
-   "referencia": "W1003153 (según título, sin verificar)",
-   "precio_justo_usd": 900,
-   "interesante": false,
-   "nota": "Precio pedido de US$4500 está muy por encima del valor de mercado de un Must Tank vermeil pequeño de segunda mano, que ronda US$700-1,100."
-  },
-  "motivo": "triage: Precio pedido de US$4500 está muy por encima del valor de mercado de un Must Tank vermeil pequeño de segunda mano, que ronda US$700-1,100. (justo 900)"
- },
- {
   "fecha": "2026-12-29T18:13:21.309917+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust NEW 2026 Chocolate Roman 18K Everose Gold Jubilee Bracelet",
@@ -10820,5 +10763,56 @@
    "nota": "Precio pedido apenas ~3% bajo el valor estimado de venta; no cumple el umbral del 15%. Verificar caja, papeles y estado real."
   },
   "motivo": "triage: Precio pedido apenas ~3% bajo el valor estimado de venta; no cumple el umbral del 15%. Verificar caja, papeles y estado real. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-31T23:23:47.989070+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono 79360N White Panda 2026",
+  "total": 5999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751800439",
+  "item_id": "v1|147751800439|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 66,
+   "p25": 4675,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.283,
+  "motivo": "precio normal (128 % del cuartil bajo de 79360N)"
+ },
+ {
+  "fecha": "2026-12-31T23:23:47.989070+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor 1926 Men's Automatic 39mm Watch",
+  "total": 3065.98,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940208611935",
+  "item_id": "v1|940208611935|0",
+  "triage": {
+   "modelo": "Tudor 1926 Automatic 39mm, esfera plateada con numerales arábigos azules, brazalete de acero",
+   "referencia": "M91650 (probable, verificar en el caso)",
+   "precio_justo_usd": 2750,
+   "interesante": false,
+   "nota": "Precio pedido de US$3066 está por encima del valor de mercado gris estimado para nuevo con caja y papeles; no cumple el umbral de 15% por debajo."
+  },
+  "motivo": "triage: Precio pedido de US$3066 está por encima del valor de mercado gris estimado para nuevo con caja y papeles; no cumple el umbral de 15% por debajo. (justo 2750)"
+ },
+ {
+  "fecha": "2026-12-31T23:23:47.989070+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Chrono 79360N White Panda 2025",
+  "total": 5750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751793007",
+  "item_id": "v1|147751793007|0",
+  "referencia": "79360N",
+  "mercado": {
+   "n": 66,
+   "p25": 4675,
+   "mediana": 5000
+  },
+  "ratio_mercado": 1.23,
+  "motivo": "precio normal (123 % del cuartil bajo de 79360N)"
  }
 ]
