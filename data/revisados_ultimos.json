@@ -2,30 +2,6 @@
  {
   "fecha": "2026-12-28T22:12:36.824948+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16800 Black Matte Stainless Steel Oyster 40mm Watch",
-  "total": 9878.36,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267884785441",
-  "item_id": "v1|267884785441|0",
-  "referencia": "16800",
-  "mercado": {
-   "n": 14,
-   "p25": 11950,
-   "mediana": 12450
-  },
-  "ratio_mercado": 0.827,
-  "claude": {
-   "veredicto": "dudoso",
-   "precio_justo_usd": 10500,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Buen estado general, esfera mate con pátina tritio uniforme; sin caja original ni papeles"
-  },
-  "ratio_justo": 0.941,
-  "motivo": "precio normal segun revision (94 % del justo 10500)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex DateJust Turn-O-Graph 116264 Blue Steel Thunderbird Jubilee 18K 36mm Watch",
   "total": 8348.85,
   "condicion": "Pre-owned - Excellent",
@@ -10833,5 +10809,22 @@
   },
   "ratio_mercado": 1.145,
   "motivo": "precio normal (115 % del cuartil bajo de 126710BLRO)"
+ },
+ {
+  "fecha": "2026-12-31T08:53:01.906412+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 33mm Quartz Stainless Steel Roman Numeral Swiss Wristwatch",
+  "total": 1880.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147750974907",
+  "item_id": "v1|147750974907|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 33mm cuarzo, acero, numerales romanos, esfera plateada",
+   "referencia": "W69010Z4 (probable)",
+   "precio_justo_usd": 2200,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para este modelo sin caja ni papeles confirmados; el margen es menor al 15 %. Verificar autenticidad y estado de la correa."
+  },
+  "motivo": "triage: Precio cercano al mercado para este modelo sin caja ni papeles confirmados; el margen es menor al 15 %. Verificar autenticidad y estado de la correa. (justo 2200)"
  }
 ]
