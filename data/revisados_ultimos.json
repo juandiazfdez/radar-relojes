@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-29T16:43:21.627471+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex 3772 Rare Vintage Watch  Automatic Stainless Steel",
-  "total": 5250.0,
-  "condicion": "Pre-owned - Fair",
-  "url": "https://www.ebay.com/itm/960364348120",
-  "item_id": "v1|960364348120|0",
-  "triage": {
-   "modelo": "Rolex vintage de cuerda manual, posiblemente Oyster Perpetual (esfera con números árabes, acero; no se distingue el texto completo)",
-   "referencia": null,
-   "precio_justo_usd": 2800,
-   "interesante": false,
-   "nota": "La referencia 3772 del título no se puede confirmar con la foto, y el listado no identifica bien el modelo. Pedido de US$5250 muy por encima de lo que vende un vintage en estado Fair; sin verificar autenticidad y referencia, no es interesante."
-  },
-  "motivo": "triage: La referencia 3772 del título no se puede confirmar con la foto, y el listado no identifica bien el modelo. Pedido de US$5250 muy por encima de lo que vende un vintage en estado Fair; sin verificar autenticidad y referencia, no es interesante. (justo 2800)"
- },
- {
-  "fecha": "2026-12-29T16:43:21.627471+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 16220 Oyster Perpetual 36mm Stainless Steel Watch Oyster Bracelet",
-  "total": 5799.95,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/147748712974",
-  "item_id": "v1|147748712974|0",
-  "referencia": "16220",
-  "mercado": {
-   "n": 35,
-   "p25": 6000,
-   "mediana": 6855
-  },
-  "ratio_mercado": 0.967,
-  "motivo": "precio normal (97 % del cuartil bajo de 16220)"
- },
- {
-  "fecha": "2026-12-29T16:43:21.627471+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Explorer II 216570 Polar 42mm Stainless Steel Oyster Watch",
   "total": 9999.95,
   "condicion": "Pre-owned - Good",
@@ -10820,5 +10786,39 @@
    "nota": "Precio pedido de US$4100 queda por encima del valor de venta cerrada estimado para un 1002 de 1982 en estado Good; la foto no permite confirmar cajas, papeles ni estado del cristal o la esfera."
   },
   "motivo": "triage: Precio pedido de US$4100 queda por encima del valor de venta cerrada estimado para un 1002 de 1982 en estado Good; la foto no permite confirmar cajas, papeles ni estado del cristal o la esfera. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-31T21:08:22.981778+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 GMT Ref. M7939G1A0NRU-0001 Case #859",
+  "total": 4400.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128279605489",
+  "item_id": "v1|128279605489|0",
+  "triage": {
+   "modelo": "Tudor Black Bay 58 GMT (según título)",
+   "referencia": "M7939G1A0NRU-0001",
+   "precio_justo_usd": 3900,
+   "interesante": false,
+   "nota": "La imagen es el logo de Baker Street Timepieces, no del reloj; la identificación se basa solo en el título. Precio pedido sobre el precio justo estimado, sin margen de 15 %."
+  },
+  "motivo": "triage: La imagen es el logo de Baker Street Timepieces, no del reloj; la identificación se basa solo en el título. Precio pedido sobre el precio justo estimado, sin margen de 15 %. (justo 3900)"
+ },
+ {
+  "fecha": "2026-12-31T21:08:22.981778+00:00",
+  "marca": "Tudor",
+  "titulo": "2026 Tudor Black Bay 54 Lagoon Blue 37mm Jubilee 79000",
+  "total": 4450.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366915379406",
+  "item_id": "v1|366915379406|0",
+  "referencia": "79000",
+  "mercado": {
+   "n": 16,
+   "p25": 4400,
+   "mediana": 5410
+  },
+  "ratio_mercado": 1.011,
+  "motivo": "precio normal (101 % del cuartil bajo de 79000)"
  }
 ]
