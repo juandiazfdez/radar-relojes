@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-29T16:13:21.457707+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Submariner STARBUCKS Green Stainless Steel 41mm 126610 LV BOX PAPERS",
-  "total": 15393.51,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287823389277",
-  "item_id": "v1|287823389277|0",
-  "referencia": "126610",
-  "mercado": {
-   "n": 80,
-   "p25": 14199,
-   "mediana": 14528
-  },
-  "ratio_mercado": 1.084,
-  "motivo": "precio normal (108 % del cuartil bajo de 126610)"
- },
- {
-  "fecha": "2026-12-29T16:13:21.457707+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Francaise Automatic Stainless Steel And Yellow Gold 28 Watch",
   "total": 4757.0,
@@ -10814,5 +10797,28 @@
    "nota": "Precio pedido muy por encima del valor de reventa usado de esta referencia bitono; no es una oportunidad."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de reventa usado de esta referencia bitono; no es una oportunidad. (justo 2300)"
+ },
+ {
+  "fecha": "2026-12-31T19:38:22.850277+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 31mm 1977 Rolex Datejust Midsize Automatic Wristwatch Steel & 18k 6827",
+  "total": 5932.83,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147751583135",
+  "item_id": "v1|147751583135|0",
+  "referencia": "6827",
+  "mercado": {
+   "n": 14,
+   "p25": 8900,
+   "mediana": 12711
+  },
+  "ratio_mercado": 0.667,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 3000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Regular: esfera con manchas, agujas decoloradas, rayones en caja, cristal y brazalete, falta un terminal de oro, desviación de -31 s/día"
+  },
+  "motivo": "Claude descarto: Precio de US$5,933 demasiado alto para un 6827 en estado 'Fair', sin caja ni papeles. Los cerrados reales de este midsize bicolor rondan US$2,800-3,800 en buen estado. Con los defectos de este, el valor está más cerca de US$3,000.; Los comparables (cuartil bajo 8,900, mediana 12,711) son precios pedidos inflados y no justifican el precio. Muchos son además cajas de otros años o con diales distintos."
  }
 ]
