@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T21:42:36.895316+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX OYSTER PERPETUAL DATE 15200 WHITE ROMAN 34MM STEEL WATCH $5,580.00",
-  "total": 5580.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/227682320922",
-  "item_id": "v1|227682320922|0",
-  "referencia": "15200",
-  "mercado": {
-   "n": 15,
-   "p25": 5250,
-   "mediana": 5625
-  },
-  "ratio_mercado": 1.063,
-  "motivo": "precio normal (106 % del cuartil bajo de 15200)"
- },
- {
-  "fecha": "2026-12-28T21:57:37.380354+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer I \"2015\" 214270",
-  "total": 8741.59,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/336967181758",
-  "item_id": "v1|336967181758|0",
-  "referencia": "214270",
-  "mercado": {
-   "n": 22,
-   "p25": 8000,
-   "mediana": 8768
-  },
-  "ratio_mercado": 1.093,
-  "motivo": "precio normal (109 % del cuartil bajo de 214270)"
- },
- {
   "fecha": "2026-12-28T21:57:37.380354+00:00",
   "marca": "Rolex",
   "titulo": "Original Rolex 1530 / 1570 8106 BALANCE COMPLETE Blue Hairspring Swiss Made",
@@ -10821,5 +10787,45 @@
    "nota": "Precio pedido unos 13% bajo la estimación, sin llegar al umbral del 15%. El título dice 42 mm pero la foto sugiere otra talla; conviene confirmar referencia y medidas antes de comprar."
   },
   "motivo": "triage: Precio pedido unos 13% bajo la estimación, sin llegar al umbral del 15%. El título dice 42 mm pero la foto sugiere otra talla; conviene confirmar referencia y medidas antes de comprar. (justo 5200)"
+ },
+ {
+  "fecha": "2026-12-31T07:08:02.425070+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier | Drive de Cartier | Mens Watch | WSNM0009 | 2018 |42mm | Box and Papers",
+  "total": 4999.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227686024734",
+  "item_id": "v1|227686024734|0",
+  "referencia": "WSNM0009",
+  "mercado": {
+   "n": 1,
+   "p25": 4800,
+   "mediana": 4800
+  },
+  "triage": {
+   "modelo": "Cartier Drive de Cartier (esfera negra, numerales romanos, segundero pequeño y ventanilla de fecha)",
+   "referencia": "WSNM0009",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Usado en excelente estado con caja y papeles, el mercado de reventa suele rondar los US$3.000-3.600. El precio pedido de US$4.999 está muy por encima. Además, el listado indica 42 mm y conviene verificar el diámetro real."
+  },
+  "motivo": "triage: Usado en excelente estado con caja y papeles, el mercado de reventa suele rondar los US$3.000-3.600. El precio pedido de US$4.999 está muy por encima. Además, el listado indica 42 mm y conviene verificar el diámetro real. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-31T07:08:02.425070+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay GMT | 79830RB",
+  "total": 3895.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/377779751936",
+  "item_id": "v1|377779751936|0",
+  "referencia": "79830RB",
+  "mercado": {
+   "n": 49,
+   "p25": 3665,
+   "mediana": 4021
+  },
+  "ratio_mercado": 1.063,
+  "motivo": "precio normal (106 % del cuartil bajo de 79830RB)"
  }
 ]
