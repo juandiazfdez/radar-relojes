@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T23:57:36.750916+00:00",
-  "marca": "Rolex",
-  "titulo": "1944 Vintage Rolex Steel Oyster Watch Ref. 4444 - Serviced",
-  "total": 4800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/407462666178",
-  "item_id": "v1|407462666178|0",
-  "triage": {
-   "modelo": "Rolex Oyster vintage de acero, esfera crema con numerales arábigos y segundero rojo (correa de cocodrilo marrón)",
-   "referencia": "4444 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 5200,
-   "interesante": false,
-   "nota": "Precio dentro del rango de mercado para un Oyster de acero de los años 40 sin caja ni papeles. Faltan pruebas de autenticidad de la esfera y del servicio; el descuento no llega al 15 %."
-  },
-  "motivo": "triage: Precio dentro del rango de mercado para un Oyster de acero de los años 40 sin caja ni papeles. Faltan pruebas de autenticidad de la esfera y del servicio; el descuento no llega al 15 %. (justo 5200)"
- },
- {
-  "fecha": "2026-12-29T00:12:37.242473+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 Rolex GMT-Master II Pepsi 126710BLRO 40MM Black Oyster Steel Box Paper",
-  "total": 23000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880244143865",
-  "item_id": "v1|880244143865|0",
-  "referencia": "126710BLRO",
-  "mercado": {
-   "n": 18,
-   "p25": 23060,
-   "mediana": 23485
-  },
-  "ratio_mercado": 0.997,
-  "motivo": "precio normal (100 % del cuartil bajo de 126710BLRO)"
- },
- {
   "fecha": "2026-12-29T00:12:37.242473+00:00",
   "marca": "Tudor",
   "titulo": "New 2026 Tudor Black Bay 79210CNU 41MM Black Ceramic Box Paper",
@@ -10800,5 +10766,39 @@
   },
   "ratio_mercado": 0.994,
   "motivo": "precio normal (99 % del cuartil bajo de M79830RB-0010)"
+ },
+ {
+  "fecha": "2026-12-31T14:53:14.781675+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Steel White Gold Diamond Mother Of Pearl Ladies Watch 179174",
+  "total": 10540.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/257926462335",
+  "item_id": "v1|257926462335|0",
+  "referencia": "179174",
+  "mercado": {
+   "n": 50,
+   "p25": 8349,
+   "mediana": 8984
+  },
+  "ratio_mercado": 1.262,
+  "motivo": "precio normal (126 % del cuartil bajo de 179174)"
+ },
+ {
+  "fecha": "2026-12-31T14:53:14.781675+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date w/ Original Box & Papers",
+  "total": 6000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900210008113",
+  "item_id": "v1|900210008113|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (bisel cerámico negro, esfera negra, brazalete de acero)",
+   "referencia": null,
+   "precio_justo_usd": 10000,
+   "interesante": false,
+   "nota": "Precio de ~40% bajo el mercado para cualquier Submariner Date moderno; muy probable replica o listado engañoso. Sin referencia verificable en la foto; exigir número de serie, papeles y verificación independiente."
+  },
+  "motivo": "triage: Precio de ~40% bajo el mercado para cualquier Submariner Date moderno; muy probable replica o listado engañoso. Sin referencia verificable en la foto; exigir número de serie, papeles y verificación independiente. (justo 10000)"
  }
 ]
