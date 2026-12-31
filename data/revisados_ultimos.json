@@ -2,63 +2,6 @@
  {
   "fecha": "2026-12-28T19:57:22.273213+00:00",
   "marca": "Rolex",
-  "titulo": "1990s ROLEX Tudor Princess Oyster Date 25mm AUTOMATIC 18K SOLID GOLD SS BRACELET",
-  "total": 805.99,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287821772234",
-  "item_id": "v1|287821772234|0",
-  "triage": {
-   "modelo": "Tudor Princess Oyster Date bicolor (acero y oro, bisel acanalado, esfera champán)",
-   "referencia": "92413 (probable)",
-   "precio_justo_usd": 750,
-   "interesante": false,
-   "nota": "El listado dice ROLEX, pero la esfera y el diseño corresponden a Tudor; el título es engañoso. Además, el precio no está al menos 15 % por debajo del valor real y el oro de 18K no está confirmado."
-  },
-  "motivo": "triage: El listado dice ROLEX, pero la esfera y el diseño corresponden a Tudor; el título es engañoso. Además, el precio no está al menos 15 % por debajo del valor real y el oro de 18K no está confirmado. (justo 750)"
- },
- {
-  "fecha": "2026-12-28T19:57:22.273213+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Ladies 14k White Gold 1960's Diamond Wrist Watch",
-  "total": 4067.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138036964863",
-  "item_id": "v1|138036964863|0",
-  "triage": {
-   "modelo": "Rolex dama vintage, oro blanco 14k con pulsera de diamantes (años 1960, tipo cocktail/dress)",
-   "referencia": null,
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "La referencia no es legible en la foto. El precio depende del peso y calidad de los diamantes, y no se ve la caja ni los papeles. El precio pedido queda dentro del rango razonable, sin descuento claro de al menos 15%."
-  },
-  "motivo": "triage: La referencia no es legible en la foto. El precio depende del peso y calidad de los diamantes, y no se ve la caja ni los papeles. El precio pedido queda dentro del rango razonable, sin descuento claro de al menos 15%. (justo 4000)"
- },
- {
-  "fecha": "2026-12-28T19:57:22.273213+00:00",
-  "marca": "Rolex",
-  "titulo": "ROLEX 61711 BAS MEN'S STAINLESS STEEL AUTOMATIC DATE WRISTWATCH PAPERS RECORDS",
-  "total": 4599.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900205041037",
-  "item_id": "v1|900205041037|0",
-  "referencia": "61711",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex automático de acero con fecha (posible Datejust/Date vintage, no confirmado)",
-   "referencia": "null",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "La referencia 61711 del título no es identificable con seguridad y el lote de papeles no se puede verificar en la foto; el precio no queda 15 % por debajo del valor estimado."
-  },
-  "motivo": "triage: La referencia 61711 del título no es identificable con seguridad y el lote de papeles no se puede verificar en la foto; el precio no queda 15 % por debajo del valor estimado. (justo 4300)"
- },
- {
-  "fecha": "2026-12-28T19:57:22.273213+00:00",
-  "marca": "Rolex",
   "titulo": "Unworn 2019 NOS Rolex GMT-Master II 40mm Oystersteel 116710LN B&P and Stickers",
   "total": 15995.0,
   "condicion": "Pre-owned - Excellent",
@@ -10826,5 +10769,62 @@
   },
   "ratio_mercado": 1.102,
   "motivo": "precio normal (110 % del cuartil bajo de 126710)"
+ },
+ {
+  "fecha": "2026-12-31T01:37:49.445883+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer II 16570 White Rehaut Stainless Steel No-Holes Red 40mm Watch",
+  "total": 9326.05,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307361503285",
+  "item_id": "v1|307361503285|0",
+  "referencia": "16570",
+  "mercado": {
+   "n": 38,
+   "p25": 8395,
+   "mediana": 8990
+  },
+  "ratio_mercado": 1.111,
+  "motivo": "precio normal (111 % del cuartil bajo de 16570)"
+ },
+ {
+  "fecha": "2026-12-31T01:37:49.445883+00:00",
+  "marca": "Rolex",
+  "titulo": "2013 Rolex Explorer 214270 Black Stainless Steel MK1 39mm Oyster Box Papers",
+  "total": 8000.75,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307361502774",
+  "item_id": "v1|307361502774|0",
+  "referencia": "214270",
+  "mercado": {
+   "n": 20,
+   "p25": 8290,
+   "mediana": 8811
+  },
+  "ratio_mercado": 0.965,
+  "motivo": "precio normal (97 % del cuartil bajo de 214270)"
+ },
+ {
+  "fecha": "2026-12-31T01:37:49.445883+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1957 Rolex Oyster Speedking Precision Ref. 6418 Men’s Watch 30mm",
+  "total": 2300.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366911964794",
+  "item_id": "v1|366911964794|0",
+  "referencia": "6418",
+  "mercado": {
+   "n": 2,
+   "p25": 3040,
+   "mediana": 7145
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Speedking Precision (cuerda manual), visible en la foto solo como reloj de caja dorada con correa de cuero; no se distinguen corona ni logotipo",
+   "referencia": "6418 (según el título, no verificable en la imagen)",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio pedido apenas por debajo del estimado; la foto es de baja resolución y no permite confirmar la referencia, la autenticidad ni el estado de la esfera, la caja o el movimiento."
+  },
+  "motivo": "triage: Precio pedido apenas por debajo del estimado; la foto es de baja resolución y no permite confirmar la referencia, la autenticidad ni el estado de la esfera, la caja o el movimiento. (justo 2400)"
  }
 ]
