@@ -15840,13 +15840,13 @@
   "n": 0
  },
  "Cartier WT200006|usado": {
-  "fecha": "2026-10-29",
+  "fecha": "2026-12-31",
   "consulta": "Cartier WT200006",
-  "n": 1,
-  "mediana": 16447,
-  "p25": 16447,
+  "n": 2,
+  "mediana": 16356,
+  "p25": 16265,
   "p75": 16447,
-  "min": 16447,
+  "min": 16265,
   "max": 16447
  },
  "Cartier WB704651|usado": {
@@ -17945,11 +17945,11 @@
   "max": 8780
  },
  "Cartier 2465|usado": {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-31",
   "consulta": "Cartier 2465",
-  "n": 26,
-  "mediana": 4244,
-  "p25": 3625,
+  "n": 29,
+  "mediana": 4412,
+  "p25": 3685,
   "p75": 4920,
   "min": 2906,
   "max": 6150
@@ -19685,7 +19685,7 @@
   "n": 0
  },
  "Rolex 5019|usado": {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-31",
   "consulta": "Rolex 5019",
   "n": 1,
   "mediana": 249,
@@ -22160,9 +22160,14 @@
   "n": 0
  },
  "Cartier WG600011|usado": {
-  "fecha": "2026-11-19",
+  "fecha": "2026-12-31",
   "consulta": "Cartier WG600011",
-  "n": 0
+  "n": 1,
+  "mediana": 15235,
+  "p25": 15235,
+  "p75": 15235,
+  "min": 15235,
+  "max": 15235
  },
  "Cartier WGBA0017|usado": {
   "fecha": "2026-11-19",
@@ -24655,9 +24660,14 @@
   "max": 3995
  },
  "Cartier WH100351|usado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-31",
   "consulta": "Cartier WH100351",
-  "n": 0
+  "n": 2,
+  "mediana": 14143,
+  "p25": 13988,
+  "p75": 14298,
+  "min": 13988,
+  "max": 14298
  },
  "Cartier 2722|usado": {
   "fecha": "2026-12-08",
@@ -26663,5 +26673,10 @@
   "p75": 4800,
   "min": 4800,
   "max": 4800
+ },
+ "Cartier W2020033|usado": {
+  "fecha": "2026-12-31",
+  "consulta": "Cartier W2020033",
+  "n": 0
  }
 }

@@ -1,153 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T00:27:36.889034+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT Master",
-  "total": 17900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168954573067",
-  "item_id": "v1|168954573067|0",
-  "triage": {
-   "modelo": "Rolex GMT-Master (bisel Pepsi rojo/azul, posible vintage)",
-   "referencia": "1675 (probable, sin confirmar)",
-   "precio_justo_usd": 16500,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para un Pepsi vintage en estado Good; los Pepsi vintage tienen alto riesgo de replica, verificar autenticidad, esferas y datos de caja antes de pagar."
-  },
-  "motivo": "triage: Precio cercano al mercado para un Pepsi vintage en estado Good; los Pepsi vintage tienen alto riesgo de replica, verificar autenticidad, esferas y datos de caja antes de pagar. (justo 16500)"
- },
- {
-  "fecha": "2026-12-29T00:27:36.889034+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41 \"2025\" 126610LV",
-  "total": 15987.64,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/237283215875",
-  "item_id": "v1|237283215875|0",
-  "referencia": "126610LV",
-  "mercado": {
-   "n": 71,
-   "p25": 15440,
-   "mediana": 15999
-  },
-  "ratio_mercado": 1.035,
-  "motivo": "precio normal (104 % del cuartil bajo de 126610LV)"
- },
- {
-  "fecha": "2026-12-29T00:27:36.889034+00:00",
-  "marca": "Tudor",
-  "titulo": "New 2026 Tudor Pelagos Fxd Chrono Alinghi Red Bull 25807KN 43MM Blue Carbon B/p",
-  "total": 4250.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138037410271",
-  "item_id": "v1|138037410271|0",
-  "referencia": "25807KN",
-  "mercado": {
-   "n": 2,
-   "p25": 3985,
-   "mediana": 4190
-  },
-  "triage": {
-   "modelo": "Tudor Pelagos FXD Chrono Alinghi Red Bull Racing (titanio, esfera azul, correa de tela azul)",
-   "referencia": "M25807KN",
-   "precio_justo_usd": 4600,
-   "interesante": false,
-   "nota": "Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%."
-  },
-  "motivo": "triage: Precio pedido US$4250 queda solo ~8% bajo el valor estimado de venta en el mercado secundario, por debajo del umbral del 15%. (justo 4600)"
- },
- {
-  "fecha": "2026-12-29T00:42:36.862566+00:00",
-  "marca": "Tudor",
-  "titulo": "New Tudor 1926 Automatic White Opaline Gold Dial, 36mm,  91450 Excellent Conditi",
-  "total": 1755.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/287822224882",
-  "item_id": "v1|287822224882|0",
-  "referencia": "91450",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Tudor 1926 Automatic (acero, esfera blanca opalina, 36 mm)",
-   "referencia": "91450",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Precio ~33% bajo un valor de mercado gris de ~2.600 USD, pero el listado es contradictorio (dice 'New' y 'Pre-owned'; 'Gold Dial' no coincide con la esfera blanca) y el descuento tan grande sugiere replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo."
-  },
-  "motivo": "triage: Precio ~33% bajo un valor de mercado gris de ~2.600 USD, pero el listado es contradictorio (dice 'New' y 'Pre-owned'; 'Gold Dial' no coincide con la esfera blanca) y el descuento tan grande sugiere replica o listado enganoso. Verificar autenticidad y papeles antes de considerarlo. (justo 2600)"
- },
- {
-  "fecha": "2026-12-29T00:42:36.862566+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay 58 39mm",
-  "total": 3100.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820537695400",
-  "item_id": "v1|820537695400|0",
-  "triage": {
-   "modelo": "Tudor Black Bay 58 Navy Blue 39mm",
-   "referencia": "M79030B-0001",
-   "precio_justo_usd": 3200,
-   "interesante": false,
-   "nota": "Precio cercano al valor de mercado para esta referencia en estado Good; sin margen de 15 % y sin confirmar caja y papeles."
-  },
-  "motivo": "triage: Precio cercano al valor de mercado para esta referencia en estado Good; sin margen de 15 % y sin confirmar caja y papeles. (justo 3200)"
- },
- {
-  "fecha": "2026-12-29T00:57:36.695391+00:00",
-  "marca": "Rolex",
-  "titulo": "1807 President 36mm Rolex 18k Gold",
-  "total": 9025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/900205570516",
-  "item_id": "v1|900205570516|0",
-  "triage": {
-   "modelo": "Rolex Day-Date 36 mm en oro amarillo 18k (President), vintage",
-   "referencia": "1807",
-   "precio_justo_usd": 7500,
-   "interesante": false,
-   "nota": "Precio pedido de US$9.025 supera el valor de venta cerrada estimado para un 1807 en estado Good, sobre todo con correa de cuero no original. Verificar esfera y autenticidad antes de cualquier oferta."
-  },
-  "motivo": "triage: Precio pedido de US$9.025 supera el valor de venta cerrada estimado para un 1807 en estado Good, sobre todo con correa de cuero no original. Verificar esfera y autenticidad antes de cualquier oferta. (justo 7500)"
- },
- {
-  "fecha": "2026-12-29T01:12:36.935974+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 41mm Beige 134300",
-  "total": 11000.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/287822270349",
-  "item_id": "v1|287822270349|0",
-  "referencia": "134300",
-  "mercado": {
-   "n": 20,
-   "p25": 11878,
-   "mediana": 12560
-  },
-  "ratio_mercado": 0.926,
-  "motivo": "precio normal (93 % del cuartil bajo de 134300)"
- },
- {
-  "fecha": "2026-12-29T01:12:36.935974+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner 14060 box and papers with receipt, unpolished condition",
-  "total": 10780.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/840257905465",
-  "item_id": "v1|840257905465|0",
-  "referencia": "14060",
-  "mercado": {
-   "n": 48,
-   "p25": 9800,
-   "mediana": 10688
-  },
-  "ratio_mercado": 1.1,
-  "motivo": "precio normal (110 % del cuartil bajo de 14060)"
- },
- {
   "fecha": "2026-12-29T01:12:36.935974+00:00",
   "marca": "Rolex",
   "titulo": "2025 Rolex GMT-Master II Zombie 126713GRNR 40MM Black Jubilee Two-Tone Yg B/p",
@@ -10800,5 +10652,171 @@
   },
   "ratio_mercado": 0.998,
   "motivo": "precio normal (100 % del cuartil bajo de 126301)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Rolex",
+  "titulo": "Original Rolex 3035 5019 BALANCE Complete Swiss Made",
+  "total": 299.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/840265220320",
+  "item_id": "v1|840265220320|0",
+  "referencia": "5019",
+  "mercado": {
+   "n": 1,
+   "p25": 249,
+   "mediana": 249
+  },
+  "triage": {
+   "modelo": "Pieza suelta: volante (balance) de calibre Rolex 3035",
+   "referencia": null,
+   "precio_justo_usd": 150,
+   "interesante": false,
+   "nota": "Es solo un volante de repuesto, no un reloj completo. Su valor de reventa es bajo y el precio de US$299 está por encima de lo que se paga por esta pieza."
+  },
+  "motivo": "triage: Es solo un volante de repuesto, no un reloj completo. Su valor de reventa es bajo y el precio de US$299 está por encima de lo que se paga por esta pieza. (justo 150)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "1990s Must De Cartier Tank 925 Vermeil 23.5mm Wristwatch 590005",
+  "total": 2999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206802680770",
+  "item_id": "v1|206802680770|0",
+  "triage": {
+   "modelo": "Cartier Must de Tank (vermeil 925, cuarzo, 1990s)",
+   "referencia": "590005",
+   "precio_justo_usd": 650,
+   "interesante": false,
+   "nota": "Must de Cartier en vermeil de cuarzo, en buen estado; se vende por unos 500-800 USD. Los 3000 USD pedidos están muy por encima del mercado."
+  },
+  "motivo": "triage: Must de Cartier en vermeil de cuarzo, en buen estado; se vende por unos 500-800 USD. Los 3000 USD pedidos están muy por encima del mercado. (justo 650)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont Skeleton 47mm W2020033 18K White Gold Men's Watch",
+  "total": 30170.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168960298036",
+  "item_id": "v1|168960298036|0",
+  "referencia": "W2020033",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont Skeleton (oro blanco 18K, caja rectangular, correa de cocodrilo negra)",
+   "referencia": "W2020033 (según título, sin verificar)",
+   "precio_justo_usd": 23000,
+   "interesante": false,
+   "nota": "Precio pedido de US$30,170 está por encima del valor de reventa estimado para este modelo en oro blanco usado; no es una oportunidad. Confirmar referencia exacta y papeles."
+  },
+  "motivo": "triage: Precio pedido de US$30,170 está por encima del valor de reventa estimado para este modelo en oro blanco usado; no es una oportunidad. Confirmar referencia exacta y papeles. (justo 23000)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Captive 35mm WG600011 18K Rose Gold Women's Watch",
+  "total": 16265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840265245569",
+  "item_id": "v1|840265245569|0",
+  "referencia": "WG600011",
+  "mercado": {
+   "n": 1,
+   "p25": 15235,
+   "mediana": 15235
+  },
+  "triage": {
+   "modelo": "Cartier Captive 35 mm, oro rosa 18K con bisel de diamantes, esfera plateada, correa de piel de cocodrilo marrón (cuarzo)",
+   "referencia": "WG600011",
+   "precio_justo_usd": 13000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta real estimado para esta referencia usada en buen estado; no ofrece el descuento del 15 % necesario."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta real estimado para esta referencia usada en buen estado; no ofrece el descuento del 15 % necesario. (justo 13000)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Dumont 30x38mm WH100351 18K Rose Gold Women's Watch",
+  "total": 16265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960371820651",
+  "item_id": "v1|960371820651|0",
+  "referencia": "WH100351",
+  "mercado": {
+   "n": 2,
+   "p25": 13988,
+   "mediana": 14143
+  },
+  "triage": {
+   "modelo": "Cartier Santos-Dumont 30x38 mm, oro rosa 18K con bisel de diamantes, esfera blanca de numerales romanos, correa de cocodrilo negra",
+   "referencia": "WH100351 (según título, no verificable en la imagen)",
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Precio pedido por encima del rango de venta cerrada para esta versión con diamantes en oro rosa; no hay descuento claro."
+  },
+  "motivo": "triage: Precio pedido por encima del rango de venta cerrada para esta versión con diamantes en oro rosa; no hay descuento claro. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Louis 40X35mm WT200006 18K White Gold Unisex Watch",
+  "total": 16265.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840265243958",
+  "item_id": "v1|840265243958|0",
+  "referencia": "WT200006",
+  "mercado": {
+   "n": 2,
+   "p25": 16265,
+   "mediana": 16356
+  },
+  "triage": {
+   "modelo": "Cartier Tank Louis (formato grande, bisel de diamantes, esfera plateada con números romanos, correa de cocodrilo negra)",
+   "referencia": "WT200006",
+   "precio_justo_usd": 15500,
+   "interesante": false,
+   "nota": "Precio pedido ~5% por encima de un estimado conservador de venta cerrada para oro blanco 18K con diamantes en estado bueno; verificar que el bisel sea de diamantes reales y que el listado no omita el detalle."
+  },
+  "motivo": "triage: Precio pedido ~5% por encima de un estimado conservador de venta cerrada para oro blanco 18K con diamantes en estado bueno; verificar que el bisel sea de diamantes reales y que el listado no omita el detalle. (justo 15500)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Automatic – Diamond-Encrusted Luxury Watch",
+  "total": 6499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227686562425",
+  "item_id": "v1|227686562425|0",
+  "triage": {
+   "modelo": "Cartier Santos Automatic (tamaño grande, versión con diamantes en bisel/caja)",
+   "referencia": null,
+   "precio_justo_usd": 12000,
+   "interesante": false,
+   "nota": "Las fotos parecen generadas o de catálogo, no del reloj real, y no se ven referencia, serie ni papeles. Los Santos con diamantes valen mucho más que un Santos de acero, pero sin verificación de autenticidad y de los diamantes reales no se puede confiar en el listado."
+  },
+  "motivo": "triage: Las fotos parecen generadas o de catálogo, no del reloj real, y no se ven referencia, serie ni papeles. Los Santos con diamantes valen mucho más que un Santos de acero, pero sin verificación de autenticidad y de los diamantes reales no se puede confiar en el listado. (justo 12000)"
+ },
+ {
+  "fecha": "2026-12-31T15:38:14.381837+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier 25mm Tank Française 2-Tone Yellow Gold/Steel W51012Q4 2465- No Papers",
+  "total": 5600.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/366915035599",
+  "item_id": "v1|366915035599|0",
+  "referencia": "2465",
+  "mercado": {
+   "n": 29,
+   "p25": 3685,
+   "mediana": 4412
+  },
+  "ratio_mercado": 1.52,
+  "motivo": "precio normal (152 % del cuartil bajo de 2465)"
  }
 ]
