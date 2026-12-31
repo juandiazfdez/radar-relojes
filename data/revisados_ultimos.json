@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T17:58:20.782456+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust NEW 2026 Aubergine Diamond 18K Everose Gold President",
-  "total": 49995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801096619101",
-  "item_id": "v1|801096619101|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 28 en oro Everose 18k, bisel acanalado, esfera aubergine con marcadores de diamante, brazalete President",
-   "referencia": "279175 (probable; verificar con número de serie y papeles)",
-   "precio_justo_usd": 26000,
-   "interesante": false,
-   "nota": "El precio pedido de US$49.995 está muy por encima del valor de mercado de esta referencia (aprox. US$24.000-28.000). Además, Rolex no imprime el año en sus relojes, así que la mención de '2026' no es verificable."
-  },
-  "motivo": "triage: El precio pedido de US$49.995 está muy por encima del valor de mercado de esta referencia (aprox. US$24.000-28.000). Además, Rolex no imprime el año en sus relojes, así que la mención de '2026' no es verificable. (justo 26000)"
- },
- {
-  "fecha": "2026-12-29T17:58:20.782456+00:00",
-  "marca": "Rolex",
   "titulo": "UNWORN WOOD CARD Rolex Daytona 40mm 126500LN 2026",
   "total": 35499.0,
   "condicion": "New with box and papers",
@@ -10814,5 +10797,28 @@
    "nota": "Precio cercano al mercado secundario para acero, pero con descuento de solo ~6%, por debajo del umbral del 15%. Confirmar referencia, caja y papeles."
   },
   "motivo": "triage: Precio cercano al mercado secundario para acero, pero con descuento de solo ~6%, por debajo del umbral del 15%. Confirmar referencia, caja y papeles. (justo 5200)"
+ },
+ {
+  "fecha": "2026-12-31T23:08:47.757747+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm 126334 Wimbledon Fluted Oyster 2025",
+  "total": 15499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751787605",
+  "item_id": "v1|147751787605|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10083,
+   "mediana": 10087
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 Wimbledon, bisel acanalado de oro blanco, brazalete Oyster de acero",
+   "referencia": "126334",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Precio pedido apenas ~3% bajo el valor estimado de venta; no cumple el umbral del 15%. Verificar caja, papeles y estado real."
+  },
+  "motivo": "triage: Precio pedido apenas ~3% bajo el valor estimado de venta; no cumple el umbral del 15%. Verificar caja, papeles y estado real. (justo 16000)"
  }
 ]
