@@ -1,153 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T06:27:51.138462+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual Datejust, Ref. 16013 Two-Tone Stainless Steel & Yellow G",
-  "total": 7800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/227681259812",
-  "item_id": "v1|227681259812|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4531
-  },
-  "ratio_mercado": 5.152,
-  "motivo": "precio normal (515 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-29T07:27:52.302859+00:00",
-  "marca": "Tudor",
-  "titulo": "2026 Tudor Black Bay Ceramic 41mm M7941A1ACNU Black Ceramic Bracelet",
-  "total": 7385.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860273871730",
-  "item_id": "v1|860273871730|0",
-  "triage": {
-   "modelo": "Tudor Black Bay Ceramic 41mm (bisel y esfera negros, brazalete negro)",
-   "referencia": "M7941A1ACNU (según el título; no verificable en la imagen)",
-   "precio_justo_usd": 3300,
-   "interesante": false,
-   "nota": "Precio pedido de US$7,385 muy por encima del valor de mercado de un modelo actual de Tudor, que ronda US$3,000-3,600 en mercado gris. Además, un listado 'pre-owned' de un modelo 2026 es poco coherente."
-  },
-  "motivo": "triage: Precio pedido de US$7,385 muy por encima del valor de mercado de un modelo actual de Tudor, que ronda US$3,000-3,600 en mercado gris. Además, un listado 'pre-owned' de un modelo 2026 es poco coherente. (justo 3300)"
- },
- {
-  "fecha": "2026-12-29T07:42:52.248216+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 126710BLNR Batman Oyster 2024 Card Unpolished Box & Papers",
-  "total": 19395.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885117715",
-  "item_id": "v1|267885117715|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 63,
-   "p25": 17990,
-   "mediana": 18595
-  },
-  "ratio_mercado": 1.078,
-  "motivo": "precio normal (108 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-29T07:42:52.248216+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 41 126613LB Bluesy Steel & 18k Gold 2021 Card Box & Papers",
-  "total": 19495.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885117497",
-  "item_id": "v1|267885117497|0",
-  "referencia": "126613LB",
-  "mercado": {
-   "n": 1,
-   "p25": 19556,
-   "mediana": 19556
-  },
-  "triage": {
-   "modelo": "Rolex Submariner Date 41 two-tone (acero y oro amarillo de 18k), esfera azul y bisel cerámico azul \"Bluesy\"",
-   "referencia": "126613LB",
-   "precio_justo_usd": 19000,
-   "interesante": false,
-   "nota": "Precio pedido muy cercano al valor de mercado para 126613LB con caja y papeles de 2021; no hay descuento de al menos 15 %."
-  },
-  "motivo": "triage: Precio pedido muy cercano al valor de mercado para 126613LB con caja y papeles de 2021; no hay descuento de al menos 15 %. (justo 19000)"
- },
- {
-  "fecha": "2026-12-29T08:12:52.734067+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere Cougar Quartz Stainless Steel 32 Watch",
-  "total": 3391.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820538885973",
-  "item_id": "v1|820538885973|0",
-  "triage": {
-   "modelo": "Cartier Panthère Cougar (título del listado); la foto no coincide con este modelo, parece un reloj de estilo Ebel con bisel acanalado y brazalete integrado",
-   "referencia": null,
-   "precio_justo_usd": 1800,
-   "interesante": false,
-   "nota": "La foto muestra una caja redonda acanalada, numerales romanos y brazalete integrado, no la caja característica del Cougar; posible listado engañoso. Verificar marca y modelo antes de pagar."
-  },
-  "motivo": "triage: La foto muestra una caja redonda acanalada, numerales romanos y brazalete integrado, no la caja característica del Cougar; posible listado engañoso. Verificar marca y modelo antes de pagar. (justo 1800)"
- },
- {
-  "fecha": "2026-12-29T09:13:04.743027+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master 42 mm 18kt White Gold Men's Watch 226659-0002",
-  "total": 36697.5,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801095250875",
-  "item_id": "v1|801095250875|0",
-  "referencia": "226659",
-  "mercado": {
-   "n": 1,
-   "p25": 41000,
-   "mediana": 41000
-  },
-  "triage": {
-   "modelo": "Rolex Yacht-Master 42 mm, oro blanco 18 kt, esfera negra, bisel cerámico negro, pulsera Oysterflex",
-   "referencia": "226659",
-   "precio_justo_usd": 35500,
-   "interesante": false,
-   "nota": "Precio pedido cerca del valor de mercado para 226659 nuevo con caja y papeles; no hay descuento de al menos 15%."
-  },
-  "motivo": "triage: Precio pedido cerca del valor de mercado para 226659 nuevo con caja y papeles; no hay descuento de al menos 15%. (justo 35500)"
- },
- {
-  "fecha": "2026-12-29T09:13:04.743027+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 41 Wimbledon 126331 Two Tone Steel and 18K Yellow Gold Watch",
-  "total": 14500.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/307358621418",
-  "item_id": "v1|307358621418|0",
-  "referencia": "126331",
-  "mercado": {
-   "n": 44,
-   "p25": 15950,
-   "mediana": 16504
-  },
-  "ratio_mercado": 0.909,
-  "motivo": "precio normal (91 % del cuartil bajo de 126331)"
- },
- {
-  "fecha": "2026-12-29T09:28:05.503194+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos 25610TNL-0001 Matte Black Titanium 42mm Automatic LHD Watch",
-  "total": 4131.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860274110985",
-  "item_id": "v1|860274110985|0",
-  "triage": {
-   "modelo": "Tudor Pelagos (titanio, bisel negro, LHD)",
-   "referencia": "25610TNL",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "La foto muestra un bisel azul y caja de acero, que no coincide con el titanio negro del título. El precio pedido de US$4131 queda por encima del valor de venta real de esta referencia usada en buen estado."
-  },
-  "motivo": "triage: La foto muestra un bisel azul y caja de acero, que no coincide con el titanio negro del título. El precio pedido de US$4131 queda por encima del valor de venta real de esta referencia usada en buen estado. (justo 3600)"
- },
- {
   "fecha": "2026-12-29T10:43:05.343066+00:00",
   "marca": "Tudor",
   "titulo": "2021 Tudor Black Bay Heritage M79230N-0009 Black Complete 41mm",
@@ -10850,5 +10702,147 @@
    "nota": "Sin caja de reventa, pero con tarjeta y etiquetas, parece nuevo de producción reciente; el precio pedido está algo por encima del mercado gris y el listado dice 'Pre-owned' pese a ser sin uso."
   },
   "motivo": "triage: Sin caja de reventa, pero con tarjeta y etiquetas, parece nuevo de producción reciente; el precio pedido está algo por encima del mercado gris y el listado dice 'Pre-owned' pese a ser sin uso. (justo 3300)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Rolex",
+  "titulo": "Rare Rolex Oyster Perpetual Datejust Blue Vignette Diamond Jubilee 36mm , 18k",
+  "total": 5155.0,
+  "condicion": "For parts or not working",
+  "url": "https://www.ebay.com/itm/287827213960",
+  "item_id": "v1|287827213960|0",
+  "triage": {
+   "modelo": "Rolex Datejust bicolor (acero y oro amarillo 18k), bisel acanalado, esfera azul vignette con marcadores de diamante, brazalete Jubilee",
+   "referencia": "16233 (probable, 36 mm)",
+   "precio_justo_usd": 4200,
+   "interesante": false,
+   "nota": "Listado sin funcionar o para piezas; precio pedido por encima del valor de un 16233 en esas condiciones. Funcionando, rondaría 6.500-8.000 USD, pero no es el caso."
+  },
+  "motivo": "triage: Listado sin funcionar o para piezas; precio pedido por encima del valor de un 16233 en esas condiciones. Funcionando, rondaría 6.500-8.000 USD, pero no es el caso. (justo 4200)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual 34 mm Two Tone Champagne Automatic Watch 1005 Circa 1968",
+  "total": 4990.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751471542",
+  "item_id": "v1|147751471542|0",
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual 34 mm bicolor (acero y oro amarillo), bisel acanalado dorado, esfera champán",
+   "referencia": "1005",
+   "precio_justo_usd": 3400,
+   "interesante": false,
+   "nota": "Ref. 1005 bicolor de c. 1968 en buen estado, sin caja ni papeles verificados; el precio pedido de US$4,990 está por encima del rango de venta cerrada en EE. UU."
+  },
+  "motivo": "triage: Ref. 1005 bicolor de c. 1968 en buen estado, sin caja ni papeles verificados; el precio pedido de US$4,990 está por encima del rango de venta cerrada en EE. UU. (justo 3400)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2016 Cartier Ballon Bleu 36mm Steel W69011Z4 3005 Quartz Unisex Watch W/ Card",
+  "total": 3925.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548681050",
+  "item_id": "v1|820548681050|0",
+  "referencia": "3005",
+  "mercado": {
+   "n": 11,
+   "p25": 4350,
+   "mediana": 4845
+  },
+  "ratio_mercado": 0.902,
+  "motivo": "precio normal (90 % del cuartil bajo de 3005)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2015 Cartier Santos Demoiselle Small W25064Z5 2698 Steel Quartz Ladies W/ Card",
+  "total": 3925.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548666537",
+  "item_id": "v1|820548666537|0",
+  "referencia": "2698",
+  "mercado": {
+   "n": 5,
+   "p25": 3370,
+   "mediana": 4200
+  },
+  "ratio_mercado": 1.165,
+  "motivo": "precio normal (116 % del cuartil bajo de 2698)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2014 Cartier Tank Solo Small 3168 W5200002 18k Yellow Gold Quartz 24x31mm W/Card",
+  "total": 5855.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548663795",
+  "item_id": "v1|820548663795|0",
+  "referencia": "3168",
+  "mercado": {
+   "n": 4,
+   "p25": 5855,
+   "mediana": 5945
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo (mediano/pequeño, 24x31 mm), oro amarillo 18k, cuarzo, con correa de piel",
+   "referencia": "W5200002",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Precio pedido de US$5.855 está por encima del valor de reventa estimado (~US$4.000) para esta referencia de oro amarillo en estado excelente con tarjeta; no cumple el umbral del 15%."
+  },
+  "motivo": "triage: Precio pedido de US$5.855 está por encima del valor de reventa estimado (~US$4.000) para esta referencia de oro amarillo en estado excelente con tarjeta; no cumple el umbral del 15%. (justo 4000)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2020 Cartier Tank Solo Small 3170 W5200013 Steel Bracelet Quartz W/ Card",
+  "total": 3400.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548660664",
+  "item_id": "v1|820548660664|0",
+  "referencia": "3170",
+  "mercado": {
+   "n": 6,
+   "p25": 3065,
+   "mediana": 3155
+  },
+  "ratio_mercado": 1.109,
+  "motivo": "precio normal (111 % del cuartil bajo de 3170)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2015 Cartier Tank Solo XL 3515 W5200027 Automatic Stainless Steel Men's W/ Card",
+  "total": 3700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548656023",
+  "item_id": "v1|820548656023|0",
+  "referencia": "3515",
+  "mercado": {
+   "n": 5,
+   "p25": 3550,
+   "mediana": 3550
+  },
+  "ratio_mercado": 1.042,
+  "motivo": "precio normal (104 % del cuartil bajo de 3515)"
+ },
+ {
+  "fecha": "2026-12-31T18:08:23.445164+00:00",
+  "marca": "Cartier",
+  "titulo": "2016 Cartier Tank Solo XL 3515 W5200028 Automatic Steel Bracelet Men's W/ Card",
+  "total": 3765.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/820548652326",
+  "item_id": "v1|820548652326|0",
+  "referencia": "3515",
+  "mercado": {
+   "n": 5,
+   "p25": 3550,
+   "mediana": 3550
+  },
+  "ratio_mercado": 1.061,
+  "motivo": "precio normal (106 % del cuartil bajo de 3515)"
  }
 ]
