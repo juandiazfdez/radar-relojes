@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-28T19:42:21.969169+00:00",
   "marca": "Rolex",
-  "titulo": "2024 NEW PAPERS Rolex 126720VTNR GMT-Master II Sprite Green Jubilee Watch",
-  "total": 16960.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201033008",
-  "item_id": "v1|940201033008|0",
-  "referencia": "126720VTNR",
-  "mercado": {
-   "n": 94,
-   "p25": 17890,
-   "mediana": 18499
-  },
-  "ratio_mercado": 0.948,
-  "motivo": "precio normal (95 % del cuartil bajo de 126720VTNR)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
-  "titulo": "2001 MINT Rolex 79173 DateJust Champagne Roman Two-Tone Yellow Gold 26mm Jubilee",
-  "total": 6052.05,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201032681",
-  "item_id": "v1|940201032681|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 26 mm acero y oro amarillo, esfera champán con índices romanos, brazalete Jubilee",
-   "referencia": "79173",
-   "precio_justo_usd": 4300,
-   "interesante": false,
-   "nota": "Precio pedido de US$6052 está bastante por encima del valor de venta cerrada de esta referencia de 2001 en buen estado, aunque la caja y papeles lo sostienen parcialmente."
-  },
-  "motivo": "triage: Precio pedido de US$6052 está bastante por encima del valor de venta cerrada de esta referencia de 2001 en buen estado, aunque la caja y papeles lo sostienen parcialmente. (justo 4300)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
-  "titulo": "2024 PAPERS New Rolex Daytona 116500LN White Ceramic Panda 40mm Watch",
-  "total": 35342.05,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/940201032526",
-  "item_id": "v1|940201032526|0",
-  "referencia": "116500LN",
-  "mercado": {
-   "n": 5,
-   "p25": 35745,
-   "mediana": 36000
-  },
-  "ratio_mercado": 0.989,
-  "motivo": "precio normal (99 % del cuartil bajo de 116500LN)"
- },
- {
-  "fecha": "2026-12-28T19:42:21.969169+00:00",
-  "marca": "Rolex",
   "titulo": "MINT Rolex Sea-Dweller DEEPSEA 116660 Steel 44mm Black Ceramic Watch Box",
   "total": 8880.05,
   "condicion": "Pre-owned - Excellent",
@@ -10837,5 +10786,63 @@
   },
   "ratio_mercado": 0.955,
   "motivo": "precio normal (95 % del cuartil bajo de W6900256)"
+ },
+ {
+  "fecha": "2026-12-31T01:07:49.016058+00:00",
+  "marca": "Rolex",
+  "titulo": "2014 Rolex Submariner date 40mm ref. 116610LN Box & Papers",
+  "total": 11806.71,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366913916894",
+  "item_id": "v1|366913916894|0",
+  "referencia": "116610LN",
+  "mercado": {
+   "n": 64,
+   "p25": 12699,
+   "mediana": 13468
+  },
+  "ratio_mercado": 0.93,
+  "motivo": "precio normal (93 % del cuartil bajo de 116610LN)"
+ },
+ {
+  "fecha": "2026-12-31T01:07:49.016058+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage Rolex Oyster Perpetual Air-King Ref. 5500 | Caliber 1520 | Circa 1971",
+  "total": 2750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/128277697968",
+  "item_id": "v1|128277697968|0",
+  "referencia": "5500",
+  "mercado": {
+   "n": 20,
+   "p25": 4050,
+   "mediana": 4498
+  },
+  "ratio_mercado": 0.679,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 2800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Desgaste fuerte: cajas con rayones y golpes, cristal acrílico rayado, correa y hebilla no originales, sin caja ni papeles"
+  },
+  "ratio_justo": 0.982,
+  "motivo": "precio normal segun revision (98 % del justo 2800)"
+ },
+ {
+  "fecha": "2026-12-31T01:07:49.016058+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oysterdate Precision 6694 34mm Stainless Steel Watch",
+  "total": 2120.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336971110558",
+  "item_id": "v1|336971110558|0",
+  "referencia": "6694",
+  "mercado": {
+   "n": 15,
+   "p25": 3499,
+   "mediana": 3950
+  },
+  "ratio_mercado": 0.606,
+  "motivo": "descripcion: as is"
  }
 ]
