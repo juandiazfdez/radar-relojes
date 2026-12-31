@@ -1,45 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T21:12:37.351471+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II Ceramic BLACK Two-Tone 18K Yellow Gold 40mm 116713 LN Watch",
-  "total": 12232.97,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940201173386",
-  "item_id": "v1|940201173386|0",
-  "referencia": "116713",
-  "mercado": {
-   "n": 49,
-   "p25": 14300,
-   "mediana": 15110
-  },
-  "ratio_mercado": 0.855,
-  "motivo": "precio normal (86 % del cuartil bajo de 116713)"
- },
- {
-  "fecha": "2026-12-28T21:12:37.351471+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 54 Automatic Stainless Steel Men's Watch M79000B-0001",
-  "total": 4150.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/206796801587",
-  "item_id": "v1|206796801587|0",
-  "referencia": "M79000B-0001",
-  "mercado": {
-   "n": 1,
-   "p25": 3605,
-   "mediana": 3605
-  },
-  "triage": {
-   "modelo": "Tudor Black Bay 54 (esfera azul, bisel azul, acero)",
-   "referencia": "M79000B-0001",
-   "precio_justo_usd": 3600,
-   "interesante": false,
-   "nota": "Precio pedido por encima del mercado gris para un modelo nuevo; la foto muestra un bisel y esfera azul, y la referencia debe verificarse en el listado."
-  },
-  "motivo": "triage: Precio pedido por encima del mercado gris para un modelo nuevo; la foto muestra un bisel y esfera azul, y la referencia debe verificarse en el listado. (justo 3600)"
- },
- {
   "fecha": "2026-12-28T21:42:36.895316+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Men's Datejust Oyster Perpetual Watch 41mm Two-Tone",
@@ -10821,5 +10781,39 @@
   },
   "ratio_mercado": 0.974,
   "motivo": "precio normal (97 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2026-12-31T06:23:02.014385+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex 41” rose gold day date",
+  "total": 25000.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227685980563",
+  "item_id": "v1|227685980563|0",
+  "triage": {
+   "modelo": "Rolex Day-Date 40 Everose, esfera chocolate, bisel acanalado, números romanos, brazalete President",
+   "referencia": "228235",
+   "precio_justo_usd": 40000,
+   "interesante": false,
+   "nota": "Título con error (41 mm en lugar de 40 mm); precio unos 35-40 % bajo el mercado para un 228235 de 2024, lo que sugiere réplica o listado engañoso."
+  },
+  "motivo": "triage: Título con error (41 mm en lugar de 40 mm); precio unos 35-40 % bajo el mercado para un 228235 de 2024, lo que sugiere réplica o listado engañoso. (justo 40000)"
+ },
+ {
+  "fecha": "2026-12-31T06:23:02.014385+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Large WSSA0039 Black ADLC 39.8mm 2025 Full Set",
+  "total": 7999.99,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/920311144268",
+  "item_id": "v1|920311144268|0",
+  "referencia": "WSSA0039",
+  "mercado": {
+   "n": 7,
+   "p25": 7838,
+   "mediana": 8004
+  },
+  "ratio_mercado": 1.021,
+  "motivo": "precio normal (102 % del cuartil bajo de WSSA0039)"
  }
 ]
