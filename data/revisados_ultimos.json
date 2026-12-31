@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-28T22:12:36.824948+00:00",
   "marca": "Cartier",
-  "titulo": "2024 Cartier Ballon Bleu de Cartier 36mm Gemstone Index Complete Set",
-  "total": 6300.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840257608206",
-  "item_id": "v1|840257608206|0",
-  "triage": {
-   "modelo": "Cartier Ballon Bleu 36 mm acero, esfera plateada con índices de gemas (quartz)",
-   "referencia": null,
-   "precio_justo_usd": 5400,
-   "interesante": false,
-   "nota": "Precio pedido de US$6300 supera el valor de mercado gris estimado para un 2024 completo con caja y papeles; no hay descuento suficiente."
-  },
-  "motivo": "triage: Precio pedido de US$6300 supera el valor de mercado gris estimado para un 2024 completo con caja y papeles; no hay descuento suficiente. (justo 5400)"
- },
- {
-  "fecha": "2026-12-28T22:12:36.824948+00:00",
-  "marca": "Cartier",
   "titulo": "Cartier Santos XL WSSA0037 Automatic Stainless Steel Watch Only",
   "total": 6495.0,
   "condicion": "Pre-owned - Good",
@@ -10826,5 +10809,22 @@
   },
   "ratio_mercado": 1.37,
   "motivo": "precio normal (137 % del cuartil bajo de 116520)"
+ },
+ {
+  "fecha": "2026-12-31T13:23:14.131220+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Midsize 187949 One Row Steel & 18k Gold Quartz Ladies Watch",
+  "total": 4999.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/206800423453",
+  "item_id": "v1|206800423453|0",
+  "triage": {
+   "modelo": "Cartier Panthère Midsize bicolor (acero y oro 18k), cuarzo, pulsera de una fila",
+   "referencia": "187949",
+   "precio_justo_usd": 4000,
+   "interesante": false,
+   "nota": "Referencia correcta para una Panthère Midsize bicolor de cuarzo, pero US$4,999 queda unos 25 % por encima de lo que se vende realmente en estado Good, salvo que incluya caja y papeles completos."
+  },
+  "motivo": "triage: Referencia correcta para una Panthère Midsize bicolor de cuarzo, pero US$4,999 queda unos 25 % por encima de lo que se vende realmente en estado Good, salvo que incluya caja y papeles completos. (justo 4000)"
  }
 ]
