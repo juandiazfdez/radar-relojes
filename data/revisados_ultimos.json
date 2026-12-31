@@ -1,227 +1,5 @@
 [
  {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Rolex",
-  "titulo": "2007 Ladies Rolex DateJust 179163 MOP Roman 26mm 18K Steel Oyster Box Papers",
-  "total": 8858.35,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/940201089758",
-  "item_id": "v1|940201089758|0",
-  "referencia": "179163",
-  "mercado": {
-   "n": 21,
-   "p25": 8300,
-   "mediana": 8879
-  },
-  "ratio_mercado": 1.067,
-  "motivo": "precio normal (107 % del cuartil bajo de 179163)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Cellini 4103 18k Yellow Gold Hand-Wound w/ Leather Case & Papers",
-  "total": 7225.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168954279588",
-  "item_id": "v1|168954279588|0",
-  "triage": {
-   "modelo": "Rolex Cellini (caja rectangular de oro amarillo 18k, cuerda manual, correa de cuero)",
-   "referencia": "4103 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 4500,
-   "interesante": false,
-   "nota": "Precio pedido de US$7,225 está muy por encima de lo que se cierra normalmente para un Cellini vintage de oro 18k en estado Good, aunque tenga caja y papeles."
-  },
-  "motivo": "triage: Precio pedido de US$7,225 está muy por encima de lo que se cierra normalmente para un Cellini vintage de oro 18k en estado Good, aunque tenga caja y papeles. (justo 4500)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Calibre de Cartier W7100060 3578 42mm Black Steel Mens Watch Papers",
-  "total": 5025.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257921925205",
-  "item_id": "v1|257921925205|0",
-  "referencia": "W7100060",
-  "mercado": {
-   "n": 1,
-   "p25": 5750,
-   "mediana": 5750
-  },
-  "triage": {
-   "modelo": "Cartier Calibre de Cartier Chronograph, acero, esfera negra, 42 mm, automático",
-   "referencia": "W7100060",
-   "precio_justo_usd": 4000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5025 con envío está por encima del valor de venta cerrada estimado para este cronógrafo de acero usado con papeles. La referencia exacta no se puede confirmar solo con la foto."
-  },
-  "motivo": "triage: Precio pedido de US$5025 con envío está por encima del valor de venta cerrada estimado para este cronógrafo de acero usado con papeles. La referencia exacta no se puede confirmar solo con la foto. (justo 4000)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Stainless Steel Watch 2319",
-  "total": 5240.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257921924915",
-  "item_id": "v1|257921924915|0",
-  "referencia": "2319",
-  "mercado": {
-   "n": 10,
-   "p25": 6344,
-   "mediana": 6707
-  },
-  "ratio_mercado": 0.826,
-  "claude": {
-   "veredicto": "descartar",
-   "precio_justo_usd": 3600,
-   "riesgo_autenticidad": "bajo",
-   "estado": "Buen estado visual con desgaste normal de cepillado; sin caja ni papeles"
-  },
-  "motivo": "Claude descarto: El precio de US$5,240 está muy por encima del mercado real. Un Santos Galbée 2319 de acero sin caja ni papeles se vende cerrado en torno a US$3,200-4,000. Los comparables de US$6,300-6,700 son precios pedidos inflados y no sirven de referencia.; Las fotos parecen reales y no de catálogo. Muestran esfera guilloché plateada con números romanos, fecha a las 3, corona con cabujón de zafiro azul, tornillos del bisel y brazalete de eslabones atornillados. Todo es coherente con un 2319 genuino."
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Demoiselle 18k Gold Watch W25077X9",
-  "total": 16590.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820536828471",
-  "item_id": "v1|820536828471|0",
-  "triage": {
-   "modelo": "Cartier Santos Demoiselle (mini, oro amarillo 18k, cuarzo, brazalete integrado)",
-   "referencia": "W25077X9",
-   "precio_justo_usd": 8500,
-   "interesante": false,
-   "nota": "Precio pedido de US$16,590 muy por encima del valor de venta cerrada (~US$8-9k), aunque el oro 18k aporta valor de fundición. No es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$16,590 muy por encima del valor de venta cerrada (~US$8-9k), aunque el oro 18k aporta valor de fundición. No es una oportunidad. (justo 8500)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Black Bay 79360 41mm White Panda Steel Automatic Mens Watch",
-  "total": 4425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267884719238",
-  "item_id": "v1|267884719238|0",
-  "referencia": "79360",
-  "mercado": {
-   "n": 97,
-   "p25": 4750,
-   "mediana": 5495
-  },
-  "ratio_mercado": 0.932,
-  "motivo": "precio normal (93 % del cuartil bajo de 79360)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos Titanium Watch 25407N",
-  "total": 4230.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257921924970",
-  "item_id": "v1|257921924970|0",
-  "referencia": "25407N",
-  "mercado": {
-   "n": 10,
-   "p25": 4699,
-   "mediana": 4770
-  },
-  "ratio_mercado": 0.9,
-  "motivo": "precio normal (90 % del cuartil bajo de 25407N)"
- },
- {
-  "fecha": "2026-12-28T20:12:21.850837+00:00",
-  "marca": "Tudor",
-  "titulo": "Tudor Pelagos Titanium Watch 25610TNL",
-  "total": 4230.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820536828546",
-  "item_id": "v1|820536828546|0",
-  "triage": {
-   "modelo": "Tudor Pelagos Titanium (42 mm, bisel negro, esfera negra, brazalete de titanio)",
-   "referencia": "25610TNL",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "Precio pedido de US$4230 con envío, por encima de lo que se vende de forma habitual en el mercado secundario (aprox. US$3500-4300 según estado, caja y papeles). No hay descuento del 15 % o más."
-  },
-  "motivo": "triage: Precio pedido de US$4230 con envío, por encima de lo que se vende de forma habitual en el mercado secundario (aprox. US$3500-4300 según estado, caja y papeles). No hay descuento del 15 % o más. (justo 3800)"
- },
- {
-  "fecha": "2026-12-28T20:27:22.139645+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 126500LN Cosmograph Daytona Panda 2024 White with Serial Tag Box & Papers",
-  "total": 35920.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377772520575",
-  "item_id": "v1|377772520575|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 23,
-   "p25": 34332,
-   "mediana": 36033
-  },
-  "ratio_mercado": 1.046,
-  "motivo": "precio normal (105 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-28T20:27:22.139645+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Submariner 40 mm Black Matte Four Line Feet First Steel Watch 5512",
-  "total": 54500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/801093533777",
-  "item_id": "v1|801093533777|0",
-  "referencia": "5512",
-  "mercado": {
-   "n": 11,
-   "p25": 17995,
-   "mediana": 25000
-  },
-  "ratio_mercado": 3.029,
-  "motivo": "precio normal (303 % del cuartil bajo de 5512)"
- },
- {
-  "fecha": "2026-12-28T20:27:22.139645+00:00",
-  "marca": "Rolex",
-  "titulo": "1964 Rolex Oyster Perpetual Date 1500 34mm Steel Automatic Cal 1565 Watch Papers",
-  "total": 3399.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/840257429348",
-  "item_id": "v1|840257429348|0",
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual Date",
-   "referencia": "1500",
-   "precio_justo_usd": 3900,
-   "interesante": false,
-   "nota": "Ref. 1500 de acero de 34 mm, años 60, esfera plateada con ventana de fecha; precio pedido ~13 % bajo estimación, sin alcanzar el umbral del 15 %. La correa no es original y la foto no permite verificar esfera, movimiento ni papeles."
-  },
-  "motivo": "triage: Ref. 1500 de acero de 34 mm, años 60, esfera plateada con ventana de fecha; precio pedido ~13 % bajo estimación, sin alcanzar el umbral del 15 %. La correa no es original y la foto no permite verificar esfera, movimiento ni papeles. (justo 3900)"
- },
- {
-  "fecha": "2026-12-28T20:27:22.139645+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Tank Solo Large Stainless Steel Bracelet 27mm W5200014",
-  "total": 4235.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/820536900848",
-  "item_id": "v1|820536900848|0",
-  "referencia": "W5200014",
-  "mercado": {
-   "n": 3,
-   "p25": 3265,
-   "mediana": 3473
-  },
-  "triage": {
-   "modelo": "Cartier Tank Solo (acero, brazalete de eslabones, cuarzo)",
-   "referencia": "W5200014",
-   "precio_justo_usd": 3000,
-   "interesante": false,
-   "nota": "Precio pedido de US$4235 supera retail (~US$3.700-3.900) y el mercado secundario de pre-owned (~US$2.800-3.200). El título dice 27 mm, pero la referencia W5200014 corresponde al tamaño grande; hay que verificar medidas y referencia."
-  },
-  "motivo": "triage: Precio pedido de US$4235 supera retail (~US$3.700-3.900) y el mercado secundario de pre-owned (~US$2.800-3.200). El título dice 27 mm, pero la referencia W5200014 corresponde al tamaño grande; hay que verificar medidas y referencia. (justo 3000)"
- },
- {
   "fecha": "2026-12-28T20:27:22.139645+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay Bronze Bucherer Blue 79250BB 43mm Full Collector Set - RARE!",
@@ -10826,5 +10604,221 @@
   },
   "ratio_mercado": 1.157,
   "motivo": "precio normal (116 % del cuartil bajo de 126500LN)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28mm UNWORN 2026 Champagne Index Fluted Jubilee Wood 279173",
+  "total": 17695.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885284",
+  "item_id": "v1|198902885284|0",
+  "referencia": "279173",
+  "mercado": {
+   "n": 18,
+   "p25": 17490,
+   "mediana": 19230
+  },
+  "ratio_mercado": 1.012,
+  "motivo": "precio normal (101 % del cuartil bajo de 279173)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 28mm UNWORN 2026 MOP Pearl Diamond Fluted Jubilee Wood 279171",
+  "total": 19895.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885338",
+  "item_id": "v1|198902885338|0",
+  "referencia": "279171",
+  "mercado": {
+   "n": 14,
+   "p25": 17142,
+   "mediana": 18108
+  },
+  "ratio_mercado": 1.161,
+  "motivo": "precio normal (116 % del cuartil bajo de 279171)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm UNWORN 2026 Black Diamond Fluted Jubilee Wood 126334",
+  "total": 18495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885273",
+  "item_id": "v1|198902885273|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 con bisel acanalado, esfera negra y brazalete Jubilee (acero y oro blanco)",
+   "referencia": "126334",
+   "precio_justo_usd": 14500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de venta real de un 126334 nuevo; el año '2026' del título es dudoso."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de venta real de un 126334 nuevo; el año '2026' del título es dudoso. (justo 14500)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 36mm UNWORN 2026 Black Index Smooth Jubilee Wood 126200",
+  "total": 11295.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885276",
+  "item_id": "v1|198902885276|0",
+  "referencia": "126200",
+  "mercado": {
+   "n": 28,
+   "p25": 10999,
+   "mediana": 11906
+  },
+  "ratio_mercado": 1.027,
+  "motivo": "precio normal (103 % del cuartil bajo de 126200)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona UNWORN 2026 Meteorite/Black Index 40mm Oysterflex 126515LN",
+  "total": 79900.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885242",
+  "item_id": "v1|198902885242|0",
+  "referencia": "126515LN",
+  "mercado": {
+   "n": 9,
+   "p25": 56195,
+   "mediana": 69500
+  },
+  "ratio_mercado": 1.422,
+  "motivo": "precio normal (142 % del cuartil bajo de 126515LN)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 26mm Meteorite Diamond Fluted President Watch&Box 179175",
+  "total": 23795.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/198902885212",
+  "item_id": "v1|198902885212|0",
+  "referencia": "179175",
+  "mercado": {
+   "n": 4,
+   "p25": 20650,
+   "mediana": 20799
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 26 mm en oro de 18k con bisel acanalado, brazalete President y esfera de nácar/meteorito con índices de diamante",
+   "referencia": "179175 (según el título; la referencia exacta no se distingue en la foto)",
+   "precio_justo_usd": 16000,
+   "interesante": false,
+   "nota": "Precio pedido US$23.795 muy por encima de lo que se vende este modelo de oro con esfera especial; no hay descuento."
+  },
+  "motivo": "triage: Precio pedido US$23.795 muy por encima de lo que se vende este modelo de oro con esfera especial; no hay descuento. (justo 16000)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31mm UNWORN 2026 White Roman Fluted Jubilee Wood 278274",
+  "total": 13495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885215",
+  "item_id": "v1|198902885215|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 44,
+   "p25": 14597,
+   "mediana": 15518
+  },
+  "ratio_mercado": 0.925,
+  "motivo": "precio normal (92 % del cuartil bajo de 278274)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 31mm UNWORN 2026 Pink Roman VI Diamond Fluted Jubilee Wood 278274",
+  "total": 16495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885219",
+  "item_id": "v1|198902885219|0",
+  "referencia": "278274",
+  "mercado": {
+   "n": 44,
+   "p25": 14597,
+   "mediana": 15518
+  },
+  "ratio_mercado": 1.13,
+  "motivo": "precio normal (113 % del cuartil bajo de 278274)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Day-Date 40mm UNWORN 2026 Green Roman Fluted President Wood 228238",
+  "total": 65995.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885225",
+  "item_id": "v1|198902885225|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 24,
+   "p25": 63099,
+   "mediana": 64984
+  },
+  "ratio_mercado": 1.046,
+  "motivo": "precio normal (105 % del cuartil bajo de 228238)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust 41mm UNWORN 2026 Green Ombre Index Smooth Oyster Wood 126300",
+  "total": 12495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885226",
+  "item_id": "v1|198902885226|0",
+  "referencia": "126300",
+  "mercado": {
+   "n": 46,
+   "p25": 11900,
+   "mediana": 12017
+  },
+  "ratio_mercado": 1.05,
+  "motivo": "precio normal (105 % del cuartil bajo de 126300)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Daytona UNWORN 2026 White Index 40mm Oyster Wood 126503",
+  "total": 28495.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/198902885231",
+  "item_id": "v1|198902885231|0",
+  "referencia": "126503",
+  "mercado": {
+   "n": 9,
+   "p25": 27995,
+   "mediana": 30999
+  },
+  "ratio_mercado": 1.018,
+  "motivo": "precio normal (102 % del cuartil bajo de 126503)"
+ },
+ {
+  "fecha": "2026-12-31T02:22:48.910177+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Ballon Bleu 28 Steel Rose Gold Diamond Watch w/Box and Papers",
+  "total": 5995.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138042050335",
+  "item_id": "v1|138042050335|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 28 mm acero y oro rosa, esfera rosa (cuarzo, con caja y papeles)",
+   "referencia": "W69009Z3 (probable, no verificable en la foto)",
+   "precio_justo_usd": 4300,
+   "interesante": false,
+   "nota": "Precio pedido de US$5995 supera en más de 35 % el valor de venta cerrada estimado para un modelo bicolor de 28 mm en estado excelente; no hay descuento real."
+  },
+  "motivo": "triage: Precio pedido de US$5995 supera en más de 35 % el valor de venta cerrada estimado para un modelo bicolor de 28 mm en estado excelente; no hay descuento real. (justo 4300)"
  }
 ]
