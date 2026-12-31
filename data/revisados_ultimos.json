@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-28T21:12:37.351471+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 Automatic Ladies Watch 278274GNSO",
-  "total": 14857.5,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/960361273606",
-  "item_id": "v1|960361273606|0",
-  "referencia": "278274GNSO",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro blanco, bisel acanalado, esfera verde oliva con índices de barra",
-   "referencia": "278274",
-   "precio_justo_usd": 11500,
-   "interesante": false,
-   "nota": "Precio pedido de US$14,858 muy por encima del valor de reventa de un 278274 nuevo con caja y papeles, que ronda US$11,000-12,000."
-  },
-  "motivo": "triage: Precio pedido de US$14,858 muy por encima del valor de reventa de un 278274 nuevo con caja y papeles, que ronda US$11,000-12,000. (justo 11500)"
- },
- {
-  "fecha": "2026-12-28T21:12:37.351471+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II Ceramic BLACK Two-Tone 18K Yellow Gold 40mm 116713 LN Watch",
   "total": 12232.97,
   "condicion": "Pre-owned - Good",
@@ -10827,5 +10804,22 @@
   },
   "ratio_justo": 0.823,
   "motivo": "ALERTA"
+ },
+ {
+  "fecha": "2026-12-31T05:53:02.085762+00:00",
+  "marca": "Rolex",
+  "titulo": "USED Rolex Submariner Date 126610LV Starbucks 41mm 2025  Full Set Box Papers",
+  "total": 14999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920311061950",
+  "item_id": "v1|920311061950|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 71,
+   "p25": 15394,
+   "mediana": 15997
+  },
+  "ratio_mercado": 0.974,
+  "motivo": "precio normal (97 % del cuartil bajo de 126610LV)"
  }
 ]
