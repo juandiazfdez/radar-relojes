@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-28T21:57:37.380354+00:00",
-  "marca": "Rolex",
-  "titulo": "Original Rolex 1530 / 1570 8106 BALANCE COMPLETE Blue Hairspring Swiss Made",
-  "total": 499.99,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880243877568",
-  "item_id": "v1|880243877568|0",
-  "triage": {
-   "modelo": "Pieza de recambio: balance completo (volante con espiral) para calibre Rolex 1570 (refs. 1530/1570)",
-   "referencia": null,
-   "precio_justo_usd": 180,
-   "interesante": false,
-   "nota": "Es una pieza suelta, no un reloj. El título mezcla 1530/1570 con 8106, lo que no es coherente, y no se puede verificar autenticidad ni compatibilidad con la foto."
-  },
-  "motivo": "triage: Es una pieza suelta, no un reloj. El título mezcla 1530/1570 con 8106, lo que no es coherente, y no se puede verificar autenticidad ni compatibilidad con la foto. (justo 180)"
- },
- {
-  "fecha": "2026-12-28T21:57:37.380354+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Demoiselle 2698 Ladies Stainless Steel Quartz",
   "total": 4200.0,
@@ -10827,5 +10810,28 @@
   },
   "ratio_mercado": 1.063,
   "motivo": "precio normal (106 % del cuartil bajo de 79830RB)"
+ },
+ {
+  "fecha": "2026-12-31T08:08:02.519931+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Mini | Quartz | Ladies Watch | WSPN0019 | 2024 |Papers | AM Box",
+  "total": 4799.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227686085437",
+  "item_id": "v1|227686085437|0",
+  "referencia": "WSPN0019",
+  "mercado": {
+   "n": 3,
+   "p25": 4600,
+   "mediana": 5000
+  },
+  "triage": {
+   "modelo": "Cartier Panthère de Cartier Mini (cuarzo, acero, esfera blanca con numerales romanos)",
+   "referencia": "WSPN0019 (según el título; no verificable en la foto)",
+   "precio_justo_usd": 5000,
+   "interesante": false,
+   "nota": "Precio cercano al mercado secundario para un modelo 2024 con caja y papeles; descuento inferior al 15 %, así que no es una oportunidad clara. Verificar referencia y papeles antes de comprar."
+  },
+  "motivo": "triage: Precio cercano al mercado secundario para un modelo 2024 con caja y papeles; descuento inferior al 15 %, así que no es una oportunidad clara. Verificar referencia y papeles antes de comprar. (justo 5000)"
  }
 ]
