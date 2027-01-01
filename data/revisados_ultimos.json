@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T18:13:21.309917+00:00",
-  "marca": "Rolex",
-  "titulo": "31 MM Rolex datejust two tone",
-  "total": 9900.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/138039058736",
-  "item_id": "v1|138039058736|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 acero y oro amarillo (two-tone), esfera plateada, brazalete Oyster",
-   "referencia": "68273 o 78273 (probable, no verificable en la foto)",
-   "precio_justo_usd": 6500,
-   "interesante": false,
-   "nota": "Precio pedido de US$9.900 muy por encima del valor de venta real estimado para este modelo en estado Good; no parece una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$9.900 muy por encima del valor de venta real estimado para este modelo en estado Good; no parece una oportunidad. (justo 6500)"
- },
- {
-  "fecha": "2026-12-29T18:28:21.550986+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust White Roman Yellow Gold/Steel Jubilee 31mm 178273 Box Papers",
-  "total": 15500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/257923447045",
-  "item_id": "v1|257923447045|0",
-  "referencia": "178273",
-  "mercado": {
-   "n": 49,
-   "p25": 13990,
-   "mediana": 15495
-  },
-  "ratio_mercado": 1.108,
-  "motivo": "precio normal (111 % del cuartil bajo de 178273)"
- },
- {
   "fecha": "2026-12-29T18:28:21.550986+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Lady-Datejust NEW 2026 Chocolate Roman 18K Everose Gold President Bracelet",
@@ -10826,5 +10792,45 @@
    "estado": "Usado, desgaste visible en brazalete y caja, movimiento no original (modificado)"
   },
   "motivo": "Claude descarto: El vendedor admite que el movimiento fue reemplazado por uno que no es Tudor; eBay Authenticity Guarantee lo rechazó. Ya no es un Pelagos 39 original y pierde la certificación COSC y el calibre MT5400.; Un reloj 'franken' o modificado es muy difícil de revender. Los compradores de Tudor exigen originalidad. Tudor no daría servicio ni garantía, y no se puede vender como auténtico sin advertencias."
+ },
+ {
+  "fecha": "2027-01-01T00:23:48.139166+00:00",
+  "marca": "Rolex",
+  "titulo": "2005 Rolex PEPSI NO-HOLES Case 16710 GMT-Master II with Box/Service Steel Watch",
+  "total": 13825.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/307363132911",
+  "item_id": "v1|307363132911|0",
+  "referencia": "16710",
+  "mercado": {
+   "n": 80,
+   "p25": 13499,
+   "mediana": 14497
+  },
+  "ratio_mercado": 1.024,
+  "motivo": "precio normal (102 % del cuartil bajo de 16710)"
+ },
+ {
+  "fecha": "2027-01-01T00:23:48.139166+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 54 79000N Black 2026",
+  "total": 4750.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751846105",
+  "item_id": "v1|147751846105|0",
+  "referencia": "79000N",
+  "mercado": {
+   "n": 2,
+   "p25": 3899,
+   "mediana": 4150
+  },
+  "triage": {
+   "modelo": "Tudor Black Bay 54 (esfera negra, bisel negro, brazalete de acero)",
+   "referencia": "79000N",
+   "precio_justo_usd": 3300,
+   "interesante": false,
+   "nota": "Precio pedido de US$4750 está muy por encima del mercado secundario para esta referencia (aprox. US$3.200-3.600 con caja y papeles); el '2026' del título no coincide con el modelo y conviene verificar."
+  },
+  "motivo": "triage: Precio pedido de US$4750 está muy por encima del mercado secundario para esta referencia (aprox. US$3.200-3.600 con caja y papeles); el '2026' del título no coincide con el modelo y conviene verificar. (justo 3300)"
  }
 ]
