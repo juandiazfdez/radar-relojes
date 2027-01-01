@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T18:58:20.834403+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Explorer 40mm Oyster Bracelet 224270 B&P 2025 - 47627",
-  "total": 10955.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128276181512",
-  "item_id": "v1|128276181512|0",
-  "referencia": "224270",
-  "mercado": {
-   "n": 12,
-   "p25": 9369,
-   "mediana": 9985
-  },
-  "ratio_mercado": 1.169,
-  "motivo": "precio normal (117 % del cuartil bajo de 224270)"
- },
- {
-  "fecha": "2026-12-29T18:58:20.834403+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 40mm Batman Oyster Bracelet 116710BLNR B&P 2017 - 47608",
   "total": 20005.0,
   "condicion": "Pre-owned - Good",
@@ -10832,5 +10815,29 @@
    "nota": "Tank Basculante de acero de uso 'Good'; el precio pedido de US$5900 está muy por encima del mercado de cierre. La referencia exacta no se distingue en la foto."
   },
   "motivo": "triage: Tank Basculante de acero de uso 'Good'; el precio pedido de US$5900 está muy por encima del mercado de cierre. La referencia exacta no se distingue en la foto. (justo 4200)"
+ },
+ {
+  "fecha": "2027-01-01T03:08:48.398633+00:00",
+  "marca": "Tudor",
+  "titulo": "Jan 2026 TUDOR Black Bay Chrono 79360N “Reverse Panda” on Jubilee Box & Papers",
+  "total": 3950.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/860282288025",
+  "item_id": "v1|860282288025|0",
+  "referencia": "76360N",
+  "mercado": {
+   "n": 68,
+   "p25": 4700,
+   "mediana": 5274
+  },
+  "ratio_mercado": 0.84,
+  "claude": {
+   "veredicto": "alerta",
+   "precio_justo_usd": 4400,
+   "riesgo_autenticidad": "medio",
+   "estado": "Casi nuevo, comprado en enero 2026, menos de 10 usos, full set"
+  },
+  "ratio_justo": 0.898,
+  "motivo": "precio normal segun revision (90 % del justo 4400)"
  }
 ]
