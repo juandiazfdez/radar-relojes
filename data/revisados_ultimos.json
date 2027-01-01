@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-29T21:28:35.610775+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Sea-Dweller Deepsea 116660 44mm Black Steel Oyster Mens Watch Circa 2009",
-  "total": 10325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267885634288",
-  "item_id": "v1|267885634288|0",
-  "referencia": "116660",
-  "mercado": {
-   "n": 50,
-   "p25": 10045,
-   "mediana": 11936
-  },
-  "ratio_mercado": 1.028,
-  "motivo": "precio normal (103 % del cuartil bajo de 116660)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 39 114300 Black Index Steel Mens Watch Circa 2016",
-  "total": 8725.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923659131",
-  "item_id": "v1|257923659131|0",
-  "referencia": "114300",
-  "mercado": {
-   "n": 24,
-   "p25": 9063,
-   "mediana": 9429
-  },
-  "ratio_mercado": 0.963,
-  "motivo": "precio normal (96 % del cuartil bajo de 114300)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 39 114300 Silver Steel Automatic Mens Watch Circa 2015",
   "total": 8525.0,
   "condicion": "Pre-owned - Good",
@@ -10952,5 +10918,45 @@
   },
   "ratio_mercado": 1.003,
   "motivo": "precio normal (100 % del cuartil bajo de 79030B-0001)"
+ },
+ {
+  "fecha": "2027-01-01T23:54:43.762525+00:00",
+  "marca": "Rolex",
+  "titulo": "2025 Rolex Submariner \"Starbucks\" 126610LV One Owner Unpolished Full / White Tag",
+  "total": 16195.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/366915573404",
+  "item_id": "v1|366915573404|0",
+  "referencia": "126610LV",
+  "mercado": {
+   "n": 72,
+   "p25": 15394,
+   "mediana": 15998
+  },
+  "ratio_mercado": 1.052,
+  "motivo": "precio normal (105 % del cuartil bajo de 126610LV)"
+ },
+ {
+  "fecha": "2027-01-01T23:54:43.762525+00:00",
+  "marca": "Tudor",
+  "titulo": "2024 Tudor Black Bay 54, reference M79000N-0001 (37mm)  box and papers ",
+  "total": 3500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/257928890216",
+  "item_id": "v1|257928890216|0",
+  "referencia": "M79000N-0001",
+  "mercado": {
+   "n": 5,
+   "p25": 4248,
+   "mediana": 4295
+  },
+  "ratio_mercado": 0.824,
+  "claude": {
+   "veredicto": "descartar",
+   "precio_justo_usd": 3300,
+   "riesgo_autenticidad": "alto",
+   "estado": "Se anuncia como nuevo con caja y papeles, pero la esfera de las fotos luce envejecida y con detalles que no corresponden"
+  },
+  "motivo": "Claude descarto: La esfera no coincide con un BB54 real: el triángulo está en las 6 y hay una barra en las 12. El BB54 tiene el triángulo en las 12 y barra en las 6, lo que apunta a una réplica o una esfera cambiada.; La corona parece estar a las 9 en las fotos. El BB54 lleva la corona a las 3, así que puede ser una réplica o una pieza modificada."
  }
 ]
