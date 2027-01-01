@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-29T21:13:35.883614+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Explorer II 16570 40mm Black Steel Oyster Automatic Mens Watch Circa 2002",
-  "total": 8325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923622522",
-  "item_id": "v1|257923622522|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 37,
-   "p25": 8395,
-   "mediana": 8990
-  },
-  "ratio_mercado": 0.992,
-  "motivo": "precio normal (99 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-12-29T21:13:35.883614+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 16610LV 40mm Kermit Black Green Steel Mens Circa 2008",
-  "total": 13825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267885624105",
-  "item_id": "v1|267885624105|0",
-  "referencia": "16610LV",
-  "mercado": {
-   "n": 24,
-   "p25": 14953,
-   "mediana": 16224
-  },
-  "ratio_mercado": 0.925,
-  "motivo": "precio normal (92 % del cuartil bajo de 16610LV)"
- },
- {
-  "fecha": "2026-12-29T21:13:35.883614+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 16200 White Roman Steel Jubilee Mens Watch Circa 1999",
-  "total": 6825.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267885628592",
-  "item_id": "v1|267885628592|0",
-  "referencia": "16200",
-  "mercado": {
-   "n": 33,
-   "p25": 7000,
-   "mediana": 7481
-  },
-  "ratio_mercado": 0.975,
-  "motivo": "precio normal (98 % del cuartil bajo de 16200)"
- },
- {
-  "fecha": "2026-12-29T21:13:35.883614+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Explorer II 16570 40mm Black Steel Oyster Automatic Mens Watch Circa 1999",
   "total": 8325.0,
   "condicion": "Pre-owned - Good",
@@ -10939,5 +10888,63 @@
    "nota": "Precio pedido de US$1690 por encima de lo que suele cerrarse para esta referencia de acero usada en estado bueno; no hay descuento claro."
   },
   "motivo": "triage: Precio pedido de US$1690 por encima de lo que suele cerrarse para esta referencia de acero usada en estado bueno; no hay descuento claro. (justo 1400)"
+ },
+ {
+  "fecha": "2027-01-01T22:09:44.474507+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner Date 116710LN Full Set",
+  "total": 13700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/227688418863",
+  "item_id": "v1|227688418863|0",
+  "referencia": "116710LN",
+  "mercado": {
+   "n": 44,
+   "p25": 13895,
+   "mediana": 14972
+  },
+  "ratio_mercado": 0.986,
+  "motivo": "precio normal (99 % del cuartil bajo de 116710LN)"
+ },
+ {
+  "fecha": "2027-01-01T22:09:44.474507+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Francaise 1840 Automatic 18K Women's Gold Watch ",
+  "total": 7200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257928753600",
+  "item_id": "v1|257928753600|0",
+  "referencia": "1840",
+  "mercado": {
+   "n": 9,
+   "p25": 14650,
+   "mediana": 20990
+  },
+  "ratio_mercado": 0.491,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 7000,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, funcional, con golpes y rayones visibles en la caja de oro; sin caja ni papeles"
+  },
+  "ratio_justo": 1.029,
+  "motivo": "precio normal segun revision (103 % del justo 7000)"
+ },
+ {
+  "fecha": "2027-01-01T22:09:44.474507+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay Pro 79470 39mm GMT Automatic Steel Bracelet Watch w/ Box & Tags",
+  "total": 3248.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/801107624621",
+  "item_id": "v1|801107624621|0",
+  "referencia": "79470",
+  "mercado": {
+   "n": 25,
+   "p25": 3450,
+   "mediana": 3600
+  },
+  "ratio_mercado": 0.942,
+  "motivo": "precio normal (94 % del cuartil bajo de 79470)"
  }
 ]
