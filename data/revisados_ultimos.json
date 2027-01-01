@@ -2,29 +2,6 @@
  {
   "fecha": "2026-12-29T19:58:21.361403+00:00",
   "marca": "Rolex",
-  "titulo": "2014 PAPERS Rolex Explorer II Stainless Steel Black Orange 42mm Watch 216570 BOX",
-  "total": 9499.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/168956374842",
-  "item_id": "v1|168956374842|0",
-  "referencia": "216570",
-  "mercado": {
-   "n": 4,
-   "p25": 9100,
-   "mediana": 9222
-  },
-  "triage": {
-   "modelo": "Rolex Explorer II 42 mm acero, esfera negra con manecilla naranja",
-   "referencia": "216570",
-   "precio_justo_usd": 10000,
-   "interesante": false,
-   "nota": "Referencia 216570 (2011-2021) con caja y papeles; el precio pedido queda solo unos 5 % bajo el valor de venta estimado, sin descuento suficiente."
-  },
-  "motivo": "triage: Referencia 216570 (2011-2021) con caja y papeles; el precio pedido queda solo unos 5 % bajo el valor de venta estimado, sin descuento suficiente. (justo 10000)"
- },
- {
-  "fecha": "2026-12-29T19:58:21.361403+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Air King 34 14000 Black Index Steel Oyster Mens Watch Papers",
   "total": 5725.0,
   "condicion": "Pre-owned - Good",
@@ -10901,5 +10878,22 @@
    "nota": "Precio cercano al mercado (<15% de descuento). La foto muestra un fondo de otro comercio, así que conviene verificar estado, caja y papeles antes de comprar."
   },
   "motivo": "triage: Precio cercano al mercado (<15% de descuento). La foto muestra un fondo de otro comercio, así que conviene verificar estado, caja y papeles antes de comprar. (justo 2400)"
+ },
+ {
+  "fecha": "2027-01-01T16:39:17.129543+00:00",
+  "marca": "Rolex",
+  "titulo": "NOS Rolex Submariner 16610 P Serial Full Set",
+  "total": 14500.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/307364250077",
+  "item_id": "v1|307364250077|0",
+  "referencia": "16610",
+  "mercado": {
+   "n": 15,
+   "p25": 16508,
+   "mediana": 22345
+  },
+  "ratio_mercado": 0.878,
+  "motivo": "precio normal (88 % del cuartil bajo de 16610)"
  }
 ]
