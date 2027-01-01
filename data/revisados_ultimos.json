@@ -1,28 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T19:28:21.509550+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Panthere WJPN0094",
-  "total": 31220.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/840260133447",
-  "item_id": "v1|840260133447|0",
-  "referencia": "WJPN0094",
-  "mercado": {
-   "n": 0,
-   "p25": null,
-   "mediana": null
-  },
-  "triage": {
-   "modelo": "Cartier Panthère de Cartier, caja de oro amarillo, cuarzo, brazalete integrado",
-   "referencia": "WJPN0094",
-   "precio_justo_usd": 13000,
-   "interesante": false,
-   "nota": "Precio pedido de US$31.220 muy por encima de lo que se vende este modelo nuevo con caja y papeles (aprox. US$12.000-14.000). No es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido de US$31.220 muy por encima de lo que se vende este modelo nuevo con caja y papeles (aprox. US$12.000-14.000). No es una oportunidad. (justo 13000)"
- },
- {
   "fecha": "2026-12-29T19:43:21.724220+00:00",
   "marca": "Rolex",
   "titulo": "2016 PAPERS Rolex Submariner Date Steel Black Ceramic 40mm Watch 116610LN BOX",
@@ -10895,5 +10872,22 @@
   },
   "ratio_mercado": 1.087,
   "motivo": "precio normal (109 % del cuartil bajo de 16613)"
+ },
+ {
+  "fecha": "2027-01-01T14:24:08.187301+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Heritage Black Bay 79220R Burgundy 41mm Automatic Watch",
+  "total": 2820.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/900215146966",
+  "item_id": "v1|900215146966|0",
+  "referencia": "79220R",
+  "mercado": {
+   "n": 7,
+   "p25": 2950,
+   "mediana": 3700
+  },
+  "ratio_mercado": 0.956,
+  "motivo": "precio normal (96 % del cuartil bajo de 79220R)"
  }
 ]
