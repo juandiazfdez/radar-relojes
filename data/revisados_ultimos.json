@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T18:58:20.834403+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner 16613LN Stainless Steel & 18K Yellow Gold 40mm Watch 2004",
-  "total": 11990.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117586566090",
-  "item_id": "v1|117586566090|0",
-  "referencia": "16613LN",
-  "mercado": {
-   "n": 5,
-   "p25": 11770,
-   "mediana": 12000
-  },
-  "ratio_mercado": 1.019,
-  "motivo": "precio normal (102 % del cuartil bajo de 16613LN)"
- },
- {
-  "fecha": "2026-12-29T18:58:20.834403+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 6605 18K Yellow Gold 36mm Watch",
   "total": 7850.0,
   "condicion": "Pre-owned - Good",
@@ -10820,5 +10803,28 @@
    "nota": "Precio pedido muy por encima del valor de reventa de un Pelagos 39 de titanio usado; la referencia del título no coincide con el modelo visible."
   },
   "motivo": "triage: Precio pedido muy por encima del valor de reventa de un Pelagos 39 de titanio usado; la referencia del título no coincide con el modelo visible. (justo 3500)"
+ },
+ {
+  "fecha": "2027-01-01T02:08:48.286804+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex “Harley Davidson” Oyster Perpetual 116034",
+  "total": 6999.99,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227687150114",
+  "item_id": "v1|227687150114|0",
+  "referencia": "116034",
+  "mercado": {
+   "n": 4,
+   "p25": 8000,
+   "mediana": 8162
+  },
+  "triage": {
+   "modelo": "Rolex Oyster Perpetual (aparente), esfera negra con números de color y logo ROLEX; posible esfera personalizada 'Harley Davidson'",
+   "referencia": "116034 (según el título, no verificable en la foto)",
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "Un 116034 usado en buen estado se vende en torno a US$5.000-6.000; la esfera 'Harley Davidson' no es edición oficial conocida y probablemente es personalizada, lo que baja el valor. Precio pedido de US$7.000 está por encima, no es oportunidad."
+  },
+  "motivo": "triage: Un 116034 usado en buen estado se vende en torno a US$5.000-6.000; la esfera 'Harley Davidson' no es edición oficial conocida y probablemente es personalizada, lo que baja el valor. Precio pedido de US$7.000 está por encima, no es oportunidad. (justo 4500)"
  }
 ]
