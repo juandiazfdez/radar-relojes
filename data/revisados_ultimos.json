@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T19:13:20.776376+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR - 46663",
-  "total": 18255.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128276189767",
-  "item_id": "v1|128276189767|0",
-  "referencia": "126710BLNR",
-  "mercado": {
-   "n": 63,
-   "p25": 17990,
-   "mediana": 18595
-  },
-  "ratio_mercado": 1.015,
-  "motivo": "precio normal (101 % del cuartil bajo de 126710BLNR)"
- },
- {
-  "fecha": "2026-12-29T19:13:20.776376+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex GMT-Master II 40mm Batman Jubilee Bracelet 126710BLNR - 46967",
   "total": 18255.0,
   "condicion": "Pre-owned - Good",
@@ -10894,5 +10877,29 @@
   },
   "ratio_mercado": 0.904,
   "motivo": "precio normal (90 % del cuartil bajo de 126710GRNR)"
+ },
+ {
+  "fecha": "2027-01-01T11:09:08.262360+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Explorer 214270",
+  "total": 6300.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287828398232",
+  "item_id": "v1|287828398232|0",
+  "referencia": "214270",
+  "mercado": {
+   "n": 21,
+   "p25": 8001,
+   "mediana": 8742
+  },
+  "ratio_mercado": 0.787,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 7200,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado en buen estado, con caja verde y sin papeles; fotos propias con huellas normales de uso"
+  },
+  "ratio_justo": 0.875,
+  "motivo": "precio normal segun revision (88 % del justo 7200)"
  }
 ]
