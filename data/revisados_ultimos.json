@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T19:43:21.724220+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yachtmaster 42 Yellow Gold Oysterflex 226658 Mint",
-  "total": 32995.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/377775445444",
-  "item_id": "v1|377775445444|0",
-  "referencia": "226658",
-  "mercado": {
-   "n": 13,
-   "p25": 33999,
-   "mediana": 35995
-  },
-  "ratio_mercado": 0.97,
-  "motivo": "precio normal (97 % del cuartil bajo de 226658)"
- },
- {
-  "fecha": "2026-12-29T19:58:21.361403+00:00",
-  "marca": "Rolex",
-  "titulo": "2022 PAPERS Rolex Submariner Date 41mm Black Ceramic Watch 126610LN BOX",
-  "total": 13199.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/168956380947",
-  "item_id": "v1|168956380947|0",
-  "referencia": "126610LN",
-  "mercado": {
-   "n": 77,
-   "p25": 14200,
-   "mediana": 14755
-  },
-  "ratio_mercado": 0.93,
-  "motivo": "precio normal (93 % del cuartil bajo de 126610LN)"
- },
- {
   "fecha": "2026-12-29T19:58:21.361403+00:00",
   "marca": "Rolex",
   "titulo": "2018 PAPERS Rolex Sea-Dweller Black Red Letters Stainless Steel 43mm 126600 BOX",
@@ -10889,5 +10855,45 @@
    "nota": "El precio pedido de US$4999 está apenas por encima del rango de venta real de este modelo con papeles y en buen estado; no cumple el descuento mínimo del 15%."
   },
   "motivo": "triage: El precio pedido de US$4999 está apenas por encima del rango de venta real de este modelo con papeles y en buen estado; no cumple el descuento mínimo del 15%. (justo 4600)"
+ },
+ {
+  "fecha": "2027-01-01T15:54:17.006447+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Galbee Two Tone Steel Gold Automatic Wristwatch Ref 2319",
+  "total": 7800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/336973940090",
+  "item_id": "v1|336973940090|0",
+  "referencia": "2319",
+  "mercado": {
+   "n": 10,
+   "p25": 6344,
+   "mediana": 6707
+  },
+  "ratio_mercado": 1.23,
+  "motivo": "precio normal (123 % del cuartil bajo de 2319)"
+ },
+ {
+  "fecha": "2027-01-01T15:54:17.006447+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tank Solo - Women's Watch (Pre-Owned) W5200013",
+  "total": 2525.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/940210425456",
+  "item_id": "v1|940210425456|0",
+  "referencia": "W5200013",
+  "mercado": {
+   "n": 1,
+   "p25": 3400,
+   "mediana": 3400
+  },
+  "triage": {
+   "modelo": "Cartier Tank Solo (acero, cuarzo, esfera blanca con números romanos)",
+   "referencia": "W5200013",
+   "precio_justo_usd": 2300,
+   "interesante": false,
+   "nota": "Tank Solo de acero de tamaño grande, usada en buen estado. El precio pedido de US$2525 queda unos 10 % por encima de la estimación de venta real, sin ventaja clara de compra."
+  },
+  "motivo": "triage: Tank Solo de acero de tamaño grande, usada en buen estado. El precio pedido de US$2525 queda unos 10 % por encima de la estimación de venta real, sin ventaja clara de compra. (justo 2300)"
  }
 ]
