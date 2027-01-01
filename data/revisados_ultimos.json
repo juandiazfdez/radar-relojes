@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T20:58:35.831978+00:00",
   "marca": "Cartier",
-  "titulo": "Cartier Cougar Two-Tone 18K Gold & Steel Quartz Watch 183964 30mm",
-  "total": 3999.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/820541058284",
-  "item_id": "v1|820541058284|0",
-  "triage": {
-   "modelo": "Cartier Cougar (la foto parece un Panthère de dos tonos, no coincide con el título)",
-   "referencia": "183964 (según el título, no verificable en la foto)",
-   "precio_justo_usd": 2000,
-   "interesante": false,
-   "nota": "Precio pedido de US$3999 muy por encima del valor de mercado para un cuarzo de dos tonos usado. La foto muestra esfera con numerales romanos y brazalete de eslabones tipo Panthère, que no coincide con el título Cougar; pedir fotos de la referencia grabada y el caso."
-  },
-  "motivo": "triage: Precio pedido de US$3999 muy por encima del valor de mercado para un cuarzo de dos tonos usado. La foto muestra esfera con numerales romanos y brazalete de eslabones tipo Panthère, que no coincide con el título Cougar; pedir fotos de la referencia grabada y el caso. (justo 2000)"
- },
- {
-  "fecha": "2026-12-29T20:58:35.831978+00:00",
-  "marca": "Cartier",
   "titulo": "EXTRA LARGE CARTIER SANTOS 100 XL 2741 18K GOLD CHRONOGRAPH MENS WATCH HEAVY!",
   "total": 29750.0,
   "condicion": "Pre-owned - Excellent",
@@ -10939,5 +10922,22 @@
   },
   "ratio_mercado": 1.167,
   "motivo": "precio normal (117 % del cuartil bajo de 2302)"
+ },
+ {
+  "fecha": "2027-01-01T21:24:16.861422+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejust Champagne Men's Watch - 16233",
+  "total": 5655.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840265854332",
+  "item_id": "v1|840265854332|0",
+  "referencia": "16233",
+  "mercado": {
+   "n": 21,
+   "p25": 5695,
+   "mediana": 6170
+  },
+  "ratio_mercado": 0.993,
+  "motivo": "precio normal (99 % del cuartil bajo de 16233)"
  }
 ]
