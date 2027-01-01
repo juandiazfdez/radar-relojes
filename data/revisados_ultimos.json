@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust Lady 279174 White Mother-Of-Pearl Diamond Steel & WG on Jubilee",
-  "total": 15700.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885575099",
-  "item_id": "v1|267885575099|0",
-  "referencia": "279174",
-  "mercado": {
-   "n": 13,
-   "p25": 11025,
-   "mediana": 11450
-  },
-  "ratio_mercado": 1.424,
-  "motivo": "precio normal (142 % del cuartil bajo de 279174)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Ronde Chrono W15078G1 Blue & white Roman YG on Gold Bracelet",
-  "total": 16500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885581133",
-  "item_id": "v1|267885581133|0",
-  "triage": {
-   "modelo": "Cartier Santos Ronde Chronograph en oro amarillo de 18k con brazalete",
-   "referencia": "W15078G1 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 18000,
-   "interesante": false,
-   "nota": "Precio cercano al mercado para este modelo en oro amarillo, pero sin margen de al menos 15 %. La foto es pequeña y no permite confirmar la referencia, el oro ni la autenticidad."
-  },
-  "motivo": "triage: Precio cercano al mercado para este modelo en oro amarillo, pero sin margen de al menos 15 %. La foto es pequeña y no permite confirmar la referencia, el oro ni la autenticidad. (justo 18000)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Tank Basculante wa202751 White Arabic White Gold on Brown Leather",
   "total": 18000.0,
@@ -10901,5 +10867,45 @@
    "nota": "Pedido de US$5016 con envío, muy por encima del precio de mercado secundario de un North Flag nuevo con caja y papeles; no es una oportunidad."
   },
   "motivo": "triage: Pedido de US$5016 con envío, muy por encima del precio de mercado secundario de un North Flag nuevo con caja y papeles; no es una oportunidad. (justo 3700)"
+ },
+ {
+  "fecha": "2027-01-01T18:09:17.449295+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos Ronde Large Rare 18K Yellow Gold Automatic Watch Book, Box & Card",
+  "total": 29064.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407470854787",
+  "item_id": "v1|407470854787|0",
+  "triage": {
+   "modelo": "Cartier Santos Ronde Large en oro amarillo 18K (listado); la pieza visible parece un Must de Cartier dorado, no de oro macizo",
+   "referencia": null,
+   "precio_justo_usd": 8500,
+   "interesante": false,
+   "nota": "El precio pedido (US$29,064) supera con mucho el valor de mercado de un Santos Ronde de oro 18K usado. La caja y la esfera sugieren un Must de Cartier chapado en oro, con valor de reventa mucho menor. Listado engañoso: no es una oportunidad."
+  },
+  "motivo": "triage: El precio pedido (US$29,064) supera con mucho el valor de mercado de un Santos Ronde de oro 18K usado. La caja y la esfera sugieren un Must de Cartier chapado en oro, con valor de reventa mucho menor. Listado engañoso: no es una oportunidad. (justo 8500)"
+ },
+ {
+  "fecha": "2027-01-01T18:09:17.449295+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Tortue 2496 Large 18K Yellow Gold Factory Diamond Watch Box & Serviced",
+  "total": 20049.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880254444923",
+  "item_id": "v1|880254444923|0",
+  "referencia": "2496",
+  "mercado": {
+   "n": 1,
+   "p25": 19500,
+   "mediana": 19500
+  },
+  "triage": {
+   "modelo": "Cartier Tortue Large en oro amarillo 18K con bisel de diamantes (correa de cocodrilo verde)",
+   "referencia": "2496 (según el título del listado, no verificable en la foto)",
+   "precio_justo_usd": 15000,
+   "interesante": false,
+   "nota": "El precio pedido de US$20,049 supera la estimación de venta real para una Tortue de oro con diamantes, aunque incluya caja y servicio; no hay descuento claro."
+  },
+  "motivo": "triage: El precio pedido de US$20,049 supera la estimación de venta real para una Tortue de oro con diamantes, aunque incluya caja y servicio; no hay descuento claro. (justo 15000)"
  }
 ]
