@@ -1,90 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T19:58:21.361403+00:00",
-  "marca": "Rolex",
-  "titulo": "Brand New 2026 Rolex 228235 Olive Green Day Date President Rose Gold Never Worn",
-  "total": 80600.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/880246337681",
-  "item_id": "v1|880246337681|0",
-  "referencia": "228235",
-  "mercado": {
-   "n": 27,
-   "p25": 60845,
-   "mediana": 64385
-  },
-  "ratio_mercado": 1.325,
-  "motivo": "precio normal (132 % del cuartil bajo de 228235)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date 36 18238 Champagne Diamond Yellow Gold on President",
-  "total": 19800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885583639",
-  "item_id": "v1|267885583639|0",
-  "referencia": "18238",
-  "mercado": {
-   "n": 30,
-   "p25": 15767,
-   "mediana": 20490
-  },
-  "ratio_mercado": 1.256,
-  "motivo": "precio normal (126 % del cuartil bajo de 18238)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Rolex",
-  "titulo": "1987 Rolex Datejust 16013 White Roman 36mm 18k Yellow Gold Stainless Steel Watch",
-  "total": 4450.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/940203527818",
-  "item_id": "v1|940203527818|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4531
-  },
-  "ratio_mercado": 2.939,
-  "motivo": "precio normal (294 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 36 16013 computer arabic Stainless Steel & Yellow Gold on Jubilee",
-  "total": 7800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885582461",
-  "item_id": "v1|267885582461|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4531
-  },
-  "ratio_mercado": 5.152,
-  "motivo": "precio normal (515 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-29T20:13:35.635545+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 178274 Black Roman Stainless Steel on Jubilee",
-  "total": 11000.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885581888",
-  "item_id": "v1|267885581888|0",
-  "referencia": "178274",
-  "mercado": {
-   "n": 48,
-   "p25": 10950,
-   "mediana": 11674
-  },
-  "ratio_mercado": 1.005,
-  "motivo": "precio normal (100 % del cuartil bajo de 178274)"
- },
- {
   "fecha": "2026-12-29T20:13:35.635545+00:00",
   "marca": "Rolex",
   "titulo": "Rolex Datejust Lady 79174 Pink Roman Stainless Steel & White Gold on Jubilee",
@@ -10895,5 +10810,96 @@
   },
   "ratio_mercado": 0.966,
   "motivo": "precio normal (97 % del cuartil bajo de 134303)"
+ },
+ {
+  "fecha": "2027-01-01T17:39:17.255422+00:00",
+  "marca": "Rolex",
+  "titulo": "2020 Rolex Submariner Date Automatic Stainless Steel Box and Papers 40 mm",
+  "total": 11670.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/138045590673",
+  "item_id": "v1|138045590673|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date (bisel cerámico negro, esfera negra, brazalete Oyster de acero)",
+   "referencia": "126610LN (probable; el título dice 40 mm, pero el 126610LN mide 41 mm. Si fuera 116610LN, el precio justo sería menor, cerca de 10.000 USD)",
+   "precio_justo_usd": 12500,
+   "interesante": false,
+   "nota": "Precio pedido unos 7 % por debajo de lo estimado para 126610LN con caja y papeles. No llega al 15 % de descuento. Verificar referencia exacta y autenticidad antes de comprar."
+  },
+  "motivo": "triage: Precio pedido unos 7 % por debajo de lo estimado para 126610LN con caja y papeles. No llega al 15 % de descuento. Verificar referencia exacta y autenticidad antes de comprar. (justo 12500)"
+ },
+ {
+  "fecha": "2027-01-01T17:39:17.255422+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual day-date 18k gold",
+  "total": 35000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/820552320268",
+  "item_id": "v1|820552320268|0",
+  "triage": {
+   "modelo": "Rolex Day-Date (President) en oro amarillo de 18k, esfera champán",
+   "referencia": "118238 (probable, no verificable con la foto)",
+   "precio_justo_usd": 30000,
+   "interesante": false,
+   "nota": "Precio pedido de US$35,000 supera el valor de venta cerrada estimado para esta referencia en estado bueno; la foto es pequeña y la referencia no se puede confirmar."
+  },
+  "motivo": "triage: Precio pedido de US$35,000 supera el valor de venta cerrada estimado para esta referencia en estado bueno; la foto es pequeña y la referencia no se puede confirmar. (justo 30000)"
+ },
+ {
+  "fecha": "2027-01-01T17:39:17.255422+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 126519ln",
+  "total": 57900.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/336974072622",
+  "item_id": "v1|336974072622|0",
+  "referencia": "126519LN",
+  "mercado": {
+   "n": 6,
+   "p25": 56275,
+   "mediana": 57985
+  },
+  "ratio_mercado": 1.029,
+  "motivo": "precio normal (103 % del cuartil bajo de 126519LN)"
+ },
+ {
+  "fecha": "2027-01-01T17:39:17.255422+00:00",
+  "marca": "Rolex",
+  "titulo": "2024 Rolex Datejust 41 126333",
+  "total": 17480.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/880254384020",
+  "item_id": "v1|880254384020|0",
+  "referencia": "126333",
+  "mercado": {
+   "n": 27,
+   "p25": 14499,
+   "mediana": 14975
+  },
+  "ratio_mercado": 1.206,
+  "motivo": "precio normal (121 % del cuartil bajo de 126333)"
+ },
+ {
+  "fecha": "2027-01-01T17:39:17.255422+00:00",
+  "marca": "Rolex",
+  "titulo": "Genuine Swiss Rolex mans ref 6094 stainless steel wristwatch case",
+  "total": 407.35,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/920316520796",
+  "item_id": "v1|920316520796|0",
+  "referencia": "6094",
+  "mercado": {
+   "n": 0,
+   "p25": null,
+   "mediana": null
+  },
+  "triage": {
+   "modelo": "Caja vintage de acero Rolex (sin esfera, movimiento ni manecillas)",
+   "referencia": "6094 (no verificable en la foto)",
+   "precio_justo_usd": 120,
+   "interesante": false,
+   "nota": "Solo se ve la caja vacía con cristal, sin esfera, movimiento ni manecillas; su valor es de pieza o restauración, muy por debajo de US$407."
+  },
+  "motivo": "triage: Solo se ve la caja vacía con cristal, sin esfera, movimiento ni manecillas; su valor es de pieza o restauración, muy por debajo de US$407. (justo 120)"
  }
 ]
