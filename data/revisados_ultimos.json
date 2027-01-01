@@ -1,63 +1,6 @@
 [
  {
   "fecha": "2026-12-29T20:58:35.831978+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Explorer II 16570 Bamford Limited Edition PVD Circa 2010",
-  "total": 15525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923606836",
-  "item_id": "v1|257923606836|0",
-  "referencia": "16570",
-  "mercado": {
-   "n": 37,
-   "p25": 8395,
-   "mediana": 8990
-  },
-  "ratio_mercado": 1.849,
-  "motivo": "precio normal (185 % del cuartil bajo de 16570)"
- },
- {
-  "fecha": "2026-12-29T20:58:35.831978+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Dumont Quartz Large Model 18k White Gold Mens Watch W2009451",
-  "total": 13500.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/128276278894",
-  "item_id": "v1|128276278894|0",
-  "referencia": "W2009451",
-  "mercado": {
-   "n": 2,
-   "p25": 8200,
-   "mediana": 8725
-  },
-  "triage": {
-   "modelo": "Cartier Santos-Dumont Large Model, cuarzo (la foto muestra caja de acero, no oro blanco como indica el título)",
-   "referencia": "W2009451 (según el título; no verificable en la foto)",
-   "precio_justo_usd": 3800,
-   "interesante": false,
-   "nota": "El título dice oro blanco 18k, pero la caja se ve de acero; si fuera oro blanco, el precio justo subiría bastante. Con US$13,500 queda muy por encima del mercado para ambas versiones."
-  },
-  "motivo": "triage: El título dice oro blanco 18k, pero la caja se ve de acero; si fuera oro blanco, el precio justo subiría bastante. Con US$13,500 queda muy por encima del mercado para ambas versiones. (justo 3800)"
- },
- {
-  "fecha": "2026-12-29T20:58:35.831978+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos 100 W20073X8 2656 38mm Large Silver Roman Steel Mens Watch",
-  "total": 5225.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923607498",
-  "item_id": "v1|257923607498|0",
-  "referencia": "2656",
-  "mercado": {
-   "n": 26,
-   "p25": 5400,
-   "mediana": 6000
-  },
-  "ratio_mercado": 0.968,
-  "motivo": "precio normal (97 % del cuartil bajo de 2656)"
- },
- {
-  "fecha": "2026-12-29T20:58:35.831978+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Cougar Two-Tone 18K Gold & Steel Quartz Watch 183964 30mm",
   "total": 3999.0,
@@ -10945,5 +10888,56 @@
    "nota": "Con la foto no se pueden verificar marca, movimiento ni caja; el título 'WW2 military' y la caja dorada no cuadran con las piezas militares Rolex reales, y el estado 'Good' es incierto. Sin autenticación no es oportunidad."
   },
   "motivo": "triage: Con la foto no se pueden verificar marca, movimiento ni caja; el título 'WW2 military' y la caja dorada no cuadran con las piezas militares Rolex reales, y el estado 'Good' es incierto. Sin autenticación no es oportunidad. (justo 1800)"
+ },
+ {
+  "fecha": "2027-01-01T21:09:16.519287+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Cosmograph Daytona Oysterflex 116515LN Pink Baguette 2018 Fullset!",
+  "total": 48000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257928688493",
+  "item_id": "v1|257928688493|0",
+  "referencia": "116515LN",
+  "mercado": {
+   "n": 14,
+   "p25": 40999,
+   "mediana": 41549
+  },
+  "ratio_mercado": 1.171,
+  "motivo": "precio normal (117 % del cuartil bajo de 116515LN)"
+ },
+ {
+  "fecha": "2027-01-01T21:09:16.519287+00:00",
+  "marca": "Rolex",
+  "titulo": "2023 Rolex Submariner Date 41mm 9/23 B&P - Ref # 126610LN",
+  "total": 12674.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257928699539",
+  "item_id": "v1|257928699539|0",
+  "referencia": "126610LN",
+  "mercado": {
+   "n": 70,
+   "p25": 14264,
+   "mediana": 14916
+  },
+  "ratio_mercado": 0.889,
+  "motivo": "precio normal (89 % del cuartil bajo de 126610LN)"
+ },
+ {
+  "fecha": "2027-01-01T21:09:16.519287+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Vintage Tank Francaise Classic pre-2023 Large (Ref. 2302 / W51005Q4)",
+  "total": 4499.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/327535887955",
+  "item_id": "v1|327535887955|0",
+  "referencia": "2302",
+  "mercado": {
+   "n": 41,
+   "p25": 3855,
+   "mediana": 4288
+  },
+  "ratio_mercado": 1.167,
+  "motivo": "precio normal (117 % del cuartil bajo de 2302)"
  }
 ]
