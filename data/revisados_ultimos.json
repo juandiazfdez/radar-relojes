@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T18:58:20.834403+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 6605 18K Yellow Gold 36mm Watch",
-  "total": 7850.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/128276180533",
-  "item_id": "v1|128276180533|0",
-  "referencia": "6605",
-  "mercado": {
-   "n": 10,
-   "p25": 5369,
-   "mediana": 5397
-  },
-  "ratio_mercado": 1.462,
-  "motivo": "precio normal (146 % del cuartil bajo de 6605)"
- },
- {
-  "fecha": "2026-12-29T18:58:20.834403+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Land-Dweller 40mm Stainless Steel Bracelet 127334 B&P 2026 - 49601",
   "total": 27815.0,
   "condicion": "Pre-owned - Excellent",
@@ -10826,5 +10809,28 @@
    "nota": "Un 116034 usado en buen estado se vende en torno a US$5.000-6.000; la esfera 'Harley Davidson' no es edición oficial conocida y probablemente es personalizada, lo que baja el valor. Precio pedido de US$7.000 está por encima, no es oportunidad."
   },
   "motivo": "triage: Un 116034 usado en buen estado se vende en torno a US$5.000-6.000; la esfera 'Harley Davidson' no es edición oficial conocida y probablemente es personalizada, lo que baja el valor. Precio pedido de US$7.000 está por encima, no es oportunidad. (justo 4500)"
+ },
+ {
+  "fecha": "2027-01-01T02:23:48.111490+00:00",
+  "marca": "Tudor",
+  "titulo": "TUDOR Monarch 15630 Quartz Watch",
+  "total": 806.01,
+  "condicion": "Pre-owned - Fair",
+  "url": "https://www.ebay.com/itm/880252537942",
+  "item_id": "v1|880252537942|0",
+  "referencia": "15630",
+  "mercado": {
+   "n": 1,
+   "p25": 2750,
+   "mediana": 2750
+  },
+  "triage": {
+   "modelo": "Tudor Monarch (cuarzo, esfera blanca con números romanos y ventana de fecha)",
+   "referencia": "15630",
+   "precio_justo_usd": 350,
+   "interesante": false,
+   "nota": "Con estado Fair, el precio pedido de US$806 supera bastante lo que se vende este Monarch de cuarzo; estimación basada en la imagen y el título, sin verificar el estado real."
+  },
+  "motivo": "triage: Con estado Fair, el precio pedido de US$806 supera bastante lo que se vende este Monarch de cuarzo; estimación basada en la imagen y el título, sin verificar el estado real. (justo 350)"
  }
 ]
