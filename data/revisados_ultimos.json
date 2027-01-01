@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T18:58:20.834403+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 16203 Stainless Steel & 18K Yellow Gold 36mm Watch 1999",
-  "total": 7090.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/117586570937",
-  "item_id": "v1|117586570937|0",
-  "referencia": "16203",
-  "mercado": {
-   "n": 12,
-   "p25": 7950,
-   "mediana": 8658
-  },
-  "ratio_mercado": 0.892,
-  "motivo": "precio normal (89 % del cuartil bajo de 16203)"
- },
- {
-  "fecha": "2026-12-29T18:58:20.834403+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Submariner 16613LN Stainless Steel & 18K Yellow Gold 40mm Watch 2004",
   "total": 11990.0,
   "condicion": "Pre-owned - Good",
@@ -10820,5 +10803,22 @@
    "nota": "Sin logo Rolex visible y no funciona; el precio pedido de US$1004 supera el valor estimado para una pieza para piezas."
   },
   "motivo": "triage: Sin logo Rolex visible y no funciona; el precio pedido de US$1004 supera el valor estimado para una pieza para piezas. (justo 700)"
+ },
+ {
+  "fecha": "2027-01-01T01:53:48.730906+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Pelagos Ultra Ultra Titanium / Black / Bracelet M2543C1A7NU-0001",
+  "total": 5735.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198904990982",
+  "item_id": "v1|198904990982|0",
+  "triage": {
+   "modelo": "Tudor Pelagos 39 (titanio, esfera negra, brazalete de titanio)",
+   "referencia": "M25600TN (el título indica M2543C1A7NU-0001, que no corresponde a una referencia Pelagos conocida)",
+   "precio_justo_usd": 3500,
+   "interesante": false,
+   "nota": "Precio pedido muy por encima del valor de reventa de un Pelagos 39 de titanio usado; la referencia del título no coincide con el modelo visible."
+  },
+  "motivo": "triage: Precio pedido muy por encima del valor de reventa de un Pelagos 39 de titanio usado; la referencia del título no coincide con el modelo visible. (justo 3500)"
  }
 ]
