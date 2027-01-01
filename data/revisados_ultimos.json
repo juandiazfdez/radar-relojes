@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-29T18:28:21.550986+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Lady-Datejust NEW 2026 Chocolate Roman 18K Everose Gold President Bracelet",
-  "total": 44995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801096680501",
-  "item_id": "v1|801096680501|0",
-  "triage": {
-   "modelo": "Rolex Lady-Datejust 28 mm, oro Everose 18k, bisel acanalado, esfera chocolate con índices romanos, brazalete President",
-   "referencia": "279175 (probable)",
-   "precio_justo_usd": 25000,
-   "interesante": false,
-   "nota": "Precio pedido muy por encima del valor de mercado para un modelo nuevo de esta referencia; no es una oportunidad."
-  },
-  "motivo": "triage: Precio pedido muy por encima del valor de mercado para un modelo nuevo de esta referencia; no es una oportunidad. (justo 25000)"
- },
- {
-  "fecha": "2026-12-29T18:28:21.550986+00:00",
-  "marca": "Rolex",
-  "titulo": "1940's Rolex Precision Metropolitan 4325 9k Gold Capped Steel Silver 35mm Watch",
-  "total": 5093.82,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/900207667301",
-  "item_id": "v1|900207667301|0",
-  "triage": {
-   "modelo": "Rolex Precision (vintage, años 1940-1950, caja de acero chapada en oro 9k, esfera plateada con marcadores y segundero pequeño)",
-   "referencia": "4325 (según título del listado, no verificable en la foto)",
-   "precio_justo_usd": 1000,
-   "interesante": false,
-   "nota": "Precio pedido de US$5094 está muy por encima del valor de mercado de un Rolex Precision vintage de caja chapada en oro en estado excelente; el precio pedido parece exagerado."
-  },
-  "motivo": "triage: Precio pedido de US$5094 está muy por encima del valor de mercado de un Rolex Precision vintage de caja chapada en oro en estado excelente; el precio pedido parece exagerado. (justo 1000)"
- },
- {
-  "fecha": "2026-12-29T18:28:21.550986+00:00",
-  "marca": "Rolex",
-  "titulo": "Vintage Rolex Art Deco Cocktail .935 Silver Ladies Fancy Swiss Dress Watch 1920s",
-  "total": 675.0,
-  "condicion": "For parts or not working",
-  "url": "https://www.ebay.com/itm/227683676057",
-  "item_id": "v1|227683676057|0",
-  "triage": {
-   "modelo": "Reloj de pulsera Art Deco de plata .935 tipo cocktail/dress, sin logotipo visible; Rolex no verificable en la foto",
-   "referencia": null,
-   "precio_justo_usd": 350,
-   "interesante": false,
-   "nota": "Sin logotipo ni movimiento visibles; el listado vende 'for parts' y no funciona, y la atribucion a Rolex no se puede confirmar. Aun si fuera un Rolex de los años 20 en estado de piezas, US$675 esta por encima de lo que se paga por esa condicion."
-  },
-  "motivo": "triage: Sin logotipo ni movimiento visibles; el listado vende 'for parts' y no funciona, y la atribucion a Rolex no se puede confirmar. Aun si fuera un Rolex de los años 20 en estado de piezas, US$675 esta por encima de lo que se paga por esa condicion. (justo 350)"
- },
- {
-  "fecha": "2026-12-29T18:28:21.550986+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Daytona 40mm 116518LN Paul Newman On OysterFlex 2023",
   "total": 46499.0,
   "condicion": "Pre-owned - Excellent",
@@ -10832,5 +10781,56 @@
    "nota": "Precio pedido de US$4750 está muy por encima del mercado secundario para esta referencia (aprox. US$3.200-3.600 con caja y papeles); el '2026' del título no coincide con el modelo y conviene verificar."
   },
   "motivo": "triage: Precio pedido de US$4750 está muy por encima del mercado secundario para esta referencia (aprox. US$3.200-3.600 con caja y papeles); el '2026' del título no coincide con el modelo y conviene verificar. (justo 3300)"
+ },
+ {
+  "fecha": "2027-01-01T00:38:47.663554+00:00",
+  "marca": "Rolex",
+  "titulo": "NEW 2026 Rolex Yacht-Master 42 226627 Titanium Full Set Unworn - BNIB",
+  "total": 23350.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/940208750803",
+  "item_id": "v1|940208750803|0",
+  "referencia": "226627",
+  "mercado": {
+   "n": 16,
+   "p25": 23525,
+   "mediana": 25294
+  },
+  "ratio_mercado": 0.993,
+  "motivo": "precio normal (99 % del cuartil bajo de 226627)"
+ },
+ {
+  "fecha": "2027-01-01T00:38:47.663554+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT Master II “Batman” Stainless Steel Oyster 126710BLNR 2026 Full Set",
+  "total": 19700.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/407467070129",
+  "item_id": "v1|407467070129|0",
+  "referencia": "126710BLNR",
+  "mercado": {
+   "n": 61,
+   "p25": 17900,
+   "mediana": 18525
+  },
+  "ratio_mercado": 1.101,
+  "motivo": "precio normal (110 % del cuartil bajo de 126710BLNR)"
+ },
+ {
+  "fecha": "2027-01-01T00:38:47.663554+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 68 7943A1A0NU Silver 2025",
+  "total": 4850.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/147751862353",
+  "item_id": "v1|147751862353|0",
+  "triage": {
+   "modelo": "Tudor Black Bay (esfera plateada, bisel negro, brazalete de acero; la foto no permite confirmar la generación exacta)",
+   "referencia": "7943A1A0NU (según el título, no verificable en la foto)",
+   "precio_justo_usd": 3200,
+   "interesante": false,
+   "nota": "Precio pedido de US$4850 está por encima del retail de un Black Bay de acero actual; el mercado secundario de piezas nuevas o casi nuevas ronda US$3000-3400. No cumple el umbral del 15 % de descuento."
+  },
+  "motivo": "triage: Precio pedido de US$4850 está por encima del retail de un Black Bay de acero actual; el mercado secundario de piezas nuevas o casi nuevas ronda US$3000-3400. No cumple el umbral del 15 % de descuento. (justo 3200)"
  }
 ]
