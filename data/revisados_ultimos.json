@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-29T19:58:21.361403+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Day Date 36 18238 White Roman Yellow Gold on President",
-  "total": 19800.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/267885570176",
-  "item_id": "v1|267885570176|0",
-  "referencia": "18238",
-  "mercado": {
-   "n": 30,
-   "p25": 15767,
-   "mediana": 20490
-  },
-  "ratio_mercado": 1.256,
-  "motivo": "precio normal (126 % del cuartil bajo de 18238)"
- },
- {
-  "fecha": "2026-12-29T19:58:21.361403+00:00",
-  "marca": "Rolex",
-  "titulo": "2019 Rolex Yacht-Master 126622 Rhodium Stainless Steel",
-  "total": 13800.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923535626",
-  "item_id": "v1|257923535626|0",
-  "referencia": "126622",
-  "mercado": {
-   "n": 26,
-   "p25": 14637,
-   "mediana": 15141
-  },
-  "ratio_mercado": 0.943,
-  "motivo": "precio normal (94 % del cuartil bajo de 126622)"
- },
- {
-  "fecha": "2026-12-29T19:58:21.361403+00:00",
-  "marca": "Rolex",
   "titulo": "2014 PAPERS Rolex Explorer II Stainless Steel Black Orange 42mm Watch 216570 BOX",
   "total": 9499.0,
   "condicion": "Pre-owned - Good",
@@ -10895,5 +10861,45 @@
   },
   "ratio_mercado": 1.311,
   "motivo": "precio normal (131 % del cuartil bajo de 126518LN)"
+ },
+ {
+  "fecha": "2027-01-01T16:24:16.697318+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Submariner  #1680 Vintage 18K Yellow Gold Tropical Coffee Rare Men’s Watch",
+  "total": 110095.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/880254267463",
+  "item_id": "v1|880254267463|0",
+  "triage": {
+   "modelo": "Rolex Submariner Date de oro amarillo de 18K, bisel azul (probablemente 16618 o 16808, no 1680)",
+   "referencia": "16618 o 16808 (probable; el título 1680 no corresponde a oro)",
+   "precio_justo_usd": 30000,
+   "interesante": false,
+   "nota": "El título indica 1680, pero esa referencia es de acero; la pieza parece un Submariner de oro de 18K. Aun con esfera tropical, su valor de reventa ronda los US$30.000, muy por debajo del precio pedido de US$110.095. Además, el título es engañoso."
+  },
+  "motivo": "triage: El título indica 1680, pero esa referencia es de acero; la pieza parece un Submariner de oro de 18K. Aun con esfera tropical, su valor de reventa ronda los US$30.000, muy por debajo del precio pedido de US$110.095. Además, el título es engañoso. (justo 30000)"
+ },
+ {
+  "fecha": "2027-01-01T16:24:16.697318+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Sport Chronograph 20300 41mm Black Reverse Panda Automatic Steel Watch",
+  "total": 2195.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/960375583098",
+  "item_id": "v1|960375583098|0",
+  "referencia": "20300",
+  "mercado": {
+   "n": 1,
+   "p25": 2251,
+   "mediana": 2251
+  },
+  "triage": {
+   "modelo": "Tudor Sport Chronograph (Black Reverse Panda)",
+   "referencia": "20300",
+   "precio_justo_usd": 2400,
+   "interesante": false,
+   "nota": "Precio cercano al mercado (<15% de descuento). La foto muestra un fondo de otro comercio, así que conviene verificar estado, caja y papeles antes de comprar."
+  },
+  "motivo": "triage: Precio cercano al mercado (<15% de descuento). La foto muestra un fondo de otro comercio, así que conviene verificar estado, caja y papeles antes de comprar. (justo 2400)"
  }
 ]
