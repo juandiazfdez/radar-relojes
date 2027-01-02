@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Cartier",
-  "titulo": "Cartier Santos Ronde 1920 W20026K1 Date Stainless Steel 33MM Unisex Automatic",
-  "total": 2368.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/880246507897",
-  "item_id": "v1|880246507897|0",
-  "triage": {
-   "modelo": "Cartier Santos Ronde 1920 (según el listado; la foto muestra esfera blanca con números romanos y brazalete de acero, pero no permite confirmar la línea)",
-   "referencia": "W20026K1",
-   "precio_justo_usd": 2600,
-   "interesante": false,
-   "nota": "Con precio pedido de US$2368, el descuento frente a un valor de ~US$2600 es menor al 15 %. La foto no permite verificar la referencia ni el movimiento, así que no hay base para considerarlo una oportunidad clara."
-  },
-  "motivo": "triage: Con precio pedido de US$2368, el descuento frente a un valor de ~US$2600 es menor al 15 %. La foto no permite verificar la referencia ni el movimiento, así que no hay base para considerarlo una oportunidad clara. (justo 2600)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay 79360 41mm White Panda Steel Automatic Mens Watch Circa 2021",
   "total": 4425.0,
@@ -10959,5 +10942,22 @@
    "nota": "Las piedras en todo el brazalete y la caja, con el listado sin caja ni papeles, son rasgos típicos de réplicas; un Santos bicolor con pavé genuino tiene un precio muy superior y casi siempre viene con documentación. No verificable desde la foto."
   },
   "motivo": "triage: Las piedras en todo el brazalete y la caja, con el listado sin caja ni papeles, son rasgos típicos de réplicas; un Santos bicolor con pavé genuino tiene un precio muy superior y casi siempre viene con documentación. No verificable desde la foto. (justo 200)"
+ },
+ {
+  "fecha": "2027-01-02T01:24:43.798935+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Sea-Dweller 126600 SD43 | Full Set April 2025 & White Tag | Original Owner",
+  "total": 13825.0,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/940211472234",
+  "item_id": "v1|940211472234|0",
+  "referencia": "126600",
+  "mercado": {
+   "n": 62,
+   "p25": 12500,
+   "mediana": 13676
+  },
+  "ratio_mercado": 1.106,
+  "motivo": "precio normal (111 % del cuartil bajo de 126600)"
  }
 ]
