@@ -2,57 +2,6 @@
  {
   "fecha": "2026-12-29T21:28:35.610775+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Submariner Date 116613 40mm Steel Yellow Gold Oyster Mens Watch Circa 2010",
-  "total": 14525.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923655598",
-  "item_id": "v1|257923655598|0",
-  "referencia": "116613",
-  "mercado": {
-   "n": 70,
-   "p25": 14876,
-   "mediana": 15352
-  },
-  "ratio_mercado": 0.976,
-  "motivo": "precio normal (98 % del cuartil bajo de 116613)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Yacht-Master 40 116622 Blue Steel Oyster Automatic Mens Watch Circa 2010",
-  "total": 13325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923646202",
-  "item_id": "v1|257923646202|0",
-  "referencia": "116622",
-  "mercado": {
-   "n": 13,
-   "p25": 12734,
-   "mediana": 13445
-  },
-  "ratio_mercado": 1.046,
-  "motivo": "precio normal (105 % del cuartil bajo de 116622)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34 115200 Silver Steel Automatic Mens Watch Circa 2008",
-  "total": 7225.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267885641460",
-  "item_id": "v1|267885641460|0",
-  "referencia": "115200",
-  "mercado": {
-   "n": 9,
-   "p25": 6500,
-   "mediana": 7275
-  },
-  "ratio_mercado": 1.112,
-  "motivo": "precio normal (111 % del cuartil bajo de 115200)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Oyster Perpetual 34 114200 Silver Arabic Steel Mens Watch Circa 2015",
   "total": 6425.0,
   "condicion": "Pre-owned - Good",
@@ -10958,5 +10907,63 @@
   },
   "ratio_mercado": 1.0,
   "motivo": "precio normal (100 % del cuartil bajo de M79830RB)"
+ },
+ {
+  "fecha": "2027-01-02T00:54:43.487048+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Oyster Perpetual Date 115234 34mm Steel White Gold Fluted Black Diamond",
+  "total": 6495.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/198907197276",
+  "item_id": "v1|198907197276|0",
+  "referencia": "115234",
+  "mercado": {
+   "n": 8,
+   "p25": 7925,
+   "mediana": 7976
+  },
+  "ratio_mercado": 0.82,
+  "claude": {
+   "veredicto": "dudoso",
+   "precio_justo_usd": 5800,
+   "riesgo_autenticidad": "medio",
+   "estado": "Usado, desgaste visible: rayones en brazalete, cierre y caja; el cristal también tiene marcas; sin caja ni papeles"
+  },
+  "ratio_justo": 1.12,
+  "motivo": "precio normal segun revision (112 % del justo 5800)"
+ },
+ {
+  "fecha": "2027-01-02T00:54:43.487048+00:00",
+  "marca": "Tudor",
+  "titulo": "Vintage 1930's Tudor By Rolex Fancy triple stepped Art Deco Lugs 32mm SS Watch ",
+  "total": 1900.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287829697700",
+  "item_id": "v1|287829697700|0",
+  "triage": {
+   "modelo": "Tudor by Rolex Art Deco de los años 1930, caja de acero de 32 mm con asas escalonadas y esfera plateada",
+   "referencia": null,
+   "precio_justo_usd": 1700,
+   "interesante": false,
+   "nota": "Precio pedido sin margen del 15 %; piezas prebélicas de Tudor de este tipo son poco comunes y el valor depende de autenticidad, movimiento y esfera originales, que no se pueden verificar en la foto."
+  },
+  "motivo": "triage: Precio pedido sin margen del 15 %; piezas prebélicas de Tudor de este tipo son poco comunes y el valor depende de autenticidad, movimiento y esfera originales, que no se pueden verificar en la foto. (justo 1700)"
+ },
+ {
+  "fecha": "2027-01-02T00:54:43.487048+00:00",
+  "marca": "Tudor",
+  "titulo": "Tudor Black Bay 58 Blue 79030B 39mm Steel Full Set Box Papers 2023",
+  "total": 3200.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227688600803",
+  "item_id": "v1|227688600803|0",
+  "referencia": "79030B",
+  "mercado": {
+   "n": 15,
+   "p25": 3510,
+   "mediana": 3699
+  },
+  "ratio_mercado": 0.912,
+  "motivo": "precio normal (91 % del cuartil bajo de 79030B)"
  }
 ]
