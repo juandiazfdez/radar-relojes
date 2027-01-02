@@ -1,23 +1,6 @@
 [
  {
   "fecha": "2026-12-29T22:28:36.356082+00:00",
-  "marca": "Rolex",
-  "titulo": "2025 Rolex Air-King 126900 40MM Black Oyster Steel Box Paper",
-  "total": 9350.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/880246618511",
-  "item_id": "v1|880246618511|0",
-  "referencia": "126900",
-  "mercado": {
-   "n": 30,
-   "p25": 9025,
-   "mediana": 9500
-  },
-  "ratio_mercado": 1.036,
-  "motivo": "precio normal (104 % del cuartil bajo de 126900)"
- },
- {
-  "fecha": "2026-12-29T22:28:36.356082+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Demoiselle Quartz Watch Stainless Steel 20",
   "total": 4615.0,
@@ -11037,5 +11020,22 @@
   },
   "ratio_mercado": 1.136,
   "motivo": "precio normal (114 % del cuartil bajo de 14060M)"
+ },
+ {
+  "fecha": "2027-01-02T12:55:21.565247+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex GMT-Master II 40mm 126720VTNR Sprite On Oyster 2024",
+  "total": 15800.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/227667638949",
+  "item_id": "v1|227667638949|0",
+  "referencia": "126720VTNR",
+  "mercado": {
+   "n": 94,
+   "p25": 17750,
+   "mediana": 18455
+  },
+  "ratio_mercado": 0.89,
+  "motivo": "precio normal (89 % del cuartil bajo de 126720VTNR)"
  }
 ]
