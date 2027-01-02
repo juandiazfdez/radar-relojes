@@ -1,46 +1,6 @@
 [
  {
   "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 34 114200 Silver Arabic Steel Mens Watch Circa 2015",
-  "total": 6425.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/267885643550",
-  "item_id": "v1|267885643550|0",
-  "referencia": "114200",
-  "mercado": {
-   "n": 27,
-   "p25": 6425,
-   "mediana": 7500
-  },
-  "ratio_mercado": 1.0,
-  "motivo": "precio normal (100 % del cuartil bajo de 114200)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Oyster Perpetual 36 116034 Silver Blue Steel Automatic Mens Circa 2009",
-  "total": 8325.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/257923656843",
-  "item_id": "v1|257923656843|0",
-  "referencia": "116034",
-  "mercado": {
-   "n": 3,
-   "p25": 7000,
-   "mediana": 8000
-  },
-  "triage": {
-   "modelo": "Rolex Oyster Perpetual 36 (fluted bezel, esfera azul con índices y numerales de patrón concéntrico)",
-   "referencia": "116034",
-   "precio_justo_usd": 6000,
-   "interesante": false,
-   "nota": "Precio pedido de US$8325 supera claramente el valor de venta de un 116034 de 2009 en estado Good; no hay descuento."
-  },
-  "motivo": "triage: Precio pedido de US$8325 supera claramente el valor de venta de un 116034 de 2009 en estado Good; no hay descuento. (justo 6000)"
- },
- {
-  "fecha": "2026-12-29T21:28:35.610775+00:00",
   "marca": "Cartier",
   "titulo": "Cartier Santos Ronde 1920 W20026K1 Date Stainless Steel 33MM Unisex Automatic",
   "total": 2368.0,
@@ -10965,5 +10925,39 @@
   },
   "ratio_mercado": 0.912,
   "motivo": "precio normal (91 % del cuartil bajo de 79030B)"
+ },
+ {
+  "fecha": "2027-01-02T01:09:44.480934+00:00",
+  "marca": "Cartier",
+  "titulo": "NYJEWEL Vintage Cartier Baignoire 18k Gold 23mm Self-Winding Watch Runs",
+  "total": 38000.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/840185538496",
+  "item_id": "v1|840185538496|0",
+  "triage": {
+   "modelo": "Cartier Baignoire vintage en oro 18k (caja ovalada, esfera blanca, correa de cuero negro)",
+   "referencia": null,
+   "precio_justo_usd": 4500,
+   "interesante": false,
+   "nota": "El precio pedido de US$38.000 está muy por encima del valor de mercado de un Baignoire vintage de oro 18k de este tipo; además, el título menciona cuerda automática, algo que no es habitual en esta línea y debe verificarse."
+  },
+  "motivo": "triage: El precio pedido de US$38.000 está muy por encima del valor de mercado de un Baignoire vintage de oro 18k de este tipo; además, el título menciona cuerda automática, algo que no es habitual en esta línea y debe verificarse. (justo 4500)"
+ },
+ {
+  "fecha": "2027-01-02T01:09:44.480934+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Santos de Cartier Two-Tone Iced Out",
+  "total": 3000.0,
+  "condicion": "New without box or papers",
+  "url": "https://www.ebay.com/itm/860285090174",
+  "item_id": "v1|860285090174|0",
+  "triage": {
+   "modelo": "Cartier Santos de Cartier, versión bicolor con pavé (posible réplica)",
+   "referencia": null,
+   "precio_justo_usd": 200,
+   "interesante": false,
+   "nota": "Las piedras en todo el brazalete y la caja, con el listado sin caja ni papeles, son rasgos típicos de réplicas; un Santos bicolor con pavé genuino tiene un precio muy superior y casi siempre viene con documentación. No verificable desde la foto."
+  },
+  "motivo": "triage: Las piedras en todo el brazalete y la caja, con el listado sin caja ni papeles, son rasgos típicos de réplicas; un Santos bicolor con pavé genuino tiene un precio muy superior y casi siempre viene con documentación. No verificable desde la foto. (justo 200)"
  }
 ]
