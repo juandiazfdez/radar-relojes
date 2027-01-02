@@ -1,40 +1,6 @@
 [
  {
   "fecha": "2026-12-29T22:13:36.110276+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2025 Aubergine Roman Two Tone Rose Gold Diamond Oyster",
-  "total": 28995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801097153958",
-  "item_id": "v1|801097153958|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor acero y Everose con bisel de diamantes, esfera aubergine con números romanos, brazalete Oyster",
-   "referencia": "278381RBR",
-   "precio_justo_usd": 16000,
-   "interesante": false,
-   "nota": "El precio pedido de US$28,995 está muy por encima del valor de mercado para esta referencia nueva, incluso con prima secundaria."
-  },
-  "motivo": "triage: El precio pedido de US$28,995 está muy por encima del valor de mercado para esta referencia nueva, incluso con prima secundaria. (justo 16000)"
- },
- {
-  "fecha": "2026-12-29T22:13:36.110276+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex 18K Gold Ladies President Bracelet 69178 Diamonds Everywhere!!  MUST SEE!!",
-  "total": 13665.0,
-  "condicion": "Pre-owned - Good",
-  "url": "https://www.ebay.com/itm/327532711762",
-  "item_id": "v1|327532711762|0",
-  "referencia": "69178",
-  "mercado": {
-   "n": 6,
-   "p25": 5450,
-   "mediana": 5856
-  },
-  "ratio_mercado": 2.507,
-  "motivo": "precio normal (251 % del cuartil bajo de 69178)"
- },
- {
-  "fecha": "2026-12-29T22:13:36.110276+00:00",
   "marca": "Tudor",
   "titulo": "Tudor Black Bay GMT 79830RB 41mm Opaline Pepsi 2024 Full Set Steel + Leather",
   "total": 4150.0,
@@ -11037,5 +11003,39 @@
    "nota": "El precio pedido supera el valor de mercado; además, la foto muestra tono dorado y el título dice acero, lo que exige verificar el material."
   },
   "motivo": "triage: El precio pedido supera el valor de mercado; además, la foto muestra tono dorado y el título dice acero, lo que exige verificar el material. (justo 1200)"
+ },
+ {
+  "fecha": "2027-01-02T06:39:54.258947+00:00",
+  "marca": "Rolex",
+  "titulo": "Vintage 1994 Rolex Oyster Perpetual Date Automatic Wristwatch Full Set 15210",
+  "total": 6667.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/147753583138",
+  "item_id": "v1|147753583138|0",
+  "referencia": "15210",
+  "mercado": {
+   "n": 11,
+   "p25": 4781,
+   "mediana": 5445
+  },
+  "ratio_mercado": 1.394,
+  "motivo": "precio normal (139 % del cuartil bajo de 15210)"
+ },
+ {
+  "fecha": "2027-01-02T06:39:54.258947+00:00",
+  "marca": "Rolex",
+  "titulo": "Authentic Rolex President Day-Date 228238 228235 228239 Large Watch Box 39141",
+  "total": 374.9,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/168963825355",
+  "item_id": "v1|168963825355|0",
+  "referencia": "228238",
+  "mercado": {
+   "n": 32,
+   "p25": 46950,
+   "mediana": 48639
+  },
+  "ratio_mercado": 0.008,
+  "motivo": "demasiado barato (1 % del cuartil bajo): sospechoso"
  }
 ]
