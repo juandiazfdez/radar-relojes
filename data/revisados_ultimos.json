@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T22:13:36.110276+00:00",
   "marca": "Rolex",
-  "titulo": "2026 Rolex Yacht-Master 226627 Black Titanium Oyster Matte 42mm Watch Box Papers",
-  "total": 22219.98,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960365221630",
-  "item_id": "v1|960365221630|0",
-  "referencia": "226627",
-  "mercado": {
-   "n": 18,
-   "p25": 24500,
-   "mediana": 26063
-  },
-  "ratio_mercado": 0.907,
-  "motivo": "precio normal (91 % del cuartil bajo de 226627)"
- },
- {
-  "fecha": "2026-12-29T22:13:36.110276+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex DateJust 16013 Black Two-Tone Fluted Jubilee Vintage 18K Gold 36mm Watch",
   "total": 6104.63,
   "condicion": "Pre-owned - Excellent",
@@ -11037,5 +11020,22 @@
   },
   "ratio_mercado": 0.957,
   "motivo": "precio normal (96 % del cuartil bajo de 124060)"
+ },
+ {
+  "fecha": "2027-01-02T05:24:53.843062+00:00",
+  "marca": "Tudor",
+  "titulo": "Pop Up Kingston Brass KB1971TAL Chrome Finish  Tudor Wide Basin Faucet Sink",
+  "total": 65.0,
+  "condicion": "New with imperfections",
+  "url": "https://www.ebay.com/itm/940209187984",
+  "item_id": "v1|940209187984|0",
+  "triage": {
+   "modelo": "Grifo de lavabo Kingston Brass KB1971TAL (no es un reloj)",
+   "referencia": null,
+   "precio_justo_usd": 0,
+   "interesante": false,
+   "nota": "El listado es de un grifo de baño Kingston Brass, no de un reloj Tudor; el título usa la palabra Tudor de forma engañosa."
+  },
+  "motivo": "triage: El listado es de un grifo de baño Kingston Brass, no de un reloj Tudor; el título usa la palabra Tudor de forma engañosa. (justo 0)"
  }
 ]
