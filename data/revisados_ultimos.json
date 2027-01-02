@@ -2,23 +2,6 @@
  {
   "fecha": "2026-12-29T22:13:36.110276+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex DateJust 16013 Black Two-Tone Fluted Jubilee Vintage 18K Gold 36mm Watch",
-  "total": 6104.63,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/960365221634",
-  "item_id": "v1|960365221634|0",
-  "referencia": "16013",
-  "mercado": {
-   "n": 16,
-   "p25": 1514,
-   "mediana": 4531
-  },
-  "ratio_mercado": 4.032,
-  "motivo": "precio normal (403 % del cuartil bajo de 16013)"
- },
- {
-  "fecha": "2026-12-29T22:13:36.110276+00:00",
-  "marca": "Rolex",
   "titulo": "Rolex Datejust 31 NEW 2025 Aubergine Roman Two Tone Rose Gold Diamond Oyster",
   "total": 28995.0,
   "condicion": "New with box and papers",
@@ -11037,5 +11020,22 @@
    "nota": "El listado es de un grifo de baño Kingston Brass, no de un reloj Tudor; el título usa la palabra Tudor de forma engañosa."
   },
   "motivo": "triage: El listado es de un grifo de baño Kingston Brass, no de un reloj Tudor; el título usa la palabra Tudor de forma engañosa. (justo 0)"
+ },
+ {
+  "fecha": "2027-01-02T05:39:53.658230+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Panthere Cougar 987904 33mm Stainles",
+  "total": 2170.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/257929362704",
+  "item_id": "v1|257929362704|0",
+  "triage": {
+   "modelo": "Cartier Panthère Cougar (apariencia dorada en la foto; el título dice acero)",
+   "referencia": "987904",
+   "precio_justo_usd": 1200,
+   "interesante": false,
+   "nota": "El precio pedido supera el valor de mercado; además, la foto muestra tono dorado y el título dice acero, lo que exige verificar el material."
+  },
+  "motivo": "triage: El precio pedido supera el valor de mercado; además, la foto muestra tono dorado y el título dice acero, lo que exige verificar el material. (justo 1200)"
  }
 ]
