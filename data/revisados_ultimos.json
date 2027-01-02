@@ -1,39 +1,5 @@
 [
  {
-  "fecha": "2026-12-29T21:43:36.730669+00:00",
-  "marca": "Tudor",
-  "titulo": "TUDOR Black Bay Heritage 41mm Watch Ref. 79540 Full set active warranty",
-  "total": 2600.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/860275551924",
-  "item_id": "v1|860275551924|0",
-  "referencia": "79540",
-  "mercado": {
-   "n": 8,
-   "p25": 2706,
-   "mediana": 3150
-  },
-  "ratio_mercado": 0.961,
-  "motivo": "precio normal (96 % del cuartil bajo de 79540)"
- },
- {
-  "fecha": "2026-12-29T21:58:35.981153+00:00",
-  "marca": "Rolex",
-  "titulo": "Rolex Day Date Deco Champagne Mother of Pearl 36mm 18K Yellow Gold 118238",
-  "total": 34010.0,
-  "condicion": "Pre-owned - Excellent",
-  "url": "https://www.ebay.com/itm/327532708015",
-  "item_id": "v1|327532708015|0",
-  "referencia": "118238",
-  "mercado": {
-   "n": 55,
-   "p25": 27990,
-   "mediana": 28990
-  },
-  "ratio_mercado": 1.215,
-  "motivo": "precio normal (122 % del cuartil bajo de 118238)"
- },
- {
   "fecha": "2026-12-29T21:58:35.981153+00:00",
   "marca": "Cartier",
   "titulo": "Unisex Vintage Cartier Tank 1990s Quartz 23mm  Classic Clean & Chic With The Box",
@@ -11013,5 +10979,45 @@
    "nota": "Referencia 16030 coherente con la imagen, pero el precio pedido está solo ~9 % por debajo de lo que se vende realmente; verificar esfera original (no repintada) y el bisel, ya que el título dice 'engine turned' y la foto muestra bisel estriado."
   },
   "motivo": "triage: Referencia 16030 coherente con la imagen, pero el precio pedido está solo ~9 % por debajo de lo que se vende realmente; verificar esfera original (no repintada) y el bisel, ya que el título dice 'engine turned' y la foto muestra bisel estriado. (justo 6200)"
+ },
+ {
+  "fecha": "2027-01-02T04:24:54.356105+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex Datejuste Men's 41mm - 126334 Purchase 06/30/2023 in Geneva w/Box & Paper",
+  "total": 12750.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/327537810890",
+  "item_id": "v1|327537810890|0",
+  "referencia": "126334",
+  "mercado": {
+   "n": 2,
+   "p25": 10083,
+   "mediana": 10087
+  },
+  "triage": {
+   "modelo": "Rolex Datejust 41 (esfera negra, bisel acanalado, brazalete Oyster de acero)",
+   "referencia": "126334",
+   "precio_justo_usd": 11000,
+   "interesante": false,
+   "nota": "Referencia actual con caja y papeles, pero el precio pedido supera la estimación de venta real en EE. UU. para estado usado bueno."
+  },
+  "motivo": "triage: Referencia actual con caja y papeles, pero el precio pedido supera la estimación de venta real en EE. UU. para estado usado bueno. (justo 11000)"
+ },
+ {
+  "fecha": "2027-01-02T04:24:54.356105+00:00",
+  "marca": "Cartier",
+  "titulo": "Cartier Watch Ballon Bleu 42mm W69016Z4 - Inventory 9631 Stainless Steel",
+  "total": 3449.0,
+  "condicion": "Pre-owned - Good",
+  "url": "https://www.ebay.com/itm/287830015531",
+  "item_id": "v1|287830015531|0",
+  "triage": {
+   "modelo": "Cartier Ballon Bleu 42mm automático, acero inoxidable, esfera plateada con numerales romanos y correa de cuero negro",
+   "referencia": "W69016Z4",
+   "precio_justo_usd": 3600,
+   "interesante": false,
+   "nota": "Precio cercano al mercado para este modelo de acero usado en estado Good; la diferencia con el precio pedido es menor al 15 %."
+  },
+  "motivo": "triage: Precio cercano al mercado para este modelo de acero usado en estado Good; la diferencia con el precio pedido es menor al 15 %. (justo 3600)"
  }
 ]
