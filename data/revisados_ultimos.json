@@ -2,40 +2,6 @@
  {
   "fecha": "2026-12-29T22:28:36.356082+00:00",
   "marca": "Rolex",
-  "titulo": "Rolex Datejust 31 NEW 2025 Chocolate Roman Two Tone Rose Gold Diamond Oyster",
-  "total": 30995.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/801097198170",
-  "item_id": "v1|801097198170|0",
-  "triage": {
-   "modelo": "Rolex Datejust 31 bicolor acero y Everose con bisel de diamantes y esfera de nácar con marcadores de diamante",
-   "referencia": "278381RBR (probable; el listado dice esfera 'Chocolate Roman', pero la foto muestra esfera blanca de nácar)",
-   "precio_justo_usd": 15000,
-   "interesante": false,
-   "nota": "El precio pedido de US$30,995 duplica con creces el valor de mercado de esta referencia nueva. Además, la esfera de la foto no coincide con la descripción del título, lo que exige verificar el listado."
-  },
-  "motivo": "triage: El precio pedido de US$30,995 duplica con creces el valor de mercado de esta referencia nueva. Además, la esfera de la foto no coincide con la descripción del título, lo que exige verificar el listado. (justo 15000)"
- },
- {
-  "fecha": "2026-12-29T22:28:36.356082+00:00",
-  "marca": "Rolex",
-  "titulo": "New 2026 Rolex Daytona Panda 126500LN 40MM White Steel Box Paper",
-  "total": 35475.0,
-  "condicion": "New with box and papers",
-  "url": "https://www.ebay.com/itm/138039411743",
-  "item_id": "v1|138039411743|0",
-  "referencia": "126500LN",
-  "mercado": {
-   "n": 29,
-   "p25": 33000,
-   "mediana": 35499
-  },
-  "ratio_mercado": 1.075,
-  "motivo": "precio normal (108 % del cuartil bajo de 126500LN)"
- },
- {
-  "fecha": "2026-12-29T22:28:36.356082+00:00",
-  "marca": "Rolex",
   "titulo": "2025 Rolex Air-King 126900 40MM Black Oyster Steel Box Paper",
   "total": 9350.0,
   "condicion": "Pre-owned - Good",
@@ -11037,5 +11003,39 @@
    "nota": "Tank Must de plata de 22x30 mm (cuarzo, era Must de Cartier). La 'Christmas Limited Edition' no se confirma en la foto y no hay caja ni papeles. Con US$3900 está muy por encima del precio de venta real de este modelo."
   },
   "motivo": "triage: Tank Must de plata de 22x30 mm (cuarzo, era Must de Cartier). La 'Christmas Limited Edition' no se confirma en la foto y no hay caja ni papeles. Con US$3900 está muy por encima del precio de venta real de este modelo. (justo 1700)"
+ },
+ {
+  "fecha": "2027-01-02T11:10:21.055425+00:00",
+  "marca": "Rolex",
+  "titulo": "Rolex 41mm Day-Date Automatic Rose Gold Lab~Grown Diamond Watch w/ Box",
+  "total": 10000.0,
+  "condicion": "New with box and papers",
+  "url": "https://www.ebay.com/itm/227689180393",
+  "item_id": "v1|227689180393|0",
+  "triage": {
+   "modelo": "Rolex Day-Date 41 (Presidente) oro rosa con esfera pavé; posible modificación con diamantes de laboratorio",
+   "referencia": null,
+   "precio_justo_usd": 6000,
+   "interesante": false,
+   "nota": "Rolex no ofrece diamantes de laboratorio de fábrica; parece una personalización posterior, y la condición 'nueva' es dudosa. Sin factura ni número de serie verificable, el precio pedido de US$10,000 está muy por encima del valor real."
+  },
+  "motivo": "triage: Rolex no ofrece diamantes de laboratorio de fábrica; parece una personalización posterior, y la condición 'nueva' es dudosa. Sin factura ni número de serie verificable, el precio pedido de US$10,000 está muy por encima del valor real. (justo 6000)"
+ },
+ {
+  "fecha": "2027-01-02T11:10:21.055425+00:00",
+  "marca": "Rolex",
+  "titulo": "M34 Near MINT ROLEX 2001 SUBMARINER Cal 3130 14060M FLIP LOCK 63150 & BOX A+!",
+  "total": 11898.6,
+  "condicion": "Pre-owned - Excellent",
+  "url": "https://www.ebay.com/itm/287830690397",
+  "item_id": "v1|287830690397|0",
+  "referencia": "14060M",
+  "mercado": {
+   "n": 17,
+   "p25": 10475,
+   "mediana": 11699
+  },
+  "ratio_mercado": 1.136,
+  "motivo": "precio normal (114 % del cuartil bajo de 14060M)"
  }
 ]
